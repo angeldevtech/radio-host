@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "timezone": "UTC",
+  "time_label": {
+    "es": "hora UTC",
+    "en": "UTC"
+  },
+  "budget": {
+    "max_per_week": 30,
+    "max_per_day": 6,
+    "min_per_day": 0
+  },
+  "relevance_rule": "Only items a listener would stop and look up. Zero items on a day is a good outcome; never fill the quota with weak items.",
+  "default_station": "es",
+  "topics": [
+    {
+      "id": "library-artists",
+      "station": "auto",
+      "what": "Artists that appear in library/*.json (content/coverage.json): new album, EP or single announced or released, a popular official remix, a tour or show of note.",
+      "include": [
+        "new album / EP announced or out",
+        "popular remix of a library song",
+        "collaboration announced"
+      ],
+      "exclude": [
+        "gossip and private life",
+        "minor chart moves",
+        "reposts of old news"
+      ]
+    },
+    {
+      "id": "festivals-streams",
+      "what": "Festivals with free live streams (YouTube or similar), such as Ultra Music Festival. Who plays, which stage, when, in the station time zone.",
+      "example_es": "Calvin Harris se presenta en el Main Stage de Ultra Miami el 25 a las 9 p. m., hora UTC, con transmisión en YouTube.",
+      "include": [
+        "set times of library artists",
+        "stream announced"
+      ],
+      "exclude": [
+        "festivals without a stream unless a library artist headlines"
+      ],
+      "expiry": "event end time"
+    },
+    {
+      "id": "tech-ai",
+      "what": "Technology and AI news a general listener would notice: major model releases, big product launches, leadership changes at top companies.",
+      "exclude": [
+        "investment rounds and infrastructure deals",
+        "earnings and stock moves",
+        "minor feature updates",
+        "opinion pieces"
+      ]
+    }
+  ],
+  "feeds": []
+}

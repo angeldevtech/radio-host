@@ -1,0 +1,14 @@
+target/
+*.log
+.DS_Store
+# audio renders never go in git (they live in object storage)
+out/
+*.wav
+*.ogg
+*.opus
+# secrets
+.env
+*.token
+
+# persona voice references are the only audio allowed in git
+!content/personas/*.ref.wav

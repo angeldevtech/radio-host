@@ -1,0 +1,134 @@
+# Content schema (v1)
+
+Everything under `content/` is UTF-8 JSON. One file per subject keeps diffs
+small and lets routines run without conflicts.
+
+```
+content/
+  station/<station>/station.json        name, slogans, language, eligibility, frequency hints
+  station/news-interests.json           topics with include/exclude, timezone, budget, feeds (shared by both stations)
+  personas/<persona>.json               host sheet + voice spec (persona.station says where it works)
+  personas/<persona>.ref.wav            optional voice reference (only allowed audio in git, ≤ 2 MB)
+  generic/<station>/<slot>.json         array of segments for one generic slot
+  songs/<kk>/<track_key_hex>.json       one file per track: {track, segments[]} (segments of all stations)
+  news/<station>/<yyyy>/<mm>/<yyyymmdd>.json  segments of a day
+  coverage.json                         written by `radio ingest`, read by routines (per station counts)
+```
+
+`<kk>` is the first two hex characters of the key (sharding). Stations start
+as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
+`en_h2` and `en_news` until the owner names them.
+
+## Segment
+
+```json
+{
+  "id": "seg_01JF8Z3K7Q2W5X",
+  "kind": "trivia",
+  "station": "es",
+  "persona": "es_h1",
+  "lang": "es-419",
+  "text": "¿Sabías que este tema se grabó en una sola toma? ...",
+  "turns": null,
+  "targets": { "tracks": ["meta-v1:3f9a..."], "slot": null },
+  "facts": [
+    { "claim": "Se grabó en una sola toma", "category": "recording",
+      "volatile": false,
+      "sources": ["https://..."], "checked_at": "2026-11-29" }
+  ],
+  "confidence": "high",
+  "status": "approved",
+  "expires_at": null,
+  "max_plays": null,
+  "tags": ["funny"],
+  "created_at": "2026-11-29T10:00:00Z",
+  "created_by": "routine:trivia",
+  "supersedes": null
+}
+```
+
+| Field | Rules |
+| --- | --- |
+| `id` | `seg_` + ULID. Never reused. Stable across edits that keep the meaning. A new fact gets a new id plus `supersedes`. |
+| `kind` | `intro`, `outro`, `trivia`, `bridge`, `news`, `station_id`, `generic`, `bit`, `dialogue` |
+| `station` | `es` or `en`. The persona must belong to that station, and `lang` must match the station's language. |
+| `persona` | Must exist in `content/personas/`. For `dialogue`, it is `null` and `turns` is `[{persona, text}]`. |
+| `lang` | BCP 47; default `es-419`. |
+| `text` | Plain text, spoken as written. Numbers and acronyms are spelled the way they should be said when that is ambiguous. No SSML. Optional delivery tags from this closed set only: `[laughs]`, `[whispers]`, `[excited]`, `[sighs]`, `[pause]`; at most 2 per segment. Tags do not count toward the length limit. Length limit by kind (below). |
+| `targets` | `tracks`: track keys (1 for intro/outro/trivia, 2 for bridge). `slot`: generic slot id. Both empty for news, station_id and bit. |
+| `facts` | Required for `trivia`, `news` and `bridge`; each has ≥1 `sources` URL and `checked_at`. `volatile: true` for awards, charts and "latest" claims (refreshed after 30 days). |
+| `confidence` | `high` / `medium` / `low`. `low` is never rendered. |
+| `status` | `draft` → `approved` → (`superseded` / `rejected`). Routines write `draft`; CI or the studio promote it. Auto-approve: `high` confidence plus validate pass. |
+| `expires_at` | Required for `news` (default: published date + 48 h). |
+| `max_plays` | `news`: 3. Otherwise `null`. |
+
+### Length limits (characters of `text`; about 15 chars ≈ 1 s)
+
+| Kind | Max | Target |
+| --- | --- | --- |
+| `station_id` | 120 | 3–6 s |
+| `generic`, `intro`, `outro` | 220 | 5–12 s |
+| `trivia`, `bridge`, `bit` | 400 | 8–25 s |
+| `news` | 350 | 10–25 s (a brief/teaser, not an article) |
+| `dialogue` | 900 total | ≤ 60 s |
+
+### Per-track rules
+
+- At least 3 `approved` non-low segments per track **per eligible station**
+  across `trivia` + `intro` + `outro`, with at least 2 different facts among the
+  trivia lines. The same fact may be told on both stations, in each station's
+  language and style.
+- No two segments of the same track repeat the same claim.
+- Nothing invented about real people, nothing defamatory, no lyrics quoted
+  beyond a few words.
+
+## Song file
+
+```json
+{
+  "track": { "key": "meta-v1:3f9a...", "artists": ["..."], "title": "...",
+             "album": "...", "year": 1998, "recording_mbid": null },
+  "segments": [ ... ]
+}
+```
+
+## Persona
+
+```json
+{
+  "id": "es_h1",
+  "name": "es_h1",
+  "station": "es",
+  "role": "host",
+  "personality": "Energética, burlona, ama los 2000s ...",
+  "catchphrases": [{ "text": "...", "max_per_hour": 1 }],
+  "avoid": ["política partidaria"],
+  "pronunciation": { "Beyoncé": "bi-ion-sé" },
+  "voice": {
+    "engine": "qwen3-tts",
+    "model": "Qwen3-TTS-12Hz-0.6B-Base",
+    "mode": "clone",
+    "reference": "vale.ref.wav",
+    "reference_transcript": "...",
+    "design_prompt": "Mujer joven, voz brillante, ritmo rápido, acento latino neutro",
+    "speed": 1.0,
+    "seed": 1234
+  }
+}
+```
+
+Roles: `host`, `news`. There are 2–3 hosts and 1 news desk.
+
+## Station
+
+```json
+{
+  "id": "es", "name": "es", "lang": "es-419",
+  "slogans": ["..."],
+  "eligibility": { "track_languages": ["*"] },
+  "hints": { "talk_every_songs": [3, 5], "station_id_every_min": [15, 25],
+             "news_max_per_hour": 1 }
+}
+```
+
+`hints` are suggestions. Sentio's scheduler owns the final decision.

@@ -1,0 +1,11 @@
+* text=auto
+*.opus binary
+*.swf binary
+*.png binary
+*.jpg binary
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.ogg binary
+*.opus binary
+*.wav binary
