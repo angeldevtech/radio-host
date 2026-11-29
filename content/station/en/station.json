@@ -1,0 +1,29 @@
+{
+  "id": "en",
+  "name": "en",
+  "lang": "en-US",
+  "slogans": [
+    "You're on {station}. I kept the good part.",
+    "{station}. Take the long way if you've got a minute.",
+    "This is {station}. Yes, I did put that one back in the queue.",
+    "{station}. Music for when you've still got the keys in your hand.",
+    "{station}. A little picky about what comes next.",
+    "You're on {station}. All the room you need for a good record."
+  ],
+  "eligibility": {
+    "track_languages": [
+      "*"
+    ]
+  },
+  "hints": {
+    "talk_every_songs": [
+      3,
+      5
+    ],
+    "station_id_every_min": [
+      15,
+      25
+    ],
+    "news_max_per_hour": 1
+  }
+}

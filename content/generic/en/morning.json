@@ -1,0 +1,68 @@
+[
+  {
+    "id": "seg_01M8MRMTPGJEENKS9AYXPQ0CS9",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Good morning to the alarm I named Please Get Up. Appreciate the follow-through.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "morning"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGBF0K2KBH726K93P2",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Morning. Give the coffee a minute. We've got a record ready either way.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "morning"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGX1AF5VT2ND3C3E30",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I picked the music before checking my inbox. An excellent choice in hindsight.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "morning"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

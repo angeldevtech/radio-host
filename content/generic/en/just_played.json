@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seg_01M8MRMTPGV80BHXK36G283K9P",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "That last little sound? I keep rewinding for it. A very specific problem to have.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG6CTVW6MNVFFBFCV1",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "That one ends and your head keeps going for a beat. I like when that happens.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGNGN3HSCQZQDESF8E",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I said I'd play it once. In my defense, I meant once on air.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG9ZWCJSTPF02VYS74",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "If you got where you were going during that, I get it if you left the engine on.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

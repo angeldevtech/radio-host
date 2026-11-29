@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seg_01M8MRMTPG4EV1R4KQ6JXNF6X1",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "I'm gonna let the next record have the room.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG3PVG6Y9EV8EWR80E",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "[sighs] I had a whole second sentence. The music can have those seconds back.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGMWT2WTTPH0KG832Q",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Back to it. You can leave the volume right where it is.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGY1N85CNDJV0H1W8N",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "My notes are getting longer and the songs are staying the same length. Okay. Play it.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

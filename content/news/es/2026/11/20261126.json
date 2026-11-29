@@ -1,0 +1,37 @@
+[
+  {
+    "id": "seg_01M8MRMTPGSQWFAY6ZMSDGB2XR",
+    "kind": "news",
+    "station": "es",
+    "persona": "es_news",
+    "lang": "es-419",
+    "text": "Feid y Snoop Dogg se juntaron en «Gracias por Todo». Ya está en Apple Music. Y hay algo detrás del título. Es la canción que Feid les dedicó a sus abuelos.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "Feid y Snoop Dogg lanzaron «Gracias X Todo» el 26 de noviembre. Feid dedicó la canción a sus abuelos.",
+        "category": "release",
+        "volatile": false,
+        "sources": [
+          "https://music.apple.com/us/album/gracias-x-todo-single/6838963147",
+          "https://los40.com/2026/11/26/feid-y-snoop-dogg-se-juntan-en-gracias-x-todo-la-cancion-con-la-que-el-ferxxo-homenajea-a-sus-abuelos/"
+        ],
+        "checked_at": "2026-11-29"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2026-11-28T05:00:00Z",
+    "max_plays": 3,
+    "tags": [
+      "library-artists"
+    ],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "id": "es",
+  "name": "es",
+  "lang": "es-419",
+  "slogans": [
+    "Esto es {station}. Los muebles también tienen derecho a bailar.",
+    "Estás en {station}. El bajo tiene copia de la llave.",
+    "{station}. Aquí hasta el timbre de la puerta entra a tiempo.",
+    "{station}. El parlante es chico. El escándalo, de tamaño familiar.",
+    "¡{station}! Si el piso aguanta, repetimos.",
+    "{station}. Vecinos por un lado, bocinas por el otro. Saludos a ambos."
+  ],
+  "eligibility": {
+    "track_languages": [
+      "*"
+    ]
+  },
+  "hints": {
+    "talk_every_songs": [
+      3,
+      5
+    ],
+    "station_id_every_min": [
+      15,
+      25
+    ],
+    "news_max_per_hour": 1
+  }
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "seg_01M8MRMTPGJMGTST8ZEM9FV782",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Se me ocurrió alquilar el silencio entre canciones."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Por segundo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Por incomodidad. Si alguien dice «bueno», corre la tarifa."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Bueno."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¡Te mando la factura!"
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGHYNXEW9JHMKH44RS",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Encontré una llave pegada a la consola."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Es la del candado que le puse al botón de bajar volumen."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y por qué la pegaste ahí?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Para emergencias."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y esto qué es?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Un ensayo del procedimiento. Suelta esa llave."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGMFQZ96DJBJSTZ4QD",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Hay un ventilador en cabina que hace un clic justo en el cuatro."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Ya tiene mejor tiempo que tú."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Sí, pero cuando le pides que entre, da la vuelta."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[laughs] Que firme por una temporada."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]
