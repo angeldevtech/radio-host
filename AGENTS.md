@@ -90,6 +90,11 @@ what is next.
   news is fine. Interests: `content/station/news-interests.json`. Event times
   use the time zone in that file.
 - Library growth: at most about 50 new songs a month.
+- The library that matters is `..\..\Music\Playlists` (about 1,050 `.m4a`
+  in `Playlist NNN` folders), not all of `..\..\Music`. Read it only; never
+  write there. A song can appear in several playlists: dedupe by track key.
+- Git remote: `https://github.com/angeldevtech/radio-host.git` (public;
+  there is no `gh` CLI in the owner's setup).
 - ElevenLabs sounds better than Qwen in expression (laughs, whispers); the
   owner tested both.
 - Voice quality comes first: hosts and news must sound lively and natural
