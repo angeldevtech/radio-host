@@ -1,0 +1,134 @@
+[
+  {
+    "id": "seg_01M8MRMTPG4VAVA42422BFTQ0W",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Esto es {station}. Los muebles también tienen derecho a bailar.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGSK5Z30YP5JXCS7PD",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Estás en {station}. El bajo tiene copia de la llave.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG564QA4GNGJW7T87J",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "{station}. Aquí hasta el timbre de la puerta entra a tiempo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGFEHEYPB2A892XMPP",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "{station}. El parlante es chico. El escándalo, de tamaño familiar.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG6JCE93WGFVMAJWBY",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "¡{station}! Si el piso aguanta, repetimos.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPGYGJQ9T7GXBDAY7MK",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "{station}. Vecinos por un lado, bocinas por el otro. Saludos a ambos.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

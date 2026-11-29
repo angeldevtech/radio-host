@@ -1,0 +1,196 @@
+{
+  "track": {
+    "key": "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c",
+    "artists": [],
+    "title": "La Occasión",
+    "album": null,
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8MRMTPGE2EXG4BB8D4ER25S",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "De La Ghetto contó que la entrada de «La Ocasión» salió de algo que había escrito para Zion y Lennox y dejó guardado en el estudio. ¡Por eso no se borra la carpeta de pendientes!",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "De La Ghetto contó que «La Ocasión» reutilizó una entrada que había escrito para Zion & Lennox y que seguía guardada en el estudio.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://remezcla.com/features/music/de-la-ghetto-profile-mi-movimiento/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGGN9C41TG3D9CGBWK",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Antes del video de «La Ocasión» ya estaban los dos audios en YouTube. Los subieron el mismo día, con y sin palabrotas. Ahí cada quien conocía a su pasajero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Hear This Music publicó en YouTube versiones con y sin lenguaje explícito el 14 de enero de 2016, antes del video oficial.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGH9BPE60VWASH8FMZ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "DJ Luian y Mambo Kingz. «La Ocasión». Vienen cuatro voces, así que yo voy soltando este micrófono.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGT28W0DHEV44PBF8G",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "De La Ghetto says the intro to “La Ocasión” came from a song he'd written for Zion and Lennox that was still sitting in the studio. Fine, keep the rough draft.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "De La Ghetto contó que «La Ocasión» reutilizó una entrada que había escrito para Zion & Lennox y que seguía guardada en el estudio.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://remezcla.com/features/music/de-la-ghetto-profile-mi-movimiento/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHZWGC3SKPZ77FPHQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Hear This Music put both cuts of “La Ocasión” on YouTube the same day, clean and explicit, before the video dropped. You could pass one aux cord around a very mixed car.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Hear This Music publicó en YouTube versiones con y sin lenguaje explícito el 14 de enero de 2016, antes del video oficial.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGYX4ES25BK193SHGH",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "DJ Luian and Mambo Kingz set this one up. Here's “La Ocasión.”",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    }
+  ]
+}

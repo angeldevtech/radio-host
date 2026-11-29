@@ -1,0 +1,131 @@
+[
+  {
+    "id": "seg_01M8MRMTPGCHWR8DQ283ASZ8CC",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "You named the queue Tuesday."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Yeah."
+      },
+      {
+        "persona": "en_h1",
+        "text": "It's Saturday."
+      },
+      {
+        "persona": "en_h2",
+        "text": "It tested well on Tuesday."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[laughs] With who?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Me. On Tuesday."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG4CC5KER5N7J47Y7E",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Why's there tape over the skip button?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "That's a cooling-off period. You have to really want it."
+      },
+      {
+        "persona": "en_h2",
+        "text": "I'm peeling it off."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And look how much longer you gave the song."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Leave it."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8MRMTPG2M3XFMF350WPEH3Y",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "You can tell when someone's pretending to know a song. They get really confident for the word tonight."
+      },
+      {
+        "persona": "en_h2",
+        "text": "I just breathe in the shape of the song."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Can you demonstrate?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Rather play it for you."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

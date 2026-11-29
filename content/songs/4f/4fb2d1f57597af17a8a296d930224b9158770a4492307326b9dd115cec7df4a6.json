@@ -1,0 +1,196 @@
+{
+  "track": {
+    "key": "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6",
+    "artists": [],
+    "title": "Californication",
+    "album": null,
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8MRMTPGGRWS39QX53TANR25",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "En el video de «Californication» los de la banda son personajes de un videojuego. Yo habría gastado las tres vidas tratando de ver si el bajo también saltaba.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial de «Californication» recrea un videojuego con los miembros de la banda como avatares.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=YlUKcNNmywk"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGP3600FJXQSPAEDE7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "En los créditos de «Californication» Greg Kurstin aparece en teclados. Con esa guitarra al frente, hay que quedarse quieto un ratito para escuchar el resto.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Los créditos de «Californication» indican que Greg Kurstin tocó teclados.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=A__cH65WRvE"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGD4CJN4F8C8X5QGZN",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Red Hot Chili Peppers. Eso fue «Californication». Todavía tengo la guitarra dando vueltas por aquí.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPG915GQWEZM47TGN0X",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The “Californication” video turns the band into playable-looking characters. I spent a very real part of my life wanting a controller for a music video.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial de «Californication» recrea un videojuego con los miembros de la banda como avatares.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=YlUKcNNmywk"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGGR8YHJ3MSRBQE402",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Greg Kurstin's credited on keys on “Californication.” The guitar gets your attention early. See what else comes through if you stay with it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Los créditos de «Californication» indican que Greg Kurstin tocó teclados.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=A__cH65WRvE"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHD2AXX8D3JY1FF8Z",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was “Californication.” I always think I'll talk over that ending, and then I just sit there.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4fb2d1f57597af17a8a296d930224b9158770a4492307326b9dd115cec7df4a6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    }
+  ]
+}

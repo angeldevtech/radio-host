@@ -1,0 +1,36 @@
+[
+  {
+    "id": "seg_01M8MRMTPGEEP91BC16N468N9D",
+    "kind": "news",
+    "station": "es",
+    "persona": "es_news",
+    "lang": "es-419",
+    "text": "Al dato. OpenAI empezó a desplegar GPT seis punto dos en la pestaña de chat para los planes Plus, Pro, Business y Enterprise. El anuncio destaca mejoras al interpretar imágenes y seguir instrucciones detalladas.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "El 23 de noviembre OpenAI empezó a desplegar una versión de GPT-6.2 para la pestaña Chat en los planes Plus, Pro, Business y Enterprise.",
+        "category": "product",
+        "volatile": false,
+        "sources": [
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ],
+        "checked_at": "2026-11-29"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2026-11-25T05:00:00Z",
+    "max_plays": 3,
+    "tags": [
+      "tech-ai"
+    ],
+    "created_at": "2026-11-29T23:01:06Z",
+    "created_by": "sample:tone-v1",
+    "supersedes": null
+  }
+]

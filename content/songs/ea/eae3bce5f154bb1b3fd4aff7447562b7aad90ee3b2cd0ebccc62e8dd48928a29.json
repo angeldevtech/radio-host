@@ -1,0 +1,198 @@
+{
+  "track": {
+    "key": "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29",
+    "artists": [],
+    "title": "Fiesta Pagana",
+    "album": null,
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8MRMTPGNKE23XHGPN4WSTB7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Txus dice que se le ocurrió la melodía de «Fiesta Pagana» en la calle. Se metió en una cabina, llamó a su casa y se la dejó al contestador. ¡Bendito sea el pitido!",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» en el contestador de su casa llamando desde una cabina telefónica.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGPD3EJCVJJ5DMTNSX",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Fiesta Pagana» salió en Finisterra, un disco doble de Mägo de Oz del dos mil. Había que levantarse a cambiar de disco. Esos eran los descansos.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Fiesta Pagana» apareció en Finisterra, el álbum doble de Mägo de Oz de 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://cadenaser.com/cmadrid/2026/09/03/mago-de-oz-incluye-leganes-en-su-gira-las-noches-de-las-brujas-tour-2026-para-octubre_40pr-2/",
+            "https://musicbrainz.org/release-group/ce0df290-d6d0-3c59-b98f-2f6c32eae874"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHT3TQ001KVP1MWK6",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Se despeja el medio. Hay guitarras y van a necesitar espacio. «Fiesta Pagana», de Mägo de Oz.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGJSQ3Y801YDRZXJF5",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Txus says he saved the melody for “Fiesta Pagana” by calling home from a pay phone and leaving it on the answering machine. My voice memos suddenly feel very underachieving.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» en el contestador de su casa llamando desde una cabina telefónica.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGW1PHSX9CRWK951FJ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "“Fiesta Pagana” was on Finisterra, a double album Mägo de Oz put out in two thousand. A whole second disc waiting when you thought you were done.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Fiesta Pagana» apareció en Finisterra, el álbum doble de Mägo de Oz de 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://cadenaser.com/cmadrid/2026/09/03/mago-de-oz-incluye-leganes-en-su-gira-las-noches-de-las-brujas-tour-2026-para-octubre_40pr-2/",
+            "https://musicbrainz.org/release-group/ce0df290-d6d0-3c59-b98f-2f6c32eae874"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHRYKBJH4AEBT936D",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Here's “Fiesta Pagana,” Mägo de Oz. Give those guitars a little room.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:eae3bce5f154bb1b3fd4aff7447562b7aad90ee3b2cd0ebccc62e8dd48928a29"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    }
+  ]
+}

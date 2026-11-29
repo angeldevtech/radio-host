@@ -1,0 +1,200 @@
+{
+  "track": {
+    "key": "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c",
+    "artists": [],
+    "title": "Bangarang",
+    "album": null,
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8MRMTPGWBDPWTMVQVJTZKBG",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Bangarang» viene del grito de los Niños Perdidos en la película Hook. O sea, en esta historia el bajo también se escapó de la casa.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en la película Hook de 1991.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
+            "https://www.grammy.com/music-genre/dance-electronic-music/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGBYSPFR0EPC62R5V2",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Bangarang», con Sirah, ganó el Grammy a mejor grabación dance en dos mil trece. Yo habría dejado que entregaran ese premio con el tema sonando entero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Bangarang» ganó el Grammy a mejor grabación dance en 2013.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/music-genre/dance-electronic-music/",
+            "https://www.grammy.com/news/danceelectronica-comes-into-prominence-in-fluorescent-fashion/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGXC0HPE2YB5NM1VNK",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "[excited] ¡Recojan las cosas de la mesa! Aquí viene «Bangarang», Skrillex con Sirah.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGA00H37S9G54D53HC",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "“Bangarang” gets its name from the Lost Boys' battle cry in Hook. A perfectly normal thing to put on while you answer emails.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en la película Hook de 1991.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
+            "https://www.grammy.com/music-genre/dance-electronic-music/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPG5N2ZYZXBH23WV0RF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Skrillex took Best Dance Recording for “Bangarang” with Sirah at the twenty thirteen Grammys. That's a lot of noise to fit on a little plaque.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Bangarang» ganó el Grammy a mejor grabación dance en 2013.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/music-genre/dance-electronic-music/",
+            "https://www.grammy.com/news/danceelectronica-comes-into-prominence-in-fluorescent-fashion/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGB174QRT5S10016FB",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Skrillex and Sirah. “Bangarang.” Yeah, give the speakers a little space.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d36be35a7367b7452a1635e0657788c14b17f96b9ee6c99668a43d2454e3e28c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    }
+  ]
+}
