@@ -6,10 +6,14 @@ use time::{
 };
 
 use crate::coverage::{Counts, STATION_IDS, eligible_stations};
+use crate::identity::override_filename;
 use crate::model::{
-    Kind, LibraryManifest, NewsInterests, Persona, Role, Segment, SongFile, Station, Status,
+    IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Role, Segment,
+    SongFile, Station, Status,
 };
-use crate::track_key::{is_track_key, normalize, track_key};
+use crate::track_key::{
+    is_provisional_key, is_track_key, is_youtube_id, normalize, provisional_key, track_key,
+};
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Serialize)]
 #[serde(rename_all = "snake_case")]
@@ -45,6 +49,7 @@ pub struct Content {
     pub news_interests: Vec<Source<NewsInterests>>,
     pub songs: Vec<Source<SongFile>>,
     pub standalone: Vec<Source<Vec<Segment>>>,
+    pub identities: Vec<Source<IdentityOverride>>,
 }
 
 #[derive(Clone, Copy)]
@@ -77,6 +82,21 @@ impl Location<'_> {
 
 pub fn validate(content: &Content) -> Vec<Diagnostic> {
     let mut output = Vec::new();
+    let mut identity_keys = BTreeSet::new();
+    for Source { file, data } in &content.identities {
+        let at = Location {
+            file,
+            segment: None,
+        };
+        validate_identity(data, at, &mut output);
+        if !identity_keys.insert(&data.provisional_key) {
+            at.error(
+                &mut output,
+                "duplicate_identity",
+                "duplicate provisional key",
+            );
+        }
+    }
     let mut stations = BTreeMap::new();
     for Source {
         file,
@@ -611,17 +631,7 @@ fn validate_facts(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnost
                 format!("fact {number} must be marked volatile"),
             );
         }
-        if fact.sources.is_empty()
-            || fact.sources.iter().any(|source| {
-                !fluent_uri::Iri::parse(source.as_str()).is_ok_and(|url| {
-                    let scheme = url.scheme().as_str();
-                    (scheme.eq_ignore_ascii_case("http") || scheme.eq_ignore_ascii_case("https"))
-                        && url
-                            .authority()
-                            .is_some_and(|authority| !authority.host().is_empty())
-                })
-            })
-        {
+        if !valid_sources(&fact.sources) {
             at.error(
                 output,
                 "invalid_sources",
@@ -641,6 +651,78 @@ fn validate_facts(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnost
             );
         }
     }
+}
+
+fn valid_sources(sources: &[String]) -> bool {
+    !sources.is_empty()
+        && sources.iter().all(|source| {
+            fluent_uri::Iri::parse(source.as_str()).is_ok_and(|url| {
+                let scheme = url.scheme().as_str();
+                (scheme.eq_ignore_ascii_case("http") || scheme.eq_ignore_ascii_case("https"))
+                    && url
+                        .authority()
+                        .is_some_and(|authority| !authority.host().is_empty())
+            })
+        })
+}
+
+fn validate_identity(identity: &IdentityOverride, at: Location<'_>, output: &mut Vec<Diagnostic>) {
+    let filename = at.file.rsplit(['/', '\\']).next();
+    if !is_provisional_key(&identity.provisional_key)
+        || filename != Some(override_filename(&identity.provisional_key).as_str())
+    {
+        at.error(
+            output,
+            "identity_key",
+            "identity filename must match its sanitized provisional key",
+        );
+    }
+    if !has_artist_and_title(&identity.artists, &identity.title)
+        || normalize(&identity.resolved_by).is_empty()
+    {
+        at.error(
+            output,
+            "invalid_identity",
+            "identity needs artists, title and resolved_by",
+        );
+    }
+    if !valid_sources(&identity.sources) {
+        at.error(
+            output,
+            "invalid_sources",
+            "identity needs valid HTTP(S) source URLs",
+        );
+    }
+    if Date::parse(
+        &identity.checked_at,
+        format_description!("[year]-[month]-[day]"),
+    )
+    .is_err()
+    {
+        at.error(
+            output,
+            "invalid_checked_at",
+            "identity needs a checked_at date (YYYY-MM-DD)",
+        );
+    }
+    if identity
+        .languages
+        .iter()
+        .flatten()
+        .any(|language| !is_language(language))
+    {
+        at.error(
+            output,
+            "invalid_language",
+            "identity languages must be BCP 47 tags",
+        );
+    }
+}
+
+fn has_artist_and_title(artists: &[String], title: &str) -> bool {
+    !artists.is_empty()
+        && artists.iter().all(|artist| !normalize(artist).is_empty())
+        && !normalize(title).is_empty()
 }
 
 pub fn validate_manifest(manifest: &LibraryManifest, file: &str) -> Vec<Diagnostic> {
@@ -666,7 +748,18 @@ pub fn validate_manifest(manifest: &LibraryManifest, file: &str) -> Vec<Diagnost
         );
     }
     for track in &manifest.tracks {
-        if track.track_key != track_key(&track.artists, &track.title) {
+        let id = track.youtube_id.as_deref();
+        let valid_key = if track.needs_identity {
+            track.metadata_source == MetadataSource::Filename
+                && track.filename_title.as_deref().is_some_and(|title| {
+                    track.track_key == provisional_key(id, title, track.duration_ms)
+                })
+        } else {
+            track.metadata_source != MetadataSource::Filename
+                && has_artist_and_title(&track.artists, &track.title)
+                && track.track_key == track_key(&track.artists, &track.title)
+        };
+        if !valid_key || id.is_some_and(|id| !is_youtube_id(id)) {
             at.error(
                 &mut output,
                 "manifest_track_key",

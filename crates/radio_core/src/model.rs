@@ -238,6 +238,50 @@ pub struct LibraryTrack {
     pub version: Option<String>,
     pub duration_ms: u64,
     pub recording_mbid: Option<String>,
+    #[serde(default)]
+    pub metadata_source: MetadataSource,
+    pub youtube_id: Option<String>,
+    pub filename_title: Option<String>,
+    pub filename_artist_hint: Option<String>,
+    #[serde(default)]
+    pub playlists: Vec<String>,
+    #[serde(default)]
+    pub needs_identity: bool,
+}
+
+#[derive(Clone, Copy, Debug, Default, Deserialize, Eq, Ord, PartialEq, PartialOrd, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum MetadataSource {
+    Filename,
+    Identity,
+    #[default]
+    Tags,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct IdentityOverride {
+    pub provisional_key: String,
+    pub artists: Vec<String>,
+    pub title: String,
+    pub album: Option<String>,
+    pub year: Option<u32>,
+    pub genres: Option<Vec<String>>,
+    pub languages: Option<Vec<String>>,
+    pub sources: Vec<String>,
+    pub checked_at: String,
+    pub confidence: Confidence,
+    pub resolved_by: String,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct IdentityCandidate {
+    pub provisional_key: String,
+    pub filename_title: String,
+    pub youtube_id: Option<String>,
+    pub playlists: Vec<String>,
+    pub filename_artist_hint: Option<String>,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -245,6 +289,8 @@ pub struct LibraryTrack {
 pub struct Coverage {
     pub schema_version: u32,
     pub tracks: Vec<TrackCoverage>,
+    #[serde(default)]
+    pub needs_identity: Vec<IdentityCandidate>,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]

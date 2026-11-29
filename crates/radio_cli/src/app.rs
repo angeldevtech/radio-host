@@ -37,9 +37,19 @@ enum Command {
         #[arg(long, default_value = "content")]
         content: PathBuf,
     },
+    /// List tracks awaiting artist and title confirmation.
+    IdentifyQueue {
+        #[arg(long, default_value = "library")]
+        library: PathBuf,
+        #[arg(long, default_value = "content")]
+        content: PathBuf,
+        #[arg(long)]
+        limit: Option<usize>,
+    },
     /// Read audio metadata and write a library manifest.
     Scan {
-        music_dir: PathBuf,
+        #[arg(required = true)]
+        music_dirs: Vec<PathBuf>,
         #[arg(long, value_parser = parse_library_id)]
         library_id: String,
         #[arg(long)]
@@ -65,15 +75,25 @@ pub fn run() -> ExitCode {
     let args = Args::parse();
     let result = match args.command {
         Command::Validate { path } => validate_command(&path, args.json),
-        Command::Ingest { library, content } => ingest(&library, &content, args.json),
+        Command::Ingest { library, content } => ingest(&library, &content, None, args.json),
+        Command::IdentifyQueue {
+            library,
+            content,
+            limit,
+        } => ingest(
+            &library,
+            &content,
+            Some(limit.unwrap_or(usize::MAX)),
+            args.json,
+        ),
         Command::Scan {
-            music_dir,
+            music_dirs,
             library_id,
             out,
         } => {
             let out =
                 out.unwrap_or_else(|| Path::new("library").join(format!("{library_id}.json")));
-            scan::run(&music_dir, library_id, &out, args.json)
+            scan::run(&music_dirs, library_id, &out, args.json)
         }
         Command::NewId => {
             let id = format!("seg_{}", ulid::Ulid::new());
@@ -107,7 +127,7 @@ fn validate_command(path: &Path, json: bool) -> Result<u8> {
     report_diagnostics(&mut diagnostics, json, None)
 }
 
-fn ingest(library: &Path, root: &Path, json: bool) -> Result<u8> {
+fn ingest(library: &Path, root: &Path, queue_limit: Option<usize>, json: bool) -> Result<u8> {
     let (manifests, mut diagnostics) = input::read_manifests(library)?;
     let (content, parse_diagnostics) = input::read_content(root)?;
     diagnostics.extend(parse_diagnostics);
@@ -115,11 +135,30 @@ fn ingest(library: &Path, root: &Path, json: bool) -> Result<u8> {
     let output = root.join("coverage.json");
     let mut written = None;
     if !has_errors(&diagnostics) {
-        let coverage = coverage::build(
+        let coverage = coverage::build_with_identities(
             &manifests,
             content.songs.iter().map(|source| &source.data),
             content.stations.iter().map(|source| &source.data),
+            content.identities.iter().map(|source| &source.data),
         );
+        if let Some(limit) = queue_limit {
+            let queue = &coverage.needs_identity[..limit.min(coverage.needs_identity.len())];
+            if json {
+                println!("{}", serde_json::to_string_pretty(queue)?);
+            } else {
+                for track in queue {
+                    println!(
+                        "{}\t{}\tYouTube {}\tplaylists {}\tartist hint {}",
+                        track.provisional_key,
+                        track.filename_title,
+                        track.youtube_id.as_deref().unwrap_or("-"),
+                        track.playlists.join(", "),
+                        track.filename_artist_hint.as_deref().unwrap_or("-"),
+                    );
+                }
+            }
+            return Ok(0);
+        }
         write_json(&output, &coverage)?;
         written = Some((&output, coverage.tracks.len()));
     }
