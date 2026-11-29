@@ -1,0 +1,20 @@
+[package]
+name = "radio_cli"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "radio"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+lofty = "0.25"
+radio_core = { path = "../radio_core" }
+serde.workspace = true
+serde_json.workspace = true
+tempfile = "3"
+time.workspace = true
+ulid = { workspace = true, features = ["std"] }
+walkdir = "2"

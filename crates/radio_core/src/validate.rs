@@ -1,0 +1,681 @@
+use std::collections::{BTreeMap, BTreeSet};
+
+use serde::Serialize;
+use time::{
+    Date, OffsetDateTime, format_description::well_known::Rfc3339, macros::format_description,
+};
+
+use crate::coverage::{Counts, STATION_IDS, eligible_stations};
+use crate::model::{
+    Kind, LibraryManifest, NewsInterests, Persona, Role, Segment, SongFile, Station, Status,
+};
+use crate::track_key::{is_track_key, normalize, track_key};
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Severity {
+    Error,
+    Warning,
+}
+
+#[derive(Debug, Serialize)]
+pub struct Diagnostic {
+    pub file: String,
+    pub segment_id: Option<String>,
+    pub code: &'static str,
+    pub message: String,
+    pub severity: Severity,
+}
+
+pub struct Source<T> {
+    pub file: String,
+    pub data: T,
+}
+
+impl<T> Source<T> {
+    pub fn new(file: String, data: T) -> Self {
+        Self { file, data }
+    }
+}
+
+#[derive(Default)]
+pub struct Content {
+    pub stations: Vec<Source<Station>>,
+    pub personas: Vec<Source<Persona>>,
+    pub news_interests: Vec<Source<NewsInterests>>,
+    pub songs: Vec<Source<SongFile>>,
+    pub standalone: Vec<Source<Vec<Segment>>>,
+}
+
+#[derive(Clone, Copy)]
+struct Location<'a> {
+    file: &'a str,
+    segment: Option<&'a str>,
+}
+
+impl Location<'_> {
+    fn error(self, output: &mut Vec<Diagnostic>, code: &'static str, message: impl Into<String>) {
+        self.emit(output, code, message, Severity::Error);
+    }
+
+    fn emit(
+        self,
+        output: &mut Vec<Diagnostic>,
+        code: &'static str,
+        message: impl Into<String>,
+        severity: Severity,
+    ) {
+        output.push(Diagnostic {
+            file: self.file.to_owned(),
+            segment_id: self.segment.map(str::to_owned),
+            code,
+            message: message.into(),
+            severity,
+        });
+    }
+}
+
+pub fn validate(content: &Content) -> Vec<Diagnostic> {
+    let mut output = Vec::new();
+    let mut stations = BTreeMap::new();
+    for Source {
+        file,
+        data: station,
+    } in &content.stations
+    {
+        let at = Location {
+            file,
+            segment: None,
+        };
+        if !STATION_IDS.contains(&station.id.as_str()) {
+            at.error(&mut output, "station_id", "station id must be es or en");
+        }
+        if stations.insert(station.id.as_str(), station).is_some() {
+            at.error(
+                &mut output,
+                "duplicate_station",
+                format!("duplicate station {}", station.id),
+            );
+        }
+        if !is_language(&station.lang)
+            || station
+                .eligibility
+                .track_languages
+                .iter()
+                .any(|lang| lang != "*" && !is_language(lang))
+        {
+            at.error(
+                &mut output,
+                "invalid_language",
+                "station languages must be BCP 47 tags",
+            );
+        }
+    }
+
+    let mut personas = BTreeMap::new();
+    for Source {
+        file,
+        data: persona,
+    } in &content.personas
+    {
+        let at = Location {
+            file,
+            segment: None,
+        };
+        if personas.insert(persona.id.as_str(), persona).is_some() {
+            at.error(
+                &mut output,
+                "duplicate_persona",
+                format!("duplicate persona {}", persona.id),
+            );
+        }
+        if !stations.contains_key(persona.station.as_str()) {
+            at.error(
+                &mut output,
+                "unknown_station",
+                format!("unknown station {}", persona.station),
+            );
+        }
+    }
+
+    for Source {
+        file,
+        data: station,
+    } in &content.stations
+    {
+        let (hosts, news) = personas
+            .values()
+            .filter(|persona| persona.station == station.id)
+            .fold((0, 0), |(hosts, news), persona| match persona.role {
+                Role::Host => (hosts + 1, news),
+                Role::News => (hosts, news + 1),
+            });
+        if !(2..=3).contains(&hosts) || news != 1 {
+            Location {
+                file,
+                segment: None,
+            }
+            .error(
+                &mut output,
+                "station_roster",
+                format!(
+                    "station {} needs two or three hosts and one news persona",
+                    station.id
+                ),
+            );
+        }
+    }
+
+    for Source {
+        file,
+        data: interests,
+    } in &content.news_interests
+    {
+        if interests.schema_version != 1 {
+            Location {
+                file,
+                segment: None,
+            }
+            .error(
+                &mut output,
+                "schema_version",
+                "expected news interests version 1",
+            );
+        }
+    }
+
+    let segments: Vec<_> = content
+        .songs
+        .iter()
+        .map(|song| (&song.file, &song.data.segments))
+        .chain(
+            content
+                .standalone
+                .iter()
+                .map(|source| (&source.file, &source.data)),
+        )
+        .flat_map(|(file, segments)| segments.iter().map(move |segment| (file, segment)))
+        .collect();
+    let ids: BTreeSet<_> = segments
+        .iter()
+        .map(|(_, segment)| segment.id.as_str())
+        .collect();
+    let mut seen_ids = BTreeSet::new();
+    let mut texts = BTreeSet::new();
+    let mut claims = BTreeMap::new();
+    for (file, segment) in segments {
+        let at = Location {
+            file,
+            segment: Some(&segment.id),
+        };
+        if !seen_ids.insert(&segment.id) {
+            at.error(&mut output, "duplicate_id", "segment id already used");
+        }
+        if segment
+            .supersedes
+            .as_deref()
+            .is_some_and(|id| !ids.contains(id) || id == segment.id)
+        {
+            at.error(
+                &mut output,
+                "invalid_supersedes",
+                "supersedes must reference another existing segment",
+            );
+        }
+        let spoken = validate_segment(segment, at, &stations, &personas, &mut output);
+        if matches!(segment.status, Status::Superseded | Status::Rejected) {
+            continue;
+        }
+        let mut scopes: BTreeSet<_> = segment
+            .targets
+            .tracks
+            .iter()
+            .map(|track| ("track", track.as_str()))
+            .collect();
+        if let Some(slot) = &segment.targets.slot {
+            scopes.insert(("slot", slot));
+        }
+        if scopes.is_empty() {
+            scopes.insert((
+                "untargeted",
+                match segment.kind {
+                    Kind::News => "news",
+                    Kind::StationId => "station_id",
+                    Kind::Bit => "bit",
+                    _ => "other",
+                },
+            ));
+        }
+        let normalized = normalize(&spoken);
+        let mut repeated_text = false;
+        if !normalized.is_empty() {
+            for (scope, target) in scopes {
+                repeated_text |=
+                    !texts.insert((segment.station.as_str(), scope, target, normalized.clone()));
+            }
+        }
+        if repeated_text {
+            at.error(
+                &mut output,
+                "duplicate_text",
+                "spoken text repeats in this station and target",
+            );
+        }
+
+        let new_claims: BTreeSet<_> = segment
+            .facts
+            .iter()
+            .map(|fact| normalize(&fact.claim))
+            .filter(|claim| !claim.is_empty())
+            .collect();
+        let mut repeated_claim = false;
+        if !new_claims.is_empty() {
+            let tracks: BTreeSet<_> = segment.targets.tracks.iter().collect();
+            for track in tracks {
+                let seen: &mut BTreeSet<_> = claims.entry((&segment.station, track)).or_default();
+                repeated_claim |= !seen.is_disjoint(&new_claims);
+                seen.extend(new_claims.iter().cloned());
+            }
+        }
+        if repeated_claim {
+            at.error(
+                &mut output,
+                "duplicate_claim",
+                "fact claim repeats for this track and station",
+            );
+        }
+    }
+
+    let mut song_keys = BTreeSet::new();
+    for Source { file, data: song } in &content.songs {
+        let at = Location {
+            file,
+            segment: None,
+        };
+        let key = &song.track.key;
+        if *key != track_key(&song.track.artists, &song.track.title) {
+            at.error(
+                &mut output,
+                "song_key",
+                "song key must match its artist and title metadata",
+            );
+        }
+        if !song_keys.insert(key) {
+            at.error(
+                &mut output,
+                "duplicate_song",
+                "track already has a song file",
+            );
+        }
+        let mut counts = BTreeMap::<&str, Counts<'_>>::new();
+        for segment in &song.segments {
+            if !segment.targets.tracks.contains(key) {
+                Location {
+                    segment: Some(&segment.id),
+                    ..at
+                }
+                .error(
+                    &mut output,
+                    "song_target",
+                    "segment must target the song file's track",
+                );
+            } else {
+                counts.entry(&segment.station).or_default().add(segment);
+            }
+        }
+        // Song files do not carry languages. Only wildcard stations are known
+        // to be eligible here. Ingest applies the real manifest languages.
+        for station in eligible_stations(&stations, &[]) {
+            let coverage = counts
+                .get(station)
+                .map_or_else(|| Counts::default().summary(), Counts::summary);
+            if coverage.missing > 0 {
+                let line = if coverage.missing == 1 {
+                    "line"
+                } else {
+                    "lines"
+                };
+                at.emit(&mut output, "track_coverage",
+                    format!("{} on {} needs {} more playable {line} ({} total, {} distinct trivia facts)",
+                        key, station, coverage.missing, coverage.intro + coverage.outro + coverage.trivia,
+                        coverage.distinct_facts),
+                    Severity::Warning);
+            }
+        }
+    }
+    output
+}
+
+fn is_language(value: &str) -> bool {
+    value.parse::<language_tags::LanguageTag>().is_ok()
+}
+
+fn validate_segment(
+    segment: &Segment,
+    at: Location<'_>,
+    stations: &BTreeMap<&str, &Station>,
+    personas: &BTreeMap<&str, &Persona>,
+    output: &mut Vec<Diagnostic>,
+) -> String {
+    if !segment.id.strip_prefix("seg_").is_some_and(|id| {
+        matches!(id.as_bytes().first(), Some(b'0'..=b'7')) && ulid::Ulid::from_string(id).is_ok()
+    }) {
+        at.error(output, "invalid_id", "expected seg_ followed by a ULID");
+    }
+    if let Some(station) = stations.get(segment.station.as_str()) {
+        if !is_language(&segment.lang) || !segment.lang.eq_ignore_ascii_case(&station.lang) {
+            at.error(
+                output,
+                "language_mismatch",
+                format!("expected station language {}", station.lang),
+            );
+        }
+    } else {
+        at.error(
+            output,
+            "unknown_station",
+            format!("unknown station {}", segment.station),
+        );
+    }
+
+    let parts = if segment.kind == Kind::Dialogue {
+        let turns = segment.turns.as_deref().unwrap_or_default();
+        let speakers: BTreeSet<_> = turns.iter().map(|turn| &turn.persona).collect();
+        if segment.persona.is_some() || segment.text.is_some() || !(2..=3).contains(&speakers.len())
+        {
+            at.error(
+                output,
+                "invalid_dialogue",
+                "dialogue needs turns from two or three hosts, with null persona and text",
+            );
+        }
+        for persona in speakers {
+            validate_persona(persona, segment, at, personas, output);
+        }
+        turns.iter().map(|turn| turn.text.as_str()).collect()
+    } else {
+        if segment.turns.is_some() {
+            at.error(
+                output,
+                "invalid_dialogue",
+                "turns are only allowed on dialogue",
+            );
+        }
+        if let Some(persona) = &segment.persona {
+            validate_persona(persona, segment, at, personas, output);
+        } else {
+            at.error(output, "missing_persona", "segment needs a persona");
+        }
+        vec![segment.text.as_deref().unwrap_or_default()]
+    };
+    let spoken = validate_delivery(parts, segment.kind, at, output);
+    validate_targets(segment, at, output);
+    validate_facts(segment, at, output);
+
+    if OffsetDateTime::parse(&segment.created_at, &Rfc3339).is_err() {
+        at.error(
+            output,
+            "invalid_created_at",
+            "created_at must be an RFC 3339 timestamp",
+        );
+    }
+    if segment.kind == Kind::News && segment.expires_at.is_none()
+        || segment
+            .expires_at
+            .as_deref()
+            .is_some_and(|date| OffsetDateTime::parse(date, &Rfc3339).is_err())
+    {
+        at.error(
+            output,
+            "invalid_expiry",
+            "news needs expires_at and expiry must be an RFC 3339 timestamp",
+        );
+    }
+    let expected_max_plays = (segment.kind == Kind::News).then_some(3);
+    if segment.max_plays != expected_max_plays {
+        at.error(
+            output,
+            "invalid_max_plays",
+            "max_plays must be 3 for news and null otherwise",
+        );
+    }
+    spoken
+}
+
+fn validate_persona(
+    persona: &str,
+    segment: &Segment,
+    at: Location<'_>,
+    personas: &BTreeMap<&str, &Persona>,
+    output: &mut Vec<Diagnostic>,
+) {
+    match personas.get(persona) {
+        None => at.error(
+            output,
+            "unknown_persona",
+            format!("unknown persona {persona}"),
+        ),
+        Some(persona) if persona.station != segment.station => {
+            at.error(
+                output,
+                "persona_station_mismatch",
+                format!("persona {} belongs to {}", persona.id, persona.station),
+            );
+        }
+        Some(persona) if segment.kind == Kind::Dialogue && persona.role != Role::Host => {
+            at.error(
+                output,
+                "invalid_dialogue",
+                format!("dialogue persona {} must be a host", persona.id),
+            );
+        }
+        Some(_) => {}
+    }
+}
+
+const DELIVERY_TAGS: [&str; 5] = ["[laughs]", "[whispers]", "[excited]", "[sighs]", "[pause]"];
+
+fn validate_delivery(
+    parts: Vec<&str>,
+    kind: Kind,
+    at: Location<'_>,
+    output: &mut Vec<Diagnostic>,
+) -> String {
+    let mut tag_count = 0;
+    let mut length = 0;
+    let mut spoken = Vec::new();
+    for part in parts {
+        let mut plain = String::new();
+        let mut remaining = part;
+        let mut stray_bracket = false;
+        while let Some((before, tag)) = remaining.split_once('[') {
+            stray_bracket |= before.contains(']');
+            plain.push_str(before);
+            let Some(end) = tag.find(']') else {
+                at.error(output, "invalid_delivery_tag", "unclosed delivery tag");
+                remaining = tag;
+                break;
+            };
+            let candidate = &remaining[before.len()..before.len() + end + 2];
+            if DELIVERY_TAGS.contains(&candidate) {
+                tag_count += 1;
+            } else {
+                at.error(
+                    output,
+                    "invalid_delivery_tag",
+                    format!("unknown delivery tag {candidate}"),
+                );
+                plain.push_str(candidate);
+            }
+            remaining = &tag[end + 1..];
+        }
+        plain.push_str(remaining);
+        if stray_bracket || remaining.contains(']') {
+            at.error(output, "invalid_delivery_tag", "unexpected closing bracket");
+        }
+        let plain = plain.trim();
+        if plain.is_empty() {
+            at.error(
+                output,
+                "missing_text",
+                "each segment or dialogue turn needs spoken text",
+            );
+        }
+        if plain.split('<').skip(1).any(|suffix| {
+            suffix.starts_with(|c: char| c.is_ascii_alphabetic() || matches!(c, '/' | '!' | '?'))
+        }) {
+            at.error(
+                output,
+                "markup_in_text",
+                "spoken text must be plain text without SSML",
+            );
+        }
+        length += plain.chars().count();
+        spoken.push(plain.to_owned());
+    }
+    if tag_count > 2 {
+        at.error(
+            output,
+            "too_many_delivery_tags",
+            "at most two delivery tags are allowed per segment",
+        );
+    }
+    let max = match kind {
+        Kind::StationId => 120,
+        Kind::Generic | Kind::Intro | Kind::Outro => 220,
+        Kind::Trivia | Kind::Bridge | Kind::Bit => 400,
+        Kind::News => 350,
+        Kind::Dialogue => 900,
+    };
+    if length > max {
+        at.error(
+            output,
+            "text_too_long",
+            format!("spoken text has {length} characters, limit is {max}"),
+        );
+    }
+    spoken.join(" ")
+}
+
+fn validate_targets(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnostic>) {
+    let tracks = &segment.targets.tracks;
+    let slot = segment.targets.slot.as_deref();
+    let valid = match segment.kind {
+        Kind::Intro | Kind::Outro | Kind::Trivia => tracks.len() == 1 && slot.is_none(),
+        Kind::Bridge => {
+            matches!(tracks.as_slice(), [first, second] if first != second) && slot.is_none()
+        }
+        Kind::News | Kind::StationId | Kind::Bit => tracks.is_empty() && slot.is_none(),
+        Kind::Generic => tracks.is_empty() && slot.is_some(),
+        Kind::Dialogue => true,
+    };
+    if !valid
+        || tracks.iter().any(|key| !is_track_key(key))
+        || slot.is_some_and(|slot| slot.trim().is_empty())
+    {
+        at.error(
+            output,
+            "invalid_targets",
+            "track keys or slot do not match this kind's targets",
+        );
+    }
+}
+
+fn validate_facts(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnostic>) {
+    if matches!(segment.kind, Kind::Trivia | Kind::Bridge | Kind::News) && segment.facts.is_empty()
+    {
+        at.error(
+            output,
+            "missing_facts",
+            "trivia, bridge and news need at least one sourced fact",
+        );
+    }
+    for (index, fact) in segment.facts.iter().enumerate() {
+        let number = index + 1;
+        if fact.claim.trim().is_empty() || fact.category.trim().is_empty() {
+            at.error(
+                output,
+                "invalid_fact",
+                format!("fact {number} needs a claim and category"),
+            );
+        }
+        if !fact.volatile
+            && matches!(
+                normalize(&fact.category).as_str(),
+                "award" | "awards" | "chart" | "charts" | "latest"
+            )
+        {
+            at.error(
+                output,
+                "fact_not_volatile",
+                format!("fact {number} must be marked volatile"),
+            );
+        }
+        if fact.sources.is_empty()
+            || fact.sources.iter().any(|source| {
+                !fluent_uri::Iri::parse(source.as_str()).is_ok_and(|url| {
+                    let scheme = url.scheme().as_str();
+                    (scheme.eq_ignore_ascii_case("http") || scheme.eq_ignore_ascii_case("https"))
+                        && url
+                            .authority()
+                            .is_some_and(|authority| !authority.host().is_empty())
+                })
+            })
+        {
+            at.error(
+                output,
+                "invalid_sources",
+                format!("fact {number} needs valid HTTP(S) source URLs"),
+            );
+        }
+        if Date::parse(
+            &fact.checked_at,
+            format_description!("[year]-[month]-[day]"),
+        )
+        .is_err()
+        {
+            at.error(
+                output,
+                "invalid_checked_at",
+                format!("fact {number} needs a checked_at date (YYYY-MM-DD)"),
+            );
+        }
+    }
+}
+
+pub fn validate_manifest(manifest: &LibraryManifest, file: &str) -> Vec<Diagnostic> {
+    let at = Location {
+        file,
+        segment: None,
+    };
+    let mut output = Vec::new();
+    if manifest.schema_version != 1 {
+        at.error(
+            &mut output,
+            "schema_version",
+            "expected library manifest version 1",
+        );
+    }
+    if manifest.library_id.trim().is_empty()
+        || OffsetDateTime::parse(&manifest.generated_at, &Rfc3339).is_err()
+    {
+        at.error(
+            &mut output,
+            "invalid_manifest",
+            "manifest needs a library id and RFC 3339 generated_at timestamp",
+        );
+    }
+    for track in &manifest.tracks {
+        if track.track_key != track_key(&track.artists, &track.title) {
+            at.error(
+                &mut output,
+                "manifest_track_key",
+                format!(
+                    "key does not match metadata for local track {}",
+                    track.local_track_id
+                ),
+            );
+        }
+    }
+    output
+}
