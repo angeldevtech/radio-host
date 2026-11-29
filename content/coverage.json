@@ -3,6 +3,40 @@
   "tracks": [
     {
       "track": {
+        "key": "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44",
+        "artists": [
+          "Arctic Monkeys"
+        ],
+        "title": "Do I Wanna Know?",
+        "album": "AM",
+        "year": 2013,
+        "recording_mbid": null
+      },
+      "genres": [
+        "Rock"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "stations": {
+        "en": {
+          "intro": 0,
+          "outro": 0,
+          "trivia": 0,
+          "distinct_facts": 0,
+          "missing": 3
+        },
+        "es": {
+          "intro": 0,
+          "outro": 0,
+          "trivia": 0,
+          "distinct_facts": 0,
+          "missing": 3
+        }
+      }
+    },
+    {
+      "track": {
         "key": "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c",
         "artists": [
           "Nirvana"
@@ -13,6 +47,43 @@
         "recording_mbid": null
       },
       "genres": [],
+      "languages": [
+        "eng"
+      ],
+      "stations": {
+        "en": {
+          "intro": 0,
+          "outro": 0,
+          "trivia": 0,
+          "distinct_facts": 0,
+          "missing": 3
+        },
+        "es": {
+          "intro": 0,
+          "outro": 0,
+          "trivia": 0,
+          "distinct_facts": 0,
+          "missing": 3
+        }
+      }
+    },
+    {
+      "track": {
+        "key": "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566",
+        "artists": [
+          "Far East Movement",
+          "The Cataracs",
+          "Dev"
+        ],
+        "title": "Like a G6",
+        "album": "Free Wired",
+        "year": 2010,
+        "recording_mbid": null
+      },
+      "genres": [
+        "Electro House",
+        "Electropop"
+      ],
       "languages": [
         "eng"
       ],
@@ -198,24 +269,5 @@
       }
     }
   ],
-  "needs_identity": [
-    {
-      "provisional_key": "yt-v1:GvgJEznqtms",
-      "filename_title": "_LIKE A G6_ (OFFICIAL) FAR EAST MOVEMENT (FM) feat The Cataracs & Dev",
-      "youtube_id": "GvgJEznqtms",
-      "playlists": [
-        "Playlist 001"
-      ],
-      "filename_artist_hint": null
-    },
-    {
-      "provisional_key": "yt-v1:bpOSxM0rNPM",
-      "filename_title": "Arctic Monkeys - Do I Wanna Know_ (Official Video)",
-      "youtube_id": "bpOSxM0rNPM",
-      "playlists": [
-        "Playlist 001"
-      ],
-      "filename_artist_hint": "Arctic Monkeys"
-    }
-  ]
+  "needs_identity": []
 }
