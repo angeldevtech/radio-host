@@ -1,34 +1,34 @@
 {
   "track": {
-    "key": "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c",
-    "artists": [],
-    "title": "La Occasión",
+    "key": "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c",
+    "artists": ["Mägo de Oz"],
+    "title": "Fiesta Pagana",
     "album": null,
     "year": null,
     "recording_mbid": null
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGE2EXG4BB8D4ER25S",
+      "id": "seg_01M8MRMTPGNKE23XHGPN4WSTB7",
       "kind": "trivia",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "De La Ghetto contó que la entrada de «La Ocasión» salió de algo que había escrito para Zion y Lennox y dejó guardado en el estudio. ¡Por eso no se borra la carpeta de pendientes!",
+      "text": "Txus dice que se le ocurrió la melodía de «Fiesta Pagana» en la calle. Se metió en una cabina, llamó a su casa y se la dejó al contestador. ¡Bendito sea el pitido!",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
         ],
         "slot": null
       },
       "facts": [
         {
-          "claim": "De La Ghetto contó que «La Ocasión» reutilizó una entrada que había escrito para Zion & Lennox y que seguía guardada en el estudio.",
+          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» en el contestador de su casa llamando desde una cabina telefónica.",
           "category": "anecdote",
           "volatile": false,
           "sources": [
-            "https://remezcla.com/features/music/de-la-ghetto-profile-mi-movimiento/"
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
           ],
           "checked_at": "2026-11-29"
         }
@@ -43,26 +43,27 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGGN9C41TG3D9CGBWK",
+      "id": "seg_01M8MRMTPGPD3EJCVJJ5DMTNSX",
       "kind": "trivia",
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "Antes del video de «La Ocasión» ya estaban los dos audios en YouTube. Los subieron el mismo día, con y sin palabrotas. Ahí cada quien conocía a su pasajero.",
+      "text": "«Fiesta Pagana» salió en Finisterra, un disco doble de Mägo de Oz del dos mil. Había que levantarse a cambiar de disco. Esos eran los descansos.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
         ],
         "slot": null
       },
       "facts": [
         {
-          "claim": "Hear This Music publicó en YouTube versiones con y sin lenguaje explícito el 14 de enero de 2016, antes del video oficial.",
+          "claim": "«Fiesta Pagana» apareció en Finisterra, el álbum doble de Mägo de Oz de 2000.",
           "category": "release",
           "volatile": false,
           "sources": [
-            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+            "https://cadenaser.com/cmadrid/2026/09/03/mago-de-oz-incluye-leganes-en-su-gira-las-noches-de-las-brujas-tour-2026-para-octubre_40pr-2/",
+            "https://musicbrainz.org/release-group/ce0df290-d6d0-3c59-b98f-2f6c32eae874"
           ],
           "checked_at": "2026-11-29"
         }
@@ -77,16 +78,16 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGH9BPE60VWASH8FMZ",
+      "id": "seg_01M8MRMTPGHT3TQ001KVP1MWK6",
       "kind": "intro",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "DJ Luian y Mambo Kingz. «La Ocasión». Vienen cuatro voces, así que yo voy soltando este micrófono.",
+      "text": "Se despeja el medio. Hay guitarras y van a necesitar espacio. «Fiesta Pagana», de Mägo de Oz.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
         ],
         "slot": null
       },
@@ -101,26 +102,26 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGT28W0DHEV44PBF8G",
+      "id": "seg_01M8MRMTPGJSQ3Y801YDRZXJF5",
       "kind": "trivia",
       "station": "en",
       "persona": "en_h1",
       "lang": "en-US",
-      "text": "De La Ghetto says the intro to “La Ocasión” came from a song he'd written for Zion and Lennox that was still sitting in the studio. Fine, keep the rough draft.",
+      "text": "Txus says he saved the melody for “Fiesta Pagana” by calling home from a pay phone and leaving it on the answering machine. My voice memos suddenly feel very underachieving.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
         ],
         "slot": null
       },
       "facts": [
         {
-          "claim": "De La Ghetto contó que «La Ocasión» reutilizó una entrada que había escrito para Zion & Lennox y que seguía guardada en el estudio.",
+          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» en el contestador de su casa llamando desde una cabina telefónica.",
           "category": "anecdote",
           "volatile": false,
           "sources": [
-            "https://remezcla.com/features/music/de-la-ghetto-profile-mi-movimiento/"
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
           ],
           "checked_at": "2026-11-29"
         }
@@ -135,26 +136,27 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGHZWGC3SKPZ77FPHQ",
+      "id": "seg_01M8MRMTPGW1PHSX9CRWK951FJ",
       "kind": "trivia",
       "station": "en",
       "persona": "en_h2",
       "lang": "en-US",
-      "text": "Hear This Music put both cuts of “La Ocasión” on YouTube the same day, clean and explicit, before the video dropped. You could pass one aux cord around a very mixed car.",
+      "text": "“Fiesta Pagana” was on Finisterra, a double album Mägo de Oz put out in two thousand. A whole second disc waiting when you thought you were done.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
         ],
         "slot": null
       },
       "facts": [
         {
-          "claim": "Hear This Music publicó en YouTube versiones con y sin lenguaje explícito el 14 de enero de 2016, antes del video oficial.",
+          "claim": "«Fiesta Pagana» apareció en Finisterra, el álbum doble de Mägo de Oz de 2000.",
           "category": "release",
           "volatile": false,
           "sources": [
-            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+            "https://cadenaser.com/cmadrid/2026/09/03/mago-de-oz-incluye-leganes-en-su-gira-las-noches-de-las-brujas-tour-2026-para-octubre_40pr-2/",
+            "https://musicbrainz.org/release-group/ce0df290-d6d0-3c59-b98f-2f6c32eae874"
           ],
           "checked_at": "2026-11-29"
         }
@@ -169,16 +171,16 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGYX4ES25BK193SHGH",
+      "id": "seg_01M8MRMTPGHRYKBJH4AEBT936D",
       "kind": "intro",
       "station": "en",
       "persona": "en_h2",
       "lang": "en-US",
-      "text": "DJ Luian and Mambo Kingz set this one up. Here's “La Ocasión.”",
+      "text": "Here's “Fiesta Pagana,” Mägo de Oz. Give those guitars a little room.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:a155092b26cd7ee816fcb19841fc739135dea3df8971e2c14d082d296e25449c"
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
         ],
         "slot": null
       },

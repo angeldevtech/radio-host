@@ -1,69 +1,70 @@
 {
   "track": {
-    "key": "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2",
-    "artists": [],
-    "title": "Beat It",
+    "key": "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5",
+    "artists": ["Skrillex", "Sirah"],
+    "title": "Bangarang",
     "album": null,
     "year": null,
     "recording_mbid": null
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGC86TFTE0KHQ14Y37",
+      "id": "seg_01M8MRMTPGWBDPWTMVQVJTZKBG",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Bangarang» viene del grito de los Niños Perdidos en la película Hook. O sea, en esta historia el bajo también se escapó de la casa.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en la película Hook de 1991.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
+            "https://www.grammy.com/music-genre/dance-electronic-music/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGBYSPFR0EPC62R5V2",
       "kind": "trivia",
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "En «Beat It», Steve Lukather puso el bajo y la guitarra rítmica. En la próxima vuelta, échale oído a lo que va haciendo por debajo del solo.",
+      "text": "«Bangarang», con Sirah, ganó el Grammy a mejor grabación dance en dos mil trece. Yo habría dejado que entregaran ese premio con el tema sonando entero.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2"
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
         ],
         "slot": null
       },
       "facts": [
         {
-          "claim": "Steve Lukather tocó el bajo y la guitarra rítmica en «Beat It».",
-          "category": "recording",
-          "volatile": false,
-          "sources": [
-            "https://www.stevelukather.com/news-articles/2009/06/steve-lukather-remembering-michael-jackson.aspx",
-            "https://www.guitarworld.com/features/steve-lukather-the-bassline-was-easy-it-wasnt-like-i-had-to-be-jaco-pastorius"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPG1TT1CVREWP6SQSTG",
-      "kind": "trivia",
-      "station": "es",
-      "persona": "es_h1",
-      "lang": "es-419",
-      "text": "«Beat It» se llevó el Grammy a grabación del año en el ochenta y cuatro. Pon el tema y en un momentito volvemos a contar los votos con los pies.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2"
-        ],
-        "slot": null
-      },
-      "facts": [
-        {
-          "claim": "«Beat It» ganó grabación del año en los Grammy de 1984.",
+          "claim": "«Bangarang» ganó el Grammy a mejor grabación dance en 2013.",
           "category": "award",
           "volatile": true,
           "sources": [
-            "https://www.grammy.com/awards/categories/record-of-the-year/1984/"
+            "https://www.grammy.com/music-genre/dance-electronic-music/",
+            "https://www.grammy.com/news/danceelectronica-comes-into-prominence-in-fluorescent-fashion/"
           ],
           "checked_at": "2026-11-29"
         }
@@ -78,16 +79,16 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPG9V05MHPDZ4ERP8W6",
+      "id": "seg_01M8MRMTPGXC0HPE2YB5NM1VNK",
       "kind": "intro",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Ese primer golpe te ubica en la sala. Michael Jackson, «Beat It».",
+      "text": "[excited] ¡Recojan las cosas de la mesa! Aquí viene «Bangarang», Skrillex con Sirah.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2"
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
         ],
         "slot": null
       },
@@ -102,61 +103,27 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPG0H1XTTEYJKNSG0QR",
-      "kind": "trivia",
-      "station": "en",
-      "persona": "en_h2",
-      "lang": "en-US",
-      "text": "Steve Lukather played both the bass and rhythm guitar on “Beat It.” That's a lot of the ground under that solo. Listen down there for a minute.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2"
-        ],
-        "slot": null
-      },
-      "facts": [
-        {
-          "claim": "Steve Lukather tocó el bajo y la guitarra rítmica en «Beat It».",
-          "category": "recording",
-          "volatile": false,
-          "sources": [
-            "https://www.stevelukather.com/news-articles/2009/06/steve-lukather-remembering-michael-jackson.aspx",
-            "https://www.guitarworld.com/features/steve-lukather-the-bassline-was-easy-it-wasnt-like-i-had-to-be-jaco-pastorius"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPG6CWPRS5AM048P76K",
+      "id": "seg_01M8MRMTPGA00H37S9G54D53HC",
       "kind": "trivia",
       "station": "en",
       "persona": "en_h1",
       "lang": "en-US",
-      "text": "“Beat It” won Record of the Year at the nineteen eighty-four Grammys. Someone had to sit through the other nominees after hearing that. Rough.",
+      "text": "“Bangarang” gets its name from the Lost Boys' battle cry in Hook. A perfectly normal thing to put on while you answer emails.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2"
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
         ],
         "slot": null
       },
       "facts": [
         {
-          "claim": "«Beat It» ganó grabación del año en los Grammy de 1984.",
-          "category": "award",
-          "volatile": true,
+          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en la película Hook de 1991.",
+          "category": "film-tv",
+          "volatile": false,
           "sources": [
-            "https://www.grammy.com/awards/categories/record-of-the-year/1984/"
+            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
+            "https://www.grammy.com/music-genre/dance-electronic-music/"
           ],
           "checked_at": "2026-11-29"
         }
@@ -171,16 +138,51 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGS6TV84VE187RM3GP",
+      "id": "seg_01M8MRMTPG5N2ZYZXBH23WV0RF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Skrillex took Best Dance Recording for “Bangarang” with Sirah at the twenty thirteen Grammys. That's a lot of noise to fit on a little plaque.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Bangarang» ganó el Grammy a mejor grabación dance en 2013.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/music-genre/dance-electronic-music/",
+            "https://www.grammy.com/news/danceelectronica-comes-into-prominence-in-fluorescent-fashion/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGB174QRT5S10016FB",
       "kind": "intro",
       "station": "en",
       "persona": "en_h2",
       "lang": "en-US",
-      "text": "You know that first hit. Here's Michael Jackson with “Beat It.”",
+      "text": "Skrillex and Sirah. “Bangarang.” Yeah, give the speakers a little space.",
       "turns": null,
       "targets": {
         "tracks": [
-          "meta-v1:1c0e3b19685de9fe1900be6e04ea78e0ca5f9e3cbc051ce8283324a61eab84c2"
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
         ],
         "slot": null
       },
