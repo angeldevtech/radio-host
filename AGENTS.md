@@ -90,9 +90,15 @@ what is next.
   news is fine. Interests: `content/station/news-interests.json`. Event times
   use the time zone in that file.
 - Library growth: at most about 50 new songs a month.
-- The library that matters is `..\..\Music\Playlists` (about 1,050 `.m4a`
-  in `Playlist NNN` folders), not all of `..\..\Music`. Read it only; never
-  write there. A song can appear in several playlists: dedupe by track key.
+- The owner's final library is Ogg Opus produced and tagged by SHINO
+  (`..\shino`, read-only for us) into `..\..\Music\Library`
+  (`Playlist NNN` folders, file names `Artist - Title [youtube_id].opus`).
+  `..\..\Music\Playlists` (1,050 untagged `.m4a`) is the legacy copy and is
+  not indexed for now. **Demo scope: only `..\..\Music\Library\Playlist 001`
+  (50 `.opus`; 16 tagged today, the rest still to be tagged by SHINO).** Do
+  not scale to the whole catalog until the owner approves the demo. Read music
+  folders only; never write there. A song can appear in several playlists:
+  dedupe by track key.
 - Git remote: `https://github.com/angeldevtech/radio-host.git` (public;
   there is no `gh` CLI in the owner's setup).
 - ElevenLabs sounds better than Qwen in expression (laughs, whispers); the
