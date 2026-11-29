@@ -78,6 +78,7 @@ fn validates_the_content_fixtures() {
         "duplicate_claim",
         "song_target",
         "invalid_targets",
+        "identity_key",
     ] {
         assert!(
             diagnostics
@@ -195,6 +196,12 @@ fn manifest_track(title: &str, languages: &[&str], genres: &[&str]) -> LibraryTr
         version: None,
         duration_ms: 1000,
         recording_mbid: None,
+        metadata_source: Default::default(),
+        youtube_id: None,
+        filename_title: None,
+        filename_artist_hint: None,
+        playlists: Vec::new(),
+        needs_identity: false,
     }
 }
 
@@ -289,18 +296,166 @@ fn scan_deduplicates_tagged_audio_and_leaves_the_music_tree_read_only() {
     let output = scratch.path().join("out/manifest.json");
     let result = scan(&output, 0);
     assert_eq!(result["audio_files"], 4);
-    assert_eq!(result["tracks"], 1);
+    assert_eq!(result["tracks"], 2);
     assert_eq!(result["duplicates"], 1);
-    assert_eq!(result["files_skipped"], 2);
+    assert_eq!(result["files_skipped"], 1);
     assert_eq!(result["unreadable_files"], 1);
     assert_eq!(result["missing_artist"], 1);
     assert_eq!(result["missing_title"], 0);
     let manifest: LibraryManifest = serde_json::from_slice(&fs::read(output).unwrap()).unwrap();
-    let track = &manifest.tracks[0];
+    let track = manifest
+        .tracks
+        .iter()
+        .find(|track| !track.needs_identity)
+        .unwrap();
     assert_eq!(track.track_key, track_key(&["Artist"], "Song"));
     assert_eq!(track.duration_ms, 100);
     assert_eq!(fs::read(music.join("one.wav")).unwrap(), tagged);
     assert_eq!(fs::read(music.join("playlist/two.WAV")).unwrap(), tagged);
+}
+
+#[test]
+fn scan_and_ingest_resolve_identity_without_guessing_and_merge_aliases() {
+    let scratch = tempdir().unwrap();
+    let root = scratch.path();
+    let music = root.join("music");
+    let mirror = root.join("mirror");
+    let library = root.join("library");
+    let content = root.join("content");
+    for dir in [
+        music.join("Playlist 001"),
+        music.join("Playlist 002"),
+        mirror.join("Playlist 003"),
+        content.join("identity"),
+    ] {
+        fs::create_dir_all(dir).unwrap();
+    }
+    let blank = wave(None, None);
+    for file in [
+        "Playlist 001/Guess - Bangarang [cR2XilcGYOo].wav",
+        "Playlist 002/Guess - Bangarang [cR2XilcGYOo].wav",
+        "Playlist 001/Another [abcDEF12345].wav",
+        "Playlist 002/Third [abcDEF23456].wav",
+    ] {
+        fs::write(music.join(file), &blank).unwrap();
+    }
+    let tagged = wave(Some("Third"), Some("Artist A; Artist B"));
+    fs::write(mirror.join("Playlist 003/Third [abcDEF23456].wav"), &tagged).unwrap();
+    fs::write(mirror.join("Playlist 003/Third [abcDEF34567].wav"), &tagged).unwrap();
+    fs::write(
+        music.join("Playlist 001/Third alternate [abcDEF34567].wav"),
+        &blank,
+    )
+    .unwrap();
+    let manifest = library.join("test.json");
+    let scan = |out: &Path, code| {
+        report(
+            radio()
+                .arg("scan")
+                .arg(&music)
+                .arg(&mirror)
+                .args(["--library-id", "test", "--out"])
+                .arg(out)
+                .arg("--json")
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    let blocked = mirror.join("new/manifest.json");
+    scan(&blocked, 2);
+    assert!(!mirror.join("new").exists());
+    let stats = scan(&manifest, 0);
+    assert_eq!(stats["tracks"], 3);
+    assert_eq!(stats["from_tags"], 1);
+    assert_eq!(stats["duplicates"], 4);
+    let scanned: LibraryManifest = serde_json::from_slice(&fs::read(&manifest).unwrap()).unwrap();
+    let tagged = scanned
+        .tracks
+        .iter()
+        .find(|track| !track.needs_identity)
+        .unwrap();
+    assert_eq!(tagged.artists, ["Artist A", "Artist B"]);
+    assert_eq!(
+        tagged.playlists,
+        ["Playlist 001", "Playlist 002", "Playlist 003"]
+    );
+    let unresolved = scanned
+        .tracks
+        .iter()
+        .find(|track| track.playlists.len() == 2)
+        .unwrap();
+    assert!(unresolved.artists.is_empty());
+    assert_eq!(unresolved.title, "Guess - Bangarang");
+
+    let run = |command: &str, args: &[&str]| {
+        report(
+            radio()
+                .arg(command)
+                .arg("--library")
+                .arg(&library)
+                .arg("--content")
+                .arg(&content)
+                .arg("--json")
+                .args(args)
+                .output()
+                .unwrap(),
+            0,
+        )
+    };
+    let queue = run("identify-queue", &["--limit", "1"]);
+    assert_eq!(queue.as_array().unwrap().len(), 1);
+    assert_eq!(queue[0]["provisional_key"], "yt-v1:cR2XilcGYOo");
+    assert_eq!(queue[0]["filename_artist_hint"], "Guess");
+    assert!(!content.join("coverage.json").exists());
+
+    let override_path = "identity/yt-v1_cR2XilcGYOo.json";
+    let mut identity: Value =
+        serde_json::from_slice(&fs::read(fixture("valid").join(override_path)).unwrap()).unwrap();
+    identity["confidence"] = "low".into();
+    fs::write(
+        content.join(override_path),
+        serde_json::to_vec(&identity).unwrap(),
+    )
+    .unwrap();
+    assert_eq!(run("identify-queue", &[]).as_array().unwrap().len(), 2);
+    fs::copy(
+        fixture("valid").join(override_path),
+        content.join(override_path),
+    )
+    .unwrap();
+    let original_manifest = fs::read(&manifest).unwrap();
+    run("ingest", &[]);
+    assert_eq!(original_manifest, fs::read(&manifest).unwrap());
+    let coverage: Coverage =
+        serde_json::from_slice(&fs::read(content.join("coverage.json")).unwrap()).unwrap();
+    let resolved_key = track_key(&["Skrillex", "Sirah"], "Bangarang");
+    assert_eq!(coverage.tracks.len(), 2);
+    let resolved = coverage
+        .tracks
+        .iter()
+        .find(|track| track.track.key == resolved_key)
+        .unwrap();
+    assert_eq!(resolved.genres, ["Electronic"]);
+    assert_eq!(coverage.needs_identity.len(), 1);
+    assert_eq!(
+        coverage.needs_identity[0].provisional_key,
+        "yt-v1:abcDEF12345"
+    );
+    assert_eq!(run("identify-queue", &[]).as_array().unwrap().len(), 1);
+
+    // A copy with complete tags takes priority over an override for its ID.
+    let mut tagged = manifest_track("Owner Title", &[], &[]);
+    tagged.youtube_id = Some("cR2XilcGYOo".into());
+    let mut other = manifest_track("Bangarang", &[], &[]);
+    other.artists = vec!["Skrillex".into(), "Sirah".into()];
+    other.track_key = resolved_key;
+    write_manifest(&library, "dev_tagged", vec![tagged, other]);
+    run("ingest", &[]);
+    let coverage: Coverage =
+        serde_json::from_slice(&fs::read(content.join("coverage.json")).unwrap()).unwrap();
+    assert_eq!(coverage.tracks.len(), 3);
+    assert_eq!(coverage.needs_identity.len(), 1);
 }
 
 fn wave(title: Option<&str>, artist: Option<&str>) -> Vec<u8> {

@@ -1,8 +1,9 @@
 use std::collections::{BTreeMap, BTreeSet};
 
+use crate::identity::deduplicate;
 use crate::model::{
-    Coverage, Kind, LibraryManifest, Segment, SongFile, SongTrack, Station, StationCoverage,
-    TrackCoverage,
+    Coverage, IdentityOverride, Kind, LibraryManifest, Segment, SongFile, SongTrack, Station,
+    StationCoverage, TrackCoverage,
 };
 use crate::track_key::normalize;
 
@@ -77,37 +78,68 @@ pub(crate) fn eligible_stations<'a>(
     })
 }
 
-/// Takes manifests in caller order and uses the first track's display metadata
-/// for each key. Genres and languages are combined across all devices.
 pub fn build<'a>(
     manifests: &[LibraryManifest],
     songs: impl IntoIterator<Item = &'a SongFile>,
     stations: impl IntoIterator<Item = &'a Station>,
 ) -> Coverage {
+    build_with_identities(manifests, songs, stations, [])
+}
+
+pub fn build_with_identities<'a>(
+    manifests: &[LibraryManifest],
+    songs: impl IntoIterator<Item = &'a SongFile>,
+    stations: impl IntoIterator<Item = &'a Station>,
+    identities: impl IntoIterator<Item = &'a IdentityOverride>,
+) -> Coverage {
     let stations: BTreeMap<_, _> = stations
         .into_iter()
         .map(|station| (station.id.as_str(), station))
         .collect();
-    let mut tracks = BTreeMap::new();
-    for track in manifests.iter().flat_map(|manifest| &manifest.tracks) {
-        let entry = tracks
-            .entry(&track.track_key)
-            .or_insert_with(|| TrackCoverage {
-                track: SongTrack {
-                    key: track.track_key.clone(),
-                    artists: track.artists.clone(),
-                    title: track.title.clone(),
-                    album: track.album.clone(),
-                    year: track.year,
-                    recording_mbid: track.recording_mbid.clone(),
-                },
-                genres: Vec::new(),
-                languages: Vec::new(),
-                stations: BTreeMap::new(),
-            });
-        entry.genres.extend(track.genres.iter().cloned());
-        entry.languages.extend(track.languages.iter().cloned());
+    let identities: BTreeMap<_, _> = identities
+        .into_iter()
+        .map(|identity| (identity.provisional_key.as_str(), identity))
+        .collect();
+    let raw_tracks = manifests
+        .iter()
+        .flat_map(|manifest| manifest.tracks.iter().cloned())
+        .collect();
+    let mut all_tracks = deduplicate(raw_tracks);
+    if !identities.is_empty() {
+        for track in &mut all_tracks {
+            if let Some(identity) = identities.get(track.track_key.as_str()) {
+                identity.apply(track);
+            }
+        }
+        all_tracks = deduplicate(all_tracks);
     }
+    let mut needs_identity = Vec::new();
+    let mut tracks = Vec::new();
+    for track in all_tracks {
+        if track.needs_identity {
+            needs_identity.push(crate::model::IdentityCandidate::from(track));
+            continue;
+        }
+        tracks.push(TrackCoverage {
+            track: SongTrack {
+                key: track.track_key,
+                artists: track.artists,
+                title: track.title,
+                album: track.album,
+                year: track.year,
+                recording_mbid: track.recording_mbid,
+            },
+            genres: track.genres,
+            languages: track.languages,
+            stations: BTreeMap::new(),
+        });
+    }
+    needs_identity.sort_by(|a, b| {
+        b.playlists
+            .len()
+            .cmp(&a.playlists.len())
+            .then_with(|| a.provisional_key.cmp(&b.provisional_key))
+    });
 
     let mut counts: BTreeMap<String, BTreeMap<String, StationCoverage>> = BTreeMap::new();
     for song in songs {
@@ -129,14 +161,10 @@ pub fn build<'a>(
         );
     }
 
-    for (key, track) in &mut tracks {
-        track.genres.sort_unstable();
-        track.genres.dedup();
-        track.languages.sort_unstable();
-        track.languages.dedup();
+    for track in &mut tracks {
         for station in eligible_stations(&stations, &track.languages) {
             let summary = counts
-                .get(*key)
+                .get(&track.track.key)
                 .and_then(|counts| counts.get(station))
                 .cloned()
                 .unwrap_or_else(|| Counts::default().summary());
@@ -146,6 +174,7 @@ pub fn build<'a>(
 
     Coverage {
         schema_version: 1,
-        tracks: tracks.into_values().collect(),
+        tracks,
+        needs_identity,
     }
 }

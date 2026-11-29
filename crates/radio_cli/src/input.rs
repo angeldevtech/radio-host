@@ -77,6 +77,11 @@ pub fn read_content(root: &Path) -> Result<(Content, Vec<Diagnostic>)> {
         let data = fs::read(path).map_err(|error| format!("{file}: {error}"))?;
         let mut components = relative.iter();
         match components.next().and_then(|part| part.to_str()) {
+            Some("identity") if components.count() == 1 => {
+                if let Some(value) = parse(&file, &data, None, &mut diagnostics) {
+                    content.identities.push(Source::new(file, value));
+                }
+            }
             Some("station") if relative == Path::new("station/news-interests.json") => {
                 if let Some(value) = parse(&file, &data, None, &mut diagnostics) {
                     content.news_interests.push(Source::new(file, value));

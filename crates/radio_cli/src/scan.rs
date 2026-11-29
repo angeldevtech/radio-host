@@ -1,4 +1,3 @@
-use std::collections::BTreeMap;
 use std::fs;
 use std::io::ErrorKind;
 use std::path::{self, Path, PathBuf};
@@ -8,8 +7,9 @@ use lofty::config::ParseOptions;
 use lofty::file::{AudioFile, TaggedFileExt};
 use lofty::probe::Probe;
 use lofty::tag::{Accessor, ItemKey, Tag};
-use radio_core::model::{LibraryManifest, LibraryTrack};
-use radio_core::track_key::track_key;
+use radio_core::identity::{deduplicate, parse_filename};
+use radio_core::model::{LibraryManifest, LibraryTrack, MetadataSource};
+use radio_core::track_key::{provisional_key, track_key};
 use serde::Serialize;
 use walkdir::WalkDir;
 
@@ -26,22 +26,35 @@ struct Stats {
     missing_title: usize,
     album_artist_fallbacks: usize,
     duplicates: usize,
+    from_tags: usize,
+    from_filename: usize,
+    with_youtube_id: usize,
+    without_youtube_id: usize,
     elapsed_ms: u128,
 }
 
-pub fn run(music_dir: &Path, library_id: String, out: &Path, json: bool) -> Result<u8> {
+pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -> Result<u8> {
     let start = Instant::now();
-    let root = music_dir
-        .canonicalize()
-        .map_err(|error| format!("{}: {error}", music_dir.display()))?;
-    if !root.is_dir() {
-        return Err(format!("{}: expected a directory", music_dir.display()).into());
+    let mut roots = Vec::new();
+    for music_dir in music_dirs {
+        let root = music_dir
+            .canonicalize()
+            .map_err(|error| format!("{}: {error}", music_dir.display()))?;
+        if !root.is_dir() {
+            return Err(format!("{}: expected a directory", music_dir.display()).into());
+        }
+        if !roots.contains(&root) {
+            roots.push(root);
+        }
     }
-    let destination = resolve_destination(&root, out)?;
+    let destination = resolve_destination(&roots, out)?;
 
     let mut stats = Stats::default();
-    let mut tracks = BTreeMap::new();
-    for entry in WalkDir::new(&root).sort_by_file_name() {
+    let mut tracks = Vec::new();
+    for entry in roots
+        .iter()
+        .flat_map(|root| WalkDir::new(root).sort_by_file_name())
+    {
         let entry = match entry {
             Ok(entry) => entry,
             Err(error) => {
@@ -68,20 +81,28 @@ pub fn run(music_dir: &Path, library_id: String, out: &Path, json: bool) -> Resu
                 continue;
             }
         };
-        match tracks.entry(track.track_key.clone()) {
-            std::collections::btree_map::Entry::Vacant(entry) => {
-                entry.insert(track);
-            }
-            std::collections::btree_map::Entry::Occupied(_) => stats.duplicates += 1,
-        }
+        tracks.push(track);
     }
 
+    let found = tracks.len();
+    let tracks = deduplicate(tracks);
+    stats.duplicates = found - tracks.len();
+    stats.from_tags = tracks
+        .iter()
+        .filter(|track| track.metadata_source == MetadataSource::Tags)
+        .count();
+    stats.from_filename = tracks.len() - stats.from_tags;
+    stats.with_youtube_id = tracks
+        .iter()
+        .filter(|track| track.youtube_id.is_some())
+        .count();
+    stats.without_youtube_id = tracks.len() - stats.with_youtube_id;
     let manifest = LibraryManifest {
         schema_version: 1,
         library_id,
         generated_at: timestamp()?,
         tracks: tracks
-            .into_values()
+            .into_iter()
             .zip(1..)
             .map(|(mut track, id)| {
                 track.local_track_id = id;
@@ -90,7 +111,7 @@ pub fn run(music_dir: &Path, library_id: String, out: &Path, json: bool) -> Resu
             .collect(),
     };
     // Resolve the output again in case a directory changed during the scan.
-    let destination = resolve_destination(&root, &destination)?;
+    let destination = resolve_destination(&roots, &destination)?;
     write_json(&destination, &manifest)?;
     stats.tracks = manifest.tracks.len();
     stats.elapsed_ms = start.elapsed().as_millis();
@@ -100,6 +121,10 @@ pub fn run(music_dir: &Path, library_id: String, out: &Path, json: bool) -> Resu
         report["output"] = serde_json::to_value(out)?;
         println!("{}", serde_json::to_string_pretty(&report)?);
     } else {
+        println!(
+            "From tags {}, from filename {}, with YouTube ID {}, without ID {}",
+            stats.from_tags, stats.from_filename, stats.with_youtube_id, stats.without_youtube_id
+        );
         println!(
             "Wrote {} unique tracks from {} audio files to {} in {} ms",
             stats.tracks,
@@ -132,8 +157,12 @@ fn is_audio(path: &Path) -> bool {
 }
 
 fn tag_values(tag: &Tag, key: ItemKey) -> Vec<String> {
+    let split_artists = matches!(
+        key,
+        ItemKey::TrackArtist | ItemKey::TrackArtists | ItemKey::AlbumArtist | ItemKey::AlbumArtists
+    );
     tag.get_strings(key)
-        .flat_map(|value| value.split('\0'))
+        .flat_map(|value| value.split(|c| c == '\0' || (split_artists && c == ';')))
         .map(str::trim)
         .filter(|value| !value.is_empty())
         .map(str::to_owned)
@@ -173,9 +202,10 @@ fn read_track(path: &Path, stats: &mut Stats) -> Result<Option<LibraryTrack>> {
     }
     stats.missing_title += usize::from(title.is_none());
     stats.missing_artist += usize::from(artists.is_empty());
-    let Some(title) = title.filter(|_| !artists.is_empty()) else {
+    let Some(stem) = path.file_stem().map(|stem| stem.to_string_lossy()) else {
         return Ok(None);
     };
+    let filename = parse_filename(&stem);
     let first = |key| {
         tags.clone()
             .find_map(|tag| tag_values(tag, key).into_iter().next())
@@ -187,9 +217,19 @@ fn read_track(path: &Path, stats: &mut Stats) -> Result<Option<LibraryTrack>> {
             .unwrap_or_default()
     };
     let duration_ms = u64::try_from(audio.properties().duration().as_millis())?;
+    let needs_identity = title.is_none() || artists.is_empty();
+    let title = title.unwrap_or_else(|| filename.title.clone());
+    let (track_key, metadata_source) = if needs_identity {
+        (
+            provisional_key(filename.youtube_id.as_deref(), &filename.title, duration_ms),
+            MetadataSource::Filename,
+        )
+    } else {
+        (track_key(&artists, &title), MetadataSource::Tags)
+    };
     Ok(Some(LibraryTrack {
         local_track_id: 0,
-        track_key: track_key(&artists, &title),
+        track_key,
         title,
         artists,
         album: first(ItemKey::AlbumTitle),
@@ -201,6 +241,17 @@ fn read_track(path: &Path, stats: &mut Stats) -> Result<Option<LibraryTrack>> {
         version: None,
         duration_ms,
         recording_mbid: first(ItemKey::MusicBrainzRecordingId),
+        metadata_source,
+        youtube_id: filename.youtube_id,
+        filename_title: Some(filename.title),
+        filename_artist_hint: filename.artist_hint,
+        playlists: path
+            .parent()
+            .and_then(Path::file_name)
+            .map(|name| name.to_string_lossy().into_owned())
+            .into_iter()
+            .collect(),
+        needs_identity,
     }))
 }
 
@@ -220,7 +271,7 @@ fn within(candidate: &Path, root: &Path) -> bool {
 
 /// Resolve junctions and symlinks in the existing part of the output path
 /// before creating any directory or temporary file.
-fn resolve_destination(root: &Path, out: &Path) -> Result<PathBuf> {
+fn resolve_destination(roots: &[PathBuf], out: &Path) -> Result<PathBuf> {
     let absolute = path::absolute(out)?;
     let file_name = absolute.file_name().ok_or("expected an output file")?;
     let mut parent = absolute.parent().ok_or("expected a parent directory")?;
@@ -250,11 +301,10 @@ fn resolve_destination(root: &Path, out: &Path) -> Result<PathBuf> {
         .rev()
         .fold(resolved_parent, |path, name| path.join(name))
         .join(file_name);
-    if within(&destination, root)
-        || destination
-            .canonicalize()
-            .is_ok_and(|target| within(&target, root))
-    {
+    let target = destination.canonicalize().ok();
+    if roots.iter().any(|root| {
+        within(&destination, root) || target.as_ref().is_some_and(|target| within(target, root))
+    }) {
         return Err("scan output must be outside the music directory".into());
     }
     Ok(destination)

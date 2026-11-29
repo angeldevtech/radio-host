@@ -22,7 +22,13 @@ union of all manifests.
       "languages": ["es"],
       "version": null,
       "duration_ms": 215000,
-      "recording_mbid": null
+      "recording_mbid": null,
+      "metadata_source": "tags",
+      "youtube_id": "cR2XilcGYOo",
+      "filename_title": "...",
+      "filename_artist_hint": null,
+      "playlists": ["Playlist 001"],
+      "needs_identity": false
     }
   ]
 }
@@ -30,6 +36,20 @@ union of all manifests.
 
 - No paths or URIs. `local_track_id` exists only so the phone can map the
   track back.
+- `metadata_source` is `tags` for complete artist and title tags, `filename`
+  for provisional metadata, or `identity` for metadata supplied by an
+  [identity override](content-schema.md#identity-override).
+  Existing v1 manifests may omit the additions. Their source defaults to
+  `tags`, playlist membership to an empty list, and `needs_identity` to false.
+- The scanner extracts a trailing bracketed YouTube ID (11 ASCII letters,
+  digits, underscores or hyphens). `filename_title` is the filename stem
+  with the ID and bracketed labels such as `[Official Audio]` removed.
+  Other bracketed text is preserved. In `X - Y`, `X` becomes an
+  optional `filename_artist_hint` and the cleaned stem stays intact.
+- `playlists` contains the sorted, unique names of the containing folders.
+  Copies with the same key or YouTube ID are deduplicated across scan
+  roots, including chains of matches. Tagged metadata wins. Ties use the
+  first copy in root argument order and then sorted traversal order.
 - Delta form (`library_delta`): `{base_revision, op_id, added[], changed[], removed[]}`
   with the same track object. The full form is used on the first sync or when
   the base revision is lost.
@@ -50,3 +70,15 @@ inner whitespace collapsed to one space. Accents and version text such as
   share content, which is acceptable.
 - The reference implementation lives in `radio_core::track_key`. Sentio must
   use the same function (shared crate), not reimplement it.
+
+Tracks without both artist and title tags have `needs_identity: true` and use
+`yt-v1:<youtube_id>` if available. Otherwise the key is
+`file-v1:<hex sha256(compact UTF-8 JSON array [normalized filename_title, duration_seconds])>`.
+The title uses the same normalization as a metadata key. Duration is rounded
+to the nearest second, with half seconds rounded up.
+
+`radio ingest` applies identity overrides to the manifest union in memory
+and computes the same `meta-v1` key as a later scan of matching tags. It
+writes resolved tracks to `coverage.json` under `tracks` and unresolved
+tracks under `needs_identity`. `radio identify-queue` uses the same inputs
+and orders unresolved tracks by descending playlist count, then ascending key.

@@ -13,7 +13,8 @@ or GitHub Actions calling an agent). Each run:
 
 | Routine | Schedule | Writes |
 | --- | --- | --- |
-| `trivia.md` | daily, off the hour | `content/songs/**` |
+| `identify.md` | weekly during the backlog, then when new songs arrive | `content/identity/**` |
+| `trivia.md` | daily, off the hour, uses resolved keys from ingest | `content/songs/**` |
 | `news.md` | daily, early morning local time | `content/news/**` |
 | `refresh.md` | weekly | `content/songs/**` (superseding stale facts) |
 | `generic-pack.md` | on demand | `content/generic/**`, `content/station/**` |

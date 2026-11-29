@@ -3,6 +3,11 @@
 Goal: give songs in `content/coverage.json` with `missing > 0` at least 3
 approved-quality lines (trivia, intro, outro) from the station's hosts.
 
+Run `radio ingest` to refresh coverage from merged identity overrides
+(see `identify.md`) and tags. Use only entries in `coverage.tracks` with a
+`meta-v1` key. Leave provisional entries in `needs_identity` for the
+identity routine.
+
 Per run: at most **25 tracks**, oldest `added_at` first. Skip tracks marked
 `skip` or with `match: ambiguous`.
 

@@ -11,6 +11,7 @@ content/
   personas/<persona>.ref.wav            optional voice reference (only allowed audio in git, ≤ 2 MB)
   generic/<station>/<slot>.json         array of segments for one generic slot
   songs/<kk>/<track_key_hex>.json       one file per track: {track, segments[]} (segments of all stations)
+  identity/<sanitized-key>.json        verified metadata for a provisional track
   news/<station>/<yyyy>/<mm>/<yyyymmdd>.json  segments of a day
   coverage.json                         written by `radio ingest`, read by routines (per station counts)
 ```
@@ -91,6 +92,29 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
   "segments": [ ... ]
 }
 ```
+
+## Identity override
+
+```json
+{
+  "provisional_key": "yt-v1:cR2XilcGYOo",
+  "artists": ["Skrillex", "Sirah"],
+  "title": "Bangarang",
+  "sources": ["https://www.youtube.com/watch?v=cR2XilcGYOo"],
+  "checked_at": "2026-11-29",
+  "confidence": "medium",
+  "resolved_by": "routine:identify"
+}
+```
+
+Save this example as `identity/yt-v1_cR2XilcGYOo.json`. Replace the colon
+in the provisional key with an underscore to form the filename. Preserve
+artist order and provide one artist per array element. Optional fields are
+`album`, `year`, `genres` and `languages`. The override must have at least
+one HTTP(S) source URL and a `YYYY-MM-DD` check date. Confidence uses the
+segment enum. High and medium confidence overrides resolve tracks during
+ingest. Low confidence leaves the track in the queue. Complete tags take
+precedence when they are available.
 
 ## Persona
 

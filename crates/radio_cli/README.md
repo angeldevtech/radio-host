@@ -12,13 +12,20 @@ library functions.
 | --- | --- |
 | `radio ingest [--library library] [--content content]` | Write sorted `coverage.json` under the content directory from the library manifest union |
 | `radio validate [path]` | Check the content tree (default `content`) and report coverage warnings |
-| `radio scan <MUSIC_DIR> --library-id <id> [--out library/<id>.json]` | Read audio tags and write a v1 manifest outside the music directory |
+| `radio scan <DIR>... --library-id <id> [--out library/<id>.json]` | Scan audio tags and filename metadata, then write a v1 manifest outside all input roots |
+| `radio identify-queue [--limit N] [--json]` | List unresolved tracks by descending playlist count. Uses the same `--library` and `--content` options as ingest |
 | `radio new-id` | Generate a segment ID |
 
-Scan takes the first tagged file in sorted path order for each track key.
-It uses the track artist when present and falls back to the album artist.
-Files missing a title or both artist fields are skipped. Local track IDs are
-assigned in sorted key order for each scan.
+Scan uses the track artist when present and falls back to the album artist.
+Artist values separated by semicolons are split in tag order. Files with
+incomplete tags get provisional keys from a YouTube ID or from the filename
+and rounded duration. Scan merges duplicate keys and video IDs, preferring
+tagged copies. Local track IDs are assigned in sorted key order.
+
+Ingest applies identity overrides from `content/identity` in memory. It
+reports unresolved tracks under `needs_identity` in `coverage.json`.
+The identity queue reads the same manifests and overrides and can be used
+without regenerating coverage.
 
 ## Planned commands
 
