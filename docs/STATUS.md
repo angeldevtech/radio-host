@@ -1,11 +1,11 @@
 # Status
 
-Last updated: 2026-11-29 (R0 scaffold)
+Last updated: 2026-11-29 (R1 implementation)
 
 | Phase | State | Notes |
 | --- | --- | --- |
 | R0 scaffold | in review | Agent docs, plan, specs, routine prompts, folder skeleton. Research in `docs/research/`. No code yet. |
-| R1 core + validate | next | |
+| R1 core + validate | in review | Rust workspace, v1 models and track keys, validation and coverage, catalog build and diff, read-only metadata scan, and CLI fixtures. |
 | R2 voices + render | | |
 | R3 generic pack | | |
 | R4 trivia routine | | |

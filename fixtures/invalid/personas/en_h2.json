@@ -1,0 +1,18 @@
+{
+  "id": "en_h2",
+  "name": "en_h2",
+  "station": "en",
+  "role": "host",
+  "personality": "Fixture voice",
+  "catchphrases": [],
+  "avoid": [],
+  "pronunciation": {},
+  "voice": {
+    "engine": "elevenlabs",
+    "model": "eleven_v3",
+    "voice_id": "fixture",
+    "settings": {
+      "stability": 0.5
+    }
+  }
+}

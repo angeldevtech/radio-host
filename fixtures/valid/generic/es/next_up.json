@@ -1,0 +1,18 @@
+[
+  {
+    "id": "seg_00000000000000000000000105",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Ahora viene más música.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  }
+]

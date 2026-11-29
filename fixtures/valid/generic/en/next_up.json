@@ -1,0 +1,35 @@
+[
+  {
+    "id": "seg_00000000000000000000000008",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Back to the music after this.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "superseded",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000009",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "[pause] Back to the music after this.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture",
+    "supersedes": "seg_00000000000000000000000008"
+  }
+]

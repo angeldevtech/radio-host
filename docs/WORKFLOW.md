@@ -26,11 +26,9 @@ files. Keep merges small: one feature or fix per branch.
 | --- | --- |
 | `crates/` | `cargo test --workspace` and `cargo clippy --workspace -- -D warnings` |
 | `content/` | `cargo run -p radio_cli -- validate content/` |
-| `docs/specs/` | Matching fixture in `fixtures/` parses (`radio validate fixtures/`) |
+| `docs/specs/` | `cargo run -p radio_cli -- validate fixtures/valid` (exit 0) and `cargo run -p radio_cli -- validate fixtures/invalid` (exit 1) |
 | `radio_render` | Render the fixture set, report LUFS, true peak, RTF and bytes per clip |
 | `radio_studio` | Launch and attach a screenshot |
-
-(The workspace does not exist yet. These commands become real in R1.)
 
 ## TTS / GPU
 
