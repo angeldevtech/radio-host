@@ -1,0 +1,22 @@
+{
+  "id": "en",
+  "name": "en",
+  "lang": "en-US",
+  "slogans": [],
+  "eligibility": {
+    "track_languages": [
+      "*"
+    ]
+  },
+  "hints": {
+    "talk_every_songs": [
+      3,
+      5
+    ],
+    "station_id_every_min": [
+      15,
+      25
+    ],
+    "news_max_per_hour": 1
+  }
+}

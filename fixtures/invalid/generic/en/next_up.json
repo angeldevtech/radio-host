@@ -1,0 +1,260 @@
+[
+  {
+    "id": "seg_00000000000000000000000021",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Time for more music.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000021",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "The same ID has separate dialogue.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000023",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "[whispers] TIME  FOR MORE MUSIC.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000024",
+    "kind": "commercial",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "This kind is undefined.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000025",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "This key is misspelled.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture",
+    "commment": "typo"
+  },
+  {
+    "id": "seg_00000000000000000000000026",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_unknown",
+    "lang": "en-US",
+    "text": "This persona does not exist.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000027",
+    "kind": "generic",
+    "station": "en",
+    "persona": "es_h1",
+    "lang": "en-US",
+    "text": "This persona comes from the Spanish station.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000028",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "es-419",
+    "text": "This line has the wrong language code.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000029",
+    "kind": "generic",
+    "station": "other",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "This segment has the wrong station.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000030",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "[shout] This tag is outside the allowed set.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000031",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "[pause] That is [laughs] one tag [sighs] too many.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000032",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "[pause] ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000033",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "<speak>This is markup.</speak>",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_bogus",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "An invalid ID.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture"
+  },
+  {
+    "id": "seg_00000000000000000000000035",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "A reference to a missing ID.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture",
+    "supersedes": "seg_00000000000000000000009999"
+  },
+  {
+    "id": "seg_00000000000000000000000036",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "An invalid creation time.",
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "yesterday",
+    "created_by": "fixture"
+  }
+]

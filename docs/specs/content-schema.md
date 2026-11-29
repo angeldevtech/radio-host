@@ -119,6 +119,9 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
 
 Roles: `host`, `news`. There are 2–3 hosts and 1 news desk.
 
+For voices selected by a provider ID, `voice_id` is optional.
+`settings` is an optional object for engine-specific parameters.
+
 ## Station
 
 ```json

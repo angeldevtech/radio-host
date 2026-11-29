@@ -1,0 +1,300 @@
+use std::collections::BTreeMap;
+
+use serde::{Deserialize, Serialize};
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, Ord, PartialEq, PartialOrd, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Kind {
+    Intro,
+    Outro,
+    Trivia,
+    Bridge,
+    News,
+    StationId,
+    Generic,
+    Bit,
+    Dialogue,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Confidence {
+    High,
+    Medium,
+    Low,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Status {
+    Draft,
+    Approved,
+    Superseded,
+    Rejected,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Role {
+    Host,
+    News,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Segment {
+    pub id: String,
+    pub kind: Kind,
+    pub station: String,
+    pub persona: Option<String>,
+    #[serde(default = "default_language")]
+    pub lang: String,
+    pub text: Option<String>,
+    pub turns: Option<Vec<Turn>>,
+    pub targets: Targets,
+    #[serde(default)]
+    pub facts: Vec<Fact>,
+    pub confidence: Confidence,
+    pub status: Status,
+    pub expires_at: Option<String>,
+    pub max_plays: Option<u32>,
+    #[serde(default)]
+    pub tags: Vec<String>,
+    pub created_at: String,
+    pub created_by: String,
+    pub supersedes: Option<String>,
+}
+
+fn default_language() -> String {
+    "es-419".to_owned()
+}
+
+impl Segment {
+    pub fn is_approved(&self) -> bool {
+        self.status == Status::Approved && self.confidence != Confidence::Low
+    }
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Turn {
+    pub persona: String,
+    pub text: String,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Targets {
+    pub tracks: Vec<String>,
+    pub slot: Option<String>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Fact {
+    pub claim: String,
+    pub category: String,
+    pub volatile: bool,
+    pub sources: Vec<String>,
+    pub checked_at: String,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct SongFile {
+    pub track: SongTrack,
+    pub segments: Vec<Segment>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct SongTrack {
+    pub key: String,
+    pub artists: Vec<String>,
+    pub title: String,
+    pub album: Option<String>,
+    pub year: Option<u32>,
+    pub recording_mbid: Option<String>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Persona {
+    pub id: String,
+    pub name: String,
+    pub station: String,
+    pub role: Role,
+    pub personality: String,
+    pub catchphrases: Vec<Catchphrase>,
+    pub avoid: Vec<String>,
+    pub pronunciation: BTreeMap<String, String>,
+    pub voice: Voice,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Catchphrase {
+    pub text: String,
+    pub max_per_hour: u32,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Voice {
+    pub engine: String,
+    pub model: String,
+    pub mode: Option<String>,
+    pub reference: Option<String>,
+    pub reference_transcript: Option<String>,
+    pub design_prompt: Option<String>,
+    pub voice_id: Option<String>,
+    pub speed: Option<f64>,
+    pub seed: Option<u64>,
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub settings: BTreeMap<String, serde_json::Value>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Station {
+    pub id: String,
+    pub name: String,
+    pub lang: String,
+    pub slogans: Vec<String>,
+    pub eligibility: Eligibility,
+    pub hints: Hints,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Eligibility {
+    pub track_languages: Vec<String>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Hints {
+    pub talk_every_songs: [u32; 2],
+    pub station_id_every_min: [u32; 2],
+    pub news_max_per_hour: u32,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct NewsInterests {
+    pub schema_version: u32,
+    pub timezone: String,
+    pub time_label: BTreeMap<String, String>,
+    pub budget: NewsBudget,
+    pub relevance_rule: String,
+    pub default_station: String,
+    pub topics: Vec<NewsTopic>,
+    #[serde(default)]
+    pub feeds: Vec<String>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct NewsBudget {
+    pub max_per_week: u32,
+    pub max_per_day: u32,
+    pub min_per_day: u32,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct NewsTopic {
+    pub id: String,
+    pub station: Option<String>,
+    pub what: String,
+    pub example_es: Option<String>,
+    #[serde(default)]
+    pub include: Vec<String>,
+    #[serde(default)]
+    pub exclude: Vec<String>,
+    pub expiry: Option<String>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct LibraryManifest {
+    pub schema_version: u32,
+    pub library_id: String,
+    pub generated_at: String,
+    pub tracks: Vec<LibraryTrack>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct LibraryTrack {
+    pub local_track_id: u64,
+    pub track_key: String,
+    pub title: String,
+    pub artists: Vec<String>,
+    pub album: Option<String>,
+    pub year: Option<u32>,
+    pub genres: Vec<String>,
+    pub languages: Vec<String>,
+    pub version: Option<String>,
+    pub duration_ms: u64,
+    pub recording_mbid: Option<String>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Coverage {
+    pub schema_version: u32,
+    pub tracks: Vec<TrackCoverage>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct TrackCoverage {
+    pub track: SongTrack,
+    pub genres: Vec<String>,
+    pub languages: Vec<String>,
+    pub stations: BTreeMap<String, StationCoverage>,
+}
+
+#[derive(Clone, Debug, Default, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct StationCoverage {
+    pub intro: usize,
+    pub outro: usize,
+    pub trivia: usize,
+    pub distinct_facts: usize,
+    pub missing: usize,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+pub struct Catalog {
+    pub schema_version: u32,
+    pub revision: u64,
+    pub generated_at: String,
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub embedded: bool,
+    pub personas: Vec<CatalogPersona>,
+    pub segments: Vec<CatalogEntry>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+pub struct CatalogPersona {
+    pub id: String,
+    pub name: String,
+    pub role: Role,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+pub struct CatalogEntry {
+    pub id: String,
+    pub kind: Kind,
+    pub persona: Option<String>,
+    pub tracks: Vec<String>,
+    pub slot: Option<String>,
+    pub clip: String,
+    pub bytes: u64,
+    pub duration_ms: u64,
+    pub expires_at: Option<String>,
+    pub max_plays: Option<u32>,
+    pub tags: Vec<String>,
+}

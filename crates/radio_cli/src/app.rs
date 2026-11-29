@@ -1,0 +1,195 @@
+use std::error::Error;
+use std::fs::{self, File};
+use std::io::{BufWriter, Write};
+use std::path::{Path, PathBuf};
+use std::process::ExitCode;
+
+use clap::{Parser, Subcommand};
+use radio_core::coverage;
+use radio_core::validate::{Diagnostic, Severity, validate};
+use serde::Serialize;
+use time::{OffsetDateTime, format_description::well_known::Rfc3339};
+
+use crate::{input, scan};
+
+pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
+
+#[derive(Parser)]
+#[command(about = "Prepare offline radio content", version)]
+struct Args {
+    #[arg(long, global = true, help = "Output a JSON report")]
+    json: bool,
+    #[command(subcommand)]
+    command: Command,
+}
+
+#[derive(Subcommand)]
+enum Command {
+    /// Check content schema and authoring rules.
+    Validate {
+        #[arg(default_value = "content")]
+        path: PathBuf,
+    },
+    /// Write the library union's coverage report.
+    Ingest {
+        #[arg(long, default_value = "library")]
+        library: PathBuf,
+        #[arg(long, default_value = "content")]
+        content: PathBuf,
+    },
+    /// Read audio metadata and write a library manifest.
+    Scan {
+        music_dir: PathBuf,
+        #[arg(long, value_parser = parse_library_id)]
+        library_id: String,
+        #[arg(long)]
+        out: Option<PathBuf>,
+    },
+    /// Generate a segment ID.
+    NewId,
+}
+
+fn parse_library_id(input: &str) -> std::result::Result<String, &'static str> {
+    if !input.is_empty()
+        && input
+            .bytes()
+            .all(|byte| byte.is_ascii_alphanumeric() || matches!(byte, b'_' | b'-'))
+    {
+        Ok(input.to_owned())
+    } else {
+        Err("library id must contain only ASCII letters, numbers, hyphens or underscores")
+    }
+}
+
+pub fn run() -> ExitCode {
+    let args = Args::parse();
+    let result = match args.command {
+        Command::Validate { path } => validate_command(&path, args.json),
+        Command::Ingest { library, content } => ingest(&library, &content, args.json),
+        Command::Scan {
+            music_dir,
+            library_id,
+            out,
+        } => {
+            let out =
+                out.unwrap_or_else(|| Path::new("library").join(format!("{library_id}.json")));
+            scan::run(&music_dir, library_id, &out, args.json)
+        }
+        Command::NewId => {
+            let id = format!("seg_{}", ulid::Ulid::new());
+            if args.json {
+                println!("{}", serde_json::json!({ "id": id }));
+            } else {
+                println!("{id}");
+            }
+            Ok(0)
+        }
+    };
+    match result {
+        Ok(code) => ExitCode::from(code),
+        Err(error) => {
+            if args.json {
+                println!(
+                    "{}",
+                    serde_json::json!({ "ok": false, "error": error.to_string() })
+                );
+            } else {
+                eprintln!("radio: {error}");
+            }
+            ExitCode::from(2)
+        }
+    }
+}
+
+fn validate_command(path: &Path, json: bool) -> Result<u8> {
+    let (content, mut diagnostics) = input::read_content(path)?;
+    diagnostics.extend(validate(&content));
+    report_diagnostics(&mut diagnostics, json, None)
+}
+
+fn ingest(library: &Path, root: &Path, json: bool) -> Result<u8> {
+    let (manifests, mut diagnostics) = input::read_manifests(library)?;
+    let (content, parse_diagnostics) = input::read_content(root)?;
+    diagnostics.extend(parse_diagnostics);
+    diagnostics.extend(validate(&content));
+    let output = root.join("coverage.json");
+    let mut written = None;
+    if !has_errors(&diagnostics) {
+        let coverage = coverage::build(
+            &manifests,
+            content.songs.iter().map(|source| &source.data),
+            content.stations.iter().map(|source| &source.data),
+        );
+        write_json(&output, &coverage)?;
+        written = Some((&output, coverage.tracks.len()));
+    }
+    report_diagnostics(&mut diagnostics, json, written)
+}
+
+fn has_errors(diagnostics: &[Diagnostic]) -> bool {
+    diagnostics
+        .iter()
+        .any(|item| item.severity == Severity::Error)
+}
+
+fn report_diagnostics(
+    diagnostics: &mut [Diagnostic],
+    json: bool,
+    written: Option<(&PathBuf, usize)>,
+) -> Result<u8> {
+    diagnostics
+        .sort_by(|a, b| (&a.file, &a.segment_id, a.code).cmp(&(&b.file, &b.segment_id, b.code)));
+    let ok = !has_errors(diagnostics);
+    if json {
+        let mut report = serde_json::json!({ "ok": ok, "diagnostics": diagnostics });
+        if let Some((path, tracks)) = written {
+            report["coverage"] = serde_json::json!({ "path": path, "tracks": tracks });
+        }
+        println!("{}", serde_json::to_string_pretty(&report)?);
+    } else {
+        for item in diagnostics {
+            let level = if item.severity == Severity::Error {
+                "error"
+            } else {
+                "warning"
+            };
+            let segment = item
+                .segment_id
+                .as_ref()
+                .map_or_else(String::new, |id| format!(" ({id})"));
+            eprintln!(
+                "{}{}: {level}[{}]: {}",
+                item.file, segment, item.code, item.message
+            );
+        }
+        if let Some((path, tracks)) = written {
+            println!("Wrote coverage for {tracks} tracks to {}", path.display());
+        } else if ok {
+            println!("Content validation passed");
+        }
+    }
+    Ok(u8::from(!ok))
+}
+
+pub fn timestamp() -> Result<String> {
+    Ok(OffsetDateTime::now_utc().format(&Rfc3339)?)
+}
+
+pub fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
+    let parent = path
+        .parent()
+        .filter(|path| !path.as_os_str().is_empty())
+        .unwrap_or(Path::new("."));
+    fs::create_dir_all(parent).map_err(|error| format!("{}: {error}", parent.display()))?;
+    let mut temp = tempfile::NamedTempFile::new_in(parent)
+        .map_err(|error| format!("{}: {error}", parent.display()))?;
+    let mut writer = BufWriter::new(temp.as_file_mut());
+    serde_json::to_writer_pretty(&mut writer, data)?;
+    writeln!(writer)?;
+    writer.flush()?;
+    drop(writer);
+    File::sync_all(temp.as_file())?;
+    temp.persist(path)
+        .map_err(|error| format!("{}: {}", path.display(), error.error))?;
+    Ok(())
+}

@@ -1,0 +1,210 @@
+{
+  "track": {
+    "key": "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8",
+    "artists": [
+      "Example Artist"
+    ],
+    "title": "Example Song",
+    "album": "Example Album",
+    "year": 2001,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_00000000000000000000000014",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This trivia has no facts.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    },
+    {
+      "id": "seg_00000000000000000000000015",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This trivia has no sources.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Weak claim",
+          "category": "recording",
+          "volatile": false,
+          "sources": [],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000016",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This trivia has a malformed source URL.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Another claim",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "invalid"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000017",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This trivia has a malformed date.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "A new claim",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-02-30"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000018",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This line repeats the previously stated claim.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Weak claim",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000009000",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This award claim should be refreshed sooner.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "A fictional song won an award",
+          "category": "award",
+          "volatile": false,
+          "sources": ["https://example.com/award"],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000019",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This intro targets a different track.",
+      "targets": {
+        "tracks": [
+          "meta-v1:a049af06a9586a42814d8f427dd9b7cb11f1204cd1004b6c1d025863e4517bfc"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    },
+    {
+      "id": "seg_00000000000000000000000020",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "This intro has two targets.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8",
+          "meta-v1:a049af06a9586a42814d8f427dd9b7cb11f1204cd1004b6c1d025863e4517bfc"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "draft",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    }
+  ]
+}

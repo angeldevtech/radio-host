@@ -1,0 +1,262 @@
+{
+  "track": {
+    "key": "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8",
+    "artists": [
+      "Example Artist"
+    ],
+    "title": "Example Song",
+    "album": "Example Album",
+    "year": 2001,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_00000000000000000000000001",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "[excited] Here's Example Song.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    },
+    {
+      "id": "seg_00000000000000000000000002",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "They recorded this one in a single take.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Recorded in one take",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000003",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Listen for the brushes on the snare.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "The drummer played with brushes",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000004",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eso fue Example Song.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    },
+    {
+      "id": "seg_00000000000000000000000005",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Grabaron este tema en una sola toma.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Grabación en una sola toma",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000006",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Fíjate en las escobillas de la batería.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "El baterista usó escobillas",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000007",
+      "kind": "bridge",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Both tunes were made in the same studio.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8",
+          "meta-v1:a049af06a9586a42814d8f427dd9b7cb11f1204cd1004b6c1d025863e4517bfc"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Both tracks were recorded at the same studio",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "seg_00000000000000000000000101",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Viene Example Song.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    },
+    {
+      "id": "seg_00000000000000000000000102",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was Example Song.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture"
+    },
+    {
+      "id": "seg_00000000000000000000000103",
+      "kind": "bridge",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Los dos temas salieron del mismo estudio.",
+      "targets": {
+        "tracks": [
+          "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8",
+          "meta-v1:a049af06a9586a42814d8f427dd9b7cb11f1204cd1004b6c1d025863e4517bfc"
+        ],
+        "slot": null
+      },
+      "confidence": "high",
+      "status": "approved",
+      "created_at": "2026-11-29T10:00:00Z",
+      "created_by": "fixture",
+      "facts": [
+        {
+          "claim": "Ambos temas se grabaron en el mismo estudio",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://example.com/session"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ]
+    }
+  ]
+}

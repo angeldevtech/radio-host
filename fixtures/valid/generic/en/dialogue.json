@@ -1,0 +1,28 @@
+[
+  {
+    "id": "seg_00000000000000000000000012",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture",
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "[whispers] Is the toaster ready?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[laughs] It needs more time."
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "seg_00000000000000000000000013",
+    "kind": "news",
+    "station": "en",
+    "persona": "en_news",
+    "lang": "en-US",
+    "text": "The sample festival just announced a stream.",
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture",
+    "expires_at": "2026-12-01T10:00:00Z",
+    "max_plays": 3,
+    "facts": [
+      {
+        "claim": "A festival stream was announced",
+        "category": "event",
+        "volatile": false,
+        "sources": [
+          "https://example.com/session"
+        ],
+        "checked_at": "2026-11-29"
+      }
+    ]
+  }
+]

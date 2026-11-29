@@ -1,0 +1,28 @@
+[
+  {
+    "id": "seg_00000000000000000000000107",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "confidence": "high",
+    "status": "approved",
+    "created_at": "2026-11-29T10:00:00Z",
+    "created_by": "fixture",
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "[whispers] ¿Está lista la tostadora?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[laughs] Todavía le falta un minuto."
+      }
+    ]
+  }
+]

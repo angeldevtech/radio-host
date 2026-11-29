@@ -1,0 +1,337 @@
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::process::{Command, Output};
+
+use radio_core::model::{Coverage, LibraryManifest, LibraryTrack};
+use radio_core::track_key::track_key;
+use serde_json::Value;
+use tempfile::tempdir;
+
+fn fixture(name: &str) -> PathBuf {
+    Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../../fixtures")
+        .join(name)
+}
+
+fn radio() -> Command {
+    Command::new(env!("CARGO_BIN_EXE_radio"))
+}
+
+fn report(output: Output, expected: i32) -> Value {
+    assert_eq!(
+        output.status.code(),
+        Some(expected),
+        "stdout: {}\nstderr: {}",
+        String::from_utf8_lossy(&output.stdout),
+        String::from_utf8_lossy(&output.stderr),
+    );
+    serde_json::from_slice(&output.stdout).unwrap()
+}
+
+#[test]
+fn validates_the_content_fixtures() {
+    let result = report(
+        radio()
+            .arg("validate")
+            .arg(fixture("valid"))
+            .arg("--json")
+            .output()
+            .unwrap(),
+        0,
+    );
+    assert_eq!(result["ok"], true);
+    assert_eq!(result["diagnostics"], serde_json::json!([]));
+
+    let result = report(
+        radio()
+            .arg("validate")
+            .arg(fixture("invalid"))
+            .arg("--json")
+            .output()
+            .unwrap(),
+        1,
+    );
+    assert_eq!(result["ok"], false);
+    let diagnostics = result["diagnostics"].as_array().unwrap();
+    for code in [
+        "invalid_schema",
+        "duplicate_id",
+        "duplicate_text",
+        "unknown_persona",
+        "persona_station_mismatch",
+        "language_mismatch",
+        "unknown_station",
+        "invalid_delivery_tag",
+        "too_many_delivery_tags",
+        "text_too_long",
+        "markup_in_text",
+        "invalid_id",
+        "invalid_supersedes",
+        "invalid_created_at",
+        "invalid_dialogue",
+        "invalid_expiry",
+        "invalid_max_plays",
+        "missing_facts",
+        "invalid_sources",
+        "invalid_checked_at",
+        "fact_not_volatile",
+        "duplicate_claim",
+        "song_target",
+        "invalid_targets",
+    ] {
+        assert!(
+            diagnostics
+                .iter()
+                .any(|item| item["code"] == code && item["severity"] == "error"),
+            "missing {code} in {diagnostics:?}"
+        );
+    }
+    assert_eq!(
+        diagnostics
+            .iter()
+            .filter(|item| item["code"] == "invalid_schema" && item["segment_id"].is_string())
+            .count(),
+        2
+    );
+    assert!(
+        diagnostics
+            .iter()
+            .any(|item| item["code"] == "track_coverage" && item["severity"] == "warning")
+    );
+}
+
+#[test]
+fn reports_environment_errors_and_generates_ulids() {
+    let scratch = tempdir().unwrap();
+    let result = report(
+        radio()
+            .arg("validate")
+            .arg(scratch.path().join("missing"))
+            .arg("--json")
+            .output()
+            .unwrap(),
+        2,
+    );
+    assert_eq!(result["ok"], false);
+    let result = report(radio().args(["new-id", "--json"]).output().unwrap(), 0);
+    let id = result["id"].as_str().unwrap();
+    assert!(ulid::Ulid::from_string(id.strip_prefix("seg_").unwrap()).is_ok());
+}
+
+#[test]
+fn ingest_writes_a_stable_union_with_counts_and_missing_tracks() {
+    let scratch = tempdir().unwrap();
+    let library = scratch.path().join("library");
+    let content = scratch.path().join("content");
+    fs::create_dir(&library).unwrap();
+    for entry in walkdir::WalkDir::new(fixture("valid")).min_depth(1) {
+        let entry = entry.unwrap();
+        let target = content.join(entry.path().strip_prefix(fixture("valid")).unwrap());
+        if entry.file_type().is_dir() {
+            fs::create_dir_all(target).unwrap();
+        } else {
+            fs::copy(entry.path(), target).unwrap();
+        }
+    }
+    let en_file = content.join("station/en/station.json");
+    let mut en: Value = serde_json::from_slice(&fs::read(&en_file).unwrap()).unwrap();
+    en["eligibility"]["track_languages"] = serde_json::json!(["en"]);
+    fs::write(en_file, serde_json::to_vec(&en).unwrap()).unwrap();
+
+    let mut covered = manifest_track("Example Song", &["es"], &["Pop"]);
+    let other = manifest_track("Another Song", &["es"], &[]);
+    write_manifest(&library, "dev_a", vec![covered.clone(), other]);
+    covered.languages = vec!["en-US".into()];
+    covered.genres = vec!["Jazz".into()];
+    write_manifest(&library, "dev_b", vec![covered]);
+    let ingest = || {
+        report(
+            radio()
+                .arg("ingest")
+                .arg("--library")
+                .arg(&library)
+                .arg("--content")
+                .arg(&content)
+                .arg("--json")
+                .output()
+                .unwrap(),
+            0,
+        )
+    };
+    assert_eq!(ingest()["coverage"]["tracks"], 2);
+
+    let path = content.join("coverage.json");
+    let bytes = fs::read(&path).unwrap();
+    let coverage: Coverage = serde_json::from_slice(&bytes).unwrap();
+    let [uncovered, covered] = coverage.tracks.as_slice() else {
+        panic!("expected exactly two tracks")
+    };
+    assert_eq!(uncovered.track.title, "Another Song");
+    assert_eq!(uncovered.stations["es"].missing, 3);
+    assert!(!uncovered.stations.contains_key("en"));
+    assert_eq!(covered.track.title, "Example Song");
+    assert_eq!(covered.stations["es"].outro, 1);
+    assert_eq!(covered.stations["es"].trivia, 2);
+    assert_eq!(covered.stations["en"].intro, 1);
+    assert_eq!(covered.stations["en"].distinct_facts, 2);
+    assert_eq!(covered.stations["en"].missing, 0);
+    assert_eq!(covered.genres, ["Jazz", "Pop"]);
+    assert_eq!(covered.languages, ["en-US", "es"]);
+    ingest();
+    assert_eq!(bytes, fs::read(path).unwrap());
+}
+
+fn manifest_track(title: &str, languages: &[&str], genres: &[&str]) -> LibraryTrack {
+    let artists = vec!["Example Artist".to_owned()];
+    LibraryTrack {
+        local_track_id: 1,
+        track_key: track_key(&artists, title),
+        title: title.to_owned(),
+        artists,
+        album: None,
+        year: None,
+        genres: genres.iter().map(ToString::to_string).collect(),
+        languages: languages.iter().map(ToString::to_string).collect(),
+        version: None,
+        duration_ms: 1000,
+        recording_mbid: None,
+    }
+}
+
+fn write_manifest(library: &Path, id: &str, tracks: Vec<LibraryTrack>) {
+    let manifest = LibraryManifest {
+        schema_version: 1,
+        library_id: id.to_owned(),
+        generated_at: "2026-11-29T10:00:00Z".to_owned(),
+        tracks,
+    };
+    fs::write(
+        library.join(format!("{id}.json")),
+        serde_json::to_vec(&manifest).unwrap(),
+    )
+    .unwrap();
+}
+
+#[test]
+fn warns_about_incomplete_tracks_and_excludes_non_playable_lines_from_coverage() {
+    let scratch = tempdir().unwrap();
+    let source = fixture("valid");
+    for entry in walkdir::WalkDir::new(&source).min_depth(1) {
+        let entry = entry.unwrap();
+        let path = entry.path().strip_prefix(&source).unwrap();
+        let target = scratch.path().join(path);
+        if entry.file_type().is_dir() {
+            fs::create_dir(&target).unwrap();
+        } else if path.starts_with("songs") {
+            let mut song: Value = serde_json::from_slice(&fs::read(entry.path()).unwrap()).unwrap();
+            song["segments"][0]["status"] = "draft".into();
+            song["segments"][1]["confidence"] = "low".into();
+            fs::write(&target, serde_json::to_vec(&song).unwrap()).unwrap();
+        } else {
+            fs::copy(entry.path(), target).unwrap();
+        }
+    }
+    let result = report(
+        radio()
+            .arg("validate")
+            .arg(scratch.path())
+            .arg("--json")
+            .output()
+            .unwrap(),
+        0,
+    );
+    let diagnostics = result["diagnostics"].as_array().unwrap();
+    assert_eq!(diagnostics.len(), 1);
+    assert_eq!(diagnostics[0]["code"], "track_coverage");
+    assert_eq!(diagnostics[0]["severity"], "warning");
+    assert!(
+        diagnostics[0]["message"]
+            .as_str()
+            .unwrap()
+            .contains("needs 1 more playable line")
+    );
+}
+
+#[test]
+fn scan_deduplicates_tagged_audio_and_leaves_the_music_tree_read_only() {
+    let scratch = tempdir().unwrap();
+    let music = scratch.path().join("music");
+    fs::create_dir(&music).unwrap();
+    fs::create_dir(music.join("playlist")).unwrap();
+    let tagged = wave(Some("Song"), Some("Artist"));
+    fs::write(music.join("one.wav"), &tagged).unwrap();
+    fs::write(music.join("playlist/two.WAV"), &tagged).unwrap();
+    fs::write(music.join("invalid.wav"), b"not a WAV").unwrap();
+    fs::write(music.join("missing.wav"), wave(Some("Other Song"), None)).unwrap();
+
+    let blocked = music.join("new/manifest.json");
+    let scan = |out: &Path, code| {
+        report(
+            radio()
+                .arg("scan")
+                .arg(&music)
+                .args(["--library-id", "test", "--out"])
+                .arg(out)
+                .arg("--json")
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    assert!(
+        scan(&blocked, 2)["error"]
+            .as_str()
+            .unwrap()
+            .contains("outside the music directory")
+    );
+    assert!(!music.join("new").exists());
+
+    let output = scratch.path().join("out/manifest.json");
+    let result = scan(&output, 0);
+    assert_eq!(result["audio_files"], 4);
+    assert_eq!(result["tracks"], 1);
+    assert_eq!(result["duplicates"], 1);
+    assert_eq!(result["files_skipped"], 2);
+    assert_eq!(result["unreadable_files"], 1);
+    assert_eq!(result["missing_artist"], 1);
+    assert_eq!(result["missing_title"], 0);
+    let manifest: LibraryManifest = serde_json::from_slice(&fs::read(output).unwrap()).unwrap();
+    let track = &manifest.tracks[0];
+    assert_eq!(track.track_key, track_key(&["Artist"], "Song"));
+    assert_eq!(track.duration_ms, 100);
+    assert_eq!(fs::read(music.join("one.wav")).unwrap(), tagged);
+    assert_eq!(fs::read(music.join("playlist/two.WAV")).unwrap(), tagged);
+}
+
+fn wave(title: Option<&str>, artist: Option<&str>) -> Vec<u8> {
+    fn chunk(id: &[u8; 4], data: &[u8]) -> Vec<u8> {
+        let mut chunk = Vec::from(id.as_slice());
+        chunk.extend((data.len() as u32).to_le_bytes());
+        chunk.extend(data);
+        if !data.len().is_multiple_of(2) {
+            chunk.push(0);
+        }
+        chunk
+    }
+
+    let mut wave = b"WAVE".to_vec();
+    let mut format = Vec::new();
+    format.extend(1_u16.to_le_bytes()); // PCM
+    format.extend(1_u16.to_le_bytes()); // Mono
+    format.extend(8000_u32.to_le_bytes());
+    format.extend(8000_u32.to_le_bytes());
+    format.extend(1_u16.to_le_bytes()); // Bytes per sample
+    format.extend(8_u16.to_le_bytes());
+    wave.extend(chunk(b"fmt ", &format));
+    wave.extend(chunk(b"data", &[128; 800]));
+    let mut info = b"INFO".to_vec();
+    for (id, value) in [(b"INAM", title), (b"IART", artist)] {
+        if let Some(value) = value {
+            let mut string = value.as_bytes().to_vec();
+            string.push(0);
+            info.extend(chunk(id, &string));
+        }
+    }
+    wave.extend(chunk(b"LIST", &info));
+    chunk(b"RIFF", &wave)
+}
