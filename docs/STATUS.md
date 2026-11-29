@@ -1,11 +1,12 @@
 # Status
 
-Last updated: 2026-11-29 (R1 implementation)
+Last updated: 2026-11-29 (library identity)
 
 | Phase | State | Notes |
 | --- | --- | --- |
 | R0 scaffold | in review | Agent docs, plan, specs, routine prompts, folder skeleton. Research in `docs/research/`. No code yet. |
 | R1 core + validate | in review | Rust workspace, v1 models and track keys, validation and coverage, catalog build and diff, read-only metadata scan, and CLI fixtures. |
+| Library identity | in review | Multi-root scan, provisional keys, identity overrides, and a prioritized queue. The private Windows manifest and coverage snapshot are checked in. |
 | R2 voices + render | | |
 | R3 generic pack | | |
 | R4 trivia routine | | |
@@ -17,6 +18,10 @@ Last updated: 2026-11-29 (R1 implementation)
 
 ## Open
 
+- The Windows scan found 926 unique tracks in 1,100 files and merged 174
+  duplicates. Of those tracks, 16 have complete tags and 910 await identity.
+  There are 176 tracks with video IDs. The identity routine can work through
+  the queue as the owner adds tags.
 - Owner: news interests, station and host names (`docs/PLAN.md` §9).
 - Not measured yet: Qwen 0.6B Base clone quality vs ElevenLabs (ES/EN, blind A/B); quantized CPU RTF and RSS on the 2 vCPU Actions runner; real Opus sizes.
 - Not verified: Claude Pro daily scheduled-run quota; unattended Codex cloud schedules on Plus.
