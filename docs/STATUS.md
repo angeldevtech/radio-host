@@ -10,7 +10,7 @@ Last updated: 2026-11-29 (station cast and song coverage)
 | Station cast and song coverage | in review | Three hosts per station read news. Coverage now tracks intros, outros, release trivia, and distinct trivia. |
 | R2 voices + render | | |
 | R3 generic pack | | |
-| R4 trivia routine | | |
+| R4 trivia routine | in review | Tone-v2 approved in direction by the owner. All 50 demo tracks (Library/Playlist 001) have at least 4 segments per station (500 segments, 470 approved). Review sheets in `docs/review/`. |
 | R5 storage + sync | | |
 | R6 studio | | |
 | R7 news | | |
