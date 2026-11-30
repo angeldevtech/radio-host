@@ -1,7 +1,7 @@
 # Routine: news
 
 Goal: short news **briefs** (teasers the owner may research later), read by
-each station's news persona (`es_news`, `en_news`).
+a host of the station that airs the brief. Read that host's persona sheet.
 
 Inputs: `content/station/news-interests.json` (topics, include/exclude,
 timezone, budget, optional feeds) and the artists in `content/coverage.json`.
@@ -27,7 +27,8 @@ Hard caps: `budget.max_per_day` and `budget.max_per_week` (count
    update (then `supersedes`).
 3. Write each brief in your own words: **at most 350 characters**, one or two
    sentences, what happened and the key detail (date, version, stage), naming
-   the outlet. Use a neutral tone. Put the URL in `facts[].sources`.
+   the outlet. Keep the facts neutral while using the host's delivery style.
+   Record the source URL and check date with each fact.
 4. **Times:** convert event times to `timezone` and say them with
    `time_label` ("a las 9 p. m., hora UTC"). Write dates as spoken words,
    not ambiguous numbers.

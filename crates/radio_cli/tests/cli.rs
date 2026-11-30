@@ -168,12 +168,13 @@ fn ingest_writes_a_stable_union_with_counts_and_missing_tracks() {
         panic!("expected exactly two tracks")
     };
     assert_eq!(uncovered.track.title, "Another Song");
-    assert_eq!(uncovered.stations["es"].missing, 3);
+    assert_eq!(uncovered.stations["es"].missing, 4);
     assert!(!uncovered.stations.contains_key("en"));
     assert_eq!(covered.track.title, "Example Song");
     assert_eq!(covered.stations["es"].outro, 1);
     assert_eq!(covered.stations["es"].trivia, 2);
     assert_eq!(covered.stations["en"].intro, 1);
+    assert_eq!(covered.stations["en"].release_trivia, 1);
     assert_eq!(covered.stations["en"].distinct_facts, 2);
     assert_eq!(covered.stations["en"].missing, 0);
     assert_eq!(covered.genres, ["Jazz", "Pop"]);
@@ -220,7 +221,7 @@ fn write_manifest(library: &Path, id: &str, tracks: Vec<LibraryTrack>) {
 }
 
 #[test]
-fn warns_about_incomplete_tracks_and_excludes_non_playable_lines_from_coverage() {
+fn warns_about_track_coverage_shortfalls_and_the_soft_maximum() {
     let scratch = tempdir().unwrap();
     let source = fixture("valid");
     for entry in walkdir::WalkDir::new(&source).min_depth(1) {
@@ -233,6 +234,14 @@ fn warns_about_incomplete_tracks_and_excludes_non_playable_lines_from_coverage()
             let mut song: Value = serde_json::from_slice(&fs::read(entry.path()).unwrap()).unwrap();
             song["segments"][0]["status"] = "draft".into();
             song["segments"][1]["confidence"] = "low".into();
+            let segments = song["segments"].as_array_mut().unwrap();
+            let intro = segments[7].clone();
+            for index in 200..212 {
+                let mut extra = intro.clone();
+                extra["id"] = format!("seg_{index:026}").into();
+                extra["text"] = format!("Viene Example Song. Versión {index}.").into();
+                segments.push(extra);
+            }
             fs::write(&target, serde_json::to_vec(&song).unwrap()).unwrap();
         } else {
             fs::copy(entry.path(), target).unwrap();
@@ -248,14 +257,22 @@ fn warns_about_incomplete_tracks_and_excludes_non_playable_lines_from_coverage()
         0,
     );
     let diagnostics = result["diagnostics"].as_array().unwrap();
-    assert_eq!(diagnostics.len(), 1);
+    assert_eq!(diagnostics.len(), 2);
     assert_eq!(diagnostics[0]["code"], "track_coverage");
     assert_eq!(diagnostics[0]["severity"], "warning");
     assert!(
         diagnostics[0]["message"]
             .as_str()
             .unwrap()
-            .contains("needs 1 more playable line")
+            .contains("needs 2 more playable segments")
+    );
+    assert_eq!(diagnostics[1]["code"], "track_coverage_max");
+    assert_eq!(diagnostics[1]["severity"], "warning");
+    assert!(
+        diagnostics[1]["message"]
+            .as_str()
+            .unwrap()
+            .contains("has 16 playable segments")
     );
 }
 

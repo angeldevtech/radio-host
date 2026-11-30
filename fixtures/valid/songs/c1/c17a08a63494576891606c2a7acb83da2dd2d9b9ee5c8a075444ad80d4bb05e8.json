@@ -34,7 +34,7 @@
       "station": "en",
       "persona": "en_h1",
       "lang": "en-US",
-      "text": "They recorded this one in a single take.",
+      "text": "Example Song came out on Example Album.",
       "targets": {
         "tracks": [
           "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
@@ -47,8 +47,8 @@
       "created_by": "fixture",
       "facts": [
         {
-          "claim": "Recorded in one take",
-          "category": "recording",
+          "claim": "Released on Example Album",
+          "category": "release",
           "volatile": false,
           "sources": [
             "https://example.com/session"
@@ -110,7 +110,7 @@
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Grabaron este tema en una sola toma.",
+      "text": "Example Song salió en Example Album.",
       "targets": {
         "tracks": [
           "meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8"
@@ -123,8 +123,8 @@
       "created_by": "fixture",
       "facts": [
         {
-          "claim": "Grabación en una sola toma",
-          "category": "recording",
+          "claim": "Salió en Example Album",
+          "category": "release",
           "volatile": false,
           "sources": [
             "https://example.com/session"

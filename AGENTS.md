@@ -50,7 +50,8 @@ what is next.
 6. **Facts need a source.** Every trivia or news item carries `sources` (URL)
    and `checked_at`. Content that is not verified is marked
    `"confidence": "low"` and is not rendered. Write nothing defamatory or made
-   up about real people. Use only voices the owner has the right to use.
+   up about real people. Comedic references to public figures are allowed.
+   Use only voices the owner has the right to use.
 7. **Commits:** conventional, one-line subject (`feat(core): ...`,
    `content(trivia): ...`), optional body of at most a few lines.
 8. **Merges** into `develop` with `git merge --no-ff -m "merge: <branch> into develop"`.
@@ -67,8 +68,19 @@ what is next.
 - Style: GTA-like station. Music plus DJ chatter, trivia, news and random,
   funny bits. Not every gap between songs has talk; frequency is decided by
   Sentio's playback logic.
-- 2–3 recurring hosts (personas) with their own voice and personality.
-- At least 3 different lines per song, so the same fact does not repeat.
+- Each station has exactly three recurring hosts. The hosts also read the news.
+  For private use, their aliases can channel a real artist's public on-air vibe.
+  Use original voice designs. Never clone or imitate a real person's voice.
+  - `es`: a satirical Puerto Rican urbano commentator leads, joined by a man
+    with Argentine trap flow and a woman with a playful, flirtatious Puerto Rican style.
+  - `en`: a laid-back West Coast OG leads, joined by a Houston-trap side voice
+    and a shy but sassy UK alt-pop woman who gets embarrassed by the other two
+    and joins in anyway.
+  - Reference people the audience is likely to recognize or who are relevant
+    to the segment.
+- Per eligible station, each song needs at least four approved, non-low
+  segments (an intro, an outro, release trivia, and trivia with a different
+  fact). Write up to 15 when there is enough to say.
 - Generic fallback clips ("up next...", station IDs, transitions) ship inside
   the app, so radio works fully offline and for songs with no trivia.
 - Generation is ahead of time, not live: scheduled AI tasks write text; a
@@ -82,8 +94,8 @@ what is next.
   `checked_at` and are refreshed periodically.
 - Two stations to start: one in Spanish (codename `es`) and one in English
   (codename `en`). Station and host names are not decided yet; use the
-  codenames and persona ids (`es_h1`, `es_h2`, `es_news`, `en_h1`, `en_h2`,
-  `en_news`) until the owner names them.
+  codenames and persona ids (`es_h1`, `es_h2`, `es_h3`, `en_h1`, `en_h2`,
+  `en_h3`) until the owner names them.
 - News: about 30 items a week at most, across interests. Each one is a short
   brief, a teaser the owner may research later. Not a full article. Relevance
   over volume: 0 or 1 relevant briefs beat many weak ones, and a day with no

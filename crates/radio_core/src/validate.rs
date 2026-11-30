@@ -5,10 +5,10 @@ use time::{
     Date, OffsetDateTime, format_description::well_known::Rfc3339, macros::format_description,
 };
 
-use crate::coverage::{Counts, STATION_IDS, eligible_stations};
+use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, STATION_IDS, eligible_stations};
 use crate::identity::override_filename;
 use crate::model::{
-    IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Role, Segment,
+    IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Segment,
     SongFile, Station, Status,
 };
 use crate::track_key::{
@@ -163,14 +163,17 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
         data: station,
     } in &content.stations
     {
-        let (hosts, news) = personas
+        let host_ids = [1, 2, 3].map(|number| format!("{}_h{number}", station.id));
+        let hosts = personas
             .values()
-            .filter(|persona| persona.station == station.id)
-            .fold((0, 0), |(hosts, news), persona| match persona.role {
-                Role::Host => (hosts + 1, news),
-                Role::News => (hosts, news + 1),
-            });
-        if !(2..=3).contains(&hosts) || news != 1 {
+            .filter(|persona| persona.station == station.id);
+        if hosts.count() != host_ids.len()
+            || !host_ids.iter().all(|id| {
+                personas
+                    .get(id.as_str())
+                    .is_some_and(|persona| persona.station == station.id)
+            })
+        {
             Location {
                 file,
                 segment: None,
@@ -179,8 +182,9 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
                 &mut output,
                 "station_roster",
                 format!(
-                    "station {} needs two or three hosts and one news persona",
-                    station.id
+                    "station {} needs exactly these hosts: {}",
+                    station.id,
+                    host_ids.join(", ")
                 ),
             );
         }
@@ -339,7 +343,7 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
                     "song_target",
                     "segment must target the song file's track",
                 );
-            } else {
+            } else if segment.targets.tracks.as_slice() == [key.as_str()] {
                 counts.entry(&segment.station).or_default().add(segment);
             }
         }
@@ -349,17 +353,31 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
             let coverage = counts
                 .get(station)
                 .map_or_else(|| Counts::default().summary(), Counts::summary);
+            let total = coverage.intro + coverage.outro + coverage.trivia;
             if coverage.missing > 0 {
-                let line = if coverage.missing == 1 {
-                    "line"
+                let unit = if coverage.missing == 1 {
+                    "segment"
                 } else {
-                    "lines"
+                    "segments"
                 };
-                at.emit(&mut output, "track_coverage",
-                    format!("{} on {} needs {} more playable {line} ({} total, {} distinct trivia facts)",
-                        key, station, coverage.missing, coverage.intro + coverage.outro + coverage.trivia,
-                        coverage.distinct_facts),
-                    Severity::Warning);
+                at.emit(
+                    &mut output,
+                    "track_coverage",
+                    format!(
+                        "{key} on {station} needs {} more playable {unit} to cover an intro, an outro, and two trivia segments with different facts including a release (intro: {}, outro: {}, trivia: {}, release trivia: {}, distinct trivia facts: {})",
+                        coverage.missing, coverage.intro, coverage.outro, coverage.trivia,
+                        coverage.release_trivia, coverage.distinct_facts
+                    ),
+                    Severity::Warning,
+                );
+            }
+            if total > MAX_TRACK_SEGMENTS {
+                at.emit(
+                    &mut output,
+                    "track_coverage_max",
+                    format!("{key} on {station} has {total} playable segments (soft maximum {MAX_TRACK_SEGMENTS})"),
+                    Severity::Warning,
+                );
             }
         }
     }
@@ -480,13 +498,6 @@ fn validate_persona(
                 output,
                 "persona_station_mismatch",
                 format!("persona {} belongs to {}", persona.id, persona.station),
-            );
-        }
-        Some(persona) if segment.kind == Kind::Dialogue && persona.role != Role::Host => {
-            at.error(
-                output,
-                "invalid_dialogue",
-                format!("dialogue persona {} must be a host", persona.id),
             );
         }
         Some(_) => {}

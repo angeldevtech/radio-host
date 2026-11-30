@@ -37,7 +37,6 @@ pub enum Status {
 #[serde(rename_all = "snake_case")]
 pub enum Role {
     Host,
-    News,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -124,11 +123,26 @@ pub struct Persona {
     pub name: String,
     pub station: String,
     pub role: Role,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub alias: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub style_reference: Option<String>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub lexicon: Vec<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub signature_takes: Option<SignatureTakes>,
     pub personality: String,
     pub catchphrases: Vec<Catchphrase>,
     pub avoid: Vec<String>,
     pub pronunciation: BTreeMap<String, String>,
     pub voice: Voice,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(untagged)]
+pub enum SignatureTakes {
+    Enabled(bool),
+    Guidance(String),
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -308,6 +322,8 @@ pub struct StationCoverage {
     pub intro: usize,
     pub outro: usize,
     pub trivia: usize,
+    #[serde(default)]
+    pub release_trivia: usize,
     pub distinct_facts: usize,
     pub missing: usize,
 }
