@@ -5,7 +5,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Acho, escucha esto. Colchones Tal Vez. Te acuestas cinco minutitos y amaneces con los zapatos puestos y el pantalón de ayer. Colchones Tal Vez: porque tu cama no te juzga. Tu mamá sí.",
+    "text": "Acho, escucha esto. Colchones Tal Vez. Te acuestas cinco minutos. ¿Te levantas en cinco? Tal vez. Pon dos alarmas, mano.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -27,7 +27,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Loco, me pidieron que tire un free en vivo. Ahí va. Ey: me levanté, no había café, me volví a acostar. Gracias, gracias. Me voy de gira.",
+    "text": "Ey, ey. Me pidieron un free. Ahí va. «Me levanté, no había café, me acosté». Tres barras y ya estoy de gira, loco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -49,7 +49,8 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Diablo. Aviso importante. Se busca el paso de baile que se le perdió al tío en la boda del sábado. Si lo encuentras, devuélvelo, que el señor lleva tres días dando la misma vuelta.",
+    "text": "Aviso del corillo. Al tío se le perdió un paso en la boda. Si alguien lo encuentra, que avise, porque el hombre lleva desde el sábado haciendo el otro.",
+    "fits": { "energy": [4, 5] },
     "turns": null,
     "targets": {
       "tracks": [],
@@ -71,7 +72,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Shakira dijo que las mujeres ya no lloran, facturan. Bueno, los hombres de esta cabina ni lloran ni facturan. Nada más se comen el pan ajeno y piden la clave del wifi.",
+    "text": "Shakira factura. Aquí llega la cuenta del café y de momento estos dos están ocupadísimos buscando una canción. Qué cute. El próximo café lo pagan ustedes.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -93,7 +94,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Acho, si Bad Bunny te dejara escoger una canción en su concierto, ¿cuál pedirías? Yo pediría que me devolvieran los chavos del boleto. Mentira, Benito. Lo vuelvo a pagar. Dos veces.",
+    "text": "Acho, si Bad Bunny me deja escoger una en su concierto, yo pido la más larga. Tú viste lo que cuesta ese boleto. Que sude él un ratito también.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -115,7 +116,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Ey. Mensaje pa' el que pone un tema y lo salta a los diez segundos. Loco, no sos DJ, sos ansioso. Dejala respirar. La base también tiene sentimientos.",
+    "text": "Ey. El que salta cada tema a los diez segundos tiene el dedo re manija. Bancá un toque, loco. Si querías escuchar puras intros, avisá.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -137,7 +138,8 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Encuesta de cabina: ¿cuál de estos dos baila peor? Uno dice que perrea desde la cuna. El otro dice que el trap no se baila, se siente. Traducción: ninguno se mueve. Yo los grabé, ¿eh? Si se portan mal, lo subo.",
+    "text": "Ay, los grabé bailando de las rodillas pa' abajo. Pa' que cuando lo suba puedan decir que no eran ustedes.",
+    "fits": { "energy": [4, 5] },
     "turns": null,
     "targets": {
       "tracks": [],

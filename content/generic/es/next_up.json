@@ -5,8 +5,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "[excited] ¡Viene otra, corillo! Suelta el celular, agarra a alguien, y si no hay nadie, agarra la escoba. Pero bailas.",
-    "fits": { "energy": [4, 5] },
+    "text": "[excited] ¡Viene otra, corillo! Y tú, el de «una más y me voy»... hace tres canciones que te estás yendo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -72,8 +71,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Acho, la que viene es bellaca. Si vas manejando, ojo con el pie, que el bajo acelera solo.",
-    "fits": { "energy": [4, 5] },
+    "text": "Acho, yo iba a dejar esta pa' después. Después es ahora, mano. Zumba.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -95,8 +93,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Bancá, no te vayas. Viene una que te hace flashear que tenés flow. No tenés, loco. Igual bailala.",
-    "fits": { "energy": [4, 5] },
+    "text": "Bancá, que tengo otra. Si esta también la tenías guardada, pasame tu playlist, loco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -141,7 +138,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Qué es la que hay. La que viene es pa' la marquesina, con silla plástica y el tío que jura que ya no perrea. Mentira.",
+    "text": "¿Qué es la que hay? La que viene es pa' la marquesina, con silla plástica y el tío que jura que ya no perrea. Mentira.",
     "fits": { "energy": [4, 5] },
     "turns": null,
     "targets": {
@@ -156,6 +153,29 @@
     "tags": [],
     "created_at": "2026-11-30T03:00:00Z",
     "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N5SVW10WW178MQZ8NYH14G",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Ay, esta va en bajita. Si te acuerdas de alguien, mami, yo guardo el secreto.",
+    "fits": { "energy": [1, 2] },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T02:55:37Z",
+    "created_by": "sample:generic-fits",
     "supersedes": null
   }
 ]
