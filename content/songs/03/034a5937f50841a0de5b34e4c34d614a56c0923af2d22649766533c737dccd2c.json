@@ -1,0 +1,450 @@
+{
+  "track": {
+    "key": "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c",
+    "artists": [
+      "Nirvana"
+    ],
+    "title": "Smells Like Teen Spirit",
+    "album": "Nevermind",
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8NB5FGYGZMCNG6XNQ4ZQASQ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Hay un segundo de calma y después la batería te tira la puerta. Nirvana, «Smells Like Teen Spirit». Mandale.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5FMPY8H03ECRBWM22E2T",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eso fue Nirvana. ¿Quién cantó el coro con cara de que sí se sabía toditas las palabras? Yo también, mano.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5FRFAADENMYMZFDJZB3K",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Nevermind, de mil novecientos noventa y uno, abre con esta. Imagínate que te dejen escoger un tema en el party y tú arranques así. Te quedas con el cable.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Smells Like Teen Spirit» es la primera canción de Nevermind, publicado en 1991.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.nirvana.com/releases-archive/nevermind/",
+            "https://music.apple.com/us/album/smells-like-teen-spirit/1440783617?i=1440783625"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5FW811142RA50X171DR4",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Una cantante punk escribió en la pared que Kurt olía a Teen Spirit. Era un desodorante. Diablo, yo he probado de cuatro marcas y ni un sencillo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título salió de un grafiti de Kathleen Hanna que aludía a un desodorante llamado Teen Spirit.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.abc.net.au/listen/doublej/music-reads/features/kathleen-hanna-on-how-she-named-smells-like-teen-spirit/10269194",
+            "https://www.livenirvana.com/interviews/9109unk/index.php",
+            "https://www.creem.com/fresh-creem/kathleen-hanna-creem-interview"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5G00EQPVD94Y92VK1T8E",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "El productor le pidió a Kurt que grabara la voz dos veces. ¿Cómo lo convenció? John Lennon lo hacía. Listo, loco. Contra ese argumento no hay con qué.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Butch Vig convenció a Cobain de doblar la voz al recordarle que John Lennon lo hacía.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.musicradar.com/news/nirvana-teen-spirit-beatles-nevermind-butch-vig",
+            "https://www.steviechick.com/butch-vig-on-nevermind"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5G3TCKYAYWDNQV9XWN84",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "En el video montan una asamblea escolar con porristas y todo. Mira cómo acaba esa gente. En la mía hacían lo mismo cuando sonaba el timbre de salida.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial transcurre en una asamblea escolar, con porristas y un público que termina saltando con la banda.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=hTWKbfoikeg",
+            "https://www.livenirvana.com/interviews/9109unk/index.php"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5G7H38H1463BF69845BN",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Nirvana, «Smells Like Teen Spirit». Yo vuelvo siempre por la batería que te avisa justito antes de que se pudra todo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5GB9C3X7R4CWH3W4DA3W",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Low guitar. Then the whole room. Nirvana, «Smells Like Teen Spirit».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5GEYPRNFME5XCXZ513J0",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Smells Like Teen Spirit». I like to sing along. I also like to be left to my own interpretation of the words.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5GJMPJD7WBJBGRZBQTX7",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Nineteen ninety-one. Nirvana put this at the front of Nevermind. That's how you knock before you come in, if you plan on taking the door with you.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Smells Like Teen Spirit» es la primera canción de Nevermind, publicado en 1991.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.nirvana.com/releases-archive/nevermind/",
+            "https://music.apple.com/us/album/smells-like-teen-spirit/1440783617?i=1440783625"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5GPDRV25AR063SVGW4WN",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "The title came from a punk singer writing that Kurt smelled like Teen Spirit. It was deodorant. Sorry, but that's a devastatingly good return on personal hygiene.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título salió de un grafiti de Kathleen Hanna que aludía a un desodorante llamado Teen Spirit.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.abc.net.au/listen/doublej/music-reads/features/kathleen-hanna-on-how-she-named-smells-like-teen-spirit/10269194",
+            "https://www.livenirvana.com/interviews/9109unk/index.php",
+            "https://www.creem.com/fresh-creem/kathleen-hanna-creem-interview"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5GT5J03S592NVDW4KSX5",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The producer wanted Kurt to double his vocal. So he told him John Lennon did it. I respect a man who knows exactly when to call a Beatle for backup.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Butch Vig convenció a Cobain de doblar la voz al recordarle que John Lennon lo hacía.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.musicradar.com/news/nirvana-teen-spirit-beatles-nevermind-butch-vig",
+            "https://www.steviechick.com/butch-vig-on-nevermind"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5GXYKMJHJX1T59PG4MVC",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "School gym in the video. By the end the crowd's jumping with the band. Best assembly anybody ever had.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial transcurre en una asamblea escolar, con porristas y un público que termina saltando con la banda.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=hTWKbfoikeg",
+            "https://www.livenirvana.com/interviews/9109unk/index.php"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5H1RCMNJ40G609BPBBEZ",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Smells Like Teen Spirit». I still wait for that first big snare like I don't know exactly where it's at.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:034a5937f50841a0de5b34e4c34d614a56c0923af2d22649766533c737dccd2c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    }
+  ]
+}
