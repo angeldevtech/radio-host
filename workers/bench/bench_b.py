@@ -7,6 +7,7 @@ import json
 import math
 import os
 import platform
+import re
 import statistics
 import subprocess
 import sys
@@ -301,6 +302,14 @@ def render_take(engine, take, refs, seed, memory, output, notes):
         else:
             sf.write(raw, audio, rate, subtype="FLOAT")
         level, opus_bytes, raw_level = listening_copy(raw, normalized, rate, temporary)
+        scan = ffmpeg("-i", str(normalized), "-af", "silencedetect=noise=-45dB:d=4", "-f", "null", "-")
+        gaps = [
+            dict(silence_start=float(start), silence_end=float(end), silence_duration=float(duration))
+            for start, end, duration in re.findall(
+                r"silence_start: ([0-9.]+).*?silence_end: ([0-9.]+) \| silence_duration: ([0-9.]+)",
+                scan, flags=re.DOTALL,
+            )
+        ]
         raw.replace(wav)
         normalized.replace(listen)
     seconds = len(audio) / rate
@@ -310,7 +319,7 @@ def render_take(engine, take, refs, seed, memory, output, notes):
                 gen_seconds=gen_seconds, rtf=gen_seconds / seconds, peak_vram_mib=mib(peak_vram),
                 peak_ram_mib=mib(peak_ram), lufs=float(level["input_i"]), dbtp=float(level["input_tp"]),
                 raw_lufs=float(raw_level["input_i"]), raw_dbtp=float(raw_level["input_tp"]),
-                opus_bytes_32k=opus_bytes)
+                opus_bytes_32k=opus_bytes, silence_below_minus45_db_over_4s=gaps)
 
 
 def write_metrics(path, data, memory):

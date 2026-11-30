@@ -110,3 +110,5 @@ set and the three Spanish station IDs.
 - The runner retries once for obvious audio failures such as silence,
   a frame-limit stop or implausible duration. A duration check can miss
   wrong words or subtle truncation. Those require transcription or listening.
+  The metrics also record intervals of at least four seconds below −45 dB
+  in the listening copy so a reviewer can locate extended gaps.
