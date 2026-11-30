@@ -1,0 +1,326 @@
+{
+  "track": {
+    "key": "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e",
+    "artists": [
+      "The Black Eyed Peas"
+    ],
+    "title": "Let's Get It Started",
+    "album": "Sport",
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8NAGS8CSW68F5M7B3WWCXGG",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¡Mira quién se paró! Black Eyed Peas, «Let's Get It Started». Guárdate la excusa pa' después del coro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGSC56FQ72AW6MGWVAAN1",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Black Eyed Peas. «Let's Get It Started». That drum comes in, y'all know the assignment. Up.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGSG14EPXGJ4KMK5HKPWX",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Let's Get It Started», Black Eyed Peas. Ay, papi, yo me aprendí el coro y todavía estoy esperando que estos dos se pongan de acuerdo con el paso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGSKVNS2RXFSW1WMYVCBF",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was Black Eyed Peas. I put «Let's Get It Started» on at the cookout and even the uncle guarding the grill gotta step away for a minute.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGSQM7MB93SQV84PEKBTY",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "En el dos mil cuatro reeditaron «Elephunk» con «Let's Get It Started». Yo habría abierto el disco ahí mismo. Escuchá cómo arranca.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Let's Get It Started» se incorporó en 2004 a una nueva edición de Elephunk.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://abcnews.com/GMA/WinterConcert/story?id=127651&page=1",
+            "https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/2000s/2004/RR-2004-07-09.pdf"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGSVJEKSSY9C0EKCV9HN9",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "They put «Let's Get It Started» on a new edition of «Elephunk» in twenty oh four. Imagine your mate borrowing the CD and coming back with a whole extra reason to nick it again.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Let's Get It Started» se incorporó en 2004 a una nueva edición de Elephunk.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://abcnews.com/GMA/WinterConcert/story?id=127651&page=1",
+            "https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/2000s/2004/RR-2004-07-09.pdf"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGSZB5EQ4XTHX6121S2N7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "La NBA la puso en los anuncios de los playoffs del dos mil cuatro. Corillo, yo escuchaba eso y me daban ganas de tirar hasta con el papel de la multa.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Let's Get It Started» se usó en la campaña de los playoffs de la NBA de 2004.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2004/BB-2004-07-31.pdf",
+            "https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/2000s/2004/RR-2004-07-09.pdf"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGT34H9XB4W3FGKJ1P2KQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Twenty oh four NBA playoffs. They ran this in the promos. Now try hearing that drum without seeing a fast break.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Let's Get It Started» se usó en la campaña de los playoffs de la NBA de 2004.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2004/BB-2004-07-31.pdf",
+            "https://www.worldradiohistory.com/Archive-All-Music/Archive-RandR/2000s/2004/RR-2004-07-09.pdf"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGT6YATR2ETT3WJXZKFSG",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ganó el Grammy del dos mil cinco a mejor interpretación de rap de dúo o grupo. Y bien ganado. Haz que tanta gente se pare con un solo coro y hablamos.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Let's Get It Started» ganó el Grammy de 2005 a la mejor interpretación de rap de dúo o grupo.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/songs/lets-get-it-started/",
+            "https://www.cbsnews.com/news/2005-grammy-award-winners/?index=1"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NAGTAPKK974XFWVR654CDG",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Best rap performance by a duo or group, twenty oh five Grammys. That's a group award. Everybody in the mirror doing all four parts, I see you.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:8b1c4b1dee5b7ef0a9ef6478702e03c2cc087838590725972fff48ce01905b4e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Let's Get It Started» ganó el Grammy de 2005 a la mejor interpretación de rap de dúo o grupo.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/songs/lets-get-it-started/",
+            "https://www.cbsnews.com/news/2005-grammy-award-winners/?index=1"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:26:53Z",
+      "created_by": "writer:demo-trivia-b",
+      "supersedes": null
+    }
+  ]
+}
