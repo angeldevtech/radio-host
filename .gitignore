@@ -12,3 +12,4 @@ out/
 
 # persona voice references are the only audio allowed in git
 !content/personas/*.ref.wav
+.claude/worktrees/
