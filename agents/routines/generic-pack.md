@@ -14,3 +14,9 @@ Write for each host persona, without repeating within a slot:
 
 No facts needed (`facts: []`). Target 200–300 segments in total. Respect the
 length limits.
+
+Keep most lines energy-neutral. Describe a song's actual vibe when the line
+calls for it, using energy and moods from coverage when available. Do not
+assume a song is danceable. Set `fits.energy` to `[4, 5]` for dance or
+party lines and use a low range such as `[1, 2]` for mellow or sad lines.
+Keep references to the previous or next song consistent with the slot.

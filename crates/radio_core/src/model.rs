@@ -51,6 +51,8 @@ pub struct Segment {
     pub text: Option<String>,
     pub turns: Option<Vec<Turn>>,
     pub targets: Targets,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub fits: Option<SegmentFits>,
     #[serde(default)]
     pub facts: Vec<Fact>,
     pub confidence: Confidence,
@@ -86,6 +88,14 @@ pub struct Turn {
 pub struct Targets {
     pub tracks: Vec<String>,
     pub slot: Option<String>,
+}
+
+#[derive(Clone, Debug, Default, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct SegmentFits {
+    pub energy: Option<[u8; 2]>,
+    pub moods: Option<Vec<String>>,
+    pub not_moods: Option<Vec<String>>,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -252,6 +262,12 @@ pub struct LibraryTrack {
     pub version: Option<String>,
     pub duration_ms: u64,
     pub recording_mbid: Option<String>,
+    pub energy: Option<u8>,
+    #[serde(default, deserialize_with = "crate::track_fit::deserialize_moods")]
+    pub moods: Vec<String>,
+    pub bpm: Option<f64>,
+    pub vocal_type: Option<String>,
+    pub explicit: Option<bool>,
     #[serde(default)]
     pub metadata_source: MetadataSource,
     pub youtube_id: Option<String>,
@@ -282,6 +298,8 @@ pub struct IdentityOverride {
     pub year: Option<u32>,
     pub genres: Option<Vec<String>>,
     pub languages: Option<Vec<String>>,
+    pub energy: Option<u8>,
+    pub moods: Option<Vec<String>>,
     pub sources: Vec<String>,
     pub checked_at: String,
     pub confidence: Confidence,
@@ -313,6 +331,10 @@ pub struct TrackCoverage {
     pub track: SongTrack,
     pub genres: Vec<String>,
     pub languages: Vec<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub energy: Option<u8>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub moods: Vec<String>,
     pub stations: BTreeMap<String, StationCoverage>,
 }
 
@@ -353,6 +375,8 @@ pub struct CatalogEntry {
     pub persona: Option<String>,
     pub tracks: Vec<String>,
     pub slot: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub fits: Option<SegmentFits>,
     pub clip: String,
     pub bytes: u64,
     pub duration_ms: u64,

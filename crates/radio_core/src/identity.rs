@@ -2,6 +2,7 @@ use std::collections::BTreeMap;
 use std::collections::btree_map::Entry;
 
 use crate::model::{Confidence, IdentityCandidate, IdentityOverride, LibraryTrack, MetadataSource};
+use crate::track_fit::normalize_moods;
 use crate::track_key::{is_youtube_id, normalize, track_key};
 
 pub struct FilenameMetadata {
@@ -87,6 +88,10 @@ impl IdentityOverride {
         }
         if let Some(languages) = &self.languages {
             track.languages.clone_from(languages);
+        }
+        track.energy = self.energy.or(track.energy);
+        if let Some(moods) = &self.moods {
+            track.moods = normalize_moods(moods.iter().map(String::as_str));
         }
         track.metadata_source = MetadataSource::Identity;
         track.needs_identity = false;

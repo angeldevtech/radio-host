@@ -11,6 +11,7 @@ use crate::model::{
     IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Segment,
     SongFile, Station, Status,
 };
+use crate::track_fit::valid_energy;
 use crate::track_key::{
     is_provisional_key, is_track_key, is_youtube_id, normalize, provisional_key, track_key,
 };
@@ -395,6 +396,15 @@ fn validate_segment(
     personas: &BTreeMap<&str, &Persona>,
     output: &mut Vec<Diagnostic>,
 ) -> String {
+    if let Some([min, max]) = segment.fits.as_ref().and_then(|fits| fits.energy)
+        && (!valid_energy(min) || !valid_energy(max) || min > max)
+    {
+        at.error(
+            output,
+            "invalid_energy",
+            "fits.energy needs 1 <= min <= max <= 5",
+        );
+    }
     if !segment.id.strip_prefix("seg_").is_some_and(|id| {
         matches!(id.as_bytes().first(), Some(b'0'..=b'7')) && ulid::Ulid::from_string(id).is_ok()
     }) {
@@ -678,6 +688,13 @@ fn valid_sources(sources: &[String]) -> bool {
 }
 
 fn validate_identity(identity: &IdentityOverride, at: Location<'_>, output: &mut Vec<Diagnostic>) {
+    if identity.energy.is_some_and(|energy| !valid_energy(energy)) {
+        at.error(
+            output,
+            "invalid_energy",
+            "identity energy must be from 1 to 5",
+        );
+    }
     let filename = at.file.rsplit(['/', '\\']).next();
     if !is_provisional_key(&identity.provisional_key)
         || filename != Some(override_filename(&identity.provisional_key).as_str())
@@ -759,6 +776,16 @@ pub fn validate_manifest(manifest: &LibraryManifest, file: &str) -> Vec<Diagnost
         );
     }
     for track in &manifest.tracks {
+        if track.energy.is_some_and(|energy| !valid_energy(energy)) {
+            at.error(
+                &mut output,
+                "invalid_energy",
+                format!(
+                    "energy must be from 1 to 5 for local track {}",
+                    track.local_track_id
+                ),
+            );
+        }
         let id = track.youtube_id.as_deref();
         let valid_key = if track.needs_identity {
             track.metadata_source == MetadataSource::Filename

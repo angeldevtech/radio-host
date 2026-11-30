@@ -23,6 +23,11 @@ union of all manifests.
       "version": null,
       "duration_ms": 215000,
       "recording_mbid": null,
+      "energy": 4,
+      "moods": ["energetic", "playful"],
+      "bpm": 122.5,
+      "vocal_type": "vocal",
+      "explicit": false,
       "metadata_source": "tags",
       "youtube_id": "cR2XilcGYOo",
       "filename_title": "...",
@@ -46,6 +51,12 @@ union of all manifests.
   with the ID and bracketed labels such as `[Official Audio]` removed.
   Other bracketed text is preserved. In `X - Y`, `X` becomes an
   optional `filename_artist_hint` and the cleaned stem stays intact.
+- The scanner reads SHINO's Vorbis comments `ENERGY` (integer 1–5),
+  repeated `MOOD` (free text), `BPM` (positive decimal), `VOCAL_TYPE`
+  (text), and `EXPLICIT` (`1` for true or `0` for false). Mood labels are
+  lowercased, trimmed, deduplicated, sorted, and empty labels are discarded.
+  These fields are optional in v1. Missing values appear in scan output
+  as null, or as an empty array for `moods`.
 - `playlists` contains the sorted, unique names of the containing folders.
   Copies with the same key or YouTube ID are deduplicated across scan
   roots, including chains of matches. Tagged metadata wins. Ties use the

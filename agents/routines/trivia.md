@@ -9,6 +9,11 @@ Run `radio ingest` to refresh coverage from merged identity overrides
 `meta-v1` key. Leave provisional entries in `needs_identity` for the
 identity routine.
 
+Describe the recording's actual vibe. Use `energy` and `moods` from
+coverage when present, and do not assume a song is danceable. Keep each
+reference consistent with the recording and whether the line plays before
+or after the song.
+
 Per run: at most **25 tracks**, oldest `added_at` first. Skip tracks marked
 `skip` or with `match: ambiguous`.
 

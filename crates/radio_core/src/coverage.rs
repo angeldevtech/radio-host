@@ -162,6 +162,8 @@ pub fn build_with_identities<'a>(
             },
             genres: track.genres,
             languages: track.languages,
+            energy: track.energy,
+            moods: track.moods,
             stations: BTreeMap::new(),
         });
     }
