@@ -1,7 +1,9 @@
 {
   "track": {
     "key": "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de",
-    "artists": ["Red Hot Chili Peppers"],
+    "artists": [
+      "Red Hot Chili Peppers"
+    ],
     "title": "Californication",
     "album": null,
     "year": null,
@@ -9,12 +11,62 @@
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGGRWS39QX53TANR25",
+      "id": "seg_01M8N5A16YGD6F1ZJRPA719DWZ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ay, «Californication». Esta no es de fiesta, es de atardecer en la playa, medio triste, pensando en lo que no fue. Red Hot Chili Peppers. Suavecito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGD4CJN4F8C8X5QGZN",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Red Hot Chili Peppers, «Californication». Loco, ese final con la guitarra me deja re melancólico. Bancame un segundo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A17FCZHC5JSQK10JMQFS",
       "kind": "trivia",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "En el video de «Californication» los de la banda son personajes de un videojuego. Yo habría gastado las tres vidas tratando de ver si el bajo también saltaba.",
+      "text": "Acho, apunta: esta le da nombre al séptimo disco de los Red Hot, del noventa y nueve, producido por Rick Rubin. Como sencillo salió en junio del dos mil. Mano, a esta todo el mundo la cantó mirando por la ventana de la guagua.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -24,22 +76,396 @@
       },
       "facts": [
         {
-          "claim": "El video oficial de «Californication» recrea un videojuego con los miembros de la banda como avatares.",
-          "category": "film-tv",
+          "claim": "«Californication» es el tema que da nombre al séptimo disco de Red Hot Chili Peppers (1999), producido por Rick Rubin, y salió como sencillo en junio de 2000.",
+          "category": "release",
           "volatile": false,
           "sources": [
-            "https://www.youtube.com/watch?v=YlUKcNNmywk"
+            "https://en.wikipedia.org/wiki/Californication_(song)",
+            "https://imvdb.com/video/red-hot-chili-peppers/californication"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGGRWS39QX53TANR25",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "En el video la banda son personajes de videojuego, y lo dirigieron los mismos de Little Miss Sunshine. Diablo, yo hubiera gastado las tres vidas buscando la camisa que Flea nunca se pone.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Californication» simula un videojuego con la banda como personajes y lo dirigieron Jonathan Dayton y Valerie Faris, directores de Little Miss Sunshine.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Californication_(song)",
+            "https://imvdb.com/video/red-hot-chili-peppers/californication",
+            "https://en.wikipedia.org/wiki/Valerie_Faris"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A17ZGB00DZ8NPMF8NVBA",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Y posta: en el dos mil veintidós un desarrollador español hizo el juego de verdad, gratis, basado en el video. Flasheó lo mismo que todos nosotros de pibes y lo hizo. Un capo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En 2022, el desarrollador español Miquel Camps Orteza publicó gratis un juego basado en el video de «Californication».",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.polygon.com/22958879/californication-video-game-red-hot-chili-peppers/",
+            "https://en.wikipedia.org/wiki/Californication_(song)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A18FNDE381EW7V5TNPB7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "El video pasó los mil millones de vistas en YouTube en diciembre del dos mil veintidós. Mil millones, mami. Y la mitad fui yo, esperando a ver si Anthony se quitaba la camisa.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Californication» pasó los mil millones de vistas en YouTube el 5 de diciembre de 2022.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.theprp.com/2022/12/05/news/red-hot-chili-peppers-californication-music-video-joins-the-1-billion-views-club-on-youtube/",
+            "https://en.wikipedia.org/wiki/Californication_(song)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A191PAYH48BPPDGSQM41",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Kerrang y Rolling Stone dijeron que esta es la mejor canción de los Red Hot. Las dos, loco. Cuando la prensa del rock se pone de acuerdo, es la posta.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Kerrang! y Rolling Stone nombraron «Californication» la mejor canción de Red Hot Chili Peppers.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.kerrang.com/the-20-greatest-red-hot-chili-peppers-songs-ranked",
+            "https://www.rollingstone.com/music/music-lists/best-red-hot-chili-peppers-songs-1324628/black-summer-2022-1332929/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A19JBQGCQ4MQYG1Z2X73",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Ayy. West Coast in the building. This one's about my backyard, cuz, the sunny side and the sad side. Red Hot Chili Peppers, «Californication». Ride slow.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHD2AXX8D3JY1FF8Z",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Californication». Red Hot Chili Peppers. That ending. Yeah.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A1A32GGRC4WXEX4DYATM",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "It's the title track of their seventh album, nineteen ninety-nine, produced by Rick Rubin, and it came out as a single in June two thousand. I'm not being funny, but every boy with a guitar learned this. Every single one.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Californication» es el tema que da nombre al séptimo disco de Red Hot Chili Peppers (1999), producido por Rick Rubin, y salió como sencillo en junio de 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Californication_(song)",
+            "https://imvdb.com/video/red-hot-chili-peppers/californication"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPG915GQWEZM47TGN0X",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The video turns the band into video game characters, and it was directed by the same pair who made Little Miss Sunshine. I been waiting twenty-five years for a controller for this video, nephew.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Californication» simula un videojuego con la banda como personajes y lo dirigieron Jonathan Dayton y Valerie Faris, directores de Little Miss Sunshine.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Californication_(song)",
+            "https://imvdb.com/video/red-hot-chili-peppers/californication",
+            "https://en.wikipedia.org/wiki/Valerie_Faris"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A1AMVHYYAN70BTX7XAC7",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Then in twenty twenty-two a Spanish developer actually made the game. For free. Based on the video. Lowkey the most wholesome thing a man has ever done on the internet.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En 2022, el desarrollador español Miquel Camps Orteza publicó gratis un juego basado en el video de «Californication».",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.polygon.com/22958879/californication-video-game-red-hot-chili-peppers/",
+            "https://en.wikipedia.org/wiki/Californication_(song)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A1B4G7P02BDF4CSMTRKZ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "A billion views. YouTube. December twenty twenty-two. Straight up.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Californication» pasó los mil millones de vistas en YouTube el 5 de diciembre de 2022.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.theprp.com/2022/12/05/news/red-hot-chili-peppers-californication-music-video-joins-the-1-billion-views-club-on-youtube/",
+            "https://en.wikipedia.org/wiki/Californication_(song)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A1BN13N5BAPNKZVXJYN4",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Kerrang and Rolling Stone both called this the best Chili Peppers song. When the critics agree with the cookout, cuz, that's when you know it's settled.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Kerrang! y Rolling Stone nombraron «Californication» la mejor canción de Red Hot Chili Peppers.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.kerrang.com/the-20-greatest-red-hot-chili-peppers-songs-ranked",
+            "https://www.rollingstone.com/music/music-lists/best-red-hot-chili-peppers-songs-1324628/black-summer-2022-1332929/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     },
     {
@@ -68,65 +494,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPGD4CJN4F8C8X5QGZN",
-      "kind": "outro",
-      "station": "es",
-      "persona": "es_h2",
-      "lang": "es-419",
-      "text": "Red Hot Chili Peppers. Eso fue «Californication». Todavía tengo la guitarra dando vueltas por aquí.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
-        ],
-        "slot": null
-      },
-      "facts": [],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPG915GQWEZM47TGN0X",
-      "kind": "trivia",
-      "station": "en",
-      "persona": "en_h1",
-      "lang": "en-US",
-      "text": "The “Californication” video turns the band into playable-looking characters. I spent a very real part of my life wanting a controller for a music video.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
-        ],
-        "slot": null
-      },
-      "facts": [
-        {
-          "claim": "El video oficial de «Californication» recrea un videojuego con los miembros de la banda como avatares.",
-          "category": "film-tv",
-          "volatile": false,
-          "sources": [
-            "https://www.youtube.com/watch?v=YlUKcNNmywk"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
-      "confidence": "high",
-      "status": "draft",
+      "status": "rejected",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -160,31 +528,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPGHD2AXX8D3JY1FF8Z",
-      "kind": "outro",
-      "station": "en",
-      "persona": "en_h1",
-      "lang": "en-US",
-      "text": "That was “Californication.” I always think I'll talk over that ending, and then I just sit there.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:fab6c8f8b750d43e4f1158f123f6b0a9f6ef3d7e1989bf52c8cbdef8b89e43de"
-        ],
-        "slot": null
-      },
-      "facts": [],
-      "confidence": "high",
-      "status": "draft",
+      "status": "rejected",
       "expires_at": null,
       "max_plays": null,
       "tags": [],

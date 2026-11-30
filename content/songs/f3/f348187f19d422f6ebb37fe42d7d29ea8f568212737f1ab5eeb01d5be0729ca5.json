@@ -1,7 +1,10 @@
 {
   "track": {
     "key": "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5",
-    "artists": ["Skrillex", "Sirah"],
+    "artists": [
+      "Skrillex",
+      "Sirah"
+    ],
     "title": "Bangarang",
     "album": null,
     "year": null,
@@ -9,12 +12,62 @@
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGWBDPWTMVQVJTZKBG",
-      "kind": "trivia",
+      "id": "seg_01M8MRMTPGXC0HPE2YB5NM1VNK",
+      "kind": "intro",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "«Bangarang» viene del grito de los Niños Perdidos en la película Hook. O sea, en esta historia el bajo también se escapó de la casa.",
+      "text": "[excited] ¡Recojan los vasos de la mesa! Skrillex con Sirah, «Bangarang». Acho, si tu parlante sobrevive esto, sobrevive a todo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A13M7RD01MBDNC04160G",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Ey, ey. «Bangarang». Loco, se me despeinó el alma. Skrillex con Sirah. Respirá, que seguimos.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A146XP6WRJY8A1JSJGAS",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Salió en Beatport el veintitrés de diciembre del dos mil once. Dos días antes de Navidad, mami. Mientras tu tía ponía villancicos, Skrillex te estaba dejando este regalito debajo del árbol.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -24,21 +77,62 @@
       },
       "facts": [
         {
-          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en la película Hook de 1991.",
-          "category": "film-tv",
+          "claim": "«Bangarang» es el tema central del EP del mismo nombre que Skrillex lanzó el 23 de diciembre de 2011 en Beatport.",
+          "category": "release",
           "volatile": false,
           "sources": [
-            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
-            "https://www.grammy.com/music-genre/dance-electronic-music/"
+            "https://en.wikipedia.org/wiki/Bangarang_(EP)",
+            "https://www.beatport.com/release/bangarang-ep/851105",
+            "https://web.archive.org/web/20120129224823/http://www.skrillex.com/updates/c6ea16-bangarang-ep-available-on-beatport-today-everywhere-else-1227/"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGWBDPWTMVQVJTZKBG",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¿Bangarang? Es el grito de los Niños Perdidos en Hook, la película de Peter Pan con Robin Williams. O sea, mano, esto es música de nenes que no quieren crecer. Como el corillo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en Hook (1991), la película de Peter Pan con Robin Williams.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
+            "https://www.grammy.com/music-genre/dance-electronic-music/",
+            "https://en.wikipedia.org/wiki/Hook_(film)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
@@ -49,7 +143,7 @@
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "«Bangarang», con Sirah, ganó el Grammy a mejor grabación dance en dos mil trece. Yo habría dejado que entregaran ese premio con el tema sonando entero.",
+      "text": "Ganó el Grammy a mejor grabación dance en el dos mil trece. Con Sirah. Posta, un tema que suena a dos robots peleándose y se llevó el gramófono. Alto tema.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -70,7 +164,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -79,36 +173,12 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGXC0HPE2YB5NM1VNK",
-      "kind": "intro",
-      "station": "es",
-      "persona": "es_h1",
-      "lang": "es-419",
-      "text": "[excited] ¡Recojan las cosas de la mesa! Aquí viene «Bangarang», Skrillex con Sirah.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
-        ],
-        "slot": null
-      },
-      "facts": [],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPGA00H37S9G54D53HC",
+      "id": "seg_01M8N5A14TDRCMN45EBY6JDPXA",
       "kind": "trivia",
-      "station": "en",
-      "persona": "en_h1",
-      "lang": "en-US",
-      "text": "“Bangarang” gets its name from the Lost Boys' battle cry in Hook. A perfectly normal thing to put on while you answer emails.",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Y esa misma noche el EP se llevó otro Grammy, mejor álbum dance electrónico. Dos Grammys, papi. Y yo que pensaba que lo más llamativo de Skrillex era el corte de pelo.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -118,21 +188,147 @@
       },
       "facts": [
         {
-          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en la película Hook de 1991.",
-          "category": "film-tv",
-          "volatile": false,
+          "claim": "El EP Bangarang ganó el Grammy a mejor álbum dance/electrónico en la misma ceremonia de 2013.",
+          "category": "award",
+          "volatile": true,
           "sources": [
-            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
-            "https://www.grammy.com/music-genre/dance-electronic-music/"
+            "https://en.wikipedia.org/wiki/Bangarang_(EP)",
+            "https://www.grammy.com/news/danceelectronica-comes-into-prominence-in-fluorescent-fashion/"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGB174QRT5S10016FB",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Skrillex. Sirah. «Bangarang». Speakers, brace.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A15B988BVPXQRE28RJQY",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Bangarang». Sorry, I need a minute. My earrings are still shaking.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A15WVMKBGD66NZSWB21H",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Came out December twenty-third, twenty eleven, on Beatport. Two days before Christmas, nephew. Grandma was asking for carols and the nephews was asking for this.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Bangarang» es el tema central del EP del mismo nombre que Skrillex lanzó el 23 de diciembre de 2011 en Beatport.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bangarang_(EP)",
+            "https://www.beatport.com/release/bangarang-ep/851105",
+            "https://web.archive.org/web/20120129224823/http://www.skrillex.com/updates/c6ea16-bangarang-ep-available-on-beatport-today-everywhere-else-1227/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGA00H37S9G54D53HC",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Bangarang is the Lost Boys' battle cry in Hook, the Peter Pan film with Robin Williams. So this is basically music for boys who refuse to grow up. Which explains the two I work with.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El título «Bangarang» alude al grito de los Niños Perdidos en Hook (1991), la película de Peter Pan con Robin Williams.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/deep-10-skrillexs-bangarang/",
+            "https://www.grammy.com/music-genre/dance-electronic-music/",
+            "https://en.wikipedia.org/wiki/Hook_(film)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
@@ -143,7 +339,7 @@
       "station": "en",
       "persona": "en_h2",
       "lang": "en-US",
-      "text": "Skrillex took Best Dance Recording for “Bangarang” with Sirah at the twenty thirteen Grammys. That's a lot of noise to fit on a little plaque.",
+      "text": "Best Dance Recording. Twenty thirteen Grammys. Skrillex and Sirah. It's lit.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -164,7 +360,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -173,12 +369,12 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGB174QRT5S10016FB",
-      "kind": "intro",
+      "id": "seg_01M8N5A16DZAEHJPJ4PKSBE3MB",
+      "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h1",
       "lang": "en-US",
-      "text": "Skrillex and Sirah. “Bangarang.” Yeah, give the speakers a little space.",
+      "text": "Same night, the EP grabbed Best Dance Electronica Album too. Two Grammys, cuz. I got two trophies too. One's for bowling. The other one I found.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -186,14 +382,27 @@
         ],
         "slot": null
       },
-      "facts": [],
+      "facts": [
+        {
+          "claim": "El EP Bangarang ganó el Grammy a mejor álbum dance/electrónico en la misma ceremonia de 2013.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bangarang_(EP)",
+            "https://www.grammy.com/news/danceelectronica-comes-into-prominence-in-fluorescent-fashion/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     }
   ]
