@@ -27,9 +27,15 @@ with numbers, and say what is still unverified.
   final SHA, measurements and open issues".
 - Codex refuses briefs with security-testing wording. Phrase robustness work
   as QA or handling of malformed input.
-- On a usage-limit failure, cancel the task, remove any stale lock it held,
-  and relaunch in the **same worktree**, telling the child to read `git diff`
-  and `git log` first.
+- On a usage-limit failure, `task_cancel` the task **right away**, so it does
+  not resume by itself when the limit resets. A resumed session reloads its
+  whole long context after the prompt cache has expired, which costs far more
+  tokens than a fresh start. Remove any stale lock it held. After the reset,
+  relaunch a **fresh** task in the **same worktree** with a short handoff
+  brief: the original brief, the failed child thread id (to read with
+  `t3_thread_read`, last messages first), and an instruction to read
+  `git log`, `git diff` and existing outputs first and finish only what is
+  missing.
 
 ### Content routines (scheduled AI tasks)
 
