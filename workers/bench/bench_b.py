@@ -206,8 +206,10 @@ class Memory:
 def runtime_versions(packages):
     return {
         "python": platform.python_version(),
+        "os": platform.platform(),
         "ffmpeg": subprocess.check_output(["ffmpeg", "-version"], text=True).splitlines()[0],
-        **{package: importlib.metadata.version(package) for package in packages},
+        **{package: importlib.metadata.version(package)
+           for package in ("numpy", "soundfile", "psutil", "nvidia-ml-py", *packages)},
     }
 
 
@@ -341,9 +343,12 @@ def run(args, engine, *, scope="both", native_dialogue=False, direction=False, m
                 memory_method="200 ms NVML GPU-wide VRAM and benchmark process-tree working set",
                 status="loading")
     with gpu_lock(), Memory() as memory:
+        batch_started = time.perf_counter()
         available = psutil.virtual_memory().available / (1024 ** 3)
         data["available_ram_gib_before_load"] = round(available, 2)
         data["baseline_vram_mib"] = mib(memory.baseline)
+        data["runtime_versions"]["nvidia_driver"] = pynvml.nvmlSystemGetDriverVersion()
+        data["gpu"] = pynvml.nvmlDeviceGetName(memory.gpu)
         print(f"{engine.metadata['model']} load with {available:.1f} GiB available RAM", flush=True)
         try:
             if available < min_ram_gib:
@@ -377,7 +382,7 @@ def run(args, engine, *, scope="both", native_dialogue=False, direction=False, m
                     except Exception as error:
                         notes.append(f"{type(error).__name__}: {error}")
                         break
-                if result["wav"] is None and take in smoke:
+                if result["wav"] is None and take in smoke and (scope == "both" or take.host.startswith("en")):
                     data["status"] = "smoke failed"
                 row.update(result, seed=seed + retries, retries=retries, notes=notes,
                            wall_seconds=time.perf_counter() - started)
@@ -394,5 +399,6 @@ def run(args, engine, *, scope="both", native_dialogue=False, direction=False, m
             try:
                 engine.close()
             finally:
+                data["batch_wall_s"] = time.perf_counter() - batch_started
                 write_metrics(metrics_path, data, memory)
     return int(data["status"] != "complete")

@@ -19,11 +19,12 @@ class Moss:
         self.args = args
         self.process = self.log = None
         self.opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+        layers = "all backbone layers on GPU" if args.gpu_layers == -1 else f"{args.gpu_layers} GPU layers"
         self.metadata = dict(
             model="MOSS-TTS 8B v1.5",
             revision="56eb386ffa40eff94265c1e00f4eabc80f9ca9bd",
             quant="Q8_0 backbone, original GGUF audio extras",
-            offload=f"{args.gpu_layers} GPU layers, audio and codec on "
+            offload=f"{layers}, audio and codec on "
                     f"{'CPU' if args.aux_cpu else 'GPU'}",
             runtime_versions={**runtime_versions(()), "openmoss": "v0.3.0"},
             reference_mode="WAV + transcript as continuation prefix" if args.continuation
@@ -86,7 +87,7 @@ if __name__ == "__main__":
     cli = arguments("moss-v1.5-q8")
     cli.add_argument("--server", required=True, type=Path)
     cli.add_argument("--weights", required=True, type=Path)
-    cli.add_argument("--gpu-layers", default=28, type=int)
+    cli.add_argument("--gpu-layers", default=-1, type=int)
     cli.add_argument("--aux-cpu", action="store_true")
     cli.add_argument("--continuation", action="store_true", help="Try WAV + transcript continuation")
     args = cli.parse_args()
