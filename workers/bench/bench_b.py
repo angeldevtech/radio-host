@@ -132,6 +132,7 @@ def fixed_takes(samples, dialogues, scope, native_dialogue, direction):
 def gpu_lock():
     GPU_LOCK.parent.mkdir(parents=True, exist_ok=True)
     ownership = f"feat/tts-bench-b PID {os.getpid()} at {time.time_ns()}\n"
+    next_notice = 0.0
     while True:
         try:
             with GPU_LOCK.open("x", encoding="utf-8") as file:
@@ -144,8 +145,10 @@ def gpu_lock():
                     continue
             except FileNotFoundError:
                 continue
-            print(f"Waiting for {GPU_LOCK}", flush=True)
-            time.sleep(15)
+            if time.monotonic() >= next_notice:
+                print(f"Waiting for {GPU_LOCK}", flush=True)
+                next_notice = time.monotonic() + 15
+            time.sleep(2)
     stop = threading.Event()
 
     def refresh():
