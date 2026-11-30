@@ -3,9 +3,9 @@
     "id": "seg_01M8MRMTPG09QQJEPGBSTR8CC5",
     "kind": "generic",
     "station": "en",
-    "persona": "en_h2",
+    "persona": "en_h3",
     "lang": "en-US",
-    "text": "Leave the porch light on if you're still waiting for somebody. I've got the music.",
+    "text": "[whispers] It's late. If you're about to text someone you shouldn't... I'm not your mum. Just play this first.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -17,8 +17,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -27,7 +27,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "[whispers] If you just turned your phone face down, congratulations on your ten seconds of peace.",
+    "text": "Late night on {station}. The good hours. Munchies get serious and every song sound like it was made just for you.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -39,8 +39,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -49,7 +49,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "This hour's good for hearing the little things that got buried during the day.",
+    "text": "Late. Lights low. Chopped and screwed kind of hour. Let it ride.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -61,8 +61,30 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YW25KWFR0FZJAT9F7RA",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "People ask me is the moon landing real. Man, I been higher than the moon. Ain't seen no flag.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "late_night"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]

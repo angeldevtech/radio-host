@@ -5,7 +5,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Esto es {station}. Los muebles también tienen derecho a bailar.",
+    "text": "Wepa, wepa. Acho, esto es {station}, la emisora que tu ex pone cuando cree que nadie la ve.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -17,8 +17,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -27,7 +27,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Estás en {station}. El bajo tiene copia de la llave.",
+    "text": "Ey, ey. Estás en {station}. Re fuerte, re tarde, re nosotros. Mandale.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -39,8 +39,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -49,7 +49,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "{station}. Aquí hasta el timbre de la puerta entra a tiempo.",
+    "text": "{station}. Diablo, mano. Aquí el que no baila, friega los platos.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -61,15 +61,15 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPGFEHEYPB2A892XMPP",
     "kind": "station_id",
     "station": "es",
-    "persona": "es_h2",
+    "persona": "es_h1",
     "lang": "es-419",
     "text": "{station}. El parlante es chico. El escándalo, de tamaño familiar.",
     "turns": null,
@@ -83,17 +83,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPG6JCE93WGFVMAJWBY",
     "kind": "station_id",
     "station": "es",
-    "persona": "es_h1",
+    "persona": "es_h3",
     "lang": "es-419",
-    "text": "¡{station}! Si el piso aguanta, repetimos.",
+    "text": "Esto es {station}, bebé. Tú súbele, que del resto me encargo yo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -105,8 +105,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -115,7 +115,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "{station}. Vecinos por un lado, bocinas por el otro. Saludos a ambos.",
+    "text": "{station}, loco. Posta, no hay otra. Bueno, hay, pero son re aburridas.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -127,8 +127,52 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YRXYV7MKM6QVE9ECZNP",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Estás en {station}. Si te pusiste linda pa' quedarte en casa, igual cuenta. Te vi.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YS326386DQWT0H4J812",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "¡{station}! Si el vecino se queja, súbele. Si sube a quejarse, que traiga hielo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]

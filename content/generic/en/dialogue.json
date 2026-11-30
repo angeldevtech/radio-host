@@ -9,27 +9,23 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "You named the queue Tuesday."
+        "text": "People ask me if the earth is flat. I been around it a few times. Man, I think it's shaped like a taco."
       },
       {
         "persona": "en_h2",
-        "text": "Yeah."
+        "text": "Facts."
+      },
+      {
+        "persona": "en_h3",
+        "text": "It's not facts. Sorry, can we not? He just said the planet is a taco. On air."
       },
       {
         "persona": "en_h1",
-        "text": "It's Saturday."
+        "text": "Crunchy taco, though. Respect the shell."
       },
       {
-        "persona": "en_h2",
-        "text": "It tested well on Tuesday."
-      },
-      {
-        "persona": "en_h1",
-        "text": "[laughs] With who?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Me. On Tuesday."
+        "persona": "en_h3",
+        "text": "If it were a taco, he'd have eaten it by now. That's what happened to Pluto."
       }
     ],
     "targets": {
@@ -42,8 +38,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -55,24 +51,24 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h1",
+        "text": "Y'all ever spin in the chair and land right back where you started? That's progress, nephew. That's a full lap."
+      },
+      {
         "persona": "en_h2",
-        "text": "Why's there tape over the skip button?"
+        "text": "It's lit."
+      },
+      {
+        "persona": "en_h3",
+        "text": "It took him four tries to face the desk."
       },
       {
         "persona": "en_h1",
-        "text": "That's a cooling-off period. You have to really want it."
+        "text": "Fifth one was smooth, though."
       },
       {
-        "persona": "en_h2",
-        "text": "I'm peeling it off."
-      },
-      {
-        "persona": "en_h1",
-        "text": "And look how much longer you gave the song."
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Leave it."
+        "persona": "en_h3",
+        "text": "Fifth one, he faced the bin and apologised to it. I'm so embarrassed. For everyone. Including the bin."
       }
     ],
     "targets": {
@@ -85,8 +81,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -99,19 +95,23 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "You can tell when someone's pretending to know a song. They get really confident for the word tonight."
+        "text": "We got a fog machine now. I want this booth looking like a music video from ninety-six."
       },
       {
         "persona": "en_h2",
-        "text": "I just breathe in the shape of the song."
+        "text": "Can't see the fader."
       },
       {
         "persona": "en_h1",
-        "text": "Can you demonstrate?"
+        "text": "That's the vibe, cuz. You don't see the fader. You feel the fader."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Sorry, I just... he hasn't switched it on. The fog's coming from him. It's been coming from him the whole time."
       },
       {
         "persona": "en_h2",
-        "text": "Rather play it for you."
+        "text": "[laughs] Yeah."
       }
     ],
     "targets": {
@@ -124,8 +124,102 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YW9TN22KSYKTKCAM118",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "That bassline, though."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That bassline remind me of my grandmama's Cadillac. Slow, wide, and it don't stop for nobody."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's been describing that bassline for four minutes. The song's finished. Another song has started."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Still hard."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Fine. It's my favourite. Shush, both of you. I'm listening."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YWE9F8ZFDJWYN8D8T9E",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Can I ask something without either of you being weird?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Never."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nope."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Right. So there's a boy, and he replied to my story with a fire emoji."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Fire emoji is a marriage proposal where I come from. Start planning the cookout."
+      },
+      {
+        "persona": "en_h2",
+        "text": "It's lit."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] I told two grown men about one emoji. My fault. Anyway, he spelled \"you're\" wrong. It's over."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]

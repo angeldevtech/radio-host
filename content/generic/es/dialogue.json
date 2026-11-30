@@ -9,23 +9,23 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Se me ocurrió alquilar el silencio entre canciones."
+        "text": "Acho, me llegó una dedicatoria: «pa' mi ex, que ya la olvidé». La mandó tres veces. Tres, mano."
       },
       {
         "persona": "es_h2",
-        "text": "¿Por segundo?"
+        "text": "Ey, ey. Tres veces, loco. Re olvidada. Olvidadísima. La olvidó en loop."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[laughs] Ay, bendito. Yo se la pongo, papi. Pero cuando ella te escriba, no contestes en dos segundos, que se nota."
       },
       {
         "persona": "es_h1",
-        "text": "Por incomodidad. Si alguien dice «bueno», corre la tarifa."
+        "text": "Este contesta en uno."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Bueno."
-      },
-      {
-        "persona": "es_h1",
-        "text": "¡Te mando la factura!"
+        "text": "En medio, loco. Posta."
       }
     ],
     "targets": {
@@ -38,8 +38,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -51,28 +51,24 @@
     "text": null,
     "turns": [
       {
-        "persona": "es_h2",
-        "text": "Encontré una llave pegada a la consola."
-      },
-      {
         "persona": "es_h1",
-        "text": "Es la del candado que le puse al botón de bajar volumen."
+        "text": "Corillo, pregunta seria. ¿Quién en esta cabina sabe perrear de verdad?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y por qué la pegaste ahí?"
+        "text": "Yo, obvio. Bueno, el trap no se perrea, se siente. Y yo siento re fuerte."
       },
       {
         "persona": "es_h1",
-        "text": "Para emergencias."
+        "text": "Tú sientes desde la silla, mano. Llevas tres años sentado."
       },
       {
-        "persona": "es_h2",
-        "text": "¿Y esto qué es?"
+        "persona": "es_h3",
+        "text": "Ninguno de los dos. Uno baila como buscando las llaves y el otro como si se las hubieran robado. Ponla, que les enseño."
       },
       {
         "persona": "es_h1",
-        "text": "Un ensayo del procedimiento. Suelta esa llave."
+        "text": "[excited] ¡Diablo! Eso fue personal."
       }
     ],
     "targets": {
@@ -85,8 +81,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -98,20 +94,24 @@
     "text": null,
     "turns": [
       {
-        "persona": "es_h1",
-        "text": "Hay un ventilador en cabina que hace un clic justo en el cuatro."
+        "persona": "es_h3",
+        "text": "Mírenlo. Lleva media hora escribiendo un mensaje y borrándolo."
       },
       {
         "persona": "es_h2",
-        "text": "Ya tiene mejor tiempo que tú."
+        "text": "Es un free, loco. Lo estoy trabajando. Tiene métrica."
       },
       {
         "persona": "es_h1",
-        "text": "Sí, pero cuando le pides que entre, da la vuelta."
+        "text": "Mano, es un «hola». Llevas media hora con un «hola»."
       },
       {
         "persona": "es_h2",
-        "text": "[laughs] Que firme por una temporada."
+        "text": "Un «hola» con flow. Ey."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Mándalo ya, papi. El visto te lo vas a comer igual."
       }
     ],
     "targets": {
@@ -124,8 +124,94 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YTF5T5Q382HD4RJ9GXH",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Llegó una queja de la junta del edificio. Que bajemos el volumen."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y qué hacemos, loco?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Nada. La presidenta preguntó primero cómo se llamaba la canción."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y me pasó su número. Pa' el chico de la cabina. El otro. No tú."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[sighs] Siempre el otro."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YTM7BH043V52SM5QWHQ",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Ey, subí una foto de la cabina. Re estética. Luz violeta, humo, todo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Acho, ese humo era el arroz que se me quemó."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y la luz violeta es su pantalla jugando a las tres de la mañana. Estética de soltero."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Igual tiene likes."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Tiene uno. Tu mamá."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]

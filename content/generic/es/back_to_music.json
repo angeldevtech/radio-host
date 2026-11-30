@@ -5,7 +5,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Se acabó mi turno. El del bajo empieza aquí y ese sí cobra por hora.",
+    "text": "Listo, me callo. Que hable la base, que habla mejor que yo. Ey.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -17,8 +17,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -27,7 +27,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¡Ya estuvo bueno de micrófono! DJ, dame música que me sobran dos manos.",
+    "text": "Ya, ya, ya, se acabó el bochinche. Música, que esta gente vino a janguear, no a oírme a mí.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -39,17 +39,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPGHKYDS4Z50GRZK5SK",
     "kind": "generic",
     "station": "es",
-    "persona": "es_h2",
+    "persona": "es_h3",
     "lang": "es-419",
-    "text": "Dejo esto por aquí y retiro mi silla del medio. Sigue la música.",
+    "text": "Ok, suficiente de ellos. Vuelve la música, bebé, que es lo único aquí que sabe lo que hace.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -61,8 +61,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -71,7 +71,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "[laughs] Me están haciendo señas desde la consola. Dale, yo también quiero oír qué sigue.",
+    "text": "[laughs] Me están haciendo señas desde la consola. Dale, dale, zumba la música antes de que me boten.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -83,8 +83,30 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YSWDSVMSEH41XEVXENG",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Basta de charla. De una, mandale play. Si me buscan, estoy bailando atrás del micro. Re mal, pero bailando.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]
