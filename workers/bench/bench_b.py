@@ -67,7 +67,10 @@ def arguments(default_folder):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=OUTPUT / default_folder)
     parser.add_argument("--references", type=Path, help="JSON overrides keyed by host")
-    parser.add_argument("--smoke-only", action="store_true", help="Render two station IDs or probes")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--smoke-only", action="store_true", help="Render two station IDs or probes")
+    selection.add_argument("--retry-take", action="append", default=[], metavar="HOST/TAKE",
+                           help="Render only these takes, once with the next seed after an obvious failure")
     return parser
 
 
@@ -333,6 +336,13 @@ def run(args, engine, *, scope="both", native_dialogue=False, direction=False, m
     refs = references(personas, args.references)
     smoke, suite = fixed_takes(samples, dialogues, scope, native_dialogue, direction)
     takes = smoke if args.smoke_only else smoke + suite
+    retry_set = set(args.retry_take)
+    if retry_set:
+        indexed = {f"{take.host}/{take.name}": take for take in takes}
+        if unknown := retry_set - indexed.keys():
+            raise ValueError(f"Unknown takes: {sorted(unknown)}")
+        takes = [take for name, take in indexed.items() if name in retry_set]
+    starting_attempt = int(bool(retry_set))
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     metrics_path = out / "metrics.json"
@@ -370,9 +380,9 @@ def run(args, engine, *, scope="both", native_dialogue=False, direction=False, m
                 seed = personas[take.turns[0][0]]["voice"]["seed"]
                 result = dict.fromkeys(("wav", "listen_wav", "sample_rate", "seconds", "gen_seconds",
                                         "rtf", "peak_vram_mib", "peak_ram_mib", "lufs", "dbtp", "opus_bytes_32k"))
-                retries = 0
+                retries = starting_attempt
                 started = time.perf_counter()
-                for attempt in range(2):
+                for attempt in range(starting_attempt, 2):
                     try:
                         result = render_take(engine, take, refs, seed + attempt, memory, out, notes)
                         break
@@ -382,7 +392,8 @@ def run(args, engine, *, scope="both", native_dialogue=False, direction=False, m
                     except Exception as error:
                         notes.append(f"{type(error).__name__}: {error}")
                         break
-                if result["wav"] is None and take in smoke and (scope == "both" or take.host.startswith("en")):
+                if (not retry_set and result["wav"] is None and take in smoke
+                        and (scope == "both" or take.host.startswith("en"))):
                     data["status"] = "smoke failed"
                 row.update(result, seed=seed + retries, retries=retries, notes=notes,
                            wall_seconds=time.perf_counter() - started)

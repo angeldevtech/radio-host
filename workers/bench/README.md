@@ -28,6 +28,9 @@ normal runs, the first two clips are short station IDs in English and Spanish.
 `--smoke-only` limits the run to those two IDs. Use a fresh `--out` directory
 for a repeat or a variant. The default roots are under
 `.\out\tts-bench`.
+For an obvious failure found while reviewing the audio, pass
+`--retry-take es_h1/station-id` with a fresh `--out` folder. The runner
+uses the next seed once and records it as a retry.
 
 ### Fish Drama 3
 
