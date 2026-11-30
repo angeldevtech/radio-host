@@ -5,7 +5,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "That last little sound? I keep rewinding for it. A very specific problem to have.",
+    "text": "Mmm. That right there? Grown folks music. Kids, you can come back in the room now.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -17,8 +17,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -27,7 +27,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "That one ends and your head keeps going for a beat. I like when that happens.",
+    "text": "Felt that in my chest. Run it back later. Facts.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -39,17 +39,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPGNGN3HSCQZQDESF8E",
     "kind": "generic",
     "station": "en",
-    "persona": "en_h1",
+    "persona": "en_h3",
     "lang": "en-US",
-    "text": "I said I'd play it once. In my defense, I meant once on air.",
+    "text": "Okay, that ending lives rent-free in my head now. Brilliant. Thanks for that. Really.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -61,17 +61,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPG9ZWCJSTPF02VYS74",
     "kind": "generic",
     "station": "en",
-    "persona": "en_h2",
+    "persona": "en_h1",
     "lang": "en-US",
-    "text": "If you got where you were going during that, I get it if you left the engine on.",
+    "text": "I been listening to music since before your daddy had teeth, cuz. That one still got me nodding like I agreed to something.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -83,8 +83,52 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YVC544ADYV69TS0143B",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Yeah. Yeah. That one hit different. Straight up.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YVHKGYVV3Q55A9JQPW4",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "He was dancing to that. Sitting down, but dancing. I saw it. I can't unsee it.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]

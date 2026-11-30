@@ -5,7 +5,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Esa ya se acabó y aquí hay un pie que todavía no se ha enterado.",
+    "text": "Esa se acabó y hay un pie por ahí que todavía no se ha enterado. Tranquilo, pana, que ahora viene otra.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -17,8 +17,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -27,7 +27,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Bueno. Ahora sí pueden volver a lo que estaban haciendo antes de que sonara eso.",
+    "text": "Uf. Alto tema, loco. Me quedé re manija. Si la querés de nuevo, ya sabés dónde está el botón.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -39,17 +39,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPGGGJKC4CHK392DB8E",
     "kind": "generic",
     "station": "es",
-    "persona": "es_h1",
+    "persona": "es_h3",
     "lang": "es-419",
-    "text": "¿Viste el cierre? Yo ya iba a hablar y hasta a mí me dio pena pisarlo.",
+    "text": "Ese final... ay, no. Qué rico. Así se termina una canción, nenes. Tomen nota.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -61,17 +61,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPGGA0W4DCWNGB19PFT",
     "kind": "generic",
     "station": "es",
-    "persona": "es_h2",
+    "persona": "es_h1",
     "lang": "es-419",
-    "text": "Esa pasó. Si tienes que buscarla después, apunta algo más útil que «la buena».",
+    "text": "Wepa. Si cantaste el coro mal, tranquilo, aquí fuimos dos. Bueno, tres. Ella no, ella canta brutal.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -83,8 +83,52 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YSGA1AEVAMNG65WESHK",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Ey, ey. Esa la mandé al grupo del laburo. Nadie contestó. Envidia, posta.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YSPD3FNQ3XFCZACM75G",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Y el que dijo que esa no le gustaba se la sabía completita. Te vi, ¿eh? Te vi.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]

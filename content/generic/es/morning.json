@@ -5,7 +5,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¡Buen día! El café va por un lado. Tú puedes ir ensayando el paso por el otro.",
+    "text": "¡Buen día, corillo! Acho, si te levantaste con la ropa de anoche, nadie te juzga. Bueno, yo sí. Café y música.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -17,8 +17,8 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
@@ -27,7 +27,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "A esta hora con que te hayas puesto los dos zapatos del mismo par, vamos bastante bien.",
+    "text": "Buen día, loco. Posta, es re temprano. Mandale café y una que te despierte sin gritarte.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -39,17 +39,17 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   },
   {
     "id": "seg_01M8MRMTPGDP2R03XJNR6SHM24",
     "kind": "generic",
     "station": "es",
-    "persona": "es_h1",
+    "persona": "es_h3",
     "lang": "es-419",
-    "text": "Abre la cortina. Si sale el sol, chévere. Si sale el vecino, salúdalo con un pasito.",
+    "text": "Buenos días, bebé. Péinate, que aunque nadie te vea, yo sí. Y ponte perfume, que hoy viene bueno.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -61,8 +61,30 @@
     "expires_at": null,
     "max_plays": null,
     "tags": [],
-    "created_at": "2026-11-29T23:01:06Z",
-    "created_by": "sample:tone-v1",
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N54YT2WJEXE2NWRY5SBB26",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Arriba, arriba. Saludo especial pa' Lima. Me dijeron que allá se dice «causa». Causa, levántate, que el café se enfría.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "morning"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T03:00:00Z",
+    "created_by": "sample:tone-v2",
     "supersedes": null
   }
 ]
