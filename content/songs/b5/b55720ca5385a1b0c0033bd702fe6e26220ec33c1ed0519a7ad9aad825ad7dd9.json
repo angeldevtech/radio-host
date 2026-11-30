@@ -1,7 +1,9 @@
 {
   "track": {
     "key": "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9",
-    "artists": ["Michael Jackson"],
+    "artists": [
+      "Michael Jackson"
+    ],
     "title": "Beat It",
     "album": null,
     "year": null,
@@ -9,12 +11,62 @@
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGC86TFTE0KHQ14Y37",
+      "id": "seg_01M8MRMTPG9V05MHPDZ4ERP8W6",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¡Wepa! Ese primer golpe y ya sabes quién es. Michael Jackson, «Beat It». Si no te mueves con esto, mano, llama al médico.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0Y8RYTWMG4GKNNDKPFC",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Michael Jackson, «Beat It». Ay, ese hombre bailaba con chaqueta roja de cuero y yo no puedo ni subir una escalera con abrigo. Qué rabia.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0YS4SB2BJSKKD960HB3",
       "kind": "trivia",
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "En «Beat It», Steve Lukather puso el bajo y la guitarra rítmica. En la próxima vuelta, échale oído a lo que va haciendo por debajo del solo.",
+      "text": "Ey, ey. Febrero del ochenta y tres, tercer sencillo de Thriller. Tercero, loco. Imaginate tener esto de tercera opción. Re abundancia.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -24,7 +76,79 @@
       },
       "facts": [
         {
-          "claim": "Steve Lukather tocó el bajo y la guitarra rítmica en «Beat It».",
+          "claim": "«Beat It» salió en febrero de 1983 como tercer sencillo de Thriller.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Beat_It",
+            "https://michaeljackson.com/?p=469969"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0Z9J1ESJPRQ96PDVHK2",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Acho, el solo de guitarra es de Eddie Van Halen. Quincy Jones lo llamó y Eddie pensó que era una broma. Al final lo grabó gratis, de favor. Gratis, mano. A mí me piden un favor y cobro hasta el pasaje.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Eddie Van Halen grabó el solo de «Beat It» gratis, como favor a Quincy Jones, y al principio pensó que la llamada era una broma.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://ultimateclassicrock.com/eddie-van-halen-quincy-jones-beat-it/",
+            "https://www.washingtontimes.com/news/2020/oct/6/how-eddie-van-halen-transformed-michael-jacksons-b/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGC86TFTE0KHQ14Y37",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Debajo del solo, mirá: Steve Lukather, el guitarrista de Toto, los de «Africa», puso el bajo y la guitarra rítmica. Escuchá el piso que arma. La posta está abajo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Steve Lukather, guitarrista de Toto, tocó el bajo y la guitarra rítmica en «Beat It».",
           "category": "recording",
           "volatile": false,
           "sources": [
@@ -35,7 +159,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -47,9 +171,9 @@
       "id": "seg_01M8MRMTPG1TT1CVREWP6SQSTG",
       "kind": "trivia",
       "station": "es",
-      "persona": "es_h1",
+      "persona": "es_h3",
       "lang": "es-419",
-      "text": "«Beat It» se llevó el Grammy a grabación del año en el ochenta y cuatro. Pon el tema y en un momentito volvemos a contar los votos con los pies.",
+      "text": "Grammy del ochenta y cuatro: grabación del año y mejor voz rock masculina. Michael, papi, con ese falsete y ganando en rock. Te lo aplaudo de pie.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -59,31 +183,106 @@
       },
       "facts": [
         {
-          "claim": "«Beat It» ganó grabación del año en los Grammy de 1984.",
+          "claim": "«Beat It» ganó grabación del año y mejor interpretación vocal rock masculina en los Grammy de 1984.",
           "category": "award",
           "volatile": true,
           "sources": [
-            "https://www.grammy.com/awards/categories/record-of-the-year/1984/"
+            "https://www.grammy.com/awards/categories/record-of-the-year/1984/",
+            "https://en.wikipedia.org/wiki/Beat_It"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "take"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPG9V05MHPDZ4ERP8W6",
-      "kind": "intro",
+      "id": "seg_01M8N5A0ZT7FNTW3QCDMMGQJ9N",
+      "kind": "trivia",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Ese primer golpe te ubica en la sala. Michael Jackson, «Beat It».",
+      "text": "Diablo. En el video salen miembros reales de los Crips y los Bloods, dos pandillas rivales de Los Ángeles. Y Michael en el medio, bailando, como si fuera un mediador con guante. Eso sí es tener calle.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Beat It» incluyó a miembros reales de los Crips y los Bloods, pandillas rivales de Los Ángeles.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.primerahora.com/entretenimiento/musica/notas/michael-la-historia-detras-de-beat-it-y-las-pandillas-que-participaron-en-el-video/",
+            "https://truemichaeljackson.com/true-stories/bob-giraldi-on-directing-beat-it"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A10BVN9T0JJWSVPNE108",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Llegó al número uno del Hot 100 el treinta de abril del ochenta y tres y se quedó tres semanas. Tres semanas, nena. Más de lo que me ha durado cualquier crush.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Beat It» llegó al número uno del Billboard Hot 100 el 30 de abril de 1983 y se quedó tres semanas.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Beat_It",
+            "https://michaeljackson.com/?p=469969"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGS6TV84VE187RM3GP",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That first hit. You know it. Michael Jackson. «Beat It».",
       "turns": null,
       "targets": {
         "tracks": [
@@ -93,7 +292,7 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -102,12 +301,38 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPG0H1XTTEYJKNSG0QR",
+      "id": "seg_01M8N5A10WS1WD9YRAFGG79VTY",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Michael Jackson, «Beat It». Ain't no cookout ever ended without this one, cuz. And if it did, it wasn't a cookout. It was a meeting.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A11EP4V50ND8MF9NFNX2",
       "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h3",
       "lang": "en-US",
-      "text": "Steve Lukather played both the bass and rhythm guitar on “Beat It.” That's a lot of the ground under that solo. Listen down there for a minute.",
+      "text": "February nineteen eighty-three, third single off Thriller. Third. Imagine having this as your backup plan. I can barely manage a first plan.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -117,7 +342,79 @@
       },
       "facts": [
         {
-          "claim": "Steve Lukather tocó el bajo y la guitarra rítmica en «Beat It».",
+          "claim": "«Beat It» salió en febrero de 1983 como tercer sencillo de Thriller.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Beat_It",
+            "https://michaeljackson.com/?p=469969"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A11ZDJQ8EHP443QPXRTC",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That solo's Eddie Van Halen. Quincy Jones called him and Eddie thought it was a prank call. Then he did it for free, as a favor. Free, nephew. One of the greatest solos ever, and the invoice said zero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Eddie Van Halen grabó el solo de «Beat It» gratis, como favor a Quincy Jones, y al principio pensó que la llamada era una broma.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://ultimateclassicrock.com/eddie-van-halen-quincy-jones-beat-it/",
+            "https://www.washingtontimes.com/news/2020/oct/6/how-eddie-van-halen-transformed-michael-jacksons-b/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPG0H1XTTEYJKNSG0QR",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Steve Lukather. Toto guitarist. He played bass and rhythm guitar under that solo. Listen to the floor.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Steve Lukather, guitarrista de Toto, tocó el bajo y la guitarra rítmica en «Beat It».",
           "category": "recording",
           "volatile": false,
           "sources": [
@@ -128,7 +425,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -142,7 +439,7 @@
       "station": "en",
       "persona": "en_h1",
       "lang": "en-US",
-      "text": "“Beat It” won Record of the Year at the nineteen eighty-four Grammys. Someone had to sit through the other nominees after hearing that. Rough.",
+      "text": "Won Record of the Year and Best Male Rock Vocal at the nineteen eighty-four Grammys. Somebody had to sit in that room nominated against this. I hope they got a nice snack plate.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -152,31 +449,34 @@
       },
       "facts": [
         {
-          "claim": "«Beat It» ganó grabación del año en los Grammy de 1984.",
+          "claim": "«Beat It» ganó grabación del año y mejor interpretación vocal rock masculina en los Grammy de 1984.",
           "category": "award",
           "volatile": true,
           "sources": [
-            "https://www.grammy.com/awards/categories/record-of-the-year/1984/"
+            "https://www.grammy.com/awards/categories/record-of-the-year/1984/",
+            "https://en.wikipedia.org/wiki/Beat_It"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "funny"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGS6TV84VE187RM3GP",
-      "kind": "intro",
+      "id": "seg_01M8N5A12GEYVD8DT91W28FW0M",
+      "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h3",
       "lang": "en-US",
-      "text": "You know that first hit. Here's Michael Jackson with “Beat It.”",
+      "text": "The video used real members of the Crips and the Bloods, rival LA gangs. And Michael just walks in and choreographs a ceasefire. Sorry, I can't even get the boys to agree on lunch.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -184,14 +484,62 @@
         ],
         "slot": null
       },
-      "facts": [],
+      "facts": [
+        {
+          "claim": "El video de «Beat It» incluyó a miembros reales de los Crips y los Bloods, pandillas rivales de Los Ángeles.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.primerahora.com/entretenimiento/musica/notas/michael-la-historia-detras-de-beat-it-y-las-pandillas-que-participaron-en-el-video/",
+            "https://truemichaeljackson.com/true-stories/bob-giraldi-on-directing-beat-it"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A1325QNT5J8AH671ZS9W",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Number one. Hot 100. April thirtieth, eighty-three. Three weeks. Yeah.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b55720ca5385a1b0c0033bd702fe6e26220ec33c1ed0519a7ad9aad825ad7dd9"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Beat It» llegó al número uno del Billboard Hot 100 el 30 de abril de 1983 y se quedó tres semanas.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Beat_It",
+            "https://michaeljackson.com/?p=469969"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     }
   ]

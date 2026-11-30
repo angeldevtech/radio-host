@@ -1,7 +1,9 @@
 {
   "track": {
     "key": "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c",
-    "artists": ["Mägo de Oz"],
+    "artists": [
+      "Mägo de Oz"
+    ],
     "title": "Fiesta Pagana",
     "album": null,
     "year": null,
@@ -9,81 +11,12 @@
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGNKE23XHGPN4WSTB7",
-      "kind": "trivia",
-      "station": "es",
-      "persona": "es_h1",
-      "lang": "es-419",
-      "text": "Txus dice que se le ocurrió la melodía de «Fiesta Pagana» en la calle. Se metió en una cabina, llamó a su casa y se la dejó al contestador. ¡Bendito sea el pitido!",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
-        ],
-        "slot": null
-      },
-      "facts": [
-        {
-          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» en el contestador de su casa llamando desde una cabina telefónica.",
-          "category": "anecdote",
-          "volatile": false,
-          "sources": [
-            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPGPD3EJCVJJ5DMTNSX",
-      "kind": "trivia",
-      "station": "es",
-      "persona": "es_h2",
-      "lang": "es-419",
-      "text": "«Fiesta Pagana» salió en Finisterra, un disco doble de Mägo de Oz del dos mil. Había que levantarse a cambiar de disco. Esos eran los descansos.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
-        ],
-        "slot": null
-      },
-      "facts": [
-        {
-          "claim": "«Fiesta Pagana» apareció en Finisterra, el álbum doble de Mägo de Oz de 2000.",
-          "category": "release",
-          "volatile": false,
-          "sources": [
-            "https://cadenaser.com/cmadrid/2026/09/03/mago-de-oz-incluye-leganes-en-su-gira-las-noches-de-las-brujas-tour-2026-para-octubre_40pr-2/",
-            "https://musicbrainz.org/release-group/ce0df290-d6d0-3c59-b98f-2f6c32eae874"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
       "id": "seg_01M8MRMTPGHT3TQ001KVP1MWK6",
       "kind": "intro",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Se despeja el medio. Hay guitarras y van a necesitar espacio. «Fiesta Pagana», de Mägo de Oz.",
+      "text": "Wepa, corillo, cambio de planes: suelten el reguetón y agarren la jarra. Mägo de Oz, «Fiesta Pagana». Esto es metal con flauta, mano. A brincar y a sacudir el pelo.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -93,10 +26,423 @@
       },
       "facts": [],
       "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZWPAJ60556KXR80XB4R",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Nenes, guarden el reguetón un ratito, que mami se pone los cueros. «Fiesta Pagana», Mägo de Oz. Con flauta celta yo también sacudo el pelo, no me miren así.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZX7630AEA2Y2PZ74A71",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Ey, ey. «Fiesta Pagana», Mägo de Oz. Loco, me puse a hacer pogo solo en la cabina. Posta, no me arrepiento de nada.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGPD3EJCVJJ5DMTNSX",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Dato: esta está en Finisterra, el primer disco doble de Mägo de Oz, del dos mil. Casi dos horas de metal, loco. Como sencillo salió el quince de noviembre de ese año. Re maratón.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Fiesta Pagana» está en Finisterra (2000), el primer disco doble de Mägo de Oz, de casi dos horas, y salió como sencillo el 15 de noviembre de 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://es.wikipedia.org/wiki/Fiesta_pagana",
+            "https://es.wikipedia.org/wiki/Finisterra_(%C3%A1lbum)",
+            "https://mariskalrock.com/actualidad/20-anos-de-finisterra-el-disco-que-cambio-la-historia-de-mago-de-oz-y-que-hubo-que-obligar-a-grabar-a-jose-andrea/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGNKE23XHGPN4WSTB7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Acho, la historia más linda: a Txus se le ocurrió la melodía en la calle, sin grabadora encima. ¿Qué hizo? Se metió en una cabina, llamó a su casa y se la cantó al contestador. Mano, la primera nota de voz de la historia la mandó un metalero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» llamando desde una cabina telefónica a su casa y dejándola en el contestador.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "medium",
       "status": "draft",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZXRGYAR3TB90DAVKVFT",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Y lo mejor: la mamá de Txus llegó, oyó el contestador y pensó que era un amigo borracho. Ay, señora, yo la entiendo. A mí me llegan audios así todos los viernes. [laughs]",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Txus contó que su madre oyó la melodía en el contestador y pensó que era algún amigo borracho.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZY9BFQ78AJR804ZZEB2",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Posta, casi no la ponen: la compusieron con Finisterra ya terminado, y el disco ya era re largo. Al final les gustó tanto que entró. Imaginate dejar afuera la más famosa. Flasheo total.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Txus contó que «Fiesta Pagana» se compuso con Finisterra ya terminado y que casi no la incluyen porque el disco ya era muy largo.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZYTV3T8CBGKZZNQKTNC",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Mano, Finisterra es una ópera rock. Arranca en el año dos mil ciento noventa y nueve, con el oxígeno racionado y un gobierno que se llama Satania. Y uno aquí quejándose del tapón de la mañana. Diablo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Finisterra es una ópera rock que arranca en el año 2199, con el oxígeno racionado y una sociedad totalitaria llamada Satania.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://mariskalrock.com/actualidad/20-anos-de-finisterra-el-disco-que-cambio-la-historia-de-mago-de-oz-y-que-hubo-que-obligar-a-grabar-a-jose-andrea/",
+            "https://es.wikipedia.org/wiki/Finisterra_(%C3%A1lbum)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZZBQY9K2VR4TX89QHV6",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "¿Saben quién la escribió? Txus di Fellatio, el baterista. Sí, mami, ese es su nombre artístico. Ese señor ya avisaba desde el nombre que la fiesta iba a ser pagana.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Fiesta Pagana» la escribió Txus di Fellatio, baterista, compositor y letrista de Mägo de Oz.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://es.wikipedia.org/wiki/Fiesta_pagana",
+            "https://www.metal-archives.com/albums/M%C3%A4go_de_Oz/Fiesta_pagana/106444"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N59ZZWQWN2S9G6E3XKK0DN",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Finisterra fue disco de oro en una semana. Cincuenta mil copias, loco, en siete días, sin redes sociales. Eso es la posta del boca en boca.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Finisterra fue disco de oro en una semana, con 50.000 copias vendidas.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.rockfm.fm/al-dia/noticias/capitulo-conquista-20190920_502782",
+            "https://mariskalrock.com/actualidad/20-anos-de-finisterra-el-disco-que-cambio-la-historia-de-mago-de-oz-y-que-hubo-que-obligar-a-grabar-a-jose-andrea/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A00FGZMQ9VSZA5EBZ0C6",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Ayy. Change of scenery, cuz. We going medieval. Spanish folk metal, flutes and everything. Mägo de Oz, «Fiesta Pagana». Grab a turkey leg and nod your head.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHRYKBJH4AEBT936D",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Flute first. Then guitars. Then headbang. Mägo de Oz. Yeah.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A011TFC4NNWRDR5KHRDZ",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Fiesta Pagana», Mägo de Oz. I'm not being funny, but that flute did more for my mood than my entire week. Don't tell the boys.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGW1PHSX9CRWK951FJ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "So this is from Finisterra, the band's first double album, two thousand, nearly two hours long. It came out as a single that November. A double album is just a band saying 'we have feelings' twice.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Fiesta Pagana» está en Finisterra (2000), el primer disco doble de Mägo de Oz, de casi dos horas, y salió como sencillo el 15 de noviembre de 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://es.wikipedia.org/wiki/Fiesta_pagana",
+            "https://es.wikipedia.org/wiki/Finisterra_(%C3%A1lbum)",
+            "https://mariskalrock.com/actualidad/20-anos-de-finisterra-el-disco-que-cambio-la-historia-de-mago-de-oz-y-que-hubo-que-obligar-a-grabar-a-jose-andrea/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
@@ -107,7 +453,7 @@
       "station": "en",
       "persona": "en_h1",
       "lang": "en-US",
-      "text": "Txus says he saved the melody for “Fiesta Pagana” by calling home from a pay phone and leaving it on the answering machine. My voice memos suddenly feel very underachieving.",
+      "text": "Txus, the drummer who wrote it, got the melody walking down the street with no recorder on him. So he jumps in a pay phone, calls his own house and sings it to the answering machine. That's the original voice memo, nephew. Respect the pay phone.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -117,7 +463,7 @@
       },
       "facts": [
         {
-          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» en el contestador de su casa llamando desde una cabina telefónica.",
+          "claim": "Txus contó que guardó la melodía de «Fiesta Pagana» llamando desde una cabina telefónica a su casa y dejándola en el contestador.",
           "category": "anecdote",
           "volatile": false,
           "sources": [
@@ -126,7 +472,7 @@
           "checked_at": "2026-11-29"
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "status": "draft",
       "expires_at": null,
       "max_plays": null,
@@ -136,12 +482,12 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGW1PHSX9CRWK951FJ",
+      "id": "seg_01M8N5A01K4XH54Q1S5SWM4F6G",
       "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h3",
       "lang": "en-US",
-      "text": "“Fiesta Pagana” was on Finisterra, a double album Mägo de Oz put out in two thousand. A whole second disc waiting when you thought you were done.",
+      "text": "And his mum came home, played the machine, and thought it was one of his mates, drunk. Which, to be fair, is exactly what my voicemails sound like. Oh my God, I said that out loud.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -151,32 +497,33 @@
       },
       "facts": [
         {
-          "claim": "«Fiesta Pagana» apareció en Finisterra, el álbum doble de Mägo de Oz de 2000.",
-          "category": "release",
+          "claim": "Txus contó que su madre oyó la melodía en el contestador y pensó que era algún amigo borracho.",
+          "category": "anecdote",
           "volatile": false,
           "sources": [
-            "https://cadenaser.com/cmadrid/2026/09/03/mago-de-oz-incluye-leganes-en-su-gira-las-noches-de-las-brujas-tour-2026-para-octubre_40pr-2/",
-            "https://musicbrainz.org/release-group/ce0df290-d6d0-3c59-b98f-2f6c32eae874"
+            "https://www.manerasdevivir.com/entrevistas/2021/mago-de-oz-bandera-negra"
           ],
           "checked_at": "2026-11-29"
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "status": "draft",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGHRYKBJH4AEBT936D",
-      "kind": "intro",
+      "id": "seg_01M8N5A027S5MVHYSF9QPCKWZC",
+      "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h1",
       "lang": "en-US",
-      "text": "Here's “Fiesta Pagana,” Mägo de Oz. Give those guitars a little room.",
+      "text": "Peep this. The album's a rock opera that starts in the year twenty-one ninety-nine. Oxygen rationed. Government called Satania. Man, they rationing air in that story. I can't even ration the snacks.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -184,14 +531,142 @@
         ],
         "slot": null
       },
-      "facts": [],
+      "facts": [
+        {
+          "claim": "Finisterra es una ópera rock que arranca en el año 2199, con el oxígeno racionado y una sociedad totalitaria llamada Satania.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://mariskalrock.com/actualidad/20-anos-de-finisterra-el-disco-que-cambio-la-historia-de-mago-de-oz-y-que-hubo-que-obligar-a-grabar-a-jose-andrea/",
+            "https://es.wikipedia.org/wiki/Finisterra_(%C3%A1lbum)"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A02SSJ11N5PAEE6ZEXAS",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Number thirteen. Spanish singles chart. Opens disc two. Their biggest song. Lucky thirteen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Fiesta Pagana» llegó al puesto 13 de la lista de sencillos de España.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://spanishcharts.com/showitem.asp?interpret=M%E4go+de+Oz&titel=Fiesta+pagana&cat=s",
+            "https://es.wikipedia.org/wiki/Fiesta_pagana"
+          ],
+          "checked_at": "2026-11-29"
+        },
+        {
+          "claim": "«Fiesta Pagana» abre el segundo disco de Finisterra y es la canción más conocida de Mägo de Oz.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://mariskalrock.com/actualidad/20-anos-de-finisterra-el-disco-que-cambio-la-historia-de-mago-de-oz-y-que-hubo-que-obligar-a-grabar-a-jose-andrea/",
+            "https://es.wikipedia.org/wiki/Fiesta_pagana"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A03CZQQWM60XDBPVTDZD",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Twenty oh one. Wacken Open Air. Germany. Mägo de Oz on that stage. Flutes in the mud. Lit.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En la etapa de Finisterra, Mägo de Oz tocó en el festival Wacken Open Air de Alemania en 2001.",
+          "category": "live/festival",
+          "volatile": false,
+          "sources": [
+            "https://es.wikipedia.org/wiki/Finisterra_(%C3%A1lbum)",
+            "https://web.archive.org/web/20201015114947/http://archiv.wacken.com/woa2015/main-history/history/woa-2001/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A03XE28ARTXCMRB3MKYF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Proper niche fact. The B-side on the single was called «El Señor de los Gramillos». I've no idea what a gramillo is, and I've honestly never wanted to know anything more.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b2f2c4bc4a780e263713b07f3aa25fe97e75fa5f4a61d1c82b295388adb691c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El sencillo de «Fiesta Pagana» traía como cara B «El Señor de los Gramillos».",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://es.wikipedia.org/wiki/Fiesta_pagana",
+            "https://www.metal-archives.com/albums/M%C3%A4go_de_Oz/Fiesta_pagana/106444"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     }
   ]

@@ -1,7 +1,14 @@
 {
   "track": {
     "key": "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4",
-    "artists": ["DJ Luian", "Mambo Kingz", "De La Ghetto", "Arcángel", "Ozuna", "Anuel AA"],
+    "artists": [
+      "DJ Luian",
+      "Mambo Kingz",
+      "De La Ghetto",
+      "Arcángel",
+      "Ozuna",
+      "Anuel AA"
+    ],
     "title": "La Ocasión",
     "album": null,
     "year": null,
@@ -9,12 +16,97 @@
   },
   "segments": [
     {
+      "id": "seg_01M8MRMTPGH9BPE60VWASH8FMZ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Acho, bajen las luces, que esto es trap del oscuro. DJ Luian y Mambo Kingz con De La Ghetto, Arcángel, Ozuna y Anuel. «La Ocasión». Diablo, cuánta gente pa' una sola noche.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0RV6GK79W0QX8CJH2T8",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«La Ocasión». Cuatro voces y las cuatro tratando de enamorarme. Bebés, hagan fila, que la ocasión la decido yo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGGN9C41TG3D9CGBWK",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Ey, ey. Salió a principios del dos mil dieciséis por Hear This Music, el sello de DJ Luian y Mambo Kingz. Sello nuevo, primera bala, y le pegaron. Posta.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«La Ocasión» salió a principios de 2016 por Hear This Music, el sello de DJ Luian y Mambo Kingz.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/La_Ocasi%C3%B3n",
+            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
       "id": "seg_01M8MRMTPGE2EXG4BB8D4ER25S",
       "kind": "trivia",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "De La Ghetto contó que la entrada de «La Ocasión» salió de algo que había escrito para Zion y Lennox y dejó guardado en el estudio. ¡Por eso no se borra la carpeta de pendientes!",
+      "text": "De La Ghetto contó que la entrada de esta salió de algo que había escrito pa' Zion y Lennox y que se quedó guardado en el estudio. Mano, por eso uno no borra nada. Ni las notas del celular, ni el número de la ex.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -33,22 +125,24 @@
           "checked_at": "2026-11-29"
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "status": "draft",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "funny"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGGN9C41TG3D9CGBWK",
+      "id": "seg_01M8N5A0SD2457G7CD7RAQC8RD",
       "kind": "trivia",
       "station": "es",
-      "persona": "es_h2",
+      "persona": "es_h3",
       "lang": "es-419",
-      "text": "Antes del video de «La Ocasión» ya estaban los dos audios en YouTube. Los subieron el mismo día, con y sin palabrotas. Ahí cada quien conocía a su pasajero.",
+      "text": "Esta le dio un empujón gigante a Ozuna y a Anuel cuando eran los nuevos. Mírenlos ahora. Yo siempre supe escoger a los chamaquitos con futuro.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -58,31 +152,143 @@
       },
       "facts": [
         {
-          "claim": "Hear This Music publicó en YouTube versiones con y sin lenguaje explícito el 14 de enero de 2016, antes del video oficial.",
-          "category": "release",
+          "claim": "«La Ocasión» fue un gran impulso para Ozuna y Anuel AA, entonces artistas jóvenes.",
+          "category": "collaboration",
           "volatile": false,
           "sources": [
-            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+            "https://rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+            "https://www.billboard.com/articles/columns/latin/8498262/musica-urbana-important-pop-wave-timeline"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGH9BPE60VWASH8FMZ",
-      "kind": "intro",
+      "id": "seg_01M8N5A0SZ6PZ63NA7DFCJNRJ3",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Billboard dice que «La Ocasión» le dio al trap latino un escenario mundial. Loco, si hoy escuchás trap en español, mandale un saludo a esta. Es la abuela de media playlist.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Billboard describe «La Ocasión» como un éxito que le dio al trap latino un nuevo escenario global.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.billboard.com/articles/columns/latin/8498262/musica-urbana-important-pop-wave-timeline",
+            "https://rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0THYT065DJ1FSZVGSDG",
+      "kind": "trivia",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "DJ Luian y Mambo Kingz. «La Ocasión». Vienen cuatro voces, así que yo voy soltando este micrófono.",
+      "text": "Y el remix del diecisiete sumó a Daddy Yankee, Nicky Jam, Farruko, J Balvin y Zion y Lennox. Mano, eso no es un remix, eso es la foto de graduación del reguetón entero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El remix de «La Ocasión» (2017) sumó a Daddy Yankee, Nicky Jam, Farruko, J Balvin y Zion & Lennox.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/La_Ocasi%C3%B3n",
+            "https://www.last.fm/es/music/Hear+This+Music/+tracks"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0V3VEF68X5V1YBJ4SB1",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "La RIAA la tiene dieciocho veces platino latino. Dieciocho, mami. Yo con un platino ya me compraba la cartera y me retiraba.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "La RIAA certificó «La Ocasión» 18 veces platino en la categoría latina.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/La_Ocasi%C3%B3n",
+            "https://www.riaa.com/gold-platinum/?tab_active=default-award&ar=DJ+Luian+x+Mambo+Kingz+ft+De+la+Ghetto%2C+Arcangel%2C+Ozuna%2C+Annual+AA&ti=La+Ocasi%C3%B3n&format=Single&type=#search_section"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGYX4ES25BK193SHGH",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "DJ Luian. Mambo Kingz. Four voices. Dark one. «La Ocasión». Lights low.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -92,7 +298,66 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0VN88T79EX9D2MXVQ40",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was «La Ocasión». Four grown men taking turns on one slow, dark beat, nobody stepping on nobody. That's manners, nephew. Pass the plate, pass the mic.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGHZWGC3SKPZ77FPHQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Early twenty sixteen. Hear This Music. DJ Luian and Mambo Kingz' own label. First big shot. Landed.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«La Ocasión» salió a principios de 2016 por Hear This Music, el sello de DJ Luian y Mambo Kingz.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/La_Ocasi%C3%B3n",
+            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -106,7 +371,7 @@
       "station": "en",
       "persona": "en_h1",
       "lang": "en-US",
-      "text": "De La Ghetto says the intro to “La Ocasión” came from a song he'd written for Zion and Lennox that was still sitting in the studio. Fine, keep the rough draft.",
+      "text": "De La Ghetto said the intro came from something he wrote for Zion and Lennox that was just sitting in the studio. See, cuz, that's why I never throw nothing away. Not lyrics. Not leftovers.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -125,22 +390,24 @@
           "checked_at": "2026-11-29"
         }
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "status": "draft",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "take"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGHZWGC3SKPZ77FPHQ",
+      "id": "seg_01M8N5A0W6ZJBGM4GY5YBY5X7V",
       "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h3",
       "lang": "en-US",
-      "text": "Hear This Music put both cuts of “La Ocasión” on YouTube the same day, clean and explicit, before the video dropped. You could pass one aux cord around a very mixed car.",
+      "text": "Billboard credits this with giving Latin trap a global stage. Which is quite a lot of pressure for one song, to be fair. It's handling it beautifully.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -150,31 +417,32 @@
       },
       "facts": [
         {
-          "claim": "Hear This Music publicó en YouTube versiones con y sin lenguaje explícito el 14 de enero de 2016, antes del video oficial.",
-          "category": "release",
+          "claim": "Billboard describe «La Ocasión» como un éxito que le dio al trap latino un nuevo escenario global.",
+          "category": "anecdote",
           "volatile": false,
           "sources": [
-            "https://hearthismusic.com/blogs/htm-files/htm-files-capitulo-1-la-ocasion"
+            "https://www.billboard.com/articles/columns/latin/8498262/musica-urbana-important-pop-wave-timeline",
+            "https://rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/"
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGYX4ES25BK193SHGH",
-      "kind": "intro",
+      "id": "seg_01M8N5A0WQV3KPKFKH6B5YFPS6",
+      "kind": "trivia",
       "station": "en",
-      "persona": "en_h2",
+      "persona": "en_h3",
       "lang": "en-US",
-      "text": "DJ Luian and Mambo Kingz set this one up. Here's “La Ocasión.”",
+      "text": "It was a massive break for Ozuna and Anuel AA, back when they were the new lads. Bless. Look at them now. Everyone starts somewhere.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -182,14 +450,97 @@
         ],
         "slot": null
       },
-      "facts": [],
+      "facts": [
+        {
+          "claim": "«La Ocasión» fue un gran impulso para Ozuna y Anuel AA, entonces artistas jóvenes.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+            "https://www.billboard.com/articles/columns/latin/8498262/musica-urbana-important-pop-wave-timeline"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0X8PCFE8JGGFTJM7YC8",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "RIAA. Eighteen times platinum, Latin. Eighteen. Straight up.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "La RIAA certificó «La Ocasión» 18 veces platino en la categoría latina.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://en.wikipedia.org/wiki/La_Ocasi%C3%B3n",
+            "https://www.riaa.com/gold-platinum/?tab_active=default-award&ar=DJ+Luian+x+Mambo+Kingz+ft+De+la+Ghetto%2C+Arcangel%2C+Ozuna%2C+Annual+AA&ti=La+Ocasi%C3%B3n&format=Single&type=#search_section"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0XR4XE25X525G8X0XXB",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The twenty seventeen remix added Daddy Yankee, Nicky Jam, Farruko, J Balvin, Zion and Lennox. That ain't a remix, cuz. That's a family reunion where everybody's the uncle with the good car.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ae618f791ba9b706fb6443e8dd89a4f3a1c15901adecc0871a870c4256ef6dc4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El remix de «La Ocasión» (2017) sumó a Daddy Yankee, Nicky Jam, Farruko, J Balvin y Zion & Lennox.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/La_Ocasi%C3%B3n",
+            "https://www.last.fm/es/music/Hear+This+Music/+tracks"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     }
   ]

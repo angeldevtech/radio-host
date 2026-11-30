@@ -1,7 +1,10 @@
 {
   "track": {
     "key": "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946",
-    "artists": ["Gorillaz", "De La Soul"],
+    "artists": [
+      "Gorillaz",
+      "De La Soul"
+    ],
     "title": "Feel Good Inc.",
     "album": null,
     "year": null,
@@ -9,12 +12,12 @@
   },
   "segments": [
     {
-      "id": "seg_01M8MRMTPGGQX1YYPQN0FYSGMA",
-      "kind": "trivia",
+      "id": "seg_01M8N5A04GVC3159WA6AGBBXT6",
+      "kind": "intro",
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Gorillaz y De La Soul se llevaron el Grammy de colaboración pop vocal por «Feel Good Inc.». Aquí en cabina también les daríamos premio por esa entrada.",
+      "text": "Acho, esa risa del principio suena a villano de caricatura que te debe chavos. Gorillaz con De La Soul, «Feel Good Inc.». Raro, oscuro y sabroso. Wepa.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -22,59 +25,14 @@
         ],
         "slot": null
       },
-      "facts": [
-        {
-          "claim": "«Feel Good Inc.» ganó en 2006 el Grammy a mejor colaboración pop con voz.",
-          "category": "award",
-          "volatile": true,
-          "sources": [
-            "https://www.grammy.com/news/lasting-impact-of-gorillaz-demon-days-grammys/"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
+      "facts": [],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
-      "supersedes": null
-    },
-    {
-      "id": "seg_01M8MRMTPGP0KVSJNVVMG6C91X",
-      "kind": "trivia",
-      "station": "es",
-      "persona": "es_h2",
-      "lang": "es-419",
-      "text": "En el video de «Feel Good Inc.» pasas de una torre en plena ciudad a un molino en una isla que va por el aire. Los vecinos de arriba, literalmente.",
-      "turns": null,
-      "targets": {
-        "tracks": [
-          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
-        ],
-        "slot": null
-      },
-      "facts": [
-        {
-          "claim": "El video oficial de «Feel Good Inc.» contrapone una torre urbana y una isla flotante con un molino.",
-          "category": "film-tv",
-          "volatile": false,
-          "sources": [
-            "https://www.youtube.com/watch?v=HyHNuVaZJ-k",
-            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc"
-          ],
-          "checked_at": "2026-11-29"
-        }
-      ],
-      "confidence": "high",
-      "status": "draft",
-      "expires_at": null,
-      "max_plays": null,
-      "tags": [],
-      "created_at": "2026-11-29T23:01:06Z",
-      "created_by": "sample:tone-v1",
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     },
     {
@@ -83,7 +41,7 @@
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "Eso fue «Feel Good Inc.», de Gorillaz con De La Soul. Hay bajos que se van contigo aunque ya haya cambiado el tema.",
+      "text": "«Feel Good Inc.», Gorillaz con De La Soul. Loco, ese bajo me sigue caminando por la cabeza. Re pegado. Y no me quejo.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -93,21 +51,97 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "take"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGFFVYRZVAVCCAJ39D",
+      "id": "seg_01M8N5A051G8SFFCATFTHR6H4B",
       "kind": "trivia",
-      "station": "en",
-      "persona": "en_h1",
-      "lang": "en-US",
-      "text": "“Feel Good Inc.” won the Grammy for Best Pop Collaboration with Vocals. If they had a category for a song getting stuck in my head before lunch, I'd have voted twice.",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Salió en mayo del dos mil cinco, primer sencillo de Demon Days, el segundo disco de Gorillaz. Una banda de dibujitos, mami, y yo enchulá de un tipo animado. No me juzguen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Feel Good Inc.» salió el 9 de mayo de 2005 como primer sencillo de Demon Days, el segundo disco de Gorillaz.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Feel_Good_Inc.",
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A05KW268P5FWR9VGZ0ZP",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¿Esa risa? Es de Maseo, de De La Soul. Salió de grabarlos mientras se hacían reír en el estudio. Mano, la risa más famosa del dos mil cinco fue un vacilón de cabina. Como nosotros, pero con Grammy.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "La risa de «Feel Good Inc.» es de Maseo, de De La Soul, y salió de grabarlos mientras se hacían reír en el estudio.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://web.archive.org/web/20190511172343/http://www.mtv.com/news/1522776/road-to-the-grammys-the-story-behind-gorillazs-feel-good-inc/",
+            "https://www.songfacts.com/facts/gorillaz/feel-good-inc"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGGQX1YYPQN0FYSGMA",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Ey, ey. Grammy dos mil seis, mejor colaboración pop con voz. Gorillaz y De La Soul. Una banda de caricatura con Grammy, loco. Y yo con cara de verdad y ni un diploma.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -121,27 +155,67 @@
           "category": "award",
           "volatile": true,
           "sources": [
-            "https://www.grammy.com/news/lasting-impact-of-gorillaz-demon-days-grammys/"
+            "https://www.grammy.com/news/lasting-impact-of-gorillaz-demon-days-grammys/",
+            "https://en.wikipedia.org/wiki/Feel_Good_Inc."
           ],
           "checked_at": "2026-11-29"
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
-      "tags": [],
+      "tags": [
+        "take"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPG26GGT8CCVPWVYNCK",
+      "id": "seg_01M8N5A063W4VR8000TZJ8K37F",
       "kind": "trivia",
-      "station": "en",
-      "persona": "en_h2",
-      "lang": "en-US",
-      "text": "The “Feel Good Inc.” video has that tower and a windmill on a floating island. I get why you'd want to be out by that windmill for a while.",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Bochinche de estudio: De La Soul llegó pa' grabar otra canción, «Kids With Guns», y terminó en esta. Eso es como salir por una cerveza y volver con novio. Pasa, nena, pasa.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "De La Soul iba a grabar «Kids With Guns» con Gorillaz y terminó en «Feel Good Inc.».",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc",
+            "https://faroutmagazine.co.uk/gorillaz-originally-wanted-de-la-soul-on-kids-with-guns/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGP0KVSJNVVMG6C91X",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "En el video estás en una torre gris en plena ciudad, y afuera hay una isla flotando con un molino. Acho, la torre es el tapón de las seis. La isla es lo que piensas mientras estás en el tapón.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -162,7 +236,7 @@
         }
       ],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -171,12 +245,47 @@
       "supersedes": null
     },
     {
-      "id": "seg_01M8MRMTPGDD6J7CK9PQDYJ7M8",
-      "kind": "outro",
+      "id": "seg_01M8N5A06MJFT90A8F7QK1BH91",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Dato loco: en Inglaterra entró a la lista con descargas, y pa' cumplir la regla sacaron solo trescientos vinilos con imagen. Trescientos. Y llegó al número dos. Posta, le encontraron la vuelta al ranking.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En el Reino Unido, «Feel Good Inc.» entró a la lista con descargas y solo 300 vinilos con imagen, y llegó al número 2.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "http://news.bbc.co.uk/1/hi/entertainment/music/4454803.stm",
+            "https://www.officialcharts.com/charts/singles-chart/20050521/7501/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A0751YZQ7FT6QJSC9JNR",
+      "kind": "intro",
       "station": "en",
-      "persona": "en_h1",
+      "persona": "en_h2",
       "lang": "en-US",
-      "text": "That was “Feel Good Inc.” If the bass line's still in your head, same. I had other plans for the afternoon, too.",
+      "text": "That laugh. That bass. Gorillaz. De La Soul. «Feel Good Inc.». Yeah.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -186,12 +295,291 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "draft",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGDD6J7CK9PQDYJ7M8",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was «Feel Good Inc.». If that bass line's still in your head, let it stay, cuz. Rent free. Like my cousin.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
       "created_at": "2026-11-29T23:01:06Z",
       "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A07P00AX92BY8Z49N0BH",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "May twenty oh five. First single off Demon Days, the second Gorillaz album. A cartoon band, nephew. Saturday morning taught us the cartoons always had the best music.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Feel Good Inc.» salió el 9 de mayo de 2005 como primer sencillo de Demon Days, el segundo disco de Gorillaz.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Feel_Good_Inc.",
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A087F9S8JXKQGMTZ2PVA",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "The laugh at the start is Maseo from De La Soul. They were mucking about trying to make each other laugh and someone kept recording. Honestly, the dream. Being that annoying and getting credited for it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "La risa de «Feel Good Inc.» es de Maseo, de De La Soul, y salió de grabarlos mientras se hacían reír en el estudio.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://web.archive.org/web/20190511172343/http://www.mtv.com/news/1522776/road-to-the-grammys-the-story-behind-gorillazs-feel-good-inc/",
+            "https://www.songfacts.com/facts/gorillaz/feel-good-inc"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPGFFVYRZVAVCCAJ39D",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Won the Grammy for Best Pop Collaboration with Vocals in two thousand six. A cartoon band with a Grammy. Meanwhile I'm a real person and they still won't let me in the parking lot.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Feel Good Inc.» ganó en 2006 el Grammy a mejor colaboración pop con voz.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/news/lasting-impact-of-gorillaz-demon-days-grammys/",
+            "https://en.wikipedia.org/wiki/Feel_Good_Inc."
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A08SCG92R709RDEJX0NR",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Damon Albarn says the thing he does in the verses isn't singing or rapping, it's Sprechgesang. An arcane eighteenth-century German form of rap, apparently. Sorry. That's the most British thing anyone's ever said next to De La Soul.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Damon Albarn llama a su forma de decir los versos «Sprechgesang» y la describe como una forma alemana de rap del siglo XVIII.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "funny"
+      ],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A09BKBQQGRS5Z8GQG4MM",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "UK chart. Downloads, plus three hundred picture discs to meet the rules. Went to number two. Straight up hustle.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En el Reino Unido, «Feel Good Inc.» entró a la lista con descargas y solo 300 vinilos con imagen, y llegó al número 2.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "http://news.bbc.co.uk/1/hi/entertainment/music/4454803.stm",
+            "https://www.officialcharts.com/charts/singles-chart/20050521/7501/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8MRMTPG26GGT8CCVPWVYNCK",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Video's got the grey tower. Then a floating island with a windmill. Pick one. I'm on the island.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial de «Feel Good Inc.» contrapone una torre urbana y una isla flotante con un molino.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=HyHNuVaZJ-k",
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-29T23:01:06Z",
+      "created_by": "sample:tone-v1",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8N5A09W67KG340YC6KDF0EV",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Danger Mouse co-produced this. Same dude who laid Jay-Z over the Beatles on The Grey Album. So a cartoon band with De La Soul? Light work for him, cuz.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Danger Mouse, conocido por The Grey Album (Jay-Z sobre los Beatles), coprodujo «Feel Good Inc.».",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Feel_Good_Inc.",
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc",
+            "https://en.wikipedia.org/wiki/The_Grey_Album"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-29T23:30:00Z",
+      "created_by": "writer:tone-v2",
       "supersedes": null
     }
   ]
