@@ -27,15 +27,20 @@ with numbers, and say what is still unverified.
   final SHA, measurements and open issues".
 - Codex refuses briefs with security-testing wording. Phrase robustness work
   as QA or handling of malformed input.
-- On a usage-limit failure, `task_cancel` the task **right away**, so it does
-  not resume by itself when the limit resets. A resumed session reloads its
-  whole long context after the prompt cache has expired, which costs far more
-  tokens than a fresh start. Remove any stale lock it held. After the reset,
-  relaunch a **fresh** task in the **same worktree** with a short handoff
-  brief: the original brief, the failed child thread id (to read with
-  `t3_thread_read`, last messages first), and an instruction to read
-  `git log`, `git diff` and existing outputs first and finish only what is
-  missing.
+- On a usage-limit failure, remove any stale lock the task held, then:
+  - **Codex (logged-in subscription):** letting the session resume after the
+    reset is fine. OpenAI says Codex keeps the prompt cache with no time limit
+    for logged-in users, so resuming hours later still hits the cache. The API
+    offers up to 12 h. Sources: Tibo Sottiaux (@thsottiaux, OpenAI), post on
+    X on 2026-10-20, quoting @OpenAIDevs ("You can now choose 12-hour prompt
+    caching in the API"). Not measured by us.
+  - **Claude and other providers** (cache lasts minutes up to about 1 h):
+    `task_cancel` the task **right away**, so it does not resume by itself
+    with a cold cache. After the reset, relaunch a **fresh** task in the
+    **same worktree** with a short handoff brief. Include the original brief
+    and the failed child thread id, to read with `t3_thread_read` (last
+    messages first). Tell the child to read `git log`, `git diff` and
+    existing outputs first, then finish only what is missing.
 
 ### Content routines (scheduled AI tasks)
 
