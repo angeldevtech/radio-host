@@ -27,19 +27,22 @@ reordering), and generating voice during playback.
 
 Two stations to start. Names are pending, so we use codenames:
 
-| Station | Lang | Hosts | News desk |
-| --- | --- | --- | --- |
-| `es` | es-419 | `es_h1`, `es_h2` (+ optional `es_h3`) | `es_news` |
-| `en` | en-US | `en_h1`, `en_h2` (+ optional `en_h3`) | `en_news` |
+| Station | Lang | Hosts |
+| --- | --- | --- |
+| `es` | es-419 | `es_h1`, `es_h2`, `es_h3` |
+| `en` | en-US | `en_h1`, `en_h2`, `en_h3` |
 
-Every segment belongs to one station. The whole library is eligible on both
-stations by default, so each track needs ≥3 lines **per station**.
+Every segment belongs to one station. All three hosts can read news for their
+station. The whole library is eligible on both stations by default, so each
+track needs four approved, non-low segments **per station** (an intro, an
+outro, release trivia, and trivia with a different fact). The soft maximum is
+15 per track and station.
 `station.json` can restrict eligibility (for example `en` only for English
 songs) if the volume or the cost is too high.
 
 ### How much talk this is
 
-The initial catalog (3,000 tracks × 3 lines × about 8 s) is about 20 h of
+The initial catalog (3,000 tracks × 4 lines × about 8 s) is about 27 h of
 audio per station. That is a **bank** of distinct lines, like the commentary
 banks of a football game, not a continuous show. With one talk break every 3–5
 songs, a given track's line comes up only when that track plays and the
@@ -50,10 +53,10 @@ and news is 0–30 briefs a week (often fewer, because relevance comes first):
 
 | Monthly volume (both stations) | Audio | Characters |
 | --- | --- | --- |
-| 50 songs × 3 lines × 2 stations | about 40 min | about 36k |
+| 50 songs × 4 lines × 2 stations | about 53 min | about 48k |
 | News, ≤130 briefs | ≤ about 30 min | ≤ about 33k |
-| **Total steady state** | **≤ about 70 min** | **≤ about 70k** |
-| Initial backlog (3,000 songs, once) | about 40 h | about 2.2 M |
+| **Total at four lines per song per station** | **up to about 83 min** | **up to about 81k** |
+| Initial backlog at four lines (3,000 songs, once) | about 53 h | about 2.9 M |
 
 ## 2. Architecture
 
@@ -75,7 +78,8 @@ and news is 0–30 briefs a week (often fewer, because relevance comes first):
 1. **Ingest.** `radio ingest <manifest.json>` reads the library manifest
    (`docs/specs/library-manifest.md`), computes track keys and writes
    `content/coverage.json`. That file lists what each track has and what it is
-   missing (trivia lines, intro, outro), so routines know what to work on.
+   missing (intro, outro, release trivia, distinct trivia), so routines know
+   what to work on.
 2. **Write (AI routines).** The prompts in `agents/routines/` research and write
    segments as JSON under `content/` (`docs/specs/content-schema.md`). They
    work in batches with caps per run. Output is text only.
@@ -109,7 +113,7 @@ and news is 0–30 briefs a week (often fewer, because relevance comes first):
 - **Text is written by the AI routines.** Text is cheap, fits in git, can be
   reviewed and diffed, and stays as history forever.
 - **Voice quality comes first.** Robotic CPU voices (Piper, Kokoro) are out,
-  news included. Candidates are Qwen3-TTS with designed or cloned voices, and
+  news included. Candidates are Qwen3-TTS with original voice designs and
   a paid TTS such as ElevenLabs. Render time is not critical: a daily delta has
   up to 24 h.
 ### Schedulers and render (from `docs/research/schedulers-and-tts.md`)
@@ -120,9 +124,9 @@ and news is 0–30 briefs a week (often fewer, because relevance comes first):
 | Stable cron fallback | GitHub Actions cron → `anthropics/claude-code-action` with `CLAUDE_CODE_OAUTH_TOKEN` (`claude setup-token`), officially supported on Pro. For Codex: `codex exec` with the ChatGPT login (`auth.json`) in private CI, a documented advanced path. (`openai/codex-action` needs an API key, so not that one.) | Only if a product's scheduler turns out to be unreliable. |
 | Validate | Actions on `pull_request` → `develop` (`content/**`): `radio validate`. | Read-only, no secrets. |
 | Merge | Auto-merge by CI when validate passes and every new segment is `confidence: high`. Otherwise the PR waits for the owner (studio or GitHub). | The render must run without the owner. |
-| Render + publish (steady state) | Actions on `push` to `develop` (`content/**`): `radio render` with the persona's engine, then `radio package` to R2. With ElevenLabs this is only HTTP calls (minutes a month). With Qwen 0.6B quantized on CPU: ≤70 min of audio at RTF 2–4, so 2–5 h a month of the 2,000 free minutes. | Both fit the free tiers. |
-| TTS engine (tentative) | **ElevenLabs Eleven v3/v4 for every persona**: the owner tested both and ElevenLabs is clearly better at expression (laughs, whispers, audio tags). **Creator, 22 USD/month, 121k credits at 1 credit/char** covers the steady state (≤70k) with about 50k left over each month. Starter (6 USD, 30k) is too small. | Confirmed by a short A/B in R2 on our own lines. |
-| Initial backlog | The 3,000 songs × 3 lines × 2 stations (about 2.2 M chars) do not fit a subscription in one go. Options, decided in R2: **(a)** build it gradually, using the ~50k left over each month for the songs played most (Sentio's play counts) plus the generic pack, which covers every song from day one; **(b)** one month on Pro (99 USD, 600k) or Scale (299 USD, 1.8 M) for a big first batch; **(c)** start with 1 line per song per station (about 0.7 M chars) and grow to 3 over time; **(d)** Qwen on the home GPU for the backlog only, with a Qwen clone of each ElevenLabs voice (same timbre, less expression). | (a)+(c) costs nothing extra: songs without lines fall back to the generic pack. |
+| Render + publish (steady state) | Actions on `push` to `develop` (`content/**`) run `radio render` with the persona's engine and `radio package` to R2. ElevenLabs rendering runs over HTTP. With Qwen 0.6B quantized on CPU, 83 min of audio at RTF 2–4 takes about 3–6 h a month. | Estimates use four lines per song and station. |
+| TTS engine (tentative) | **ElevenLabs Eleven v3/v4 for every persona**. The owner preferred ElevenLabs for expression (laughs, whispers, audio tags). At the planning allowance of 121k credits and one credit per character, about 40k remain in a month with 81k characters of new content. | Confirm with a short A/B in R2 on our own lines. |
+| Initial backlog | The 3,000 songs × 4 lines × 2 stations add up to about 2.9 M characters. Options for R2 are **(a)** use remaining monthly credits to cover the songs played most, **(b)** use a higher tier for a large first batch, **(c)** start with one line per song and station (about 0.7 M characters) and build to four, or **(d)** render the backlog with original Qwen voice designs on the home GPU. | The generic pack covers songs without lines from day one. |
 
 Rules that follow:
 
@@ -153,7 +157,7 @@ Each segment carries `id`, `kind`, `persona`, `lang`, `text`, `targets`,
 | --- | --- | --- |
 | `intro` | track | Before the song: "Up next, ...". Talk-over-intro later, once the intro length is known. |
 | `outro` | track | Back-announce after the song. |
-| `trivia` | track | One verifiable fact per line, with a source. **≥3 per track**, from different facts, rotated without replacement. |
+| `trivia` | track | At least two different sourced facts per eligible station, including release trivia. Rotate without replacement. |
 | `bridge` | pair of tracks / artist / genre | Links two songs. Optional and rare. |
 | `news` | none | Short, dated, with `expires_at` and `max_plays: 3`. |
 | `station_id` | generic | "Estás escuchando ...". Ships in the app. |
@@ -161,10 +165,11 @@ Each segment carries `id`, `kind`, `persona`, `lang`, `text`, `targets`,
 | `bit` | generic | Original jokes and fake ads (clearly parody). GTA-style flavor. |
 | `dialogue` | any | Two or three hosts. Stored as ordered turns and rendered as one clip. |
 
-**Personas** (2–3 hosts and 1 news desk): name, voice spec (engine, model,
-voice or reference, speed), personality, catchphrases (capped per hour),
-taboo topics, and pronunciation hints. Stored in `content/personas/`. They are
-original characters. We do not copy real or game DJs.
+**Personas** are the three hosts per station, stored in `content/personas/`.
+Sheets include personality, catchphrases, topics to avoid, pronunciation
+hints, and a voice spec. Optional fields record an alias, public on-air style
+references for writers, a lexicon, and guidance for in-character opinions.
+Use original voice designs for every host.
 
 **Track key:** `meta-v1:<sha256(json([artists normalized], title normalized))>`,
 normalized with NFKC, casefold and collapsed spaces, keeping accents and
@@ -234,9 +239,9 @@ The repo never holds audio, so it grows only with text (about KBs per song).
 | --- | --- | --- |
 | **R0** scaffold | Repo, agent docs, specs, routine prompts | This commit. Specs reviewed by the owner. |
 | **R1** core + validate | Workspace, `radio_core` types (segment, persona, track key, catalog), `radio validate`, `radio ingest`, fixtures | `cargo test` is green; fixtures and a sample manifest of 20 songs pass; coverage is produced |
-| **R2** voices + render | Persona casting with Qwen VoiceDesign → clone references, per station; blind A/B listening test Qwen 1.7B / 0.6B vs ElevenLabs on 30 fixed lines per language; CPU RTF measured in the cloud VM and an Actions runner; `radio render` with pluggable engines; Opus + loudness | Table of RTF, LUFS, dBTP, bytes per clip and cost per month; owner picks engine and voices |
+| **R2** voices + render | Cast original voices for each station. Test Qwen 1.7B / 0.6B with original designs or synthetic references vs ElevenLabs on 30 fixed lines per language. Measure CPU RTF in the cloud VM and an Actions runner. Build `radio render` with pluggable engines, Opus and loudness. | Table of RTF, LUFS, dBTP, bytes per clip and cost per month. The owner picks the engine and voices. |
 | **R3** generic pack | About 200 generic clips (IDs, next-up, back-to-music, genre/decade lines, bits) per persona; `radio package --embedded` for the app | Pack ≤ 6 MB, owner approves samples |
-| **R4** trivia routine | `agents/routines/trivia.md` running on a schedule, 25 tracks per run, PR + CI validate; first 100 tracks covered with ≥3 lines | 100 tracks, every fact sourced, spot check by the owner |
+| **R4** trivia routine | `agents/routines/trivia.md` runs on a schedule with 25 tracks per run and PR validation in CI. The first 100 tracks meet the four-segment minimum for each eligible station. | 100 tracks, every fact sourced, spot check by the owner |
 | **R5** storage + sync | Worker + R2 + D1, `radio package` upload, catalog, retention + GC, `radio_sync` client, local mode | End-to-end sync with a CLI client, delta of 0 clips after a second sync, GC test with fixtures |
 | **R6** studio | gpui app: segment browser, listen, approve or reject, edit text and re-render, persona editor, coverage view | Screenshot; idle RAM and CPU measured |
 | **R7** news | `agents/routines/news.md` (owner's interests and RSS list), ≤30 briefs a week across both stations, rendered with the chosen engine, expiry and play cap | 7 days of news without manual steps; heard news drops after 3 plays |

@@ -17,8 +17,8 @@ content/
 ```
 
 `<kk>` is the first two hex characters of the key (sharding). Stations start
-as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
-`en_h2` and `en_news` until the owner names them.
+as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_h3`, `en_h1`,
+`en_h2` and `en_h3`.
 
 ## Segment
 
@@ -53,7 +53,7 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
 | `id` | `seg_` + ULID. Never reused. Stable across edits that keep the meaning. A new fact gets a new id plus `supersedes`. |
 | `kind` | `intro`, `outro`, `trivia`, `bridge`, `news`, `station_id`, `generic`, `bit`, `dialogue` |
 | `station` | `es` or `en`. The persona must belong to that station, and `lang` must match the station's language. |
-| `persona` | Must exist in `content/personas/`. For `dialogue`, it is `null` and `turns` is `[{persona, text}]`. |
+| `persona` | Must name a host from the segment's station, including for news. For `dialogue`, it is `null` and `turns` is `[{persona, text}]`. |
 | `lang` | BCP 47; default `es-419`. |
 | `text` | Plain text, spoken as written. Numbers and acronyms are spelled the way they should be said when that is ambiguous. No SSML. Optional delivery tags from this closed set only: `[laughs]`, `[whispers]`, `[excited]`, `[sighs]`, `[pause]`; at most 2 per segment. Tags do not count toward the length limit. Length limit by kind (below). |
 | `targets` | `tracks`: track keys (1 for intro/outro/trivia, 2 for bridge). `slot`: generic slot id. Both empty for news, station_id and bit. |
@@ -62,6 +62,16 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
 | `status` | `draft` → `approved` → (`superseded` / `rejected`). Routines write `draft`; CI or the studio promote it. Auto-approve: `high` confidence plus validate pass. |
 | `expires_at` | Required for `news` (default: published date + 48 h). |
 | `max_plays` | `news`: 3. Otherwise `null`. |
+
+Use `release` for release dates, albums, and release context. Other song
+fact categories include `recording`, `chart`, `award`, `sample`, `cover`,
+`collaboration`, `film-tv`, `meaning`, and `anecdote`. News categories
+include `event`, `live/festival`, `patch`, `product`, and `tournament`.
+
+Keep disclaimers such as “inventado”, “ficticio”, and “this is made up” out
+of spoken text. Comedic bits may reference real public figures. Trivia and news
+facts require sources. Avoid invented claims about real people and any
+defamatory material.
 
 ### Length limits (characters of `text`; about 15 chars ≈ 1 s)
 
@@ -75,13 +85,20 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_news`, `en_h1`,
 
 ### Per-track rules
 
-- At least 3 `approved` non-low segments per track **per eligible station**
-  across `trivia` + `intro` + `outro`, with at least 2 different facts among the
-  trivia lines. The same fact may be told on both stations, in each station's
-  language and style.
-- No two segments of the same track repeat the same claim.
-- Nothing invented about real people, nothing defamatory, no lyrics quoted
-  beyond a few words.
+- Per track and eligible station, at least four `approved` non-low segments
+  are required (an `intro`, an `outro`, a `trivia` with a `release` fact,
+  and a separate `trivia` with a different fact). The same fact may be told on
+  both stations in each station's language and style.
+- `radio validate` warns about coverage shortfalls and when the number of
+  approved, non-low intros, outros, and trivia segments exceeds 15 for a
+  track and station. Each must target that track alone. Validation uses
+  wildcard stations for these warnings because song files lack track
+  languages. Ingest uses the library manifest to determine eligibility.
+- `coverage.json` reports `intro`, `outro`, `trivia`, `release_trivia` (a
+  subset of `trivia`), `distinct_facts` (unique trivia claims), and `missing`
+  (how many segments would complete that station's minimum).
+- Within a station, active segments for the same track must use different
+  claims. Quote at most a few words of lyrics.
 
 ## Song file
 
@@ -124,24 +141,39 @@ precedence when they are available.
   "name": "es_h1",
   "station": "es",
   "role": "host",
+  "alias": "",
+  "style_reference": "Satirical Puerto Rican urbano commentator",
+  "lexicon": ["corillo"],
+  "signature_takes": true,
   "personality": "Energética, burlona, ama los 2000s ...",
   "catchphrases": [{ "text": "...", "max_per_hour": 1 }],
   "avoid": ["política partidaria"],
   "pronunciation": { "Beyoncé": "bi-ion-sé" },
   "voice": {
     "engine": "qwen3-tts",
-    "model": "Qwen3-TTS-12Hz-0.6B-Base",
-    "mode": "clone",
-    "reference": "vale.ref.wav",
-    "reference_transcript": "...",
-    "design_prompt": "Mujer joven, voz brillante, ritmo rápido, acento latino neutro",
+    "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "mode": "design",
+    "design_prompt": "Voz brillante, ritmo rápido, acento puertorriqueño ligero",
     "speed": 1.0,
     "seed": 1234
   }
 }
 ```
 
-Roles: `host`, `news`. There are 2–3 hosts and 1 news desk.
+Each configured station has exactly three personas, all with role `host`.
+Any of the station's hosts can voice its news.
+
+| Optional field | Type | Meaning |
+| --- | --- | --- |
+| `alias` | string | On-air name. It may be empty until the owner chooses. |
+| `style_reference` | string | Free text for writers describing the public on-air vibe. |
+| `lexicon` | array of strings | Words and slang the host uses. |
+| `signature_takes` | boolean or short string | Whether the host sometimes adds a first-person opinion about the song in character. A string can describe how. |
+
+Describe original voice qualities in `voice.design_prompt`. Keep public
+style references in the writing sheet. Never clone a real person's voice
+or design a voice to imitate one. An optional reference can come from an
+original synthetic voice.
 
 For voices selected by a provider ID, `voice_id` is optional.
 `settings` is an optional object for engine-specific parameters.

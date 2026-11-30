@@ -7,12 +7,19 @@ use crate::model::{
 };
 use crate::track_key::normalize;
 
+pub(crate) const MAX_TRACK_SEGMENTS: usize = 15;
+
+#[derive(Default)]
+struct TriviaClaims {
+    claims: BTreeSet<String>,
+    releases: BTreeSet<String>,
+}
+
 #[derive(Default)]
 pub(crate) struct Counts<'a> {
-    pub intro: usize,
-    pub outro: usize,
-    pub trivia: usize,
-    claims: BTreeSet<String>,
+    intro: usize,
+    outro: usize,
+    trivia: Vec<TriviaClaims>,
     counted_ids: BTreeSet<&'a str>,
 }
 
@@ -25,29 +32,53 @@ impl<'a> Counts<'a> {
             Kind::Intro => self.intro += 1,
             Kind::Outro => self.outro += 1,
             Kind::Trivia => {
-                self.trivia += 1;
-                self.claims.extend(
-                    segment
-                        .facts
-                        .iter()
-                        .map(|fact| normalize(&fact.claim))
-                        .filter(|claim| !claim.is_empty()),
-                );
+                let mut trivia = TriviaClaims::default();
+                for fact in &segment.facts {
+                    let claim = normalize(&fact.claim);
+                    if !claim.is_empty() {
+                        if fact.category == "release" {
+                            trivia.releases.insert(claim.clone());
+                        }
+                        trivia.claims.insert(claim);
+                    }
+                }
+                self.trivia.push(trivia);
             }
             _ => {}
         }
     }
 
     pub fn summary(&self) -> StationCoverage {
-        let distinct_facts = self.claims.len();
-        let missing_lines = 3_usize.saturating_sub(self.intro + self.outro + self.trivia);
-        let missing_trivia = 2_usize.saturating_sub(self.trivia.min(distinct_facts));
+        let distinct_facts = self
+            .trivia
+            .iter()
+            .flat_map(|trivia| &trivia.claims)
+            .collect::<BTreeSet<_>>()
+            .len();
+        let release_trivia = self
+            .trivia
+            .iter()
+            .filter(|trivia| !trivia.releases.is_empty())
+            .count();
+        let has_distinct_pair = self.trivia.iter().enumerate().any(|(index, trivia)| {
+            trivia.releases.iter().any(|release| {
+                self.trivia.iter().enumerate().any(|(other_index, other)| {
+                    index != other_index && other.claims.iter().any(|claim| claim != release)
+                })
+            })
+        });
+        let missing_trivia = if distinct_facts == 0 {
+            2
+        } else {
+            usize::from(!has_distinct_pair)
+        };
         StationCoverage {
             intro: self.intro,
             outro: self.outro,
-            trivia: self.trivia,
+            trivia: self.trivia.len(),
+            release_trivia,
             distinct_facts,
-            missing: missing_lines.max(missing_trivia),
+            missing: usize::from(self.intro == 0) + usize::from(self.outro == 0) + missing_trivia,
         }
     }
 }
