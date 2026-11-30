@@ -15,6 +15,7 @@ Sentio (`..\sentio-native`), not here.
 | `crates/radio_studio` | Desktop studio (gpui) to browse, listen to, approve and edit segments and personas. | Rust, gpui |
 | `content/` | **Text only**, in git: personas, generic clips, per-song trivia, news, station IDs. | JSON / Markdown |
 | `agents/routines/` | Prompts for scheduled AI tasks that write into `content/`. | Markdown |
+| `agents/style/`, `agents/hosts/` | Writer inputs: general host rules, owner preferences, and one speech profile per host (see `agents/style/README.md`). | Markdown |
 | `workers/` | Python TTS worker adapter (Qwen3-TTS, reused from `..\voices`). | Python |
 | `library/` | Library manifests uploaded by each device (`library/<library_id>.json`). The public repo ships a 50-song sample. | JSON |
 | `docs/specs/` | Formats and protocols. Change the spec in the same commit as the code. | |
