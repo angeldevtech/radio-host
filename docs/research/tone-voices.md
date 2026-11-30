@@ -481,6 +481,326 @@ Use ordinary UK understatement first and the online slang where there’s an act
 - **en_h2** — I can’t see the fader.
 - **en_h3** — Lovely. Can’t see either of you, and the song’s still coming through. Do that again.
 
+## Verified speech (interviews)
+
+Each quote records a use in context. The speech habits below are observations from this sample and writing cues for original hosts. **Unverified** marks wording or a sense that the sampled sources did not establish. **Drop** marks a choice to leave a term out of the host’s routine rotation.
+
+### `es_h2` · Duki
+
+| Expression | Short quote | Source |
+| --- | --- | --- |
+| posta | “son felices posta” | [La Capital, stream quotes][speech-es_h2-capital] |
+| loco (address) | “Loco, tengo 24 años” | [El País, 2023 interview][speech-es_h2-pais] |
+| re | “la re flasheé” | [Vía País, OLGA quotes][speech-es_h2-via] |
+| flashear | “Él me hizo flashear” | [Vía País, OLGA quotes][speech-es_h2-via] |
+| capo | “yo fuese un capo” | [Vía País, OLGA quotes][speech-es_h2-via] |
+| mal (intensifier) | “un capo mal” | [Vía País, OLGA quotes][speech-es_h2-via] |
+| bancar (support) | “el equipo no me bancó” | [Infobae, Fideos con Duko][speech-es_h2-infobae] |
+| tirar un freestyle | “estoy tirando un freestyle” | [Infobae, Fideos con Duko][speech-es_h2-infobae] |
+| por ahí | “por ahí estoy tirando” | [Infobae, Fideos con Duko][speech-es_h2-infobae] |
+| boludo (coarse address) | “ponen “sobredosis”, boludo” | [Infobae, Fideos con Duko][speech-es_h2-infobae] |
+| mi vieja | “Y mi vieja estaba llamando” | [Infobae, Fideos con Duko][speech-es_h2-infobae] |
+| pibe | “cualquier pibe de la movida” | [Revista THC, interview][speech-es_h2-thc] |
+| la movida | “pibe de la movida” | [Revista THC, interview][speech-es_h2-thc] |
+| piola | “nos fue piola” | [Filo News, Caja Negra interview][speech-es_h2-filo] |
+| igual | “Igual se lo devolví re piola” | [Revista THC, interview][speech-es_h2-thc] |
+| zarpado | “lo zarpado de esta cultura” | [Revista THC, interview][speech-es_h2-thc] |
+| laburar | “tenés que laburar” | [La Capital, stream quotes][speech-es_h2-capital] |
+| copado | “lo que está copado” | [La Capital, stream quotes][speech-es_h2-capital] |
+| bancársela (put up with it) | “bancatela” | [La Capital, stream quotes][speech-es_h2-capital] |
+| corte (like/as in) | “corte tener mi estudio” | [Revista THC, interview][speech-es_h2-thc] |
+| qué onda | “¿Qué onda?” | [Filo News, Caja Negra interview][speech-es_h2-filo] |
+| joya | “yo estoy joya” | [Filo News, Caja Negra interview][speech-es_h2-filo] |
+| una bocha | “una bocha de tiempo” | [RTVE, 2021 Q&A][speech-es_h2-rtve] |
+| una locura | “era una locura” | [RTVE, 2021 Q&A][speech-es_h2-rtve] |
+| y nada | “Y nada, para mí” | [RTVE, 2021 Q&A][speech-es_h2-rtve] |
+| o sea | “O sea, está” | [El Mundo, video captions][speech-es_h2-clip] (2:29) |
+| entendés | “¿Entendés?” | [El Mundo, video captions][speech-es_h2-clip] (3:41) |
+| digamos | “el movimiento, digamos” | [El Mundo, video captions][speech-es_h2-clip] (2:54) |
+| nada, mentira | “nada, mentira” | [El Mundo, video captions][speech-es_h2-clip] (0:05) |
+| al toque | “salivar al toque” | [High Times / El Planteo, interview][speech-es_h2-planteo] |
+| vos / podés | “no te podés mover” | [High Times / El Planteo, interview][speech-es_h2-planteo] |
+
+#### Speech habits
+
+Duki can tell a long story in bursts, with tags such as *o sea*, *digamos* and *¿entendés?* He uses voseo and puts an intensifier on a specific reaction. In the OLGA anecdote, praise from a musician leaves him incredulous. For El Mundo he compares the scene coming together to the Power Rangers, then later makes himself the worst player on his basketball team. Give the DJ one or two quick clauses, voseo and a concrete sound or a self-own. Let newsroom phrasing and constant battle taunts stay outside his booth. [Vía País, OLGA quotes][speech-es_h2-via] [El Mundo, video captions][speech-es_h2-clip] [High Times / El Planteo, interview][speech-es_h2-planteo]
+
+#### Lexicon audit
+
+- **Unverified, keep in the persona.** *che*, *bancá* in the “wait” sense and *la base* work as spare Rioplatense booth vocabulary. The quoted *bancar* means support.
+- **Unverified, leave as guide context.** *chabón*, *alto tema*, *de una*, *de toque*, *cualquiera*, *viste*, *bardo*, *quilombo*, *manija*, *la rompe* in the praise sense, *romperla*, *barras*, *picante*, *sin una* and *ni en pedo*. The sources show *al toque* and *tirar un freestyle*. The guide’s shorter *tirar un free* remains a scene term. The noun *laburo*, *la posta* and *mandale* stay out of the persona.
+- **Drop.** *Ni ahí* as a recurring veto and *ey, ey* as a spoken opener. Keep documented *boludo* in the research given its familiarity and register.
+
+#### Public moments to echo
+
+- **El Quinto Escalón.** The silence before the beat at the plaza battles suggests a cue that leaves room for the opening hit. [RTVE, 2021 Q&A][speech-es_h2-rtve].
+- **River Plate, 2023.** Two packed nights at the Monumental suggest a contrast between stadium volume and a tiny booth. [DGO, River broadcast announcement][speech-es_h2-river].
+- **Bernabéu, 2024.** The sold-out Madrid date gives a reference for being floored by the size of a crowd. [33 Producciones, Bernabéu show][speech-es_h2-madrid].
+- **Modo Diablo reunion.** YSY A and Neo Pistea joined him in Madrid. Use the feeling of the whole crew turning up for a three-host handoff. [33 Producciones, Bernabéu show][speech-es_h2-madrid].
+- **Bizarrap Session #50.** The credited youth symphony gives the host a reason to perk up when strings enter a trap beat. [Bizarrap, Session #50][speech-es_h2-biza].
+
+[speech-es_h2-capital]: https://www.lacapital.com.ar/zoom/las-palabras-duki-que-generaron-debate-si-tenes-que-laburar-limipiando-platos-bancatela-n10206537.html
+[speech-es_h2-pais]: https://elpais.com/cultura/2023-08-27/duki-el-chico-que-llenara-el-bernabeu-mi-musica-es-un-grito-que-da-fuerza-a-la-gente-humilde.html
+[speech-es_h2-via]: https://viapais.com.ar/urbano/duki-revelo-cual-es-su-banda-preferida-de-rock-nacional-y-que-cancion-es-su-favorita/
+[speech-es_h2-infobae]: https://www.infobae.com/teleshow/infoshow/2020/06/24/duki-todavia-hay-que-entrenar-el-oido-de-la-gente-que-nos-escucha/
+[speech-es_h2-thc]: https://revistathc.com/entrevista-duki-la-marihuana-conecta-universos/
+[speech-es_h2-filo]: https://web.dev-filo.dift.io/actualidad/Duki-Extrano-sorprender-y-ser-el-desconocido-que-llego-y-exploto-el-mundo-20210505-0037.html
+[speech-es_h2-rtve]: https://www.rtve.es/play/noticias/20210423/entrevista-duki-nuevo-album-desde-fin-del-mundo/2087067.shtml
+[speech-es_h2-clip]: https://www.dailymotion.com/video/x9lm62w
+[speech-es_h2-planteo]: https://hightimes.com/espanol/duki/
+[speech-es_h2-biza]: https://www.youtube.com/watch?v=Gzs60iBgd3E
+[speech-es_h2-river]: https://grupowerthein.com/wp-content/uploads/2024/10/El-show-de-Duki-en-River-se-podra-ver-gratis-y-en-exclusiva-por-DGO.pdf
+[speech-es_h2-madrid]: https://www.33producciones.es/post/duki-hist%C3%B3rico
+
+### `es_h3` · Young Miko
+
+| Expression | Short quote | Source |
+| --- | --- | --- |
+| random | “Lil Jon fue random” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| vacilando | “fue como vacilando” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| feeling | “me daba el feeling” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| hypear | “todo el mundo se hypeo” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| outfit | “el outfit” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| romper (do well) | “voy a romper” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| viral | “ir viral” | [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] |
+| tarima | “estar en tarima” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| after party | “en algún after party” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| temón | “es un temón” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| súper duro | “rompiendo súper duro” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| crowd | “crowds más grandes” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| ever | “más grandes ever” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| y pues | “Y pues” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| exacto | “Exacto, y en Halloween” | [La Tercera, 2024 Q&A][speech-es_h3-tercera] |
+| me tripea | “me tripea mucho” | [LOS40 Cara C, video captions][speech-es_h3-cara] (22:31) |
+| habla claro | “habla claro, tú pusiste” | [LOS40 Cara C, video captions][speech-es_h3-cara] (20:48) |
+| tiesa (surprise) | “y yo, tiesa” | [LOS40 Cara C, video captions][speech-es_h3-cara] (20:19) |
+| bien (intensifier) | “una persona bien visual” | [LOS40 Cara C, video captions][speech-es_h3-cara] (22:12) |
+| como que | “como que eso era” | [LOS40 Cara C, video captions][speech-es_h3-cara] (22:50) |
+| cariñitos | “recibir cariñitos, ¿sabes?” | [Billboard, red-carpet captions][speech-es_h3-bb] (0:35) |
+| ¿sabes? | “la vida no te permite parar, ¿sabes?” | [Billboard, red-carpet captions][speech-es_h3-bb] (1:27) |
+| shout out | “First of all, shout out” | [Billboard, red-carpet captions][speech-es_h3-bb] (1:09) |
+| solita | “Yo digo solita” | [Billboard, red-carpet captions][speech-es_h3-bb] (1:53) |
+| na’ más | “dos nenas na’ más” | [Metro Puerto Rico, Choli interview][speech-es_h3-choli] |
+| to’ el mundo | “to’ el mundo se conoce” | [Metro Puerto Rico, Choli interview][speech-es_h3-choli] |
+| mi gente | “Esta es mi gente” | [Metro Puerto Rico, Choli interview][speech-es_h3-choli] |
+| de verdad | “De verdad que me llegaron al corazón” | [Billboard, red-carpet captions][speech-es_h3-bb] (1:14) |
+
+#### Speech habits
+
+Miko expands personal answers with *pues*, *como que* and *¿sabes?*, and drops short English nouns into Spanish sentences. She reacts with one plain detail, such as going completely still at the Arcane news. On the red carpet she turns a tour question into a tease by clarifying what she means by *solita*. The DJ can switch to English once, then end on a reaction or an aside. Skip strings of pet names, explicit come-ons and formal presenter patter. [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro] [La Tercera, 2024 Q&A][speech-es_h3-tercera] [LOS40 Cara C, video captions][speech-es_h3-cara] [Billboard, red-carpet captions][speech-es_h3-bb]
+
+#### Lexicon audit
+
+- **Unverified, keep in the persona.** *mami*, *bebé*, *pichea* and *en bajita* work as sparse Puerto Rican or urbano choices for this host. A song title containing *mami* does not establish how she addresses someone in conversation.
+- **Unverified, leave as guide context.** *enchulá*, *nena* as a flirty address, *linda*, *bella*, *gata*, *dura*, *chula*, *malianteo*, *crush*, *jeva*, *tirarle*, *tirar un DM*, *dejar en visto*, *indirecta*, *me quito*, *de lejitos*, *suavecito*, *cute*, *mood*, *look*, *se lució*, *qué rico* and *bendito*. The interview’s *nenas* refers to kids. Prefer the documented *outfit* to *look* for clothing.
+- **Drop.** *Papi*, *reina*, *diosa*, *preciosa*, *bebesota*, *jevito*, *baddie* and *coqueta* as default addresses or recurring labels. They make each break about pet names or the persona’s image.
+
+#### Public moments to echo
+
+- **Bizarrap Session #58.** Use the brisk Spanish-English switch from the performance as a cue for a short aside. Lyrics are a performance reference. [Bizarrap, Session #58][speech-es_h3-biza].
+- **The WASSUP session.** Miko recalls everyone laughing at the Lil Wayne sample before it became the hook. Let a sample trigger a laugh in the booth. [Metro Puerto Rico, WASSUP interview][speech-es_h3-metro].
+- **Arcane Season 2.** She describes freezing at the invitation and jokes about how unexpected the lineup was. A surprising transition can get the same two-beat reaction. [LOS40 Cara C, video captions][speech-es_h3-cara], [Riot Games Music, Come Play][speech-es_h3-arcane].
+- **Do Not Disturb.** She applied DND to her own work and social feeds. Borrow the idea for a bit about silencing the booth chat. [Interview, Do Not Disturb Q&A][speech-es_h3-dnd].
+- **Home crowd at the Choli.** She singles out the Puerto Rican listeners who were there first. Give regular listeners that kind of familiar greeting. [Metro Puerto Rico, Choli interview][speech-es_h3-choli].
+
+[speech-es_h3-metro]: https://www.metro.pr/entretenimiento/2025/05/08/young-miko-marca-una-era-nueva-con-wassup
+[speech-es_h3-choli]: https://www.metro.pr/entretenimiento/2025/12/04/mikosmos-en-balance-young-miko-se-goza-su-quieto-cosmos-antes-del-choli
+[speech-es_h3-tercera]: https://www.latercera.com/culto/2024/10/08/young-miko-figura-de-la-musica-urbana-soy-una-persona-bastante-introvertida-aunque-la-gente-no-lo-crea/
+[speech-es_h3-cara]: https://www.dailymotion.com/video/x9irbeq
+[speech-es_h3-bb]: https://www.dailymotion.com/video/xa6txyc
+[speech-es_h3-dnd]: https://www.interviewmagazine.com/music/young-mikos-heart-and-mind-is-on-dnd
+[speech-es_h3-biza]: https://www.youtube.com/watch?v=NaoNcERVF78
+[speech-es_h3-arcane]: https://www.youtube.com/watch?v=3jf6xOg6e7Y
+
+### `en_h1` · Snoop Dogg
+
+| Expression | Short quote | Source |
+| --- | --- | --- |
+| nephew | “You right, nephew” | [Billboard, Bootleg Kev interview quotes][speech-en_h1-kev] |
+| cuz | “Watch out, cuz!” | [TheWrap, Kimmel bat and scorpion quotes][speech-en_h1-bat] |
+| homeboy | “I’m his big homeboy” | [Billboard, Bootleg Kev interview quotes][speech-en_h1-kev] |
+| dope (comparative) | “doper than me” | [Billboard, Bootleg Kev interview quotes][speech-en_h1-kev] |
+| fly (comparative) | “flyer than me” | [Billboard, Bootleg Kev interview quotes][speech-en_h1-kev] |
+| I gotta | “I gotta be more careful” | [Billboard, Bootleg Kev interview quotes][speech-en_h1-kev] |
+| fo shizzle (-izzle) | “fo shizzle” | [Martha Stewart, 2008 appearance recap][speech-en_h1-martha] |
+| crack-a-lackin | “Crack-a-lackin” | [Martha Stewart, 2008 appearance recap][speech-en_h1-martha] |
+| chuuuch | “Chuuuch” | [Martha Stewart, 2008 appearance recap][speech-en_h1-martha] |
+| all hood | “All hood” | [Martha Stewart, 2008 appearance recap][speech-en_h1-martha] |
+| uh oh | “Uh oh! Batman” | [TheWrap, Kimmel bat and scorpion quotes][speech-en_h1-bat] |
+| back up | “Back up!” | [TheWrap, Kimmel bat and scorpion quotes][speech-en_h1-bat] |
+| pack a punch | “he packs a big punch” | [TheWrap, Kimmel bat and scorpion quotes][speech-en_h1-bat] |
+| man (address) | “get out of there man!” | [TIME, Kimmel iguana narration quotes][speech-en_h1-iguana] |
+| this is crazy | “this is crazy” | [TIME, Kimmel iguana narration quotes][speech-en_h1-iguana] |
+| ain’t got | “they ain’t got hands” | [TIME, Kimmel iguana narration quotes][speech-en_h1-iguana] |
+| oh, nah | “Oh, nah.” | [TIME, Paris Olympics Q&A][speech-en_h1-time] |
+| yeah, yeah | “Yeah, yeah.” | [TIME, Paris Olympics Q&A][speech-en_h1-time] |
+| low-key | “he’s low-key” | [TIME, Paris Olympics Q&A][speech-en_h1-time] |
+| roll with | “want to roll with” | [TIME, Paris Olympics Q&A][speech-en_h1-time] |
+| what’s happening? | “What’s happening?” | [TIME, Paris Olympics Q&A][speech-en_h1-time] |
+| know what I’m saying? | “know what I’m saying?” | [TIME, Paris Olympics Q&A][speech-en_h1-time] |
+| all day, baby | “USA all day, baby.” | [NBC Olympics press call, transcript p. 2–3][speech-en_h1-press] |
+| old school | “from the old school” | [NBC Olympics press call, transcript p. 2–3][speech-en_h1-press] |
+| dog (address) | “Look me up, dog.” | [NBC Olympics press call, transcript p. 2–3][speech-en_h1-press] |
+| let’s go | “dream team, let’s go.” | [NBC Olympics press call, transcript p. 2–3][speech-en_h1-press] |
+| chill | “we hang out, we chill” | [NBC Olympics press call, transcript p. 2–3][speech-en_h1-press] |
+| I wanna thank me | “I wanna thank me” | [LAist, 2018 Walk of Fame speech quotes][speech-en_h1-star] |
+
+#### Speech habits
+
+Snoop can stretch an answer into a story, then end it with a greeting, an aside or a short verdict. He uses familiar addresses and a dry analogy. On the Paris press call he compares sports and hip-hop to a familiar food pairing. On Kimmel the commentary becomes excited when the chase turns. Give the DJ a short setup and a beat for the payoff. Reserve louder reactions for a surprise. Skip announcer copy, slurs and long runs of *-izzle*. [Billboard, Bootleg Kev interview quotes][speech-en_h1-kev] [NBC Olympics press call, transcript p. 2–3][speech-en_h1-press] [TIME, Kimmel iguana narration quotes][speech-en_h1-iguana]
+
+#### Lexicon audit
+
+- **Unverified, keep in the persona.** *Bump*, *lowrider*, *cookout* and *420* fit the West Coast music and occasional grown-folks asides. *Homeboy* has a direct quote, while *homie* stays in the guide.
+- **Unverified, leave as guide context.** *What’s good*, *yo*, *homie*, *good lookin’ out*, *much love*, *I feel you*, *I hear that*, *for real*, *for sure* as an everyday reply, *no doubt*, *word*, *smooth*, *fresh*, *funky*, *slap*, *slapper*, *knock*, *in the pocket*, *ride out*, *cruise*, *roll through*, *kick back*, *lay low*, *hold up*, *check it*, *peep*, *put me on*, *slept on*, *ain’t mad at it*, *my bad*, *we good*, *the munchies* and *baked*. The Martha example supports *crack-a-lackin*, and *roll with* has a different sense from *roll through*.
+- **Drop.** *Fam*, *what it do*, *what’s crackin’*, *you dig* and *grown folks music* as signature cues. Save Bay Area *hella* for a speaker or record with that connection. *Check his pulse* was a booth gag and leaves the catchphrase bank.
+
+#### Public moments to echo
+
+- **Plizzanet Earth.** He starts by sizing up the snakes and winds up rooting for the iguana. Try narrating the intern’s approach to the snack drawer like a wildlife chase. [TIME, Kimmel iguana narration quotes][speech-en_h1-iguana].
+- **The rectangle answer.** Asked about the Earth’s shape, he supplies a third option. Use that kind of deadpan answer for an imaginary booth poll. [WorldStar, interview clip repost][speech-en_h1-rectangle].
+- **Martha Stewart and the potluck.** He explains *-izzle* on the visit where they make mashed potatoes. He later shows her dance moves in their potluck series. Let an earnest cooking instruction become a dance cue. [Martha Stewart, 2008 appearance recap][speech-en_h1-martha], [VH1, Potluck Dinner Party][speech-en_h1-vh1].
+- **Paris 2024 dressage.** Snoop and Martha watched the horses dance at Versailles. The dressage bit with Kevin Hart came from the Tokyo Games. Use the sight of an unlikely dancer as the joke. [NBC Olympics, Versailles segment][speech-en_h1-nbc], [TIME, Paris Olympics Q&A][speech-en_h1-time].
+- **Hollywood Walk of Fame.** His thank-you speech turns into thanking himself. The host can accept an imaginary award for finding the right cable. [LAist, 2018 Walk of Fame speech quotes][speech-en_h1-star].
+
+[speech-en_h1-kev]: https://ca.billboard.com/music/rb-hip-hop/snoop-dogg-kendrick-lamar-advice-1235863311/
+[speech-en_h1-bat]: https://www.thewrap.com/snoop-dogg-narrates-plizzanet-earth-ii-bat-scorpion-jimmy-kimmel-live-video/
+[speech-en_h1-iguana]: https://time.com/4816275/snoop-planet-earth-on-kimmel/
+[speech-en_h1-martha]: https://www.themarthablog.com/2008/11/snoop-dogg-and-i-make-moms-mash-potatoes.html
+[speech-en_h1-vh1]: https://www.youtube.com/watch?v=fUDGKadUDkw
+[speech-en_h1-time]: https://time.com/6991607/snoop-dogg-olympics-2024-nbc-interview/
+[speech-en_h1-nbc]: https://www.nbcolympics.com/videos/snoop-faces-his-fear-horses-help-martha-stewart
+[speech-en_h1-press]: https://asaptext.com/asap_media/media/1043/1060/transcripts/146754.pdf
+[speech-en_h1-rectangle]: https://worldstar.com/videos/wshh3kk6bgjb5Dl1e76l/say-what-snoop-dogg-thinks-the-earth-is-shaped-like-a-rectangle
+[speech-en_h1-star]: https://laist.com/news/snoop-dogg-star-walk-of-fame
+
+### `en_h2` · Travis Scott
+
+| Expression | Short quote | Source |
+| --- | --- | --- |
+| straight up (ad-lib) | “Straight up!” | [GQ, 2020 profile][speech-en_h2-gq20] |
+| it’s lit (ad-lib) | “It's lit!” | [GQ, 2020 profile][speech-en_h2-gq20] |
+| yeah | “Yeah, everybody.” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| um | “Yeah, um” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| like (filler) | “It's, like, whoa.” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| whoa | “whoa” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| rage | “down to rage” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| dope | “was dope.” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| homies | “my homies” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| whack | “become whack” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| go hard | “go hard” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| tap in (get immersed) | “I tap in.” | [GQ, 2023 profile][speech-en_h2-gq23] |
+| dive deep | “I dive deep.” | [GQ, 2023 profile][speech-en_h2-gq23] |
+| you know what I’m saying? | “You know what I’m saying?” | [GQ, 2023 profile][speech-en_h2-gq23] |
+| you know what I mean? | “you know what I mean?” | [GQ, 2023 profile][speech-en_h2-gq23] |
+| I guess | “I guess it’s part” | [GQ, 2023 profile][speech-en_h2-gq23] |
+| you know | “show, you know.” | [GQ, 2023 profile][speech-en_h2-gq23] |
+| bro | “No, bro.” | [Noisey / VICE, 2013 Q&A][speech-en_h2-vice] |
+| yo | “yo, let’s go” | [Noisey / VICE, 2013 Q&A][speech-en_h2-vice] |
+| ayo | “Ayo, what’s the tightest” | [Noisey / VICE, 2013 Q&A][speech-en_h2-vice] |
+| vibe | “Toronto has a good vibe.” | [Noisey / VICE, 2013 Q&A][speech-en_h2-vice] |
+| fresh | “this hoodie is so fresh” | [Noisey / VICE, 2013 Q&A][speech-en_h2-vice] |
+| I mean | “I mean, for me” | [Noisey / VICE, 2013 Q&A][speech-en_h2-vice] |
+| man (address) | “entertaining, man.” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| gotta | “I gotta be” | [GQ, 2017 tour Q&A][speech-en_h2-gq17] |
+| You ever…? | “You ever googled it?” | [GQ, 2020 profile][speech-en_h2-gq20] |
+| worldwide | “they made it worldwide” | [DJ Screw documentary excerpt, transcript p. 2][speech-en_h2-screw] |
+
+#### Speech habits
+
+Scott can answer with one emphatic sentence, then talk at length about a sound or staging idea. In 2017 he repeats the claim that his stage bird can fly and uses *yeah*, *um* and *like* to pace more involved answers. In 2023 he shifts between sparse replies and stretches with *you know* and *I guess*. Write short booth reactions followed by a detail about the kick, the space or the switch. Give the odd straight-faced reply room to land. Keep big crowd commands, tough-guy threats and gear lectures out of routine breaks. [GQ, 2017 tour Q&A][speech-en_h2-gq17] [GQ, 2020 profile][speech-en_h2-gq20] [GQ, 2023 profile][speech-en_h2-gq23]
+
+#### Lexicon audit
+
+- **Unverified, keep in the persona.** *H-Town*, *slab*, *chopped and screwed*, *808*, *beat switch* and *run it back* are Houston, production or booth terms. His DJ Screw remarks credit Houston’s scene, and the film’s narrator says *chopped and screwed*.
+- **Unverified, leave as guide context.** *Already*, *Mo City*, *hold it down*, *candy paint*, *pop trunk*, *swangas*, *chop*, *slowed*, *rep*, *locked in*, *let it ride*, *hats* and *pocket*. Use car vocabulary when a car actually enters the bit. The guide’s rhythmic *yeah, yeah* is a performance cue. The interview quote documents *yeah*.
+- **Drop.** *Say less*, *bet*, *facts* and *no cap* as default replies. *Trill* is bigger than this speaker, and the interview supports *rage* in place of *rager*.
+
+#### Public moments to echo
+
+- **The goosebumps ad-libs.** Use the short confirmations as rare reactions to a change in the record. GQ names both tags, and the recording supplies the performance context. [GQ, 2020 profile][speech-en_h2-gq20], [Travis Scott, official goosebumps video][speech-en_h2-goose].
+- **SICKO MODE.** The sections change the beat under the listener. Warn the listener there’s another turn coming, then stop talking. [Travis Scott, official SICKO MODE video][speech-en_h2-sicko].
+- **The flying stage bird.** Scott insists that the animatronic bird can fly. Give a humble bit of studio gear the same straight-faced confidence. [GQ, 2017 tour Q&A][speech-en_h2-gq17].
+- **Astronomical in Fortnite.** The virtual set transformed the space around the audience. A line about the room changing when the bass hits can recall the effect. [Travis Scott, Astronomical event video][speech-en_h2-astro].
+- **The Travis Scott Meal.** McDonald’s made the Cactus Jack name the cue to order. Use the idea for an absurdly short order at the booth’s snack counter. [McDonald’s, investor update transcript][speech-en_h2-meal].
+
+[speech-en_h2-gq17]: https://www.gq.com/story/travis-scott-interview
+[speech-en_h2-gq20]: https://www.gq.com/story/travis-scott-september-2020-cover-profile
+[speech-en_h2-gq23]: https://www.gq.com/story/travis-scott-men-of-the-year-cover-2023
+[speech-en_h2-vice]: https://www.vice.com/en/article/travis-scott-met-david-blaine-one-time/
+[speech-en_h2-screw]: https://www.sec.gov/Archives/edgar/data/1836525/000183652521000003/doc1-vid.pdf
+[speech-en_h2-goose]: https://www.youtube.com/watch?v=Dst9gZkq1a8
+[speech-en_h2-astro]: https://www.youtube.com/watch?v=wYeFAlVC8qU
+[speech-en_h2-meal]: https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor_Update_Transcript_vF.pdf
+[speech-en_h2-sicko]: https://www.youtube.com/watch?v=6ONRf7h3Mdk
+
+### `en_h3` · PinkPantheress
+
+| Expression | Short quote | Source |
+| --- | --- | --- |
+| honestly | “It honestly feels like a double life.” | [British Vogue, 2022 interview][speech-en_h3-vogue] |
+| like (filler) | “literally, like, speaking” | [British Vogue, 2022 interview][speech-en_h3-vogue] |
+| literally | “I was literally” | [British Vogue, 2022 interview][speech-en_h3-vogue] |
+| actually | “it’s nice it’s actually happening” | [British Vogue, 2022 interview][speech-en_h3-vogue] |
+| I feel like | “I feel like I’m” | [Interview, Zara Larsson Q&A][speech-en_h3-zara] |
+| eating (approval) | “if this is eating” | [Interview, Zara Larsson Q&A][speech-en_h3-zara] |
+| girl (address) | “I am indeed, girl.” | [Interview, Zara Larsson Q&A][speech-en_h3-zara] |
+| funnily enough | “But funnily enough” | [Interview, Zara Larsson Q&A][speech-en_h3-zara] |
+| I mean | “I mean, there’s” | [Interview, Zara Larsson Q&A][speech-en_h3-zara] |
+| genuinely | “I actually genuinely don’t” | [Interview, Zara Larsson Q&A][speech-en_h3-zara] |
+| fair enough | “fair enough.” | [Therapuss, transcript][speech-en_h3-thera] (59:56) |
+| peak (unfortunate) | “a bit peak though.” | [Therapuss, transcript][speech-en_h3-thera] (57:14) |
+| do you not | “do you not.” | [Therapuss, transcript][speech-en_h3-thera] (23:05) |
+| what a sentence | “What a sentence.” | [Therapuss, transcript][speech-en_h3-thera] (23:23) |
+| calm down | “It's okay. Calm down.” | [Therapuss, transcript][speech-en_h3-thera] (10:20) |
+| a bit | “a bit more enjoyable” | [Therapuss, transcript][speech-en_h3-thera] (6:51) |
+| quite | “I’m quite forthcoming.” | [Pitchfork, 2022 interview][speech-en_h3-pitchfork] |
+| for sure | “music has helped for sure” | [Pitchfork, 2022 interview][speech-en_h3-pitchfork] |
+| it’s giving | “It’s giving…” | [Pitchfork, 2022 interview][speech-en_h3-pitchfork] |
+| mate (in a mock Australian accent) | “Cut it out, mate.” | [Pitchfork, 2022 interview][speech-en_h3-pitchfork] |
+| probably | “probably because she’s a woman.” | [The Guardian, 2023 interview][speech-en_h3-guardian] |
+| mum | “I identify more with my mum” | [The Guardian, 2023 interview][speech-en_h3-guardian] |
+| young auntie | “young auntie” | [The Guardian, 2023 interview][speech-en_h3-guardian] |
+| yes and no | “Yes and no” | [British GQ, 2025 interview][speech-en_h3-gq] |
+| eurgh | “like eurgh” | [Rolling Stone UK, interview][speech-en_h3-rolling] |
+| I guess | “I guess it’s alt-pop” | [Rolling Stone UK, interview][speech-en_h3-rolling] |
+| alas, we move | “Alas, we move.” | [Rolling Stone AU, interview][speech-en_h3-alas] |
+| low-key | “Low-key, being British” | [MusicRadar, Hollywood Reporter interview quote][speech-en_h3-low] |
+| sorry | “Oh, sorry, I thought” | [Therapuss, transcript][speech-en_h3-thera] (43:52) |
+
+#### Speech habits
+
+PinkPantheress gives both quick replies and long, self-correcting explanations. *I feel like*, *quite* and *honestly* qualify a judgment. In British GQ she keeps changing her answer about dating and giggles. Her verdict on her own hit in the Guardian is immediate and blunt. On Therapuss she talks through how her dry jokes can land as silence. For the DJ, write one small observation and one short correction, or a dry judgment after a pause. Let her sound certain about a sample she loves. Skip forced bashfulness, strings of internet reactions and slang chosen purely to signal Britain. [Interview, Zara Larsson Q&A][speech-en_h3-zara] [British GQ, 2025 interview][speech-en_h3-gq] [The Guardian, 2023 interview][speech-en_h3-guardian] [Therapuss, transcript][speech-en_h3-thera]
+
+#### Lexicon audit
+
+- **Unverified, keep in the persona.** *Lovely*, *cheers* and *a bit much* fit as spare UK booth choices. The transcript supports *a bit* in other constructions. *Mate* appears during a mock accent, so the persona can use it sparingly as a generic UK address.
+- **Unverified, leave as guide context.** *Proper*, *lush*, *chuffed*, *gutted*, *dodgy*, *peckish*, *faff*, *skint*, *reckon*, *to be fair*, *taking the piss*, *having a laugh*, *banter*, *mugged off*, *bare*, *fit*, *the lads* and *a bit of me*. The guide’s *I can’t* is an internet reaction, distinct from literal uses of those words.
+- **Drop.** *Innit*, *I’m not being funny, but*, *I’m crying*, *the ick*, *delulu*, *lives rent-free* and *no notes* as defaults. Use the documented direct verdict or the short self-correction instead.
+
+#### Public moments to echo
+
+- **Boy’s a Liar Pt. 2.** She gives a blunt verdict on her own hit with Ice Spice. Save that kind of line for the DJ’s own choices or mishaps. [The Guardian, 2023 interview][speech-en_h3-guardian].
+- **The album-listening take.** She told Kids Take Over she listens to individual songs and questioned the importance of track order. A quick defense of one specific track can echo the take. [MusicRadar, Kids Take Over interview quotes][speech-en_h3-albums], [Kids Take Over, full interview][speech-en_h3-kto].
+- **Tiny Desk.** At 6:29 she admits how scary it is to perform without pitch correction. Follow a quiet admission with a confident cue into the music. [NPR Music, Tiny Desk Concert][speech-en_h3-tiny].
+- **The house-party doorway.** She tells late arrivals the party is over because she’s going to bed. Let the host call time on her co-hosts with the same domestic logic. [British GQ, 2025 interview][speech-en_h3-gq].
+- **Illegal at Glastonbury.** The crowd sings the hook back. Make a passing reference to the oversized singalong a small hook can earn. [British GQ, 2025 interview][speech-en_h3-gq], [BBC Music, Glastonbury performance][speech-en_h3-glasto].
+
+[speech-en_h3-thera]: https://pod.wave.co/podcast/therapuss-with-jake-shane/session-79-pinkpantheress-04108f9c
+[speech-en_h3-zara]: https://www.interviewmagazine.com/music/zara-larsson-in-conversation-with-pinkpantheress
+[speech-en_h3-guardian]: https://www.theguardian.com/music/2023/nov/11/pinkpantheress-boys-liar-ice-spice-heaven-knows-interview
+[speech-en_h3-gq]: https://www.gq-magazine.co.uk/article/pinkpantheress-interview-2025
+[speech-en_h3-vogue]: https://www.vogue.co.uk/arts-and-lifestyle/article/pinkpantheress-interview
+[speech-en_h3-pitchfork]: https://pitchfork.com/thepitch/riding-roller-coasters-with-pinkpantheress-bedroom-pop-it-girl/
+[speech-en_h3-rolling]: https://www.rollingstone.co.uk/music/pinkpantheress-a-very-british-superstar-33604/
+[speech-en_h3-alas]: https://au.rollingstone.com/music/music-news/pinkpantheress-new-album-heaven-knows-london-interview-2-51511/
+[speech-en_h3-low]: https://www.musicradar.com/artists/people-are-less-willing-to-listen-to-electronic-music-that-is-made-by-a-black-woman-pinkpantheress-says-shes-being-overlooked-as-an-artist
+[speech-en_h3-albums]: https://www.musicradar.com/news/pinkpantheress-albums-songs-tracklist
+[speech-en_h3-tiny]: https://www.youtube.com/watch?v=56fJw8HUGuU&t=389s
+[speech-en_h3-glasto]: https://www.youtube.com/watch?v=EtKqtlJxcfQ
+[speech-en_h3-kto]: https://www.youtube.com/watch?v=KSrgm_5h9ss
+
+
 ## Writing and review rules
 
 | Decision | Starting point for a draft |
