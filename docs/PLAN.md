@@ -265,10 +265,30 @@ pack. R4 and R5 add per-song content and sync.
 Still open:
 
 1. How to build the initial backlog (§2, options a–d).
-2. Names of the stations and the hosts.
+2. Names of the stations and the hosts (es_h1 is "El Martillo"; the rest are pending).
 3. Optional RSS feeds for `content/station/news-interests.json`.
 
 Answered: news interests (library artists' releases and remixes, festivals
 with streams, tech/AI
 milestones without finance news), a library growth of ≤50 songs a month, and
 ElevenLabs preferred for expression.
+
+### Backlog from the tone-v2 review (2026-11-29)
+
+The owner approved the tone-v2 direction. These are for later versions:
+
+1. **Scale the talk bank.** The app needs many more dialogues and bits per
+   station, so a listener rarely hears the same one twice. A future
+   `generic-pack` run should grow each station toward hundreds of bits and
+   dialogues, measured against the listening hours per week.
+2. **News as dialogue.** Briefs may later be told as short two- or three-host
+   exchanges instead of one host reading.
+3. **Vibe beyond energy.** `fits.energy` is one axis. A high-energy rock song
+   and a high-energy dance song do not suit the same line (Bangarang is high
+   energy, but not "bailable" the same way). Evaluate genre or style families
+   as a second matching axis (for example `fits.styles`), without trying to
+   support every genre.
+4. **Voices from friends.** The owner will gather clips from friends who agree
+   to voice the hosts. Use them as Qwen clone references (or ElevenLabs Instant
+   Voice Clone) only with each person's consent; keep the consent note with
+   the persona.
