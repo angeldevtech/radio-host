@@ -72,7 +72,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Wepa. Si cantaste el coro mal, tranquilo, aquí fuimos dos. Bueno, tres. Ella no, ella canta brutal.",
+    "text": "Acho, yo tenía un comentario. Me quedé escuchando y se me olvidó. Mejor pa' todos, mano.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -116,7 +116,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Y el que dijo que esa no le gustaba se la sabía completita. Te vi, ¿eh? Te vi.",
+    "text": "Y el que dijo que esa no le gustaba ni tocó el botón de saltar. Te vi, ¿eh? Te vi.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -130,6 +130,52 @@
     "tags": [],
     "created_at": "2026-11-30T03:00:00Z",
     "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N5SW0BMQTKXJZKSSEEK3JT",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Uf. Esa terminó y me quedé mirando por la ventana como si estuviera en el video, loco.",
+    "fits": { "energy": [1, 2] },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T02:55:37Z",
+    "created_by": "sample:generic-fits",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N5SW43Y4KXCPBTP1FWKMBA",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Acho, esa me puso a marcar el ritmo con los dedos. Ya hice más que el de la consola en todo el turno.",
+    "fits": { "energy": [3, 3] },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T02:55:37Z",
+    "created_by": "sample:generic-fits",
     "supersedes": null
   }
 ]

@@ -27,7 +27,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Alright, I'm done talking. My snacks are calling and the music been patient with me.",
+    "text": "Aight, back to the music. I got chips to eat and y'all don't need to hear that in stereo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -93,7 +93,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Back to it. Turn it up. Already.",
+    "text": "Back to it. Lock in. Already.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -107,6 +107,52 @@
     "tags": [],
     "created_at": "2026-11-30T03:00:00Z",
     "created_by": "sample:tone-v2",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N5SWKHPGZBCR5C77ZVXR3C",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I'ma put something soft on, nephew. Let your shoulders come down a little.",
+    "fits": { "energy": [1, 2] },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T02:55:37Z",
+    "created_by": "sample:generic-fits",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8N5SWQB2KMVGK1WQT305ZQR",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Back to it. Steady groove next. Let it ride.",
+    "fits": { "energy": [3, 3] },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-11-30T02:55:37Z",
+    "created_by": "sample:generic-fits",
     "supersedes": null
   }
 ]
