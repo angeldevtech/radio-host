@@ -7,7 +7,7 @@ from importlib import metadata
 import json
 import math
 import os
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import platform
 import random
 import sys
@@ -119,7 +119,11 @@ def load_refs(manifest):
     for host, config in selection.items():
         if host in overrides:
             entry = overrides[host]
-            path = (manifest.parent / entry["wav"]).resolve()
+            value = entry["wav"]
+            windows = PureWindowsPath(value)
+            if os.name != "nt" and windows.is_absolute() and len(windows.drive) == 2:
+                value = Path("/mnt", windows.drive[0].lower(), *windows.parts[1:])
+            path = (manifest.parent / value).resolve()
             transcript = entry["text"].strip()
             if not transcript:
                 raise ValueError(f"Empty reference transcript for {host}")
@@ -173,7 +177,7 @@ def process_audio(path, listen_path):
         preview.ffmpeg("-i", str(listen_path), "-af", f"volume=-{overshoot + 0.05}dB",
                        "-c:a", "pcm_s16le", str(corrected))
         corrected.replace(listen_path)
-        measured = preview.loudness(preview.ffmpeg("-i", str(listen_path), "-af", "loudnorm" + measure,
+        measured = preview.loudness(preview.ffmpeg("-i", str(listen_path), "-af", target + measure,
                                                    "-f", "null", "-"))
     opus = listen_path.with_suffix(".ogg")
     try:
@@ -255,25 +259,47 @@ def render_take(synthesize, mode, refs, out, case, seed):
     }
 
 
+def render_set(synthesize, mode, refs, out, cases, seed, metadata, started):
+    out.mkdir(parents=True, exist_ok=True)
+    result = dict(metadata, mode=mode, takes=[], failures=[])
+    mode_start = perf_counter()
+    for case in cases:
+        try:
+            take = render_take(synthesize, mode, refs, out, case, seed)
+        except InvalidAudio as error:
+            result["failures"].append(str(error))
+            print(error, flush=True)
+        else:
+            result["takes"].append(take)
+            print(f"{take['host']}/{take['take']}: {take['rtf']:.3f} RTF", flush=True)
+        result["mode_wall_seconds"] = perf_counter() - mode_start
+        result["wall_seconds"] = perf_counter() - started
+        (out / "metrics.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+                                          encoding="utf-8")
+    return bool(result["failures"])
+
+
 def main(model, revision, slug, modes, seed, load, packages, **runtime):
     parser = argparse.ArgumentParser(description=f"Render the Radio clone benchmark with {model}.")
-    parser.add_argument("--mode", choices=modes, default=modes[0])
+    parser.add_argument("--mode", choices=(*modes, "both"), default=modes[0])
     parser.add_argument("--references", type=Path, help="JSON map of host IDs to wav and text")
     parser.add_argument("--out", type=Path, help="Override the output directory")
     parser.add_argument("--seed", type=int, default=seed)
     args = parser.parse_args()
     refs = load_refs(args.references)
     cases = list(fixed_set())
-    suffix = "" if args.mode == "continuation" else f"-{args.mode}"
-    out = (args.out or OUT / "tts-bench" / (slug + suffix)).resolve()
-    out.mkdir(parents=True, exist_ok=True)
+    chosen = modes if args.mode == "both" else (args.mode,)
+    if args.out and len(chosen) > 1:
+        parser.error("Use a single mode when overriding --out.")
 
     with gpu_lock():
+        print("Checking CUDA sm_120 and BF16", flush=True)
         assert torch.cuda.get_device_capability() == (12, 0)
         assert "sm_120" in torch.cuda.get_arch_list() and torch.cuda.is_bf16_supported()
         assert (torch.ones(1, device="cuda", dtype=torch.bfloat16) + 1).item() == 2
         torch.cuda.reset_peak_memory_stats()
         seed_all(args.seed)
+        print(f"Loading {model} ({args.mode})", flush=True)
         started = perf_counter()
         with peak_rss() as load_ram:
             synthesize = load()
@@ -281,29 +307,22 @@ def main(model, revision, slug, modes, seed, load, packages, **runtime):
         loaded = perf_counter()
         versions = {package: metadata.version(package) for package in
                     ("torch", "torchaudio", "numpy", "soundfile", *packages)}
-        result = {
-            "model": model, "revision": revision, "mode": args.mode,
+        common = {
+            "model": model, "revision": revision,
             "runtime_versions": dict(versions, python=platform.python_version(),
                                      platform=platform.platform(), cuda=torch.version.cuda, **runtime),
             "cold_load_s": loaded - started, "load_peak_ram_mib": load_ram[0] / MIB,
             "load_peak_vram_mib": torch.cuda.max_memory_allocated() / MIB,
             "references": {host: dict(ref, wav=artifact_path(Path(ref["wav"])))
                            for host, ref in refs.items()},
-            "takes": [], "failures": [],
         }
-        print(f"{model} loaded in {result['cold_load_s']:.2f}s ({args.mode})", flush=True)
-        for case in cases:
-            try:
-                take = render_take(synthesize, args.mode, refs, out, case, args.seed)
-            except InvalidAudio as error:
-                result["failures"].append(str(error))
-                print(error, flush=True)
-            else:
-                result["takes"].append(take)
-                print(f"{take['host']}/{take['take']}: {take['rtf']:.3f} RTF", flush=True)
-            result["wall_seconds"] = perf_counter() - started
-            (out / "metrics.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
-                                              encoding="utf-8")
+        print(f"{model} loaded in {common['cold_load_s']:.2f}s", flush=True)
+        failed = False
+        for mode in chosen:
+            suffix = "" if mode == "continuation" else f"-{mode}"
+            out = (args.out or OUT / "tts-bench" / (slug + suffix)).resolve()
+            print(f"Rendering {mode} into {out}", flush=True)
+            failed |= render_set(synthesize, mode, refs, out, cases, args.seed, common, started)
         del synthesize
         torch.cuda.empty_cache()
-    return int(bool(result["failures"]))
+    return int(failed)

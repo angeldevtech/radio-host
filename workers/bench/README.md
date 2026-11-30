@@ -13,8 +13,14 @@ Install `psutil` alongside the engine dependencies. For Ming, check out
 `c88c023ea6ccc08fd1e7a1d289cb6246c21deff1` in the venv's `upstream` directory.
 For dots.tts under WSL, use `/mnt/d` paths, Python 3.12 and Linux FFmpeg.
 
-Use the engine's venv Python for each command and repeat with
-`--mode ref-only` to test audio-only conditioning.
+The native VoxCPM2 environment used `voxcpm==2.0.3 --no-deps` with
+`transformers==4.57.6`, `huggingface_hub`, `librosa`, `soundfile`,
+`pydantic`, `safetensors`, `einops`, `psutil`, and `tqdm` on top of
+CUDA PyTorch and torchaudio. The benchmark uses eager inference with the
+optional denoiser and text normalization disabled.
+
+Use the engine's venv Python for each command. `--mode ref-only` tests
+audio-only conditioning and `--mode both` runs both modes with one model load.
 
 ```text
 python workers/bench/voxcpm2/run.py
@@ -24,8 +30,9 @@ python workers/bench/dots/run.py
 
 All six hosts default to `./out/preview-v1/<host>/ref.wav`
 and the adjacent `ref.txt`. Pass `--references hosts.json` to override one or
-more hosts. Only use recordings approved for cloning. Paths are relative to
-the manifest or absolute in the runtime's filesystem.
+more hosts. Only use recordings approved for cloning. WAV paths can be
+relative to the manifest or absolute. WSL also accepts Windows drive paths
+in the manifest when those drives are mounted under `/mnt`.
 
 ```json
 {
@@ -40,6 +47,7 @@ Use `--out` for a fresh output folder with new reference recordings.
 Metrics include input hashes, synchronized generation time including any
 retry, peak PyTorch CUDA allocation, sampled process RSS, measured loudness
 and 32 kbps Opus size. First takes include any lazy runtime initialization.
+With `--mode both`, both reports record the same model load.
 
 VoxCPM2 applies natural-language direction with isolated reference audio.
 Ming uses an inline laugh in English. Its reference-only mode conditions on a
