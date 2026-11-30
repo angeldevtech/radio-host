@@ -79,6 +79,7 @@ fn validates_the_content_fixtures() {
         "song_target",
         "invalid_targets",
         "identity_key",
+        "invalid_energy",
     ] {
         assert!(
             diagnostics
@@ -197,6 +198,11 @@ fn manifest_track(title: &str, languages: &[&str], genres: &[&str]) -> LibraryTr
         version: None,
         duration_ms: 1000,
         recording_mbid: None,
+        energy: None,
+        moods: Vec::new(),
+        bpm: None,
+        vocal_type: None,
+        explicit: None,
         metadata_source: Default::default(),
         youtube_id: None,
         filename_title: None,
@@ -454,6 +460,8 @@ fn scan_and_ingest_resolve_identity_without_guessing_and_merge_aliases() {
         .find(|track| track.track.key == resolved_key)
         .unwrap();
     assert_eq!(resolved.genres, ["Electronic"]);
+    assert_eq!(resolved.energy, Some(5));
+    assert_eq!(resolved.moods, ["energetic", "playful"]);
     assert_eq!(coverage.needs_identity.len(), 1);
     assert_eq!(
         coverage.needs_identity[0].provisional_key,

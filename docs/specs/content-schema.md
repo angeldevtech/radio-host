@@ -57,11 +57,34 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_h3`, `en_h1`,
 | `lang` | BCP 47; default `es-419`. |
 | `text` | Plain text, spoken as written. Numbers and acronyms are spelled the way they should be said when that is ambiguous. No SSML. Optional delivery tags from this closed set only: `[laughs]`, `[whispers]`, `[excited]`, `[sighs]`, `[pause]`; at most 2 per segment. Tags do not count toward the length limit. Length limit by kind (below). |
 | `targets` | `tracks`: track keys (1 for intro/outro/trivia, 2 for bridge). `slot`: generic slot id. Both empty for news, station_id and bit. |
+| `fits` | Optional adjacent-track constraints for generic lines, IDs, bits and dialogue. An omitted or null value is neutral. |
 | `facts` | Required for `trivia`, `news` and `bridge`; each has ≥1 `sources` URL and `checked_at`. `volatile: true` for awards, charts and "latest" claims (refreshed after 30 days). |
 | `confidence` | `high` / `medium` / `low`. `low` is never rendered. |
 | `status` | `draft` → `approved` → (`superseded` / `rejected`). Routines write `draft`; CI or the studio promote it. Auto-approve: `high` confidence plus validate pass. |
 | `expires_at` | Required for `news` (default: published date + 48 h). |
 | `max_plays` | `news`: 3. Otherwise `null`. |
+
+Use `fits` for lines that describe the adjacent song, including `next_up`,
+`just_played`, `back_to_music`, and bits or IDs that refer to dancing or
+the music's energy. Sentio tests `just_played` against the previous track
+and `next_up` and `back_to_music` against the next track. Use the next
+track for fitted bits, IDs, and generic dialogue outside those slots.
+
+```json
+{ "energy": [4, 5], "moods": ["playful"], "not_moods": ["sad"] }
+```
+
+Each member can be omitted or set to null. The energy range is inclusive
+and must satisfy `1 <= min <= max <= 5`. If `moods` is supplied, at least
+one label must match. If `not_moods` is supplied, none may match. Mood
+comparisons ignore case and surrounding whitespace. All supplied
+constraints must pass. When track energy is missing, only neutral segments
+or segments with a range covering 3 are eligible, and mood constraints
+still apply.
+
+Keep most generic lines energy-neutral. Dance and party lines need
+`"energy": [4, 5]`. Use a lower range such as `[1, 2]` for mellow or sad
+lines. Keep references to the previous and next song consistent with the slot.
 
 Use `release` for release dates, albums, and release context. Other song
 fact categories include `recording`, `chart`, `award`, `sample`, `cover`,
@@ -96,7 +119,8 @@ defamatory material.
   languages. Ingest uses the library manifest to determine eligibility.
 - `coverage.json` reports `intro`, `outro`, `trivia`, `release_trivia` (a
   subset of `trivia`), `distinct_facts` (unique trivia claims), and `missing`
-  (how many segments would complete that station's minimum).
+  (how many segments would complete that station's minimum). Track entries
+  can also carry `energy` and `moods` from the manifest or identity override.
 - Within a station, active segments for the same track must use different
   claims. Quote at most a few words of lyrics.
 
@@ -127,8 +151,10 @@ defamatory material.
 Save this example as `identity/yt-v1_cR2XilcGYOo.json`. Replace the colon
 in the provisional key with an underscore to form the filename. Preserve
 artist order and provide one artist per array element. Optional fields are
-`album`, `year`, `genres` and `languages`. The override must have at least
-one HTTP(S) source URL and a `YYYY-MM-DD` check date. Confidence uses the
+`album`, `year`, `genres`, `languages`, `energy` (integer 1–5), and
+`moods` (array of strings normalized as in the library manifest). Omitted
+or null `energy` and `moods` preserve values already scanned. The override
+must have at least one HTTP(S) source URL and a `YYYY-MM-DD` check date. Confidence uses the
 segment enum. High and medium confidence overrides resolve tracks during
 ingest. Low confidence leaves the track in the queue. Complete tags take
 precedence when they are available.

@@ -6,6 +6,7 @@
     "persona": "en_h1",
     "lang": "en-US",
     "text": "Time for more music.",
+    "fits": { "energy": [0, 5] },
     "targets": {
       "tracks": [],
       "slot": "next_up"
@@ -22,6 +23,7 @@
     "persona": "en_h1",
     "lang": "en-US",
     "text": "The same ID has separate dialogue.",
+    "fits": { "energy": [5, 4] },
     "targets": {
       "tracks": [],
       "slot": "next_up"

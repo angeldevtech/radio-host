@@ -28,6 +28,9 @@ Pending play counts stay on the device until the server acknowledges them.
 
 ## Catalog
 
+Catalog entries can carry the segment's optional [`fits` constraints](content-schema.md#segment)
+for matching against adjacent track metadata. The embedded pack uses the same field.
+
 ```json
 {
   "schema_version": 1,

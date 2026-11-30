@@ -41,6 +41,7 @@ pub fn build<'a>(
                 persona: segment.persona.clone(),
                 tracks: segment.targets.tracks.clone(),
                 slot: segment.targets.slot.clone(),
+                fits: segment.fits.clone(),
                 clip: clip.hash.clone(),
                 bytes: clip.bytes,
                 duration_ms: clip.duration_ms,
@@ -120,13 +121,17 @@ mod tests {
 
     #[test]
     fn builds_only_playable_segments_with_clips_sorted_by_id() {
-        let segments = [
+        let mut segments = [
             segment("z", Status::Approved, Confidence::High),
             segment("a", Status::Approved, Confidence::Medium),
             segment("draft", Status::Draft, Confidence::High),
             segment("low", Status::Approved, Confidence::Low),
             segment("unrendered", Status::Approved, Confidence::High),
         ];
+        segments[1].fits = Some(crate::model::SegmentFits {
+            energy: Some([4, 5]),
+            ..Default::default()
+        });
         let clips = ["a", "z", "draft", "low"]
             .into_iter()
             .map(|id| (id.to_owned(), clip("sha256:shared")))
@@ -146,6 +151,7 @@ mod tests {
         assert_eq!(entry.clip, "sha256:shared");
         assert_eq!(entry.bytes, 3200);
         assert_eq!(entry.duration_ms, 800);
+        assert_eq!(entry.fits.as_ref().unwrap().energy, Some([4, 5]));
     }
 
     #[test]

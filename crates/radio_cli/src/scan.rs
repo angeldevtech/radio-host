@@ -5,10 +5,12 @@ use std::time::Instant;
 
 use lofty::config::ParseOptions;
 use lofty::file::{AudioFile, TaggedFileExt};
+use lofty::ogg::tag::VorbisComments;
 use lofty::probe::Probe;
-use lofty::tag::{Accessor, ItemKey, Tag};
+use lofty::tag::{Accessor, ItemKey, Tag, TagType};
 use radio_core::identity::{deduplicate, parse_filename};
 use radio_core::model::{LibraryManifest, LibraryTrack, MetadataSource};
+use radio_core::track_fit::{normalize_moods, valid_energy};
 use radio_core::track_key::{provisional_key, track_key};
 use serde::Serialize;
 use walkdir::WalkDir;
@@ -216,6 +218,17 @@ fn read_track(path: &Path, stats: &mut Stats) -> Result<Option<LibraryTrack>> {
             .find(|values| !values.is_empty())
             .unwrap_or_default()
     };
+    let comments = audio
+        .tag(TagType::VorbisComments)
+        .cloned()
+        .map(VorbisComments::from);
+    let comment = |key| {
+        comments
+            .as_ref()
+            .and_then(|tag| tag.get(key))
+            .map(str::trim)
+            .filter(|value| !value.is_empty())
+    };
     let duration_ms = u64::try_from(audio.properties().duration().as_millis())?;
     let needs_identity = title.is_none() || artists.is_empty();
     let title = title.unwrap_or_else(|| filename.title.clone());
@@ -241,6 +254,19 @@ fn read_track(path: &Path, stats: &mut Stats) -> Result<Option<LibraryTrack>> {
         version: None,
         duration_ms,
         recording_mbid: first(ItemKey::MusicBrainzRecordingId),
+        energy: comment("ENERGY")
+            .and_then(|value| value.parse().ok())
+            .filter(|&value| valid_energy(value)),
+        moods: normalize_moods(comments.iter().flat_map(|tag| tag.get_all("MOOD"))),
+        bpm: comment("BPM")
+            .and_then(|value| value.parse::<f64>().ok())
+            .filter(|value| value.is_finite() && *value > 0.0),
+        vocal_type: comment("VOCAL_TYPE").map(str::to_owned),
+        explicit: match comment("EXPLICIT") {
+            Some("1") => Some(true),
+            Some("0") => Some(false),
+            _ => None,
+        },
         metadata_source,
         youtube_id: filename.youtube_id,
         filename_title: Some(filename.title),
