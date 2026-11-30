@@ -19,6 +19,14 @@ The native VoxCPM2 environment used `voxcpm==2.0.3 --no-deps` with
 CUDA PyTorch and torchaudio. The benchmark uses eager inference with the
 optional denoiser and text normalization disabled.
 
+The Windows SOAR run used `dots.tts==0.3.1` with its dependencies except
+Gradio and WeTextProcessing. Pynini, required by WeTextProcessing, has no
+usable Windows wheel. In the benchmark venv's `dots_tts/utils/text.py`,
+the two `tn.*.normalizer` imports were moved into their respective
+`get_*_text_normalizer` functions and those functions' return annotations
+were removed. The fixed set uses the upstream default of normalization
+disabled. The full dependency set can be installed under WSL.
+
 Use the engine's venv Python for each command. `--mode ref-only` tests
 audio-only conditioning and `--mode both` runs both modes with one model load.
 
