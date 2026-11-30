@@ -1,0 +1,384 @@
+{
+  "track": {
+    "key": "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b",
+    "artists": [
+      "Red Hot Chili Peppers"
+    ],
+    "title": "Can't Stop",
+    "album": "By the Way",
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8NB669G4KWXDXKK0SY8NGQZ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Ese riff amaga, insiste, y cuando entra el bajo ya te tiene. Red Hot Chili Peppers, «Can't Stop».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB66DAY46RGDEWF7WC0A5W",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Eso fue «Can't Stop». Mami, yo la puse por el bajo y acabé haciendo la guitarra con la boca. Aquí no se le puede confiar un micrófono a nadie.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB66H3962WWN2KRDQRKH45",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Can't Stop» salió en By the Way, del dos mil dos. Pones el disco y cuando toca esta, hasta el que iba a dormir se queda pa' oír el riff.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Can't Stop» aparece en By the Way, álbum de 2002 de Red Hot Chili Peppers.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/cant-stop/948438400?at=10l8JW&ct=hatenablog&i=948438478&uo=4",
+            "https://musicbrainz.org/release/56e06865-d917-4342-af48-828eb21ff740",
+            "https://www.loudersound.com/bands-artists/how-red-hot-chili-peppers-made-by-the-way"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB66MW24VFKWFFMFKEES7F",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "El video se inspira en un artista que hacía esculturas de un minuto con gente y cosas de la casa. Imagínate explicar que te pagaron por quedarte quieto con un balde en la cabeza.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Can't Stop» se inspira en las esculturas de un minuto del artista austriaco Erwin Wurm.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=8DyziWtkfBw",
+            "https://artsandculture.google.com/asset/can%E2%80%99t-stop-%E2%80%93-red-hot-chili-peppers-erwin-wurm/AwF0G5QMFSjw3w?hl=en",
+            "https://www.studiointernational.com/erwin-wurm-interview-new-work-exhibition-galerie-thaddaeus-ropac/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB66RK9Q98QYJXV9V70QS8",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "La producción es de Rick Rubin. Yo agradezco que dejaran esa guitarra seca ahí al frente. Hace un par de cortes y te marca el ritmo sola.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Rick Rubin produjo «Can't Stop» en las sesiones de By the Way.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.loudersound.com/bands-artists/how-red-hot-chili-peppers-made-by-the-way",
+            "https://www.rhcpsessions.com/cant-stop",
+            "https://musicbrainz.org/release/56e06865-d917-4342-af48-828eb21ff740"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB66W93RGDZG5P2122PAR7",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Deja que la guitarra haga lo suyo. Yo no le voy a hablar encima a ese riff. Red Hot Chili Peppers, «Can't Stop». Zumba.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB6701ERN5AA2EP3STFZVQ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Red Hot Chili Peppers. «Can't Stop». That little guitar chop. Lock in.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB673S85G1J5HFZV4ZCYED",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was «Can't Stop». Cuz, I could listen to that guitar and bass argue all afternoon. They got better points than anybody on this show.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB677HZV9RN603DYR543CC",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "It's on By the Way from twenty oh two. I like that you can be a few songs into the album, perfectly calm, and then it hands you this.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Can't Stop» aparece en By the Way, álbum de 2002 de Red Hot Chili Peppers.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/cant-stop/948438400?at=10l8JW&ct=hatenablog&i=948438478&uo=4",
+            "https://musicbrainz.org/release/56e06865-d917-4342-af48-828eb21ff740",
+            "https://www.loudersound.com/bands-artists/how-red-hot-chili-peppers-made-by-the-way"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB67BAD1TT1BR057638Y85",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The video borrowed from an artist's one-minute sculptures. People pose with stuff like buckets. I been standing around with a laundry basket for years. Nobody offered me a gallery.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de «Can't Stop» se inspira en las esculturas de un minuto del artista austriaco Erwin Wurm.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=8DyziWtkfBw",
+            "https://artsandculture.google.com/asset/can%E2%80%99t-stop-%E2%80%93-red-hot-chili-peppers-erwin-wurm/AwF0G5QMFSjw3w?hl=en",
+            "https://www.studiointernational.com/erwin-wurm-interview-new-work-exhibition-galerie-thaddaeus-ropac/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB67F4GSF37WZ5R2ES338E",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Rick Rubin produced this. I'm partial to the bits where the guitar stops just long enough for you to hear what the bass is up to.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Rick Rubin produjo «Can't Stop» en las sesiones de By the Way.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.loudersound.com/bands-artists/how-red-hot-chili-peppers-made-by-the-way",
+            "https://www.rhcpsessions.com/cant-stop",
+            "https://musicbrainz.org/release/56e06865-d917-4342-af48-828eb21ff740"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB67K4CAX1VRA70H3NZT8F",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Can't Stop». Put that guitar right up front. Yeah.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4dd673d36aa4b5c69608b0403a4e96a8dbebfa46bf8cd49798d1e69097a8df2b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "track": {
+    "key": "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566",
+    "artists": [
+      "Far East Movement",
+      "The Cataracs",
+      "Dev"
+    ],
+    "title": "Like a G6",
+    "album": "Free Wired",
+    "year": 2010,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8NB627ZRBVVEJ97B5HRQZ61",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Escucha cómo rebota ese bajo seco. Far East Movement, grupo de rap de Los Ángeles, con «Like a G Six». Dale.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB62BTSE46ZX7HMFCH86S2",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Like a G Six». A mí me encanta que el bajo te tiene moviéndote y la voz sigue como si nada. Qué elegante, mami.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB62FNMDMYFKPN0RHMZ2FZ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Like a G Six» está en Free Wired, del dos mil diez. La ponés ahora y el parlante todavía sabe exactamente qué hacer con ese bajo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Like a G6» aparece en Free Wired, álbum de Far East Movement publicado en 2010.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.prnewswire.com/news-releases/far-east-movements-lead-single-like-a-g6-hits-9-at-itunes-and-16-on-billboard-hot-100-103129609.html",
+            "https://www.allmusic.com/album/free-wired-r2020580",
+            "https://musicbrainz.org/release/ed0bc167-77f7-439a-bcc2-05d36a3cb1a2"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB62KE1FC8WYX2EX4D9S77",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ese gancho salió de «Booty Bounce», de Dev, cantante pop de California. Sacaron un pedacito y con eso nos tuvieron a todos haciendo la misma cara en el party.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El gancho cantado por Dev en «Like a G6» procede de su canción «Booty Bounce».",
+          "category": "sample",
+          "volatile": false,
+          "sources": [
+            "https://www.seventeen.com/celebrity/a13863/dev-interview/",
+            "https://en.wikipedia.org/wiki/Like_a_G6"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB62Q5YNNQXWZKSFKHW4GK",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Like a G Six» llegó al número uno del Billboard en dos mil diez. Ese bajo no preguntó si estaba en la lista. Entró, saludó y se quedó.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Like a G6» alcanzó el número uno del Billboard Hot 100 en 2010.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.prnewswire.com/news-releases/far-east-movement-takes-1-spot-on-billboard-hot-100-with-platinum-single-like-a-g6-105504128.html",
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2012/BB-2012-06-02.pdf"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB62TWJXZW9AVDE9F2KTFX",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Drake había tirado una barra de un G Four. Ellos querían subir la apuesta y dijeron G Six. Yo con conseguir asiento de ventana ya estoy hecho, loco.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Far East Movement ideó G6 como una versión más «fly» del avión G4 al que alude Drake en «Forever».",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.usmagazine.com/entertainment/news/far-east-movement-we-are-gunning-for-bobby-flay-20101810/",
+            "https://www.udiscovermusic.com/news/far-east-movement-like-a-g6-spotify-billions-club/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB62YN0V7M9B21NVJW04ZX",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Far East Movement, grupo de rap de Los Ángeles. «Like a G Six». Yo la pongo cuando el jangueo lleva rato diciendo que ya mismo se acaba.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB632HJH7BDWCV05ETQJPV",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "L.A. rap group Far East Movement. «Like a G Six». Low end first.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB6369JCV7SHD0C7ECJNZR",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Like a G Six». I liked how completely unfussed the vocal sounded over all that bass. Slightly rude, actually.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB63A3EC4CDQ5YSZ7375D5",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Like a G Six» was on Free Wired in twenty ten. Play it back and you can hear somebody trying to get one more person into the club on the same guest list.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Like a G6» aparece en Free Wired, álbum de Far East Movement publicado en 2010.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.prnewswire.com/news-releases/far-east-movements-lead-single-like-a-g6-hits-9-at-itunes-and-16-on-billboard-hot-100-103129609.html",
+            "https://www.allmusic.com/album/free-wired-r2020580",
+            "https://musicbrainz.org/release/ed0bc167-77f7-439a-bcc2-05d36a3cb1a2"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB63DS1BBXTVD3VNGBX9M4",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That hook came from «Booty Bounce» by Dev, a California pop singer. Imagine finding out your side bit had become the bit everyone knew.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El gancho cantado por Dev en «Like a G6» procede de su canción «Booty Bounce».",
+          "category": "sample",
+          "volatile": false,
+          "sources": [
+            "https://www.seventeen.com/celebrity/a13863/dev-interview/",
+            "https://en.wikipedia.org/wiki/Like_a_G6"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB63HKPMF14YMX0XSBGRWW",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Number one on the Hot One Hundred. Twenty ten. That bass paid the cover for everybody.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Like a G6» alcanzó el número uno del Billboard Hot 100 en 2010.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.prnewswire.com/news-releases/far-east-movement-takes-1-spot-on-billboard-hot-100-with-platinum-single-like-a-g6-105504128.html",
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2012/BB-2012-06-02.pdf"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB63ND0SSV91154KY02PHA",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Drake mentioned a G Four, so these guys went a little higher and said G Six. That's rap math, cuz. All I need is an aisle seat.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Far East Movement ideó G6 como una versión más «fly» del avión G4 al que alude Drake en «Forever».",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.usmagazine.com/entertainment/news/far-east-movement-we-are-gunning-for-bobby-flay-20101810/",
+            "https://www.udiscovermusic.com/news/far-east-movement-like-a-g6-spotify-billions-club/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB63S9S382PJGX8AS8T7AE",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Like a G Six». I'd leave that one on till the lights come up. Yeah.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4942f14ad82829a7a118999a6611ba01eb5d8b644da93c0dc9d8638cf6ee4566"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    }
+  ]
+}

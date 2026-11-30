@@ -1,0 +1,374 @@
+{
+  "track": {
+    "key": "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44",
+    "artists": [
+      "Arctic Monkeys"
+    ],
+    "title": "Do I Wanna Know?",
+    "album": "AM",
+    "year": 2013,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8NB5E3VV9WJNP7CEQD32FWW",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Bajen el bochinche un segundo. Ese riff entra despacio y se apodera de la sala. Arctic Monkeys, «Do I Wanna Know?»",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5E7KMQ6N3N9X95K2XH09",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ese riff me deja mirando el chat como si estuviera a punto de contestar. Ay, qué papelón. Arctic Monkeys.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5EBBRMVS55KB7KHXPWQK",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Do I Wanna Know?» abre AM, el disco de Arctic Monkeys de dos mil trece. Ponés la primera y ya te dan ganas de apagar la luz.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Do I Wanna Know?» abre AM, el álbum de 2013 de Arctic Monkeys.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://mpg.dominomusic.com/releases/arctic-monkeys/am/deluxe-lp-7-single",
+            "https://musicbrainz.org/release/4f8e7a7b-84a3-4145-900c-df267f887c82"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5EF41Y3YGJKE6YF7NYW1",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "El video arranca con una rayita blanca que se mueve con el riff. De ahí salen figuras enteras. Yo con una raya blanca hago un palito y me doy por bien servida.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de David Wilson empieza con una línea que pulsa con la música y se transforma en figuras animadas.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://thisisdavidwilson.com/portfolio/arctic-monkeys-do-i-wanna-know",
+            "https://directorsnotes.com/2013/06/19/arctic-monkeys-do-i-wanna-know/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5EJTT1AM8N84WCF3WY77",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Hozier hizo su versión en el Live Lounge de la BBC. Ese hombre puede cantar tu contraseña y hacer que suene a que te rompieron el corazón.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Hozier grabó una versión de «Do I Wanna Know?» para BBC Radio 1 en el Live Lounge.",
+          "category": "cover",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=D1pq4sxVS6s",
+            "https://www.gigwise.com/videos/94299/hozier-covers-arctic-monkeys-do-i-wanna-know-in-the-live-lounge/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5EPFQGAAH03GPVMN5HCP",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Esta va de auriculares, loco. Escuchá cómo pisan juntos la guitarra y el bombo. Arctic Monkeys, «Do I Wanna Know?»",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5ET9BRK3WA5KERA2FD8S",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Arctic Monkeys. «Do I Wanna Know?» Slow walk. Heavy boots.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5EY1E8VHQV41C27XRPZ0",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was «Do I Wanna Know?» I like my guitars like that, cuz. Take their time and still get there first.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5F1SARHE89696R666AJZ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Arctic Monkeys put this first on AM in twenty thirteen. Imagine being track two and having to follow that.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "«Do I Wanna Know?» abre AM, el álbum de 2013 de Arctic Monkeys.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://mpg.dominomusic.com/releases/arctic-monkeys/am/deluxe-lp-7-single",
+            "https://musicbrainz.org/release/4f8e7a7b-84a3-4145-900c-df267f887c82"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5F5MJMM552PJMHZBTMFF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The video starts out with one little line pulsing to the music. Then it starts turning into pictures. One line, full shift. Better work ethic than half the booth.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de David Wilson empieza con una línea que pulsa con la música y se transforma en figuras animadas.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://thisisdavidwilson.com/portfolio/arctic-monkeys-do-i-wanna-know",
+            "https://directorsnotes.com/2013/06/19/arctic-monkeys-do-i-wanna-know/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5F9CZRTSXTXC74T3TXQ2",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Hozier covered this in the BBC Live Lounge. I thought I'd got over it in one arrangement. Apparently I needed to be ruined in two.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Hozier grabó una versión de «Do I Wanna Know?» para BBC Radio 1 en el Live Lounge.",
+          "category": "cover",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=D1pq4sxVS6s",
+            "https://www.gigwise.com/videos/94299/hozier-covers-arctic-monkeys-do-i-wanna-know-in-the-live-lounge/"
+          ],
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "take"
+      ],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8NB5FD5S440X7Z1315ANF2H",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Leave room for the riff. It goes round a few times before the voice comes in. Arctic Monkeys, «Do I Wanna Know?»",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:01c8b6efe854a79049d3beb95b79fbc92d8470d913a0d53b3277e932466fec44"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-11-30T04:24:45Z",
+      "created_by": "writer:demo-trivia-a",
+      "supersedes": null
+    }
+  ]
+}
