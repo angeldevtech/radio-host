@@ -71,7 +71,7 @@ what is next.
 - Each station has exactly three recurring hosts. The hosts also read the news.
   For private use, their aliases can channel a real artist's public on-air vibe.
   Host voices are cloned from reference recordings the owner supplies
-  (`out/voice-refs/`, outside git). Never clone an artist from their own recordings.
+  (`out/voice-refs/`, outside git).
   - `es`: a satirical Puerto Rican urbano commentator leads, joined by a man
     with Argentine trap flow and a woman with a playful, flirtatious Puerto Rican style.
   - `en`: a laid-back West Coast OG leads, joined by a Houston-trap side voice
