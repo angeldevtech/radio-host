@@ -13,8 +13,6 @@ check through model shutdown.
 The runner reads the six `ref.wav` and `ref.txt` pairs under
 `.\out\preview-v1`. Pass `--references refs.json`
 to override individual hosts. Paths in the JSON are relative to that file.
-Only use original synthetic recordings or recordings supplied with the speaker's
-consent.
 
 ```json
 {

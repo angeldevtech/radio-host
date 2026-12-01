@@ -22,7 +22,7 @@ the taste faster than rules. Update after every review.
 
 - «El parlante es chico. El escándalo, de tamaño familiar.»
 - The booth poll: who ate the last bread; one asked to mute the mic to chew.
-- «Si no te mueves con esto, mano, llama al médico.»
+- «Si no te mueves con esto, broder, llama al médico.»
 - "Morning. Coffee first. Then the bass."
 - Fiesta Pagana's story told as gossip, and dialogue chemistry in general.
 - The news briefs.
