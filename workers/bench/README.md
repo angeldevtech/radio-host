@@ -174,3 +174,9 @@ VoxCPM2 applies natural-language direction with isolated reference audio.
 Ming uses an inline laugh in English. Its reference-only mode conditions on a
 speaker embedding. SOAR's reference-only mode uses its speaker encoder.
 Unsupported cue controls are recorded in the metrics.
+
+## Blind listening page
+
+`python workers/bench/listen.py` writes `out/tts-bench/listen.html` from every
+`metrics.json` plus the Qwen v1 1.7B Base baseline. Engines are shuffled per
+row; scores (1–5) and notes stay in the browser and export as JSON.
