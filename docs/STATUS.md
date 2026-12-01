@@ -8,7 +8,7 @@ Last updated: 2026-11-29 (station cast and song coverage)
 | R1 core + validate | in review | Rust workspace, v1 models and track keys, validation and coverage, catalog build and diff, read-only metadata scan, and CLI fixtures. |
 | Library identity | in review | Multi-root scan, provisional keys, identity overrides, and a prioritized queue. The private Windows manifest and coverage snapshot are checked in. |
 | Station cast and song coverage | in review | Three hosts per station read news. Coverage now tracks intros, outros, release trivia, and distinct trivia. |
-| R2 voices + render | in progress | Local Qwen voice preview runner compares VoiceDesign and both Base models for the six hosts. Listening results await owner review. See the [local TTS shortlist and benchmark plan](research/sota-tts.md). |
+| R2 voices + render | in progress | Local Qwen voice preview runner compares VoiceDesign and both Base models for the six hosts. Voice cloning benchmark on the local GPU: VoxCPM2, Ming 0.5B, dots.tts SOAR, Fish Drama 3, MOSS-TTS 8B Q8 and LongCat 3.5B rendered the fixed set from the v1 references (`workers/bench/`). The blind listening page awaits owner scores. See the [local TTS shortlist and benchmark plan](research/sota-tts.md). |
 | R3 generic pack | | |
 | R4 trivia routine | in review | Tone-v2 approved in direction by the owner. All 50 demo tracks (Library/Playlist 001) have at least 4 segments per station (47 new tracks: 500 segments, 470 approved; 3 from the tone sample). Review sheets in `docs/review/`. |
 | R5 storage + sync | | |
