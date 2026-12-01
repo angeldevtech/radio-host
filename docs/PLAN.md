@@ -288,7 +288,6 @@ The owner approved the tone-v2 direction. These are for later versions:
    energy, but not "bailable" the same way). Evaluate genre or style families
    as a second matching axis (for example `fits.styles`), without trying to
    support every genre.
-4. **Voices from friends.** The owner will gather clips from friends who agree
-   to voice the hosts. Use them as Qwen clone references (or ElevenLabs Instant
-   Voice Clone) only with each person's consent; keep the consent note with
-   the persona.
+4. **Voices from friends.** The owner supplies recordings of friends who voice
+   the hosts, under `out/voice-refs/` (outside git). They are the clone
+   references for every engine.

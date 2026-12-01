@@ -42,7 +42,7 @@ These apply to all six hosts on both stations. Host-specific voice lives in
 
 ## Repetition caps (per host, per batch)
 
-- A signature filler ("mano", "acho", "posta", "nephew") in at most about one
+- A signature filler ("broder", "acho", "posta", "nephew") in at most about one
   of every four or five lines. Vary with other words from the host's lexicon
   or nothing.
 - One theme must not take over a batch: at most two coffee references per

@@ -52,7 +52,6 @@ what is next.
    and `checked_at`. Content that is not verified is marked
    `"confidence": "low"` and is not rendered. Write nothing defamatory or made
    up about real people. Comedic references to public figures are allowed.
-   Use only voices the owner has the right to use.
 7. **Commits:** conventional, one-line subject (`feat(core): ...`,
    `content(trivia): ...`), optional body of at most a few lines.
 8. **Merges** into `develop` with `git merge --no-ff -m "merge: <branch> into develop"`.
@@ -71,7 +70,8 @@ what is next.
   Sentio's playback logic.
 - Each station has exactly three recurring hosts. The hosts also read the news.
   For private use, their aliases can channel a real artist's public on-air vibe.
-  Use original voice designs. Never clone or imitate a real person's voice.
+  Host voices are cloned from reference recordings the owner supplies
+  (`out/voice-refs/`, outside git). Never clone an artist from their own recordings.
   - `es`: a satirical Puerto Rican urbano commentator leads, joined by a man
     with Argentine trap flow and a woman with a playful, flirtatious Puerto Rican style.
   - `en`: a laid-back West Coast OG leads, joined by a Houston-trap side voice
