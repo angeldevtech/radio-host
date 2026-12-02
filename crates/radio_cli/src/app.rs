@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{input, package, render, scan};
+use crate::{input, package, render, retouch, scan};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -62,6 +62,8 @@ enum Command {
     },
     /// Synthesize station clips and update the render cache.
     Render(Box<render::RenderArgs>),
+    /// Remove dead air from clips already in the render cache. Uses no GPU.
+    Retouch(retouch::RetouchArgs),
     /// Generate a segment ID.
     NewId,
 }
@@ -103,6 +105,7 @@ pub fn run() -> ExitCode {
             scan::run(&music_dirs, library_id, &out, args.json)
         }
         Command::Render(options) => render::run(*options, args.json),
+        Command::Retouch(options) => retouch::run(options, args.json),
         Command::NewId => {
             let id = format!("seg_{}", ulid::Ulid::new());
             if args.json {

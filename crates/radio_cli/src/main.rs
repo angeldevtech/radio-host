@@ -2,6 +2,7 @@ mod app;
 mod input;
 mod package;
 mod render;
+mod retouch;
 mod scan;
 
 fn main() -> std::process::ExitCode {

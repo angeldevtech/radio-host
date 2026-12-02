@@ -1,22 +1,29 @@
 use std::collections::BTreeMap;
 use std::fs::{self, File, OpenOptions};
-use std::io::{ErrorKind, Write};
+use std::io::{BufWriter, ErrorKind, Write};
 use std::path::{Path, PathBuf};
 
 use radio_core::render_cache::RenderCacheIndex;
 
-use crate::{ENGINE, Entry, Result, audio::Encoded, sha256};
+use crate::{Entry, PIPELINE_VERSION, Result, audio, audio::Encoded, sha256};
+
+/// What a new index entry is published under.
+pub(crate) struct Keys {
+    pub render: String,
+    pub source: String,
+    pub engine: String,
+}
 
 pub(crate) struct Cache<'a> {
     root: &'a Path,
     index: RenderCacheIndex,
-    keys: BTreeMap<String, Entry>,
     _lock: File,
 }
 
 impl<'a> Cache<'a> {
     pub fn open(root: &'a Path) -> Result<Self> {
         fs::create_dir_all(root.join("clips"))?;
+        fs::create_dir_all(root.join("sources"))?;
         let lock = OpenOptions::new()
             .read(true)
             .write(true)
@@ -35,30 +42,48 @@ impl<'a> Cache<'a> {
             Err(error) if error.kind() == ErrorKind::NotFound => BTreeMap::new(),
             Err(error) => return Err(error.into()),
         };
-        let keys = index
-            .values()
-            .map(|entry: &Entry| (entry.render_key.clone(), entry.clone()))
-            .collect();
         Ok(Self {
             root,
             index,
-            keys,
             _lock: lock,
         })
     }
 
-    pub fn hit(&self, key: &str) -> Option<&Entry> {
-        let entry = self.keys.get(key)?;
-        if entry.engine != ENGINE
-            || !entry.loudness_lufs.is_finite()
-            || !entry.true_peak_dbtp.is_finite()
-            || entry.true_peak_dbtp > -1.0
-        {
-            return None;
-        }
-        let path = entry.clip_file(self.root)?;
-        let bytes = fs::read(path).ok()?;
-        entry.verify_clip(&bytes).map(|_| entry)
+    pub fn index(&self) -> &RenderCacheIndex {
+        &self.index
+    }
+
+    /// The path of an entry's clip, if the file matches the index.
+    pub fn clip_path(&self, entry: &Entry) -> Result<PathBuf> {
+        entry
+            .clip_file(self.root)
+            .filter(|path| fs::read(path).is_ok_and(|bytes| entry.verify_clip(&bytes).is_some()))
+            .ok_or_else(|| "cached clip is missing or does not match the index".into())
+    }
+
+    /// An entry needs no new post-processing if the requested engine made it,
+    /// or if this pipeline retouched it and there is no source to redo it from.
+    pub fn is_current(&self, entry: &Entry, engine: &str) -> bool {
+        entry.engine == engine
+            || entry.pipeline_version >= Some(PIPELINE_VERSION)
+                && !self.source_path(entry.source_key()).exists()
+    }
+
+    /// A usable clip of this synthesis, preferring one that is current.
+    pub fn find(&self, source_key: &str, engine: &str) -> Option<Entry> {
+        let mut usable: Vec<_> = self
+            .index
+            .values()
+            .filter(|entry| {
+                entry.source_key() == source_key
+                    && entry.loudness_lufs.is_finite()
+                    && entry.true_peak_dbtp.is_finite()
+                    && entry.true_peak_dbtp <= -1.0
+                    && self.clip_path(entry).is_ok()
+            })
+            .collect();
+        usable.sort_by_key(|entry| !self.is_current(entry, engine));
+        usable.first().map(|entry| (*entry).clone())
     }
 
     pub fn associate(&mut self, id: &str, entry: &Entry) -> Result<()> {
@@ -67,14 +92,27 @@ impl<'a> Cache<'a> {
         }) {
             return Ok(());
         }
-        self.index.insert(id.to_owned(), entry.clone());
-        self.keys.insert(entry.render_key.clone(), entry.clone());
+        self.replace(vec![(id.to_owned(), entry.clone())])
+    }
+
+    /// Point several segments at new entries with a single index write.
+    pub fn replace(&mut self, updates: Vec<(String, Entry)>) -> Result<()> {
+        self.index.extend(updates);
         self.save_index()
     }
 
     pub fn invalidate(&mut self, id: &str) -> Result<()> {
         if self.index.remove(id).is_some() {
             self.save_index()?;
+        }
+        Ok(())
+    }
+
+    /// Keep the first copy of the index from before clips were rewritten.
+    pub fn back_up_index(&self, name: &str) -> Result<()> {
+        let backup = self.root.join(name);
+        if !backup.exists() {
+            fs::copy(self.root.join("index.json"), backup)?;
         }
         Ok(())
     }
@@ -86,23 +124,40 @@ impl<'a> Cache<'a> {
         publish(temp, &self.root.join("index.json"))
     }
 
-    pub fn store(&mut self, id: &str, key: String, clip: Encoded) -> Result<Entry> {
+    pub fn source_path(&self, source_key: &str) -> PathBuf {
+        self.root.join("sources").join(format!("{source_key}.wav"))
+    }
+
+    /// Keep the synthesized audio, so later post-processing needs no synthesis.
+    pub fn save_source(&self, source_key: &str, samples: &[f32]) -> Result<()> {
+        let mut temp = tempfile::NamedTempFile::new_in(self.root.join("sources"))?;
+        audio::write_source(BufWriter::new(temp.as_file_mut()), samples)?;
+        publish(temp, &self.source_path(source_key))
+    }
+
+    /// Publish the clip file and return the entry that describes it.
+    pub fn publish_clip(&self, keys: Keys, clip: Encoded) -> Result<Entry> {
         let sha256 = sha256(&clip.bytes);
         let clip_path = PathBuf::from(format!("clips/{sha256}.ogg"));
-        let path = self.root.join(&clip_path);
         let mut temp = tempfile::NamedTempFile::new_in(self.root.join("clips"))?;
         temp.write_all(&clip.bytes)?;
-        publish(temp, &path)?;
-        let entry = Entry {
-            render_key: key,
+        publish(temp, &self.root.join(&clip_path))?;
+        Ok(Entry {
+            render_key: keys.render,
             clip_path,
             duration_ms: clip.duration_ms,
             bytes: clip.bytes.len() as u64,
             sha256,
-            engine: ENGINE.to_owned(),
+            engine: keys.engine,
+            source_key: Some(keys.source),
+            pipeline_version: Some(PIPELINE_VERSION),
             loudness_lufs: clip.loudness_lufs,
             true_peak_dbtp: clip.true_peak_dbtp,
-        };
+        })
+    }
+
+    pub fn store(&mut self, id: &str, keys: Keys, clip: Encoded) -> Result<Entry> {
+        let entry = self.publish_clip(keys, clip)?;
         self.associate(id, &entry)?;
         Ok(entry)
     }

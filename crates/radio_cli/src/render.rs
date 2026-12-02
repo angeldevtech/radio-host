@@ -3,7 +3,7 @@ use std::time::Duration;
 
 use clap::Args;
 use radio_core::validate::Severity;
-use radio_render::{MossOptions, Options, Selection};
+use radio_render::{MossOptions, Options, Selection, SilenceOptions};
 
 use crate::{app::Result, input};
 
@@ -49,6 +49,35 @@ pub struct RenderArgs {
     /// Directory containing legacy takes.json and the MOSS run's WAVs and metrics.
     #[arg(long)]
     legacy_takes: Option<PathBuf>,
+    #[command(flatten)]
+    silence: SilenceArgs,
+}
+
+#[derive(Args)]
+pub struct SilenceArgs {
+    /// Silence threshold, in dB relative to the clip's speech level.
+    #[arg(long, default_value_t = SilenceOptions::default().relative_db, allow_negative_numbers = true)]
+    silence_db: i32,
+    /// Silence kept at the start and end of a clip.
+    #[arg(long, default_value_t = SilenceOptions::default().edge_ms)]
+    silence_edge_ms: usize,
+    /// Compress internal pauses longer than this.
+    #[arg(long, default_value_t = SilenceOptions::default().pause_limit_ms)]
+    pause_limit_ms: usize,
+    /// Length a compressed pause is reduced to.
+    #[arg(long, default_value_t = SilenceOptions::default().pause_keep_ms)]
+    pause_keep_ms: usize,
+}
+
+impl From<SilenceArgs> for SilenceOptions {
+    fn from(args: SilenceArgs) -> Self {
+        Self {
+            relative_db: args.silence_db,
+            edge_ms: args.silence_edge_ms,
+            pause_limit_ms: args.pause_limit_ms,
+            pause_keep_ms: args.pause_keep_ms,
+        }
+    }
 }
 
 pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
@@ -84,6 +113,7 @@ pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
         },
         clip_timeout: Duration::from_secs(args.clip_timeout_secs),
         legacy_takes: args.legacy_takes,
+        silence: args.silence.into(),
     };
     let report = radio_render::run(&options, &content)?;
     if json {
@@ -119,7 +149,7 @@ pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
     Ok(u8::from(!report.ok))
 }
 
-fn default_gpu_lock() -> Result<PathBuf> {
+pub fn default_gpu_lock() -> Result<PathBuf> {
     let cwd = std::env::current_dir()?;
     let parent = cwd.ancestors().find(|p| p.ends_with("radio-worktrees"));
     if let Some(parent) = parent {

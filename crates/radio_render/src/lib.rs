@@ -1,7 +1,9 @@
 mod audio;
 mod cache;
 mod moss;
+mod retouch;
 mod selection;
+mod silence;
 
 use std::collections::BTreeMap;
 use std::error::Error;
@@ -16,12 +18,16 @@ use sha2::{Digest, Sha256};
 
 pub use moss::MossOptions;
 pub use radio_core::render_cache::RenderCacheEntry as Entry;
+pub use retouch::{RetouchClip, RetouchOptions, RetouchReport, Totals, retouch};
 pub use selection::Selection;
+pub use silence::{SilenceOptions, SilenceStats};
 
 use selection::{Turn, Voice, VoiceConfig, normalize};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
-pub const ENGINE: &str = "moss-tts-8b-v1.5-q8_0-openmoss-v0.3.0-p1";
+const MODEL_ENGINE: &str = "moss-tts-8b-v1.5-q8_0-openmoss-v0.3.0";
+/// Version of the post-processing. Bump it when the audio it produces changes.
+pub const PIPELINE_VERSION: u32 = 2;
 const MODEL_REVISION: &str = "56eb386ffa40eff94265c1e00f4eabc80f9ca9bd";
 const PAUSE_MS: usize = 300;
 const TURN_GAP_MS: usize = 320;
@@ -36,6 +42,7 @@ pub struct Options {
     pub moss: MossOptions,
     pub clip_timeout: Duration,
     pub legacy_takes: Option<PathBuf>,
+    pub silence: SilenceOptions,
 }
 
 #[derive(Serialize)]
@@ -56,12 +63,53 @@ pub struct ClipReport {
     pub rtf: Option<f64>,
     #[serde(flatten, skip_serializing_if = "Option::is_none")]
     pub entry: Option<Entry>,
+    /// Silence before and after post-processing, for clips processed in this run.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub silence: Option<SilenceChange>,
     #[serde(skip_serializing_if = "Vec::is_empty")]
     pub notes: Vec<String>,
 }
 
+#[derive(Clone, Copy, Serialize)]
+pub struct SilenceChange {
+    pub before: SilenceStats,
+    pub after: SilenceStats,
+}
+
+/// The engine ID of finished clips: the model, the pipeline version, and the
+/// silence settings when they are not the defaults.
+fn engine_id(silence: SilenceOptions) -> String {
+    let mut id = format!("{MODEL_ENGINE}-p{PIPELINE_VERSION}");
+    if silence != SilenceOptions::default() {
+        id.push_str(&format!(
+            "-s{}.{}.{}.{}",
+            silence.relative_db, silence.edge_ms, silence.pause_limit_ms, silence.pause_keep_ms
+        ));
+    }
+    id
+}
+
+fn post_process(
+    samples: &[f32],
+    silence: SilenceOptions,
+    ffmpeg: &Path,
+    scratch: &Path,
+) -> Result<(audio::Encoded, SilenceChange)> {
+    let trimmed = silence::trim(samples, silence);
+    let change = SilenceChange {
+        before: silence::stats(samples, silence),
+        after: silence::stats(&trimmed, silence),
+    };
+    Ok((audio::encode(&trimmed, ffmpeg, scratch)?, change))
+}
+
 pub fn run(options: &Options, content: &Content) -> Result<Report> {
     let started = Instant::now();
+    options.silence.validate()?;
+    let engine = engine_id(options.silence);
+    // Synthesized audio keeps the ID of the first pipeline, so that changes to
+    // the post-processing never invalidate it.
+    let source_engine = format!("{MODEL_ENGINE}-p1");
     let segments = options.selection.select(&options.content, content)?;
     if segments.is_empty() {
         return Ok(Report {
@@ -108,7 +156,12 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
     let work = tempfile::tempdir_in(&options.cache)?;
     let mut clips = Vec::with_capacity(prepared.len());
     for (segment, turns) in prepared {
-        let key = render_key(&turns, &voices, segment.turns.is_some())?;
+        let dialogue = segment.turns.is_some();
+        let keys = cache::Keys {
+            render: render_key(&turns, &voices, dialogue, &engine)?,
+            source: render_key(&turns, &voices, dialogue, &source_engine)?,
+            engine: engine.clone(),
+        };
         let mut report = ClipReport {
             id: segment.id.clone(),
             station: segment.station.clone(),
@@ -118,30 +171,65 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
             elapsed_s: 0.0,
             rtf: None,
             entry: None,
+            silence: None,
             notes: Vec::new(),
         };
         let start = Instant::now();
-        if let Some(entry) = cache.hit(&key).cloned() {
+        let existing = cache.find(&keys.source, &engine);
+        let source_path = cache.source_path(&keys.source);
+        if let Some(entry) = existing
+            .as_ref()
+            .filter(|entry| cache.is_current(entry, &engine))
+        {
+            let mut entry = entry.clone();
+            entry.source_key = Some(keys.source);
+            if entry.engine == engine {
+                entry.render_key = keys.render;
+            }
             cache.associate(&segment.id, &entry)?;
             report.entry = Some(entry);
         } else {
-            cache.invalidate(&segment.id)?;
             let mut samples = None;
-            if let Some(legacy) = &legacy
-                && let Some(path) = legacy.find(segment, &turns, &voices)
+            if source_path.exists() {
+                match read_source(&source_path) {
+                    Ok(audio) => {
+                        report.source = "source";
+                        samples = Some(audio);
+                    }
+                    Err(error) => report.notes.push(format!("cached source skipped: {error}")),
+                }
+            }
+            // A clip from an earlier pipeline is post-processed again, not
+            // synthesized again.
+            if samples.is_none()
+                && let Some(entry) = &existing
             {
-                match File::open(&path)
-                    .map_err(Into::into)
-                    .and_then(|file| audio::read_wav(BufReader::new(file)))
-                    .and_then(|audio| {
+                match cache
+                    .clip_path(entry)
+                    .and_then(|path| audio::decode(&options.ffmpeg, &path))
+                {
+                    Ok(audio) => {
+                        report.source = "retouch";
+                        samples = Some(audio);
+                    }
+                    Err(error) => report.notes.push(format!("cached clip skipped: {error}")),
+                }
+            }
+            if samples.is_none() {
+                cache.invalidate(&segment.id)?;
+                if let Some(legacy) = &legacy
+                    && let Some(path) = legacy.find(segment, &turns, &voices)
+                {
+                    match read_source(&path).and_then(|audio| {
                         check_duration(&audio, &turns[0].parts[0])?;
                         Ok(audio)
                     }) {
-                    Ok(audio) => {
-                        report.source = "legacy";
-                        samples = Some(audio);
+                        Ok(audio) => {
+                            report.source = "legacy";
+                            samples = Some(audio);
+                        }
+                        Err(error) => report.notes.push(format!("legacy take skipped: {error}")),
                     }
-                    Err(error) => report.notes.push(format!("legacy take skipped: {error}")),
                 }
             }
             if samples.is_none() {
@@ -170,9 +258,22 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                 }
             }
             if let Some(samples) = samples {
-                match audio::encode(&samples, &options.ffmpeg, work.path()) {
-                    Ok(clip) => report.entry = Some(cache.store(&segment.id, key, clip)?),
-                    Err(error) => report.notes.push(format!("post-processing: {error}")),
+                // A decoded clip is not a source: it is already lossy.
+                if matches!(report.source, "moss" | "legacy") {
+                    cache.save_source(&keys.source, &samples)?;
+                }
+                match post_process(&samples, options.silence, &options.ffmpeg, work.path()) {
+                    Ok((clip, change)) => {
+                        report.silence = Some(change);
+                        report.entry = Some(cache.store(&segment.id, keys, clip)?);
+                    }
+                    Err(error) => {
+                        // A take that cannot be processed must not be reused.
+                        if matches!(report.source, "moss" | "legacy") {
+                            fs::remove_file(&source_path)?;
+                        }
+                        report.notes.push(format!("post-processing: {error}"));
+                    }
                 }
             }
             if let Some(entry) = &report.entry {
@@ -198,6 +299,7 @@ fn render_key(
     turns: &[Turn<'_>],
     voices: &BTreeMap<&str, Voice>,
     dialogue: bool,
+    engine: &str,
 ) -> Result<String> {
     let refs: Vec<_> = turns
         .iter()
@@ -226,7 +328,7 @@ fn render_key(
             "",
             Some(&turns),
             None,
-            ENGINE,
+            engine,
             &ref_hash,
         ))
     } else {
@@ -235,10 +337,15 @@ fn render_key(
             &turn.text,
             None,
             Some(turn.persona),
-            ENGINE,
+            engine,
             &refs[0],
         ))
     }
+}
+
+fn read_source(path: &Path) -> Result<Vec<f32>> {
+    let file = File::open(path).map_err(|error| format!("{}: {error}", path.display()))?;
+    audio::read_wav(BufReader::new(file))
 }
 
 fn synthesize(

@@ -61,7 +61,8 @@ request per spoken piece. The renderer retries a failed synthesis once with a
 different seed and rejects frame-limit, runaway, and suspected truncated takes.
 The run logs the worker's stop details to `out/cache/moss.log`.
 
-Rust reads 24 kHz mono WAV as f32 and resamples with rubato. FFmpeg runs two-pass
+Dead air is removed first (see below). Rust then reads the 24 kHz mono audio as
+f32 and resamples it with rubato. FFmpeg runs two-pass
 `loudnorm` towards −16 LUFS, then muxes 48 kHz mono Ogg Opus at 32 kbps VBR using
 libopus and FFmpeg's pre-skip and granule handling. The JSON report measures
 LUFS and true peak on the decoded Opus. An overshoot triggers re-encoding with
@@ -69,9 +70,54 @@ additional attenuation to keep the decoded peak at or below −1 dBTP.
 Peak-limited clips can land below the integrated target.
 
 The renderer publishes the hashed Ogg before atomically updating each segment's
-entry in `out/cache/index.json`. Rerun the same command to resume. The legacy
+entry in `out/cache/index.json`. It also keeps the synthesized 24 kHz audio in
+`out/cache/sources/<source_key>.wav`, so a change to the post-processing needs no
+synthesis. To force a new take, remove that WAV and the segment's index entry.
+Rerun the same command to resume. The legacy
 import uses the exact reference WAV, segment ID and matching spoken script
 before applying the same audio pipeline. Takes that require a newly inserted
 pause are synthesized again. RTF is synthesis wall time divided by output
 duration. Cached and imported takes have no new synthesis time.
 [Cache format](../../docs/specs/storage.md#local-render-cache)
+
+## Dead air
+
+Post-processing runs on the whole assembled clip, before loudness
+normalization. A 10 ms window is silent when its RMS is more than 40 dB below
+the clip's speech level, which is the 95th percentile of the windows above
+-60 dBFS. A burst under 30 ms with 150 ms of silence on both sides is a stray
+click and counts as silence.
+
+| Option | Default | Effect |
+| --- | --- | --- |
+| `--silence-db` | -40 | Threshold relative to the speech level. |
+| `--silence-edge-ms` | 60 | Silence kept at the start and end (at most 80). |
+| `--pause-limit-ms` | 600 | Internal silences longer than this are compressed. |
+| `--pause-keep-ms` | 350 | Length of a compressed silence (at least 320). |
+
+Cuts use a 10 ms crossfade and trimmed edges a 10 ms fade. The kept margins (60
+ms at the edges, 175 ms on each side of a compressed pause) protect soft
+consonants and breaths. The 300 ms `[pause]` and 320 ms turn gaps are under the
+limit. When the takes around such a gap add enough silence to pass 600 ms, the
+whole silence becomes 350 ms.
+
+The pipeline version (`PIPELINE_VERSION`, now 2) is part of the engine ID and so
+of the render key. Non-default settings are added to the engine ID. The render
+report lists leading, trailing and longest internal silence before and after for
+each clip it processes.
+
+## Retouch cached clips
+
+`radio retouch [--cache out/cache] [--json]` applies the post-processing to an
+existing cache without the GPU. A clip with no source WAV is decoded, trimmed,
+normalized and encoded again, which costs one lossy generation. A clip with
+nothing to cut is only marked. Each index entry is updated atomically with the
+new digest, size, duration and measurements, and carries `pipeline_version`, so a
+second run skips it. Changed silence settings apply only to clips that have a
+source WAV. The first run copies the index to `index.pre-retouch.json`; old clip
+files stay in `clips/`. The report gives silence before and after for each clip,
+measured on the decoded audio, and the totals.
+
+The command locks the cache, so it cannot run on a cache that is being rendered.
+It also refuses to start while a render holds the GPU lock, unless `--force` is
+given. `radio render` retouches an old clip itself when it meets one.
