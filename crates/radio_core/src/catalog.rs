@@ -154,7 +154,7 @@ fn aliases(content: &Content, library: &[LibraryTrack]) -> BTreeMap<String, Stri
 pub fn playback_hints(kind: Kind, slot: Option<&str>) -> (Placement, bool) {
     match (kind, slot) {
         (Kind::Intro, _) | (Kind::Generic, Some("next_up")) => (Placement::Before, true),
-        (Kind::Outro, _) | (Kind::Generic, Some("just_played")) => (Placement::After, false),
+        (Kind::Outro, _) | (Kind::Generic, Some("just_played")) => (Placement::After, true),
         (Kind::Trivia, _) => (Placement::Any, true),
         (
             Kind::StationId
@@ -400,7 +400,7 @@ mod tests {
         );
         assert_eq!(
             playback_hints(Kind::Generic, Some("just_played")),
-            (Placement::After, false)
+            (Placement::After, true)
         );
         assert_eq!(
             playback_hints(Kind::Generic, Some("back_to_music")),
