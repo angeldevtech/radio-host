@@ -15,7 +15,7 @@ Last updated: 2026-11-29 (station cast and song coverage)
 | R6 studio | | |
 | R7 news | | |
 | R8 refresh + bridges | | |
-| S1 Sentio integration | | lives in `sentio-native` |
+| S1 Sentio integration | planned | lives in `sentio-native`; v1 plan in `sentio-native/docs/plans/radio-automode.md` (needs `radio render` + `radio package`, catalog adds station, placement, aliases) |
 
 ## Open
 
