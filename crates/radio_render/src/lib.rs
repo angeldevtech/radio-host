@@ -12,7 +12,11 @@ use std::io::BufReader;
 use std::path::{Path, PathBuf};
 use std::time::{Duration, Instant};
 
-use radio_core::{model::Segment, render_cache, validate::Content};
+use radio_core::{
+    model::{Segment, Status},
+    render_cache,
+    validate::Content,
+};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
@@ -31,7 +35,10 @@ pub const PIPELINE_VERSION: u32 = 2;
 const MODEL_REVISION: &str = "56eb386ffa40eff94265c1e00f4eabc80f9ca9bd";
 const PAUSE_MS: usize = 300;
 const TURN_GAP_MS: usize = 320;
-const SEED: u32 = 4101;
+const MIN_DURATION_FACTOR: f64 = 0.35;
+const MAX_DURATION_FACTOR: f64 = 2.5;
+// Some MOSS pauses have an audible noise floor that trim v2 normally preserves.
+const RUNAWAY_SILENCE_DB: i32 = -30;
 
 pub struct Options {
     pub content: PathBuf,
@@ -60,6 +67,8 @@ pub struct ClipReport {
     pub personas: Vec<String>,
     pub source: &'static str,
     pub elapsed_s: f64,
+    /// Rough script duration at 15 characters/s, including planned gaps.
+    pub expected_duration_s: f64,
     pub rtf: Option<f64>,
     #[serde(flatten, skip_serializing_if = "Option::is_none")]
     pub entry: Option<Entry>,
@@ -169,12 +178,14 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
             personas: turns.iter().map(|turn| turn.persona.to_owned()).collect(),
             source: "cache",
             elapsed_s: 0.0,
+            expected_duration_s: expected_clip_seconds(&turns),
             rtf: None,
             entry: None,
             silence: None,
             notes: Vec::new(),
         };
         let start = Instant::now();
+        let draft = segment.status == Status::Draft;
         let existing = cache.find(&keys.source, &engine);
         let source_path = cache.source_path(&keys.source);
         if let Some(entry) = existing
@@ -183,6 +194,7 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
         {
             let mut entry = entry.clone();
             entry.source_key = Some(keys.source);
+            entry.draft = draft;
             if entry.engine == engine {
                 entry.render_key = keys.render;
             }
@@ -190,6 +202,7 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
             report.entry = Some(entry);
         } else {
             let mut samples = None;
+            let mut synthesis_time = None;
             if source_path.exists() {
                 match read_source(&source_path) {
                     Ok(audio) => {
@@ -220,10 +233,9 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                 if let Some(legacy) = &legacy
                     && let Some(path) = legacy.find(segment, &turns, &voices)
                 {
-                    match read_source(&path).and_then(|audio| {
-                        check_duration(&audio, &turns[0].parts[0])?;
-                        Ok(audio)
-                    }) {
+                    match read_source(&path)
+                        .and_then(|audio| check_take(audio, &turns[0].parts[0], options.silence))
+                    {
                         Ok(audio) => {
                             report.source = "legacy";
                             samples = Some(audio);
@@ -234,20 +246,22 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
             }
             if samples.is_none() {
                 report.source = "moss";
-                for attempt in 1..=2 {
+                for attempt in moss::Take::ALL {
                     moss.ready()?;
                     let synthesis = Instant::now();
-                    match synthesize(&mut moss, &turns, &voices, attempt, options.clip_timeout) {
+                    match synthesize(&mut moss, &turns, &voices, attempt, options) {
                         Ok(audio) => {
-                            report.rtf = Some(
-                                synthesis.elapsed().as_secs_f64() * audio::SOURCE_RATE as f64
-                                    / audio.len() as f64,
-                            );
+                            synthesis_time = Some(synthesis.elapsed());
+                            if attempt != moss::Take::Standard {
+                                report
+                                    .notes
+                                    .push(format!("accepted MOSS {} take", attempt.label()));
+                            }
                             samples = Some(audio);
                             break;
                         }
                         Err(error) => {
-                            let note = format!("attempt {attempt}: {error}");
+                            let note = format!("{} take: {error}", attempt.label());
                             eprintln!("{}: {note}", segment.id);
                             report.notes.push(note);
                             if error.is::<ureq::Error>() {
@@ -264,8 +278,10 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                 }
                 match post_process(&samples, options.silence, &options.ffmpeg, work.path()) {
                     Ok((clip, change)) => {
+                        report.rtf = synthesis_time
+                            .map(|time| time.as_secs_f64() * 1_000.0 / clip.duration_ms as f64);
                         report.silence = Some(change);
-                        report.entry = Some(cache.store(&segment.id, keys, clip)?);
+                        report.entry = Some(cache.store(&segment.id, keys, clip, draft)?);
                     }
                     Err(error) => {
                         // A take that cannot be processed must not be reused.
@@ -352,10 +368,10 @@ fn synthesize(
     moss: &mut moss::Moss<'_>,
     turns: &[Turn<'_>],
     voices: &BTreeMap<&str, Voice>,
-    attempt: u32,
-    timeout: Duration,
+    attempt: moss::Take,
+    options: &Options,
 ) -> Result<Vec<f32>> {
-    let deadline = Instant::now() + timeout;
+    let deadline = Instant::now() + options.clip_timeout;
     let mut samples = Vec::new();
     for (i, turn) in turns.iter().enumerate() {
         if i > 0 {
@@ -369,10 +385,8 @@ fn synthesize(
                 let remaining = deadline
                     .checked_duration_since(Instant::now())
                     .ok_or("clip synthesis timed out")?;
-                let speech =
-                    moss.generate(line, &voices[turn.persona], SEED + attempt - 1, remaining)?;
-                check_duration(&speech, line)?;
-                samples.extend(speech);
+                let speech = moss.generate(line, &voices[turn.persona], attempt, remaining)?;
+                samples.extend(check_take(speech, line, options.silence)?);
             }
         }
     }
@@ -383,18 +397,97 @@ fn append_gap(samples: &mut Vec<f32>, ms: usize) {
     samples.resize(samples.len() + ms * audio::SOURCE_RATE / 1_000, 0.0);
 }
 
-fn check_duration(samples: &[f32], text: &str) -> Result<()> {
-    let expected = (text.chars().count() as f64 / 15.0).max(1.0);
-    let seconds = samples.len() as f64 / audio::SOURCE_RATE as f64;
-    if seconds > 2.5 * expected {
-        return Err(format!("runaway duration {seconds:.2}s (expected ~{expected:.2}s)").into());
+fn expected_clip_seconds(turns: &[Turn<'_>]) -> f64 {
+    let pauses = turns.iter().map(|turn| turn.parts.len() - 1).sum::<usize>();
+    let gap_ms = pauses * PAUSE_MS + (turns.len() - 1) * TURN_GAP_MS;
+    let speech_s = turns
+        .iter()
+        .flat_map(|turn| &turn.parts)
+        .filter(|line| !line.is_empty())
+        .map(|line| expected_seconds(line))
+        .sum::<f64>();
+    speech_s + gap_ms as f64 / 1_000.0
+}
+
+fn expected_seconds(text: &str) -> f64 {
+    (text.chars().count() as f64 / 15.0).max(1.0)
+}
+
+fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result<Vec<f32>> {
+    let expected = expected_seconds(text);
+    let minimum = MIN_DURATION_FACTOR * expected;
+    let maximum = MAX_DURATION_FACTOR * expected;
+    let duration = |audio: &[f32]| audio.len() as f64 / audio::SOURCE_RATE as f64;
+    let raw = duration(&samples);
+    // Apply the same silence cuts used for the output when assessing duration.
+    // Keep the original samples for assembly and a single post-processing pass.
+    let seconds = duration(&silence::trim(&samples, settings));
+    if seconds > maximum {
+        if settings.relative_db < RUNAWAY_SILENCE_DB {
+            let rescued = silence::trim(
+                &samples,
+                SilenceOptions {
+                    relative_db: RUNAWAY_SILENCE_DB,
+                    ..settings
+                },
+            );
+            // Keep both bounds when rescuing a noisy take. This can remove
+            // quiet gaps, but cannot hide sustained off-script speech.
+            if (minimum..=maximum).contains(&duration(&rescued)) {
+                return Ok(rescued);
+            }
+        }
+        return Err(format!(
+            "runaway duration {seconds:.2}s after silence trim ({raw:.2}s raw, expected ~{expected:.2}s)"
+        )
+        .into());
     }
-    if seconds < 0.35 * expected {
-        return Err(
-            format!("possible truncation at {seconds:.2}s (expected ~{expected:.2}s)").into(),
+    if seconds < minimum {
+        return Err(format!(
+            "possible truncation at {seconds:.2}s after silence trim ({raw:.2}s raw, expected ~{expected:.2}s)"
+        )
+        .into());
+    }
+    Ok(samples)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::silence::tests::{silence as quiet, tone};
+
+    #[test]
+    fn measures_duration_after_silence_cuts() {
+        let settings = SilenceOptions::default();
+        let text = "Back to it. Lock in. Already.";
+        let padded = [
+            quiet(1_200),
+            tone(950, 0.3),
+            quiet(4_000),
+            tone(950, 0.3),
+            quiet(800),
+        ]
+        .concat();
+        assert_eq!(check_take(padded.clone(), text, settings).unwrap(), padded);
+        let noisy = [tone(950, 0.3), tone(5_000, 0.0045), tone(950, 0.3)].concat();
+        assert_eq!(silence::trim(&noisy, settings).len(), noisy.len());
+        let rescued = check_take(noisy, text, settings).unwrap();
+        assert_eq!(rescued.len(), 2_250 * audio::SOURCE_RATE / 1_000);
+        let runaway = [tone(4_000, 0.3), quiet(1_500), tone(4_000, 0.3)].concat();
+        assert!(
+            check_take(runaway, text, settings)
+                .unwrap_err()
+                .to_string()
+                .contains("runaway")
+        );
+        let truncated = [tone(300, 0.3), quiet(3_000)].concat();
+        assert!(
+            check_take(truncated, text, settings)
+                .unwrap_err()
+                .to_string()
+                .contains("truncation")
         );
     }
-    Ok(())
 }
 
 #[derive(Deserialize)]

@@ -88,7 +88,9 @@ impl<'a> Cache<'a> {
 
     pub fn associate(&mut self, id: &str, entry: &Entry) -> Result<()> {
         if self.index.get(id).is_some_and(|current| {
-            current.render_key == entry.render_key && current.sha256 == entry.sha256
+            current.render_key == entry.render_key
+                && current.sha256 == entry.sha256
+                && current.draft == entry.draft
         }) {
             return Ok(());
         }
@@ -153,11 +155,13 @@ impl<'a> Cache<'a> {
             pipeline_version: Some(PIPELINE_VERSION),
             loudness_lufs: clip.loudness_lufs,
             true_peak_dbtp: clip.true_peak_dbtp,
+            draft: false,
         })
     }
 
-    pub fn store(&mut self, id: &str, keys: Keys, clip: Encoded) -> Result<Entry> {
-        let entry = self.publish_clip(keys, clip)?;
+    pub fn store(&mut self, id: &str, keys: Keys, clip: Encoded, draft: bool) -> Result<Entry> {
+        let mut entry = self.publish_clip(keys, clip)?;
+        entry.draft = draft;
         self.associate(id, &entry)?;
         Ok(entry)
     }

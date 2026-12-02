@@ -7,7 +7,8 @@
     "sha256": "f35a93e39352093bfd9d15b349d4e450948dd0c1615876bf288ef9295952d8e7",
     "engine": "fixture",
     "loudness_lufs": -16.0,
-    "true_peak_dbtp": -1.0
+    "true_peak_dbtp": -1.0,
+    "draft": true
   },
   "seg_00000000000000000000000010": {
     "render_key": "2222222222222222222222222222222222222222222222222222222222222222",

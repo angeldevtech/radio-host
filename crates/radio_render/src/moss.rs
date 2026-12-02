@@ -9,12 +9,54 @@ use std::time::{Duration, Instant, SystemTime};
 use serde_json::json;
 
 use crate::selection::Voice;
-use crate::{Result, audio};
+use crate::{MAX_DURATION_FACTOR, Result, audio, expected_seconds};
 
 const STALE_AFTER: Duration = Duration::from_secs(60 * 60);
 const STARTUP_TIMEOUT: Duration = Duration::from_secs(600);
 const FRAME_BUDGET: u32 = 512;
 const SAMPLES_PER_FRAME: usize = 1_920;
+// The pinned MOSS-TTS Delay decoder spends 32 steps on its codebook delay.
+const DELAY_STEPS: u32 = 32;
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub(crate) enum Take {
+    Standard,
+    Cooler,
+    WavOnly,
+}
+
+impl Take {
+    pub const ALL: [Self; 3] = [Self::Standard, Self::Cooler, Self::WavOnly];
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Standard => "initial",
+            Self::Cooler => "cooler retry",
+            Self::WavOnly => "final retry",
+        }
+    }
+
+    fn sampling(self, limit: u32) -> serde_json::Value {
+        let seed = match self {
+            Self::Standard => 4101,
+            Self::Cooler => 4103,
+            Self::WavOnly => 4105,
+        };
+        let mut sampling = json!({ "seed": seed, "max_audio_frames": limit });
+        if self != Self::Standard {
+            sampling["text_temperature"] = json!(0.65);
+            sampling["audio_temperature"] = json!(1.3);
+        }
+        sampling
+    }
+}
+
+fn audio_frame_limit(line: &str) -> u32 {
+    // Leave room for 6 seconds of removable dead air beyond the duration guard.
+    let seconds = MAX_DURATION_FACTOR * expected_seconds(line) + 6.0;
+    let frames = (seconds * audio::SOURCE_RATE as f64 / SAMPLES_PER_FRAME as f64).ceil() as u32;
+    frames.min(FRAME_BUDGET - DELAY_STEPS)
+}
 
 pub struct MossOptions {
     pub server: PathBuf,
@@ -184,23 +226,30 @@ impl<'a> Moss<'a> {
         &mut self,
         line: &str,
         voice: &Voice,
-        seed: u32,
+        take: Take,
         timeout: Duration,
     ) -> Result<Vec<f32>> {
         let server = self.server.as_ref().ok_or("MOSS server is not ready")?;
-        let text = if voice.continuation {
+        // Continuation can repeat the transcript. The final attempt still
+        // conditions on the same voice WAV but omits the transcript prefix.
+        let continuation = voice.continuation && take != Take::WavOnly;
+        let text = if continuation {
             format!("{} {line}", voice.text)
         } else {
             line.to_owned()
         };
-        let agent = agent(timeout);
-        let mut response = agent.post(format!("{}/tts", server.url)).send_json(json!({
+        let limit = audio_frame_limit(line);
+        let request = json!({
             "text": text,
             "reference_wav_b64": voice.wav_b64,
-            "continuation_prefix": voice.continuation,
+            "continuation_prefix": continuation,
             "max_new_tokens": FRAME_BUDGET,
-            "seed": seed,
-        }))?;
+            "sampling": take.sampling(limit),
+        });
+        let agent = agent(timeout);
+        let mut response = agent
+            .post(format!("{}/tts", server.url))
+            .send_json(request)?;
         if !response.status().is_success() {
             let status = response.status();
             let detail = response
@@ -224,17 +273,34 @@ impl<'a> Moss<'a> {
         let samples = audio::read_wav(std::io::Cursor::new(bytes))?;
         // The server's frame count includes the reference in continuation
         // mode, but its WAV has already had the reference trimmed.
-        let generated = if voice.continuation {
+        let generated = if continuation {
             samples.len().div_ceil(SAMPLES_PER_FRAME) as u32
         } else {
             frames
         };
-        if generated >= FRAME_BUDGET - 32 {
-            return Err(
-                format!("MOSS reached the frame limit ({generated} generated frames)").into(),
-            );
+        if generated >= limit {
+            return Err(format!(
+                "MOSS reached the frame limit ({generated} generated frames, cap {limit})"
+            )
+            .into());
         }
         Ok(samples)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn frame_limit_grows_with_spoken_text_and_stays_within_token_budget() {
+        let short = audio_frame_limit("You're up.");
+        assert!(short < audio_frame_limit("Back to it. Lock in. Already."));
+        assert!(short > (MAX_DURATION_FACTOR * 1_000.0 / 80.0) as u32);
+        assert_eq!(
+            audio_frame_limit(&"a".repeat(600)),
+            FRAME_BUDGET - DELAY_STEPS
+        );
     }
 }
 

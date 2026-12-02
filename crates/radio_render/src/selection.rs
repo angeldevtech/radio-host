@@ -2,7 +2,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use radio_core::model::{Confidence, LibraryManifest, Segment, Status};
+use radio_core::model::{Confidence, LibraryManifest, Segment};
 use radio_core::validate::Content;
 use serde::Deserialize;
 
@@ -27,6 +27,8 @@ impl Selection {
         }
         let tracks = self.track_keys(content)?;
         let generic_root = root.join("generic");
+        let news_root = root.join("news");
+        let include_news = tracks.is_none() || self.include_drafts;
         let songs = content
             .songs
             .iter()
@@ -42,7 +44,7 @@ impl Selection {
             .filter_map(|source| {
                 let file = Path::new(&source.file);
                 let is_generic = file.starts_with(&generic_root);
-                (is_generic || tracks.is_none() && file.starts_with(root.join("news")))
+                (is_generic || include_news && file.starts_with(&news_root))
                     .then_some((source, is_generic))
             })
             .flat_map(|(source, is_generic)| {
@@ -52,10 +54,7 @@ impl Selection {
         let requested: BTreeSet<_> = self.segments.iter().map(String::as_str).collect();
         let mut selected = BTreeMap::new();
         for (segment, generic) in songs.chain(standalone) {
-            if (segment.is_approved()
-                || (self.include_drafts || generic && self.include_generic_drafts)
-                    && segment.status == Status::Draft
-                    && segment.confidence != Confidence::Low)
+            if segment.is_renderable(self.include_drafts || generic && self.include_generic_drafts)
                 && self.station.as_ref().is_none_or(|s| *s == segment.station)
                 && (requested.is_empty() || requested.contains(segment.id.as_str()))
                 && selected.insert(segment.id.as_str(), segment).is_some()
@@ -235,4 +234,54 @@ pub(crate) fn turns<'a>(segment: &'a Segment, station_name: &str) -> Result<Vec<
 
 pub(crate) fn normalize(text: &str) -> String {
     text.split_whitespace().collect::<Vec<_>>().join(" ")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use radio_core::model::{SongFile, Status};
+    use radio_core::validate::Source;
+
+    #[test]
+    fn demo_render_selects_non_low_song_and_news_drafts_with_a_track_filter() {
+        let mut song: SongFile = serde_json::from_str(include_str!(
+            "../../../fixtures/valid/songs/c1/c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json"
+        ))
+        .unwrap();
+        let draft_id = song.segments[0].id.clone();
+        let low_id = song.segments[1].id.clone();
+        song.segments[0].status = Status::Draft;
+        song.segments[1].status = Status::Draft;
+        song.segments[1].confidence = Confidence::Low;
+        let mut news: Vec<Segment> = serde_json::from_str(include_str!(
+            "../../../fixtures/valid/news/en/2026/11/20261129.json"
+        ))
+        .unwrap();
+        news[0].status = Status::Draft;
+        let news_id = news[0].id.clone();
+        let track = song.track.key.clone();
+        let content = Content {
+            songs: vec![Source::new("content/songs/index.json".into(), song)],
+            standalone: vec![Source::new("content/news/en/news.json".into(), news)],
+            ..Content::default()
+        };
+        let root = Path::new("content");
+        let mut selection = Selection {
+            tracks: vec![track],
+            include_generic_drafts: true,
+            ..Selection::default()
+        };
+        assert!(
+            selection
+                .select(root, &content)
+                .unwrap()
+                .iter()
+                .all(|s| s.id != draft_id && s.id != news_id)
+        );
+        selection.include_drafts = true;
+        let selected = selection.select(root, &content).unwrap();
+        assert!(selected.iter().any(|s| s.id == draft_id));
+        assert!(selected.iter().any(|s| s.id == news_id));
+        assert!(selected.iter().all(|s| s.id != low_id));
+    }
 }

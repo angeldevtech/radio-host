@@ -22,6 +22,7 @@ pub struct RenderArgs {
     /// Only render these segment IDs from the selection.
     #[arg(long, value_delimiter = ',')]
     segments: Vec<String>,
+    /// Include non-low-confidence drafts, including song drafts for demo bundles.
     #[arg(long)]
     include_drafts: bool,
     /// Include generic drafts while keeping the approved-only filter for songs.

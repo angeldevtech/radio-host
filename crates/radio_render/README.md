@@ -43,8 +43,8 @@ cargo run --release -p radio_cli -- render `
 Use `--station es` or `--station en` for one station. `--tracks` accepts comma-separated
 or repeated keys or manifest paths. The demo command selects approved non-low
 song clips and non-low generic drafts. Use `--include-drafts` to also allow
-non-low song drafts, or `--segments` with a comma-separated list of IDs for a
-smoke run. News is outside the demo scope.
+non-low song drafts and station-wide news, matching the demo package scope.
+Use `--segments` with a comma-separated list of IDs to limit what is rendered.
 
 The command waits up to `--gpu-wait-secs` for the shared GPU lock and memory
 headroom. It checks for 14,500 MiB free by default. When other compute jobs are
@@ -57,8 +57,16 @@ allocations. The lock expires after 60 minutes when abandoned.
 
 The CLI expands `{station}`, strips unsupported delivery tags, inserts 300 ms of
 silence for `[pause]`, and adds 320 ms between dialogue turns. MOSS has one
-request per spoken piece. The renderer retries a failed synthesis once with a
-different seed and rejects frame-limit, runaway, and suspected truncated takes.
+request per spoken piece. Each request caps generated frames according to the
+script length and allows up to six seconds of additional dead air. Duration
+checks use the clip's silence settings. If a take is still too long, the
+renderer tries the same trimmer at 30 dB below speech to remove noisy dead air.
+The renderer rejects frame-limit takes and any take outside the duration
+bounds after this check.
+
+A failed synthesis gets up to two retries with different seeds and cooler
+sampling. On the last attempt, MOSS uses the same reference WAV without its
+transcript, which can help when continuation repeats the reference text.
 The run logs the worker's stop details to `out/cache/moss.log`.
 
 Dead air is removed first (see below). Rust then reads the 24 kHz mono audio as
