@@ -35,6 +35,20 @@ impl Take {
             Self::WavOnly => "final retry",
         }
     }
+
+    fn sampling(self, limit: u32) -> serde_json::Value {
+        let seed = match self {
+            Self::Standard => 4101,
+            Self::Cooler => 4103,
+            Self::WavOnly => 4105,
+        };
+        let mut sampling = json!({ "seed": seed, "max_audio_frames": limit });
+        if self != Self::Standard {
+            sampling["text_temperature"] = json!(0.65);
+            sampling["audio_temperature"] = json!(1.3);
+        }
+        sampling
+    }
 }
 
 fn audio_frame_limit(line: &str) -> u32 {
@@ -225,22 +239,13 @@ impl<'a> Moss<'a> {
             line.to_owned()
         };
         let limit = audio_frame_limit(line);
-        let mut request = json!({
+        let request = json!({
             "text": text,
             "reference_wav_b64": voice.wav_b64,
             "continuation_prefix": continuation,
             "max_new_tokens": FRAME_BUDGET,
-            "max_audio_frames": limit,
-            "seed": match take {
-                Take::Standard => 4101,
-                Take::Cooler => 4103,
-                Take::WavOnly => 4105,
-            },
+            "sampling": take.sampling(limit),
         });
-        if take != Take::Standard {
-            request["text_temperature"] = json!(0.65);
-            request["audio_temperature"] = json!(1.3);
-        }
         let agent = agent(timeout);
         let mut response = agent
             .post(format!("{}/tts", server.url))
