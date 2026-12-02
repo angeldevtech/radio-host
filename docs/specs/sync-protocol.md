@@ -82,7 +82,7 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
 | Kind or generic slot | `placement` | `talk_over` |
 | --- | --- | --- |
 | `intro`, `generic` with slot `next_up` | `before` | `true` |
-| `outro`, `generic` with slot `just_played` | `after` | `false` |
+| `outro`, `generic` with slot `just_played` | `after` | `true` (over the outgoing track's instrumental ending only) |
 | `trivia` | `any` | `true` |
 | `station_id`, `bit`, `dialogue`, `bridge`, `news`, other generic slots (including `back_to_music`) | `any` | `false` |
 
