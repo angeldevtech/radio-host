@@ -444,7 +444,7 @@
       "station": "en",
       "persona": "en_h3",
       "lang": "en-US",
-      "text": "Damon Albarn says the thing he does in the verses isn't singing or rapping, it's Sprechgesang. An arcane eighteenth-century German form of rap, apparently. Sorry. That's the most British thing anyone's ever said next to De La Soul.",
+      "text": "Damon Albarn calls his delivery here Sprechgesang. It’s somewhere between talking and singing. Sorry, I practised saying that in the loo.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -454,17 +454,19 @@
       },
       "facts": [
         {
-          "claim": "Damon Albarn llama a su forma de decir los versos «Sprechgesang» y la describe como una forma alemana de rap del siglo XVIII.",
+          "claim": "Damon Albarn llama «Sprechgesang» a su forma de decir y cantar los versos de «Feel Good Inc.».",
           "category": "recording",
           "volatile": false,
           "sources": [
-            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc"
+            "https://www.musicradar.com/artists/its-an-arcane-18th-century-german-form-of-rap-i-really-enjoy-it-because-its-an-opportunity-to-say-some-quite-bizarre-things-that-i-wouldnt-necessarily-be-able-to-sing-about-the-inside-story-of-the-gorillaz-classic-feel-good-inc",
+            "https://www.youtube.com/watch?v=MaIjCJTiMzA",
+            "https://oeml.acdh-dev.oeaw.ac.at/musik_S/Sprechgesang.html"
           ],
-          "checked_at": "2026-11-29"
+          "checked_at": "2026-12-02"
         }
       ],
-      "confidence": "medium",
-      "status": "draft",
+      "confidence": "high",
+      "status": "approved",
       "expires_at": null,
       "max_plays": null,
       "tags": [
