@@ -15,7 +15,7 @@ Last updated: 2026-11-29 (station cast and song coverage)
 | R6 studio | | |
 | R7 news | | |
 | R8 refresh + bridges | | |
-| S1 Sentio integration | planned | lives in `sentio-native`; v1 plan in `sentio-native/docs/plans/radio-automode.md` (needs `radio render` + `radio package`, catalog adds station, placement, aliases) |
+| S1 Sentio integration | v2 on sentio-native develop | Android radio plays Playlist 001 bundle (608 clips, `out/bundle-p001`, 25 MB) with 5 break styles; see `sentio-native/docs/plans/radio-automode.md`. Render: MOSS, 5 hosts on synthetic placeholder voices. |
 
 ## Open
 
