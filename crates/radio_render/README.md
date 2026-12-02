@@ -43,8 +43,8 @@ cargo run --release -p radio_cli -- render `
 Use `--station es` or `--station en` for one station. `--tracks` accepts comma-separated
 or repeated keys or manifest paths. The demo command selects approved non-low
 song clips and non-low generic drafts. Use `--include-drafts` to also allow
-non-low song drafts, or `--segments` with a comma-separated list of IDs for a
-smoke run. News is outside the demo scope.
+non-low song drafts and station-wide news, matching the demo package scope.
+Use `--segments` with a comma-separated list of IDs to limit what is rendered.
 
 The command waits up to `--gpu-wait-secs` for the shared GPU lock and memory
 headroom. It checks for 14,500 MiB free by default. When other compute jobs are

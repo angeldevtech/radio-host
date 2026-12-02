@@ -27,6 +27,8 @@ impl Selection {
         }
         let tracks = self.track_keys(content)?;
         let generic_root = root.join("generic");
+        let news_root = root.join("news");
+        let include_news = tracks.is_none() || self.include_drafts;
         let songs = content
             .songs
             .iter()
@@ -42,7 +44,7 @@ impl Selection {
             .filter_map(|source| {
                 let file = Path::new(&source.file);
                 let is_generic = file.starts_with(&generic_root);
-                (is_generic || tracks.is_none() && file.starts_with(root.join("news")))
+                (is_generic || include_news && file.starts_with(&news_root))
                     .then_some((source, is_generic))
             })
             .flat_map(|(source, is_generic)| {
@@ -241,7 +243,7 @@ mod tests {
     use radio_core::validate::Source;
 
     #[test]
-    fn song_drafts_require_the_demo_flag_and_non_low_confidence() {
+    fn demo_render_selects_non_low_song_and_news_drafts_with_a_track_filter() {
         let mut song: SongFile = serde_json::from_str(include_str!(
             "../../../fixtures/valid/songs/c1/c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json"
         ))
@@ -251,12 +253,21 @@ mod tests {
         song.segments[0].status = Status::Draft;
         song.segments[1].status = Status::Draft;
         song.segments[1].confidence = Confidence::Low;
+        let mut news: Vec<Segment> = serde_json::from_str(include_str!(
+            "../../../fixtures/valid/news/en/2026/11/20261129.json"
+        ))
+        .unwrap();
+        news[0].status = Status::Draft;
+        let news_id = news[0].id.clone();
+        let track = song.track.key.clone();
         let content = Content {
             songs: vec![Source::new("content/songs/index.json".into(), song)],
+            standalone: vec![Source::new("content/news/en/news.json".into(), news)],
             ..Content::default()
         };
         let root = Path::new("content");
         let mut selection = Selection {
+            tracks: vec![track],
             include_generic_drafts: true,
             ..Selection::default()
         };
@@ -265,11 +276,12 @@ mod tests {
                 .select(root, &content)
                 .unwrap()
                 .iter()
-                .all(|s| s.id != draft_id)
+                .all(|s| s.id != draft_id && s.id != news_id)
         );
         selection.include_drafts = true;
         let selected = selection.select(root, &content).unwrap();
         assert!(selected.iter().any(|s| s.id == draft_id));
+        assert!(selected.iter().any(|s| s.id == news_id));
         assert!(selected.iter().all(|s| s.id != low_id));
     }
 }
