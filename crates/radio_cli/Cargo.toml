@@ -18,3 +18,4 @@ tempfile = "3"
 time.workspace = true
 ulid = { workspace = true, features = ["std"] }
 walkdir = "2"
+radio_render = { path = "../radio_render" }
