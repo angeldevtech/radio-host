@@ -34,33 +34,86 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
 ```json
 {
   "schema_version": 1,
-  "revision": 1842,
+  "revision": "2026-11-29T12:00:00Z",
   "generated_at": "2026-11-29T12:00:00Z",
-  "personas": [{ "id": "vale", "name": "Vale", "role": "host" }],
+  "stations": [
+    {"id": "es", "lang": "es-419", "talk_every_songs": [3, 5], "station_id_every_min": 20}
+  ],
+  "personas": [{"id": "es_h1", "name": "El Martillo", "role": "host", "station": "es"}],
+  "aliases": {"yt-v1:dQw4w9WgXcQ": "meta-v1:3f9a..."},
   "segments": [
     {
       "id": "seg_01JF8Z3K7Q2W5X",
       "kind": "trivia",
-      "persona": "vale",
+      "station": "es",
+      "persona": "es_h1",
       "tracks": ["meta-v1:3f9a..."],
       "slot": null,
+      "placement": "any",
+      "talk_over": true,
       "clip": "sha256:9b1c...",
       "bytes": 31877,
       "duration_ms": 8120,
       "expires_at": null,
       "max_plays": null,
-      "tags": []
+      "tags": [],
+      "draft": false
     }
   ]
 }
 ```
 
-- Text is not included (it saves space). The studio and the history read text
+- Readers ignore unknown fields. Empty `tracks` identifies a generic entry.
+- Station hints come from `content/station/<id>/station.json`. The scalar
+  station-ID interval is the midpoint of the configured range, rounded down.
+- Aliases map provisional `yt-v1` and `file-v1` keys to `meta-v1` keys.
+  High- and medium-confidence identity overrides supply aliases. Resolved
+  manifest rows also supply aliases from their YouTube IDs and from their
+  filename titles and durations. Manifest evidence takes precedence over
+  overrides. An alias with conflicting manifest targets is omitted.
+- The studio and the history read script text
   from git.
-- The catalog includes only segments whose tracks are in the union of the
-  registered devices' libraries, plus generic, station_id, bit and live news.
+- Synced catalogs include approved, non-low-confidence segments whose tracks
+  are in the registered devices' library union, plus untargeted entries.
+  The phone enforces expiry and play caps.
 - The embedded app pack (generic, station_id, bit) uses the same catalog shape
   with `"embedded": true`, and is never deleted by sync.
+
+| Kind or generic slot | `placement` | `talk_over` |
+| --- | --- | --- |
+| `intro`, `generic` with slot `next_up` | `before` | `true` |
+| `outro`, `generic` with slot `just_played` | `after` | `false` |
+| `trivia` | `any` | `true` |
+| `station_id`, `bit`, `dialogue`, `bridge`, `news`, other generic slots (including `back_to_music`) | `any` | `false` |
+
+For entries that allow talk-over, the phone uses the rendered duration and
+the next track's vocal start. The clip plays between tracks when the vocal
+start is unknown or the clip plus 600 ms exceeds the available intro.
+
+## Offline bundles
+
+```powershell
+radio package --out out/bundle-p001 --station es --station en --tracks-from "Playlist 001" --json
+```
+
+The command reads `content/` and `out/cache/` by default. `--content` and
+`--cache` override these paths. The bundle contains `catalog.json` and
+`clips/<sha256>.ogg`, with one copy per digest. The catalog's `clip` field
+has the `sha256:` prefix. Repackaging replaces the catalog after writing the
+referenced clips. Existing unreferenced clips are left in place.
+
+With no track filter, the bundle includes eligible content for all tracks
+and uses manifests in `library/` for aliases when available.
+`--tracks-from` accepts a manifest file or a folder name (the final path
+component, matched against playlist membership in `library/`). Untargeted
+entries remain eligible, and all targets of a multi-track segment must be in
+scope. `--include-drafts` adds non-low-confidence drafts with `draft: true`
+for demo bundles only. Rejected and superseded entries are excluded.
+
+Missing cache entries or clip files are skipped and reported in
+`missing_clips`. Exit 0 means the bundle was written, including partial
+bundles. Exit 1 means input validation failed. Exit 2 means an input could
+not be read, the cache is corrupt, or the bundle could not be written.
 
 ## Server state (D1)
 

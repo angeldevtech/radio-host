@@ -353,12 +353,22 @@ pub struct StationCoverage {
 #[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct Catalog {
     pub schema_version: u32,
-    pub revision: u64,
+    pub revision: String,
     pub generated_at: String,
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub embedded: bool,
+    pub stations: Vec<CatalogStation>,
     pub personas: Vec<CatalogPersona>,
+    pub aliases: BTreeMap<String, String>,
     pub segments: Vec<CatalogEntry>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+pub struct CatalogStation {
+    pub id: String,
+    pub lang: String,
+    pub talk_every_songs: [u32; 2],
+    pub station_id_every_min: u32,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -366,15 +376,27 @@ pub struct CatalogPersona {
     pub id: String,
     pub name: String,
     pub role: Role,
+    pub station: String,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Placement {
+    Before,
+    After,
+    Any,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct CatalogEntry {
     pub id: String,
     pub kind: Kind,
+    pub station: String,
     pub persona: Option<String>,
     pub tracks: Vec<String>,
     pub slot: Option<String>,
+    pub placement: Placement,
+    pub talk_over: bool,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub fits: Option<SegmentFits>,
     pub clip: String,
@@ -383,4 +405,5 @@ pub struct CatalogEntry {
     pub expires_at: Option<String>,
     pub max_plays: Option<u32>,
     pub tags: Vec<String>,
+    pub draft: bool,
 }

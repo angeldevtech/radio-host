@@ -126,6 +126,12 @@ pub fn read_content(root: &Path) -> Result<(Content, Vec<Diagnostic>)> {
 }
 
 pub fn read_manifests(root: &Path) -> Result<(Vec<LibraryManifest>, Vec<Diagnostic>)> {
+    if root.is_file() {
+        let mut manifests = Vec::new();
+        let mut diagnostics = Vec::new();
+        read_manifest(root, &mut manifests, &mut diagnostics)?;
+        return Ok((manifests, diagnostics));
+    }
     if !root.is_dir() {
         return Err(format!("{}: expected a readable library directory", root.display()).into());
     }
@@ -143,12 +149,21 @@ pub fn read_manifests(root: &Path) -> Result<(Vec<LibraryManifest>, Vec<Diagnost
         {
             continue;
         }
-        let file = path.display().to_string();
-        let data = fs::read(path).map_err(|error| format!("{file}: {error}"))?;
-        if let Some(manifest) = parse(&file, &data, None, &mut diagnostics) {
-            diagnostics.extend(validate_manifest(&manifest, &file));
-            manifests.push(manifest);
-        }
+        read_manifest(path, &mut manifests, &mut diagnostics)?;
     }
     Ok((manifests, diagnostics))
+}
+
+fn read_manifest(
+    path: &Path,
+    manifests: &mut Vec<LibraryManifest>,
+    diagnostics: &mut Vec<Diagnostic>,
+) -> Result<()> {
+    let file = path.display().to_string();
+    let data = fs::read(path).map_err(|error| format!("{file}: {error}"))?;
+    if let Some(manifest) = parse(&file, &data, None, diagnostics) {
+        diagnostics.extend(validate_manifest(&manifest, &file));
+        manifests.push(manifest);
+    }
+    Ok(())
 }

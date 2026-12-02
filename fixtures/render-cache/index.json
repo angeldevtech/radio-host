@@ -1,0 +1,22 @@
+{
+  "seg_00000000000000000000000001": {
+    "render_key": "1111111111111111111111111111111111111111111111111111111111111111",
+    "clip_path": "intro.ogg",
+    "duration_ms": 8120,
+    "bytes": 16,
+    "sha256": "f35a93e39352093bfd9d15b349d4e450948dd0c1615876bf288ef9295952d8e7",
+    "engine": "fixture",
+    "loudness_lufs": -16.0,
+    "true_peak_dbtp": -1.0
+  },
+  "seg_00000000000000000000000010": {
+    "render_key": "2222222222222222222222222222222222222222222222222222222222222222",
+    "clip_path": "station-id.ogg",
+    "duration_ms": 2700,
+    "bytes": 21,
+    "sha256": "ad34b8bbf3423df30057d907487c56df930cbb84f371e1f50425759d15a3281c",
+    "engine": "fixture",
+    "loudness_lufs": -16.0,
+    "true_peak_dbtp": -1.0
+  }
+}

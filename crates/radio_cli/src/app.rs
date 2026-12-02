@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{input, scan};
+use crate::{input, package, scan};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -54,6 +54,11 @@ enum Command {
         library_id: String,
         #[arg(long)]
         out: Option<PathBuf>,
+    },
+    /// Build an offline catalog and copy its rendered clips.
+    Package {
+        #[command(flatten)]
+        options: package::Options,
     },
     /// Generate a segment ID.
     NewId,
@@ -104,6 +109,7 @@ pub fn run() -> ExitCode {
             }
             Ok(0)
         }
+        Command::Package { options } => package::run(&options, args.json),
     };
     match result {
         Ok(code) => ExitCode::from(code),
@@ -165,13 +171,13 @@ fn ingest(library: &Path, root: &Path, queue_limit: Option<usize>, json: bool) -
     report_diagnostics(&mut diagnostics, json, written)
 }
 
-fn has_errors(diagnostics: &[Diagnostic]) -> bool {
+pub(crate) fn has_errors(diagnostics: &[Diagnostic]) -> bool {
     diagnostics
         .iter()
         .any(|item| item.severity == Severity::Error)
 }
 
-fn report_diagnostics(
+pub(crate) fn report_diagnostics(
     diagnostics: &mut [Diagnostic],
     json: bool,
     written: Option<(&PathBuf, usize)>,
