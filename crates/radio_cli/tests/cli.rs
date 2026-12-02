@@ -17,6 +17,119 @@ fn radio() -> Command {
     Command::new(env!("CARGO_BIN_EXE_radio"))
 }
 
+#[test]
+fn packages_verified_clips_and_scopes_by_station_and_playlist() {
+    use radio_core::model::{Catalog, Placement};
+    use radio_core::render_cache::RenderCacheIndex;
+    use radio_core::track_key::provisional_key;
+
+    let scratch = tempdir().unwrap();
+    let cache = scratch.path().join("cache");
+    let library = scratch.path().join("library");
+    let bundle = scratch.path().join("bundle");
+    fs::create_dir(&cache).unwrap();
+    fs::create_dir(&library).unwrap();
+    let source = fixture("render-cache");
+    let index_bytes = fs::read(source.join("index.json")).unwrap();
+    let index: RenderCacheIndex = serde_json::from_slice(&index_bytes).unwrap();
+    fs::write(cache.join("index.json"), index_bytes).unwrap();
+    for entry in index.values() {
+        let payload =
+            fs::read_to_string(source.join(entry.clip_path.with_extension("txt"))).unwrap();
+        fs::write(cache.join(&entry.clip_path), payload.trim()).unwrap();
+    }
+
+    let mut track = manifest_track("Example Song", &["en"], &[]);
+    track.youtube_id = Some("dQw4w9WgXcQ".into());
+    track.filename_title = Some("Example Artist - Example Song".into());
+    track.playlists = vec!["Playlist 001".into()];
+    let key = track.track_key.clone();
+    let file_alias = provisional_key(
+        None,
+        track.filename_title.as_deref().unwrap(),
+        track.duration_ms,
+    );
+    write_manifest(&library, "demo", vec![track]);
+
+    let package = |filters: &[&str], code| {
+        report(
+            radio()
+                .current_dir(scratch.path())
+                .args(["package", "--json", "--out"])
+                .arg(&bundle)
+                .arg("--content")
+                .arg(fixture("valid"))
+                .arg("--cache")
+                .arg(&cache)
+                .args(filters)
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    let catalog_path = bundle.join("catalog.json");
+    let result = package(&["--tracks-from", "library/demo.json"], 0);
+    assert_eq!(result["segments"], 2);
+    assert_eq!(result["clips"], 2);
+    assert!(
+        result["missing_clips"]
+            .as_array()
+            .is_some_and(|ids| !ids.is_empty())
+    );
+    let catalog: Catalog = serde_json::from_slice(&fs::read(&catalog_path).unwrap()).unwrap();
+    assert_eq!(catalog.schema_version, 1);
+    assert_eq!(catalog.aliases["yt-v1:dQw4w9WgXcQ"], key);
+    assert_eq!(catalog.aliases[&file_alias], key);
+    assert_eq!(
+        catalog.aliases["yt-v1:cR2XilcGYOo"],
+        track_key(&["Skrillex", "Sirah"], "Bangarang")
+    );
+    assert_eq!(catalog.stations[0].talk_every_songs, [3, 5]);
+    assert_eq!(catalog.stations[0].station_id_every_min, 20);
+    assert_eq!(catalog.segments[0].placement, Placement::Before);
+    assert!(catalog.segments[0].talk_over);
+    assert!(!catalog.segments[0].draft);
+    assert_eq!(catalog.segments[1].placement, Placement::Any);
+    assert!(!catalog.segments[1].talk_over);
+    for clip in &catalog.segments {
+        let entry = &index[&clip.id];
+        assert_eq!(clip.clip, format!("sha256:{}", entry.sha256));
+        assert_eq!(clip.duration_ms, entry.duration_ms);
+        assert_eq!(
+            fs::read(bundle.join("clips").join(format!("{}.ogg", entry.sha256))).unwrap(),
+            fs::read(cache.join(&entry.clip_path)).unwrap(),
+        );
+    }
+
+    let filters = ["--tracks-from", "Playlists/Playlist 001", "--station", "en"];
+    assert_eq!(package(&filters, 0)["segments"], 1);
+    let previous = fs::read(&catalog_path).unwrap();
+    let catalog: Catalog = serde_json::from_slice(&previous).unwrap();
+    assert_eq!(catalog.stations.len(), 1);
+    assert_eq!(catalog.stations[0].id, "en");
+    assert_eq!(catalog.personas.len(), 3);
+    assert!(
+        catalog
+            .personas
+            .iter()
+            .all(|persona| persona.station == "en")
+    );
+
+    fs::write(cache.join("intro.ogg"), "broken").unwrap();
+    assert_eq!(package(&filters, 2)["ok"], false);
+    assert_eq!(fs::read(&catalog_path).unwrap(), previous);
+
+    fs::remove_file(cache.join("intro.ogg")).unwrap();
+    let result = package(&filters, 0);
+    assert_eq!(result["segments"], 0);
+    assert!(
+        result["missing_clips"]
+            .as_array()
+            .unwrap()
+            .contains(&Value::from("seg_00000000000000000000000001"))
+    );
+}
+
 fn report(output: Output, expected: i32) -> Value {
     assert_eq!(
         output.status.code(),
