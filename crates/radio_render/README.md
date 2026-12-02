@@ -57,8 +57,14 @@ allocations. The lock expires after 60 minutes when abandoned.
 
 The CLI expands `{station}`, strips unsupported delivery tags, inserts 300 ms of
 silence for `[pause]`, and adds 320 ms between dialogue turns. MOSS has one
-request per spoken piece. The renderer retries a failed synthesis once with a
-different seed and rejects frame-limit, runaway, and suspected truncated takes.
+request per spoken piece. Each request caps generated frames according to the
+script length and allows up to six seconds of additional dead air. Duration
+checks use the clip's silence settings. The renderer rejects frame-limit takes
+and any take that remains too long or too short after the silence check.
+
+A failed synthesis gets up to two retries with different seeds and cooler
+sampling. On the last attempt, MOSS uses the same reference WAV without its
+transcript, which can help when continuation repeats the reference text.
 The run logs the worker's stop details to `out/cache/moss.log`.
 
 Dead air is removed first (see below). Rust then reads the 24 kHz mono audio as

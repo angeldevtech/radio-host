@@ -192,7 +192,15 @@ fn process(
 
 fn publish(cache: &mut Cache<'_>, ids: &[String], entry: Entry) -> Result<()> {
     cache.back_up_index(BACKUP)?;
-    cache.replace(ids.iter().map(|id| (id.clone(), entry.clone())).collect())
+    let updates = ids
+        .iter()
+        .map(|id| {
+            let mut entry = entry.clone();
+            entry.draft = cache.index()[id].draft;
+            (id.clone(), entry)
+        })
+        .collect();
+    cache.replace(updates)
 }
 
 #[cfg(test)]
@@ -235,6 +243,9 @@ mod tests {
             entry.source_key = None;
             entry.pipeline_version = None;
             cache.associate("seg_a", &entry).unwrap();
+            let mut draft = entry.clone();
+            draft.draft = true;
+            cache.associate("seg_b", &draft).unwrap();
             entry
         };
 
@@ -265,6 +276,9 @@ mod tests {
             let cache = Cache::open(dir.path()).unwrap();
             let entry = cache.index()["seg_a"].clone();
             cache.clip_path(&entry).unwrap();
+            assert!(!entry.draft);
+            assert!(cache.index()["seg_b"].draft);
+            assert_eq!(cache.index()["seg_b"].sha256, entry.sha256);
             entry
         };
         assert_ne!(new.sha256, old.sha256);

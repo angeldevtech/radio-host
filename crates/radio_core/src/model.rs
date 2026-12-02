@@ -74,6 +74,13 @@ impl Segment {
     pub fn is_approved(&self) -> bool {
         self.status == Status::Approved && self.confidence != Confidence::Low
     }
+
+    pub fn is_renderable(&self, include_drafts: bool) -> bool {
+        self.is_approved()
+            || (include_drafts
+                && self.status == Status::Draft
+                && self.confidence != Confidence::Low)
+    }
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]

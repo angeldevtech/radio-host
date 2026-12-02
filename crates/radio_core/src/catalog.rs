@@ -63,7 +63,7 @@ pub fn select<'a>(
         .flat_map(|source| &source.data.segments)
         .chain(content.standalone.iter().flat_map(|source| &source.data))
         .filter(|segment| in_station(&segment.station))
-        .filter(|segment| eligible(segment, scope.include_drafts))
+        .filter(|segment| segment.is_renderable(scope.include_drafts))
         .filter(|segment| {
             !scope.restrict_tracks
                 || segment
@@ -89,13 +89,6 @@ pub fn select<'a>(
         aliases,
         segments,
     }
-}
-
-fn eligible(segment: &Segment, include_drafts: bool) -> bool {
-    segment.is_approved()
-        || (include_drafts
-            && segment.status == Status::Draft
-            && segment.confidence != Confidence::Low)
 }
 
 fn aliases(content: &Content, library: &[LibraryTrack]) -> BTreeMap<String, String> {

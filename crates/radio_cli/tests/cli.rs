@@ -32,6 +32,8 @@ fn packages_verified_clips_and_scopes_by_station_and_playlist() {
     let source = fixture("render-cache");
     let index_bytes = fs::read(source.join("index.json")).unwrap();
     let index: RenderCacheIndex = serde_json::from_slice(&index_bytes).unwrap();
+    assert!(index["seg_00000000000000000000000001"].draft);
+    assert!(!index["seg_00000000000000000000000010"].draft);
     fs::write(cache.join("index.json"), index_bytes).unwrap();
     for entry in index.values() {
         let payload =

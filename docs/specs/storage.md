@@ -30,7 +30,9 @@
 `clip_path` is relative to the cache directory, with no parent traversal.
 `sha256` is the lowercase hex digest without a prefix. `bytes` is the exact
 file size and `duration_ms` is the positive rendered duration in milliseconds.
-Loudness and true peak are numeric measurements.
+Loudness and true peak are numeric measurements. A mapping last rendered
+from draft content carries `draft: true`. Missing `draft` defaults to false.
+Packaging reads the current content status, which can change after render.
 
 ```json
 {
@@ -44,7 +46,8 @@ Loudness and true peak are numeric measurements.
     "source_key": "<blake3 hex>",
     "pipeline_version": 2,
     "loudness_lufs": -16.0,
-    "true_peak_dbtp": -1.0
+    "true_peak_dbtp": -1.0,
+    "draft": true
   }
 }
 ```

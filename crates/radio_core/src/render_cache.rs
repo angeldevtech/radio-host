@@ -27,6 +27,9 @@ pub struct RenderCacheEntry {
     pub pipeline_version: Option<u32>,
     pub loudness_lufs: f64,
     pub true_peak_dbtp: f64,
+    /// Whether the segment was a draft when this cache mapping was last rendered.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub draft: bool,
 }
 
 impl RenderCacheEntry {
