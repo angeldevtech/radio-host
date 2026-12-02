@@ -38,6 +38,31 @@ pub(crate) fn read_wav(reader: impl Read) -> Result<Vec<f32>> {
     Ok(samples)
 }
 
+pub(crate) fn write_source(
+    writer: impl std::io::Write + std::io::Seek,
+    samples: &[f32],
+) -> Result<()> {
+    write_wav(writer, SOURCE_RATE, samples)
+}
+
+pub(crate) fn decode(ffmpeg: &Path, clip: &Path) -> Result<Vec<f32>> {
+    let output = run_ffmpeg(ffmpeg, clip, |cmd| {
+        cmd.args([
+            "-ac",
+            "1",
+            "-ar",
+            "24000",
+            "-f",
+            "f32le",
+            "-c:a",
+            "pcm_f32le",
+            "-",
+        ]);
+    })?;
+    let (frames, _) = output.stdout.as_chunks::<4>();
+    Ok(frames.iter().copied().map(f32::from_le_bytes).collect())
+}
+
 fn resample(samples: &[f32]) -> Result<Vec<f32>> {
     let mut resampler = FftFixedInOut::<f32>::new(SOURCE_RATE, OUTPUT_RATE, 480, 1)?;
     let chunk_len = resampler.input_frames_next();
@@ -82,21 +107,41 @@ pub(crate) fn encode(samples: &[f32], ffmpeg: &Path, scratch: &Path) -> Result<E
     let input = scratch.join("input.wav");
     let normalized = scratch.join("normalized.wav");
     let clip = scratch.join("clip.ogg");
-    let mut wav = WavWriter::create(
-        &input,
+    write_wav(std::fs::File::create(&input)?, OUTPUT_RATE, &resampled)?;
+
+    encode_wav(&input, &normalized, &clip, resampled.len(), ffmpeg)
+}
+
+fn write_wav(
+    writer: impl std::io::Write + std::io::Seek,
+    rate: usize,
+    samples: &[f32],
+) -> Result<()> {
+    let mut wav = WavWriter::new(
+        writer,
         WavSpec {
             channels: 1,
-            sample_rate: OUTPUT_RATE as u32,
+            sample_rate: rate as u32,
             bits_per_sample: 32,
             sample_format: SampleFormat::Float,
         },
     )?;
-    for sample in &resampled {
+    for sample in samples {
         wav.write_sample(*sample)?;
     }
     wav.finalize()?;
 
-    let stats = measure(ffmpeg, &input)?;
+    Ok(())
+}
+
+fn encode_wav(
+    input: &Path,
+    normalized: &Path,
+    clip: &Path,
+    frames: usize,
+    ffmpeg: &Path,
+) -> Result<Encoded> {
+    let stats = measure(ffmpeg, input)?;
     if !stats.input_i.parse::<f64>()?.is_finite() {
         return Err("audio is too short or quiet to measure integrated loudness".into());
     }
@@ -104,16 +149,16 @@ pub(crate) fn encode(samples: &[f32], ffmpeg: &Path, scratch: &Path) -> Result<E
         "{TARGET}:measured_I={}:measured_TP={}:measured_LRA={}:measured_thresh={}:offset={}:linear=true",
         stats.input_i, stats.input_tp, stats.input_lra, stats.input_thresh, stats.target_offset
     );
-    run_ffmpeg(ffmpeg, &input, |cmd| {
+    run_ffmpeg(ffmpeg, input, |cmd| {
         cmd.args(["-af", &filter, "-ar", "48000", "-c:a", "pcm_f32le"])
-            .arg(&normalized);
+            .arg(normalized);
     })?;
 
     // Opus can overshoot the input peak. Measure the decoded signal and add
     // attenuation before re-encoding if the headroom was insufficient.
     let mut gain_db = 0.0;
     for _ in 0..4 {
-        run_ffmpeg(ffmpeg, &normalized, |cmd| {
+        run_ffmpeg(ffmpeg, normalized, |cmd| {
             cmd.args([
                 "-af",
                 &format!("volume={gain_db}dB"),
@@ -136,9 +181,9 @@ pub(crate) fn encode(samples: &[f32], ffmpeg: &Path, scratch: &Path) -> Result<E
                 "-f",
                 "ogg",
             ])
-            .arg(&clip);
+            .arg(clip);
         })?;
-        let stats = measure(ffmpeg, &clip)?;
+        let stats = measure(ffmpeg, clip)?;
         let (loudness_lufs, true_peak_dbtp) = (
             stats.input_i.parse::<f64>()?,
             stats.input_tp.parse::<f64>()?,
@@ -148,8 +193,8 @@ pub(crate) fn encode(samples: &[f32], ffmpeg: &Path, scratch: &Path) -> Result<E
         }
         if true_peak_dbtp <= PEAK_CEILING {
             return Ok(Encoded {
-                bytes: std::fs::read(&clip)?,
-                duration_ms: (resampled.len() as u64 * 1_000).div_ceil(OUTPUT_RATE as u64),
+                bytes: std::fs::read(clip)?,
+                duration_ms: (frames as u64 * 1_000).div_ceil(OUTPUT_RATE as u64),
                 loudness_lufs,
                 true_peak_dbtp,
             });

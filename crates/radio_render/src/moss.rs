@@ -1,4 +1,4 @@
-use std::fs::{self, File, OpenOptions};
+use std::fs::{self, File, OpenOptions, TryLockError};
 use std::io::{ErrorKind, Write};
 use std::net::TcpListener;
 use std::path::{Path, PathBuf};
@@ -22,6 +22,21 @@ pub struct MossOptions {
     pub gpu_lock: PathBuf,
     pub gpu_wait: Duration,
     pub aux_cpu: bool,
+}
+
+/// Whether a running `radio render` holds the GPU lock. It keeps an OS lock on
+/// the file, which a leftover or hand-made lock file does not have.
+pub(crate) fn gpu_lock_held(path: &Path) -> Result<bool> {
+    let file = match OpenOptions::new().read(true).write(true).open(path) {
+        Ok(file) => file,
+        Err(error) if error.kind() == ErrorKind::NotFound => return Ok(false),
+        Err(error) => return Err(format!("{}: {error}", path.display()).into()),
+    };
+    match file.try_lock() {
+        Ok(()) => Ok(false),
+        Err(TryLockError::WouldBlock) => Ok(true),
+        Err(TryLockError::Error(error)) => Err(format!("{}: {error}", path.display()).into()),
+    }
 }
 
 struct GpuLock {

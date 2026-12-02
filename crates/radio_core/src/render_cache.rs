@@ -18,11 +18,22 @@ pub struct RenderCacheEntry {
     /// Lowercase hex SHA-256 of the final Ogg bytes, without a prefix.
     pub sha256: String,
     pub engine: String,
+    /// Key of the synthesized audio, independent of post-processing. Absent in
+    /// entries written before pipeline version 2, where it equals `render_key`.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub source_key: Option<String>,
+    /// Post-processing pipeline that produced the clip. Absent means 1.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub pipeline_version: Option<u32>,
     pub loudness_lufs: f64,
     pub true_peak_dbtp: f64,
 }
 
 impl RenderCacheEntry {
+    pub fn source_key(&self) -> &str {
+        self.source_key.as_deref().unwrap_or(&self.render_key)
+    }
+
     /// Resolve the index path against the cache root. Reject rooted paths and traversal.
     pub fn clip_file(&self, root: &Path) -> Option<PathBuf> {
         let mut components = self.clip_path.components().peekable();

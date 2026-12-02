@@ -5,7 +5,7 @@
 | Code, specs, `content/` text | Private GitHub repo | Forever |
 | Persona reference WAVs | `content/personas/*.ref.wav` (the only audio in git, ≤ 2 MB each) | While the persona exists |
 | Rendered clips | R2 `clips/<sha256>.ogg` (private bucket) | While referenced, plus a 30-day reservation for removed tracks |
-| Render cache (local) | `out/cache/index.json` and Ogg Opus files | Local; can be wiped |
+| Render cache (local) | `out/cache/index.json`, Ogg Opus files and source WAVs | Local; wiping it costs a new synthesis |
 | Library, plays, catalog state | D1 | Library rows of removed tracks: 30 days after removal; plays: forever (small) |
 | Temporary uploads | R2 `tmp/` | Lifecycle rule: 1 day |
 
@@ -40,12 +40,23 @@ Loudness and true peak are numeric measurements.
     "duration_ms": 8120,
     "bytes": 34012,
     "sha256": "<sha256 hex>",
-    "engine": "moss-tts",
+    "engine": "moss-tts-p2",
+    "source_key": "<blake3 hex>",
+    "pipeline_version": 2,
     "loudness_lufs": -16.0,
     "true_peak_dbtp": -1.0
   }
 }
 ```
+
+`source_key` identifies the synthesized audio, kept as
+`sources/<source_key>.wav` (24 kHz mono float). It is the render key computed
+with the first pipeline's engine ID (`...-p1`), so post-processing changes do not
+change it. `pipeline_version` is the post-processing that made the clip. Entries
+without these two fields are from version 1, and their `render_key` is their
+source key. `radio retouch` rewrites `engine`, the clip fields and these two, but
+keeps `render_key`, which the next `radio render` replaces. The first retouch
+saves the old index as `index.pre-retouch.json`.
 
 The MOSS renderer expands station names before hashing and includes the post
 pipeline version in its engine ID. For WAV-only conditioning the voice
