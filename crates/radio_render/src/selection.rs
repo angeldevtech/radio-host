@@ -1,0 +1,238 @@
+use std::collections::{BTreeMap, BTreeSet};
+use std::fs;
+use std::path::{Path, PathBuf};
+
+use radio_core::model::{Confidence, LibraryManifest, Segment, Status};
+use radio_core::validate::Content;
+use serde::Deserialize;
+
+use crate::{Result, sha256};
+
+#[derive(Default)]
+pub struct Selection {
+    pub station: Option<String>,
+    pub tracks: Vec<String>,
+    pub playlist: Option<String>,
+    pub segments: Vec<String>,
+    pub include_drafts: bool,
+    pub include_generic_drafts: bool,
+}
+
+impl Selection {
+    pub fn select<'a>(&self, root: &Path, content: &'a Content) -> Result<Vec<&'a Segment>> {
+        if let Some(station) = &self.station
+            && !content.stations.iter().any(|s| s.data.id == *station)
+        {
+            return Err(format!("unknown station {station}").into());
+        }
+        let tracks = self.track_keys(content)?;
+        let generic_root = root.join("generic");
+        let songs = content
+            .songs
+            .iter()
+            .filter(|song| {
+                tracks
+                    .as_ref()
+                    .is_none_or(|keys| keys.contains(&song.data.track.key))
+            })
+            .flat_map(|song| song.data.segments.iter().map(|segment| (segment, false)));
+        let standalone = content
+            .standalone
+            .iter()
+            .filter_map(|source| {
+                let file = Path::new(&source.file);
+                let is_generic = file.starts_with(&generic_root);
+                (is_generic || tracks.is_none() && file.starts_with(root.join("news")))
+                    .then_some((source, is_generic))
+            })
+            .flat_map(|(source, is_generic)| {
+                source.data.iter().map(move |segment| (segment, is_generic))
+            });
+
+        let requested: BTreeSet<_> = self.segments.iter().map(String::as_str).collect();
+        let mut selected = BTreeMap::new();
+        for (segment, generic) in songs.chain(standalone) {
+            if (segment.is_approved()
+                || (self.include_drafts || generic && self.include_generic_drafts)
+                    && segment.status == Status::Draft
+                    && segment.confidence != Confidence::Low)
+                && self.station.as_ref().is_none_or(|s| *s == segment.station)
+                && (requested.is_empty() || requested.contains(segment.id.as_str()))
+                && selected.insert(segment.id.as_str(), segment).is_some()
+            {
+                return Err(format!("duplicate segment ID {}", segment.id).into());
+            }
+        }
+        let missing: Vec<_> = requested
+            .into_iter()
+            .filter(|id| !selected.contains_key(id))
+            .collect();
+        if !missing.is_empty() {
+            return Err(format!(
+                "segments outside the render selection: {}",
+                missing.join(", ")
+            )
+            .into());
+        }
+        Ok(selected.into_values().collect())
+    }
+
+    fn track_keys(&self, content: &Content) -> Result<Option<BTreeSet<String>>> {
+        if self.tracks.is_empty() {
+            if self.playlist.is_some() {
+                return Err("--playlist requires a library manifest in --tracks".into());
+            }
+            return Ok(None);
+        }
+        let identities: BTreeMap<_, _> = content
+            .identities
+            .iter()
+            .map(|source| (source.data.provisional_key.as_str(), &source.data))
+            .collect();
+        let mut keys = BTreeSet::new();
+        let mut found_playlist = false;
+        for track in &self.tracks {
+            if track.starts_with("meta-v1:")
+                || track.starts_with("file-v1:")
+                || track.starts_with("yt-v1:")
+            {
+                keys.insert(track.clone());
+                if let Some(identity) = identities.get(track.as_str())
+                    && identity.confidence != Confidence::Low
+                {
+                    keys.insert(radio_core::track_key::track_key(
+                        &identity.artists,
+                        &identity.title,
+                    ));
+                }
+                continue;
+            }
+
+            let bytes = fs::read(track).map_err(|error| format!("{track}: {error}"))?;
+            let manifest: LibraryManifest =
+                serde_json::from_slice(&bytes).map_err(|error| format!("{track}: {error}"))?;
+            if manifest.schema_version != 1 {
+                return Err(format!("{track}: unsupported library manifest version").into());
+            }
+            for mut entry in manifest.tracks {
+                if let Some(playlist) = &self.playlist {
+                    if !entry
+                        .playlists
+                        .iter()
+                        .any(|name| name.eq_ignore_ascii_case(playlist))
+                    {
+                        continue;
+                    }
+                    found_playlist = true;
+                }
+                keys.insert(entry.track_key.clone());
+                if let Some(youtube_id) = &entry.youtube_id {
+                    keys.insert(format!("yt-v1:{youtube_id}"));
+                }
+                if let Some(identity) = identities.get(entry.track_key.as_str()) {
+                    identity.apply(&mut entry);
+                    keys.insert(entry.track_key);
+                }
+            }
+        }
+        if let Some(playlist) = &self.playlist
+            && !found_playlist
+        {
+            return Err(
+                format!("playlist {playlist:?} has no tracks in the supplied manifests").into(),
+            );
+        }
+        Ok(Some(keys))
+    }
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+pub(crate) struct VoiceConfig {
+    wav: PathBuf,
+    #[serde(default)]
+    text: String,
+    transcript_file: Option<PathBuf>,
+    #[serde(default)]
+    continuation: bool,
+}
+
+pub(crate) struct Voice {
+    pub wav_b64: String,
+    pub wav_hash: String,
+    pub text: String,
+    pub continuation: bool,
+}
+
+impl VoiceConfig {
+    pub fn load(&self, base: &Path) -> Result<Voice> {
+        let wav = base.join(&self.wav);
+        let bytes = fs::read(&wav).map_err(|error| format!("{}: {error}", wav.display()))?;
+        let (wav_hash, wav_b64) = {
+            use base64::{Engine, engine::general_purpose::STANDARD};
+            (sha256(&bytes), STANDARD.encode(bytes))
+        };
+        let text = match &self.transcript_file {
+            Some(file) => {
+                let file = base.join(file);
+                fs::read_to_string(&file).map_err(|error| format!("{}: {error}", file.display()))?
+            }
+            None => self.text.clone(),
+        };
+        let text = normalize(text.trim_start_matches('\u{feff}'));
+        if self.continuation && text.is_empty() {
+            return Err("continuation requires a reference transcript".into());
+        }
+        Ok(Voice {
+            wav_b64,
+            wav_hash,
+            text,
+            continuation: self.continuation,
+        })
+    }
+}
+
+pub(crate) struct Turn<'a> {
+    pub persona: &'a str,
+    pub text: String,
+    pub parts: Vec<String>,
+}
+
+pub(crate) fn turns<'a>(segment: &'a Segment, station_name: &str) -> Result<Vec<Turn<'a>>> {
+    let lines: Vec<_> = match (&segment.turns, &segment.persona, &segment.text) {
+        (Some(turns), None, None) if !turns.is_empty() => turns
+            .iter()
+            .map(|t| (t.persona.as_str(), t.text.as_str()))
+            .collect(),
+        (None, Some(persona), Some(text)) => vec![(persona.as_str(), text.as_str())],
+        _ => {
+            return Err(format!(
+                "{}: expected spoken text with a persona or dialogue turns",
+                segment.id
+            )
+            .into());
+        }
+    };
+    lines
+        .into_iter()
+        .map(|(persona, text)| {
+            let expanded = text.replace("{station}", station_name);
+            let clean = ["[laughs]", "[whispers]", "[excited]", "[sighs]"]
+                .iter()
+                .fold(expanded.clone(), |text, tag| text.replace(tag, ""));
+            let parts: Vec<_> = clean.split("[pause]").map(normalize).collect();
+            if parts.iter().all(String::is_empty) {
+                return Err(format!("{}: turn by {persona} has no spoken text", segment.id).into());
+            }
+            Ok(Turn {
+                persona,
+                text: expanded,
+                parts,
+            })
+        })
+        .collect()
+}
+
+pub(crate) fn normalize(text: &str) -> String {
+    text.split_whitespace().collect::<Vec<_>>().join(" ")
+}

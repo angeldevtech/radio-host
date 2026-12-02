@@ -1,0 +1,137 @@
+use std::path::PathBuf;
+use std::time::Duration;
+
+use clap::Args;
+use radio_core::validate::Severity;
+use radio_render::{MossOptions, Options, Selection};
+
+use crate::{app::Result, input};
+
+#[derive(Args)]
+pub struct RenderArgs {
+    #[arg(long, default_value = "content")]
+    content: PathBuf,
+    #[arg(long)]
+    station: Option<String>,
+    /// Track keys or library manifest paths, comma-separated or repeated.
+    #[arg(long, value_delimiter = ',')]
+    tracks: Vec<String>,
+    /// Restrict the manifests in --tracks to this playlist.
+    #[arg(long, requires = "tracks")]
+    playlist: Option<String>,
+    /// Only render these segment IDs from the selection.
+    #[arg(long, value_delimiter = ',')]
+    segments: Vec<String>,
+    #[arg(long)]
+    include_drafts: bool,
+    /// Include generic drafts while keeping the approved-only filter for songs.
+    #[arg(long)]
+    include_generic_drafts: bool,
+    #[arg(long, default_value = "out/cache")]
+    cache: PathBuf,
+    #[arg(long, default_value = "out/voices.json")]
+    voices: PathBuf,
+    #[arg(long, default_value = "ffmpeg")]
+    ffmpeg: PathBuf,
+    #[arg(long, default_value = "moss-tts-server.exe")]
+    server: PathBuf,
+    #[arg(long, default_value = "out/models/moss-tts-v1.5-q8_0.gguf")]
+    weights: PathBuf,
+    #[arg(long)]
+    gpu_lock: Option<PathBuf>,
+    #[arg(long, default_value_t = 1800, value_parser = clap::value_parser!(u64).range(0..=86_400))]
+    gpu_wait_secs: u64,
+    /// Run MOSS audio embeddings and codec on CPU to reduce VRAM use.
+    #[arg(long)]
+    aux_cpu: bool,
+    #[arg(long, default_value_t = 180, value_parser = clap::value_parser!(u64).range(1..=1200))]
+    clip_timeout_secs: u64,
+    /// Directory containing legacy takes.json and the MOSS run's WAVs and metrics.
+    #[arg(long)]
+    legacy_takes: Option<PathBuf>,
+}
+
+pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
+    let (content, diagnostics) = input::read_content(&args.content)?;
+    if let Some(error) = diagnostics
+        .iter()
+        .find(|item| item.severity == Severity::Error)
+    {
+        return Err(format!("{}: {}", error.file, error.message).into());
+    }
+    let options = Options {
+        content: args.content,
+        selection: Selection {
+            station: args.station,
+            tracks: args.tracks,
+            playlist: args.playlist,
+            segments: args.segments,
+            include_drafts: args.include_drafts,
+            include_generic_drafts: args.include_generic_drafts,
+        },
+        cache: args.cache,
+        voices: args.voices,
+        ffmpeg: args.ffmpeg,
+        moss: MossOptions {
+            server: args.server,
+            weights: args.weights,
+            gpu_lock: match args.gpu_lock {
+                Some(path) => path,
+                None => default_gpu_lock()?,
+            },
+            gpu_wait: Duration::from_secs(args.gpu_wait_secs),
+            aux_cpu: args.aux_cpu,
+        },
+        clip_timeout: Duration::from_secs(args.clip_timeout_secs),
+        legacy_takes: args.legacy_takes,
+    };
+    let report = radio_render::run(&options, &content)?;
+    if json {
+        println!("{}", serde_json::to_string_pretty(&report)?);
+    } else {
+        for clip in &report.clips {
+            if let Some(entry) = &clip.entry {
+                let rtf = clip
+                    .rtf
+                    .map_or_else(|| "-".to_owned(), |rtf| format!("{rtf:.2}"));
+                println!(
+                    "{}\t{}\t{rtf}\t{:.2} LUFS\t{:.2} dBTP\t{} B\t{} ms",
+                    clip.id,
+                    clip.source,
+                    entry.loudness_lufs,
+                    entry.true_peak_dbtp,
+                    entry.bytes,
+                    entry.duration_ms
+                );
+            }
+        }
+        let done = report
+            .clips
+            .iter()
+            .filter(|clip| clip.entry.is_some())
+            .count();
+        println!(
+            "Rendered or reused {done}/{} clips in {:.2}s",
+            report.clips.len(),
+            report.elapsed_s
+        );
+    }
+    Ok(u8::from(!report.ok))
+}
+
+fn default_gpu_lock() -> Result<PathBuf> {
+    let cwd = std::env::current_dir()?;
+    let parent = cwd.ancestors().find(|p| p.ends_with("radio-worktrees"));
+    if let Some(parent) = parent {
+        return Ok(parent.join(".gpu.lock"));
+    }
+    let sibling = cwd
+        .ancestors()
+        .find(|p| p.join(".git").exists())
+        .and_then(|root| root.parent())
+        .map(|parent| parent.join("radio-worktrees"));
+    Ok(sibling
+        .filter(|dir| dir.is_dir())
+        .unwrap_or(cwd)
+        .join(".gpu.lock"))
+}

@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{input, package, scan};
+use crate::{input, package, render, scan};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -60,6 +60,8 @@ enum Command {
         #[command(flatten)]
         options: package::Options,
     },
+    /// Synthesize station clips and update the render cache.
+    Render(Box<render::RenderArgs>),
     /// Generate a segment ID.
     NewId,
 }
@@ -100,6 +102,7 @@ pub fn run() -> ExitCode {
                 out.unwrap_or_else(|| Path::new("library").join(format!("{library_id}.json")));
             scan::run(&music_dirs, library_id, &out, args.json)
         }
+        Command::Render(options) => render::run(*options, args.json),
         Command::NewId => {
             let id = format!("seg_{}", ulid::Ulid::new());
             if args.json {

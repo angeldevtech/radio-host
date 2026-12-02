@@ -47,6 +47,12 @@ Loudness and true peak are numeric measurements.
 }
 ```
 
+The MOSS renderer expands station names before hashing and includes the post
+pipeline version in its engine ID. For WAV-only conditioning the voice
+reference hash is the WAV's SHA-256. For continuation it is the SHA-256 of
+compact JSON `[wav_sha256, normalized_transcript]`. For dialogue it is the
+SHA-256 of the compact JSON array of those effective hashes in turn order.
+
 The shared index types and key helper are in `radio_core::render_cache`.
 `radio package` trusts the segment-to-render mapping in the index and
 verifies the clip size and digest before publishing. Run the renderer
