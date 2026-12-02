@@ -35,7 +35,10 @@ pub const PIPELINE_VERSION: u32 = 2;
 const MODEL_REVISION: &str = "56eb386ffa40eff94265c1e00f4eabc80f9ca9bd";
 const PAUSE_MS: usize = 300;
 const TURN_GAP_MS: usize = 320;
+const MIN_DURATION_FACTOR: f64 = 0.35;
 const MAX_DURATION_FACTOR: f64 = 2.5;
+// Some MOSS pauses have an audible noise floor that trim v2 normally preserves.
+const RUNAWAY_SILENCE_DB: i32 = -30;
 
 pub struct Options {
     pub content: PathBuf,
@@ -230,10 +233,9 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                 if let Some(legacy) = &legacy
                     && let Some(path) = legacy.find(segment, &turns, &voices)
                 {
-                    match read_source(&path).and_then(|audio| {
-                        check_duration(&audio, &turns[0].parts[0], options.silence)?;
-                        Ok(audio)
-                    }) {
+                    match read_source(&path)
+                        .and_then(|audio| check_take(audio, &turns[0].parts[0], options.silence))
+                    {
                         Ok(audio) => {
                             report.source = "legacy";
                             samples = Some(audio);
@@ -384,8 +386,7 @@ fn synthesize(
                     .checked_duration_since(Instant::now())
                     .ok_or("clip synthesis timed out")?;
                 let speech = moss.generate(line, &voices[turn.persona], attempt, remaining)?;
-                check_duration(&speech, line, options.silence)?;
-                samples.extend(speech);
+                samples.extend(check_take(speech, line, options.silence)?);
             }
         }
     }
@@ -412,25 +413,42 @@ fn expected_seconds(text: &str) -> f64 {
     (text.chars().count() as f64 / 15.0).max(1.0)
 }
 
-fn check_duration(samples: &[f32], text: &str, settings: SilenceOptions) -> Result<()> {
+fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result<Vec<f32>> {
     let expected = expected_seconds(text);
-    let raw = samples.len() as f64 / audio::SOURCE_RATE as f64;
+    let minimum = MIN_DURATION_FACTOR * expected;
+    let maximum = MAX_DURATION_FACTOR * expected;
+    let duration = |audio: &[f32]| audio.len() as f64 / audio::SOURCE_RATE as f64;
+    let raw = duration(&samples);
     // Apply the same silence cuts used for the output when assessing duration.
     // Keep the original samples for assembly and a single post-processing pass.
-    let seconds = silence::trim(samples, settings).len() as f64 / audio::SOURCE_RATE as f64;
-    if seconds > MAX_DURATION_FACTOR * expected {
+    let seconds = duration(&silence::trim(&samples, settings));
+    if seconds > maximum {
+        if settings.relative_db < RUNAWAY_SILENCE_DB {
+            let rescued = silence::trim(
+                &samples,
+                SilenceOptions {
+                    relative_db: RUNAWAY_SILENCE_DB,
+                    ..settings
+                },
+            );
+            // Keep both bounds when rescuing a noisy take. This can remove
+            // quiet gaps, but cannot hide sustained off-script speech.
+            if (minimum..=maximum).contains(&duration(&rescued)) {
+                return Ok(rescued);
+            }
+        }
         return Err(format!(
             "runaway duration {seconds:.2}s after silence trim ({raw:.2}s raw, expected ~{expected:.2}s)"
         )
         .into());
     }
-    if seconds < 0.35 * expected {
+    if seconds < minimum {
         return Err(format!(
             "possible truncation at {seconds:.2}s after silence trim ({raw:.2}s raw, expected ~{expected:.2}s)"
         )
         .into());
     }
-    Ok(())
+    Ok(samples)
 }
 
 #[cfg(test)]
@@ -450,17 +468,21 @@ mod tests {
             quiet(800),
         ]
         .concat();
-        assert!(check_duration(&padded, text, settings).is_ok());
+        assert_eq!(check_take(padded.clone(), text, settings).unwrap(), padded);
+        let noisy = [tone(950, 0.3), tone(5_000, 0.0045), tone(950, 0.3)].concat();
+        assert_eq!(silence::trim(&noisy, settings).len(), noisy.len());
+        let rescued = check_take(noisy, text, settings).unwrap();
+        assert_eq!(rescued.len(), 2_250 * audio::SOURCE_RATE / 1_000);
         let runaway = [tone(4_000, 0.3), quiet(1_500), tone(4_000, 0.3)].concat();
         assert!(
-            check_duration(&runaway, text, settings)
+            check_take(runaway, text, settings)
                 .unwrap_err()
                 .to_string()
                 .contains("runaway")
         );
         let truncated = [tone(300, 0.3), quiet(3_000)].concat();
         assert!(
-            check_duration(&truncated, text, settings)
+            check_take(truncated, text, settings)
                 .unwrap_err()
                 .to_string()
                 .contains("truncation")

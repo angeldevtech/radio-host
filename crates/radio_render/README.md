@@ -59,8 +59,10 @@ The CLI expands `{station}`, strips unsupported delivery tags, inserts 300 ms of
 silence for `[pause]`, and adds 320 ms between dialogue turns. MOSS has one
 request per spoken piece. Each request caps generated frames according to the
 script length and allows up to six seconds of additional dead air. Duration
-checks use the clip's silence settings. The renderer rejects frame-limit takes
-and any take that remains too long or too short after the silence check.
+checks use the clip's silence settings. If a take is still too long, the
+renderer tries the same trimmer at 30 dB below speech to remove noisy dead air.
+The renderer rejects frame-limit takes and any take outside the duration
+bounds after this check.
 
 A failed synthesis gets up to two retries with different seeds and cooler
 sampling. On the last attempt, MOSS uses the same reference WAV without its
