@@ -1,0 +1,15 @@
+[
+  {
+    "youtube_id": "example0001",
+    "track_key": "yt-v1:example0001",
+    "set": {
+      "DATE": ["2025"],
+      "YEAR": ["2026"],
+      "ARTIST": []
+    },
+    "sources": ["https://example.com/release"],
+    "checked_at": "2026-02-30",
+    "confidence": "high",
+    "note": "Invalid date, duplicate year fields and empty credits."
+  }
+]

@@ -76,10 +76,16 @@ pub fn read_content(root: &Path) -> Result<(Content, Vec<Diagnostic>)> {
         let file = path.display().to_string();
         let data = fs::read(path).map_err(|error| format!("{file}: {error}"))?;
         let mut components = relative.iter();
+        let directly_in_group = components.clone().count() == 2;
         match components.next().and_then(|part| part.to_str()) {
-            Some("identity") if components.count() == 1 => {
+            Some("identity") if directly_in_group => {
                 if let Some(value) = parse(&file, &data, None, &mut diagnostics) {
                     content.identities.push(Source::new(file, value));
+                }
+            }
+            Some("tag-corrections") if directly_in_group => {
+                if let Some(value) = parse(&file, &data, None, &mut diagnostics) {
+                    content.tag_corrections.push(Source::new(file, value));
                 }
             }
             Some("station") if relative == Path::new("station/news-interests.json") => {
