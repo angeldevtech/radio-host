@@ -1,0 +1,248 @@
+{
+  "track": {
+    "key": "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3",
+    "artists": [
+      "Masked Wolf"
+    ],
+    "title": "Astronaut in the Ocean",
+    "album": "Astronaut In The Ocean",
+    "year": 2019,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9SBNHN5XEG0CGTN524D3S",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Fijate cómo pica las palabras arriba del bajo. Masked Wolf, «Astronaut in the Ocean».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNH9R7BGWMTM85FHNBR",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "There's a little gap before he comes in again. I keep thinking I can get a word in. Masked Wolf.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNH6YR3SB4BQAT4R0KW",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ajá, yo también hice el rap con to' las palabras que me sabía. Me sobró como medio verso. «Astronaut in the Ocean».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNHG95DQ350S6HXFDJS",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Astronaut in the Ocean». I got through that first run of words on one breath. In my head, safely.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNHJTK09MBNSNC5J4ZV",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Si tú pensabas que «Astronaut in the Ocean» salió cuando te empezó a perseguir el corito, mira. Teamwrk ya la tenía afuera en junio del diecinueve.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Teamwrk Records released Astronaut in the Ocean in June 2019.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=gXNdCWXO8AM",
+            "https://open.spotify.com/album/57UjGWNfxfsBCykDm73XBK"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNHQK739CMJ6MTC88VB",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Teamwrk put «Astronaut in the Ocean» out in June nineteen. That flow was there before everybody tried it in one breath.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Teamwrk Records released Astronaut in the Ocean in June 2019.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=gXNdCWXO8AM",
+            "https://open.spotify.com/album/57UjGWNfxfsBCykDm73XBK"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNHSDQJVNHZT05MNWSK",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Suena bien seguro, ¿verdad? Masked Wolf dijo que «Astronaut in the Ocean» va de sentir que tú no encajas. Eso me da con oírlo de nuevo, pero más cerquita.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Masked Wolf told Spotify the song expresses the feeling of being out of place.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://newsroom.spotify.com/2021-04-05/masked-wolf-brings-his-flare-of-fast-rap-to-australian-hip-hop/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9SBNH5NPD2MS022F4P37B",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "He sounds so sure of himself over that beat. Masked Wolf said he wrote it about feeling out of place. Now I hear that little gap in the beat quite differently.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Masked Wolf told Spotify the song expresses the feeling of being out of place.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://newsroom.spotify.com/2021-04-05/masked-wolf-brings-his-flare-of-fast-rap-to-australian-hip-hop/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:51Z",
+      "created_by": "writer:songs-batch-02",
+      "supersedes": null
+    }
+  ]
+}
