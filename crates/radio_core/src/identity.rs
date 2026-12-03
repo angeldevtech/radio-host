@@ -1,9 +1,11 @@
-use std::collections::BTreeMap;
 use std::collections::btree_map::Entry;
+use std::collections::{BTreeMap, BTreeSet};
 
 use crate::model::{Confidence, IdentityCandidate, IdentityOverride, LibraryTrack, MetadataSource};
 use crate::track_fit::normalize_moods;
-use crate::track_key::{is_youtube_id, normalize, track_key};
+use crate::track_key::{
+    is_provisional_key, is_track_key, is_youtube_id, normalize, provisional_key, track_key,
+};
 
 pub struct FilenameMetadata {
     pub title: String,
@@ -89,13 +91,131 @@ impl IdentityOverride {
         if let Some(languages) = &self.languages {
             track.languages.clone_from(languages);
         }
-        track.energy = self.energy.or(track.energy);
-        if let Some(moods) = &self.moods {
-            track.moods = normalize_moods(moods.iter().map(String::as_str));
-        }
+        self.fill_fit(track);
         track.metadata_source = MetadataSource::Identity;
         track.needs_identity = false;
     }
+
+    fn fill_fit(&self, track: &mut LibraryTrack) {
+        track.energy = track.energy.or(self.energy);
+        if track.moods.is_empty()
+            && let Some(moods) = &self.moods
+        {
+            track.moods = normalize_moods(moods.iter().map(String::as_str));
+        }
+    }
+}
+
+/// Apply identity overrides to provisional tracks, and fill missing fit
+/// metadata on established tracks using unambiguous manifest aliases.
+pub(crate) fn resolve_tracks<'a>(
+    tracks: Vec<LibraryTrack>,
+    identities: impl IntoIterator<Item = &'a IdentityOverride>,
+) -> Vec<LibraryTrack> {
+    let identities: BTreeMap<_, _> = identities
+        .into_iter()
+        .filter(|identity| identity.confidence != Confidence::Low)
+        .map(|identity| (identity.provisional_key.as_str(), identity))
+        .collect();
+    if identities.is_empty() {
+        return deduplicate(tracks);
+    }
+
+    let aliases = identity_aliases(&tracks, identities.values().copied());
+    let mut tracks = deduplicate(tracks);
+    for track in &mut tracks {
+        if let Some(identity) = identities.get(track.track_key.as_str()) {
+            identity.apply(track);
+        }
+    }
+    let mut tracks = deduplicate(tracks);
+    let mut fit_overrides = BTreeMap::<_, Vec<_>>::new();
+    // Reverse key order gives YouTube aliases first choice of each field.
+    for (alias, identity) in identities.into_iter().rev() {
+        if let Some(key) = aliases.get(alias) {
+            fit_overrides
+                .entry(key.as_str())
+                .or_default()
+                .push(identity);
+        }
+    }
+    for track in &mut tracks {
+        if let Some(overrides) = fit_overrides.get(track.track_key.as_str()) {
+            for identity in overrides {
+                identity.fill_fit(track);
+            }
+        }
+    }
+    tracks
+}
+
+pub(crate) fn identity_aliases<'a>(
+    library: &[LibraryTrack],
+    identities: impl IntoIterator<Item = &'a IdentityOverride>,
+) -> BTreeMap<String, String> {
+    let mut aliases: BTreeMap<_, _> = identities
+        .into_iter()
+        .filter(|identity| {
+            identity.confidence != Confidence::Low && is_provisional_key(&identity.provisional_key)
+        })
+        .map(|identity| {
+            (
+                identity.provisional_key.clone(),
+                track_key(&identity.artists, &identity.title),
+            )
+        })
+        .collect();
+    let mut evidence = BTreeMap::<_, BTreeSet<_>>::new();
+    for track in library
+        .iter()
+        .filter(|track| !track.needs_identity && is_track_key(&track.track_key))
+    {
+        if let Some(id) = track.youtube_id.as_deref().filter(|id| is_youtube_id(id)) {
+            evidence
+                .entry(provisional_key(Some(id), "", track.duration_ms))
+                .or_default()
+                .insert(track.track_key.as_str());
+        }
+        if let Some(title) = track
+            .filename_title
+            .as_deref()
+            .filter(|title| !title.trim().is_empty())
+        {
+            evidence
+                .entry(provisional_key(None, title, track.duration_ms))
+                .or_default()
+                .insert(track.track_key.as_str());
+        }
+    }
+    for (key, targets) in evidence {
+        if targets.len() == 1 {
+            aliases.insert(key, (*targets.first().unwrap()).to_owned());
+        } else {
+            aliases.remove(&key);
+        }
+    }
+    aliases
+}
+
+/// Retain established identities from the same library's previous scan.
+pub fn carry_forward_identities(tracks: &mut [LibraryTrack], previous: &[LibraryTrack]) -> usize {
+    let by_video: BTreeMap<_, _> = previous
+        .iter()
+        .filter(|track| track.metadata_source == MetadataSource::Identity && !track.needs_identity)
+        .filter_map(|track| Some((track.youtube_id.as_deref()?, track)))
+        .collect();
+    let mut carried = 0;
+    for track in tracks {
+        if let Some(prior) = track.youtube_id.as_deref().and_then(|id| by_video.get(id)) {
+            track.track_key.clone_from(&prior.track_key);
+            track.artists.clone_from(&prior.artists);
+            track.title.clone_from(&prior.title);
+            track.metadata_source = MetadataSource::Identity;
+            track.needs_identity = false;
+            carried += 1;
+        }
+    }
+    carried
 }
 
 /// Group all matches before choosing a representative. A duplicate can link
@@ -142,6 +262,10 @@ pub fn deduplicate(tracks: Vec<LibraryTrack>) -> Vec<LibraryTrack> {
                     .filename_artist_hint
                     .take()
                     .or(track.filename_artist_hint);
+                best.energy = best.energy.or(track.energy);
+                if best.moods.is_empty() {
+                    best.moods = track.moods;
+                }
                 best.playlists.extend(track.playlists);
                 best.genres.extend(track.genres);
                 best.languages.extend(track.languages);

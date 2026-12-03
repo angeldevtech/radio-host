@@ -1,6 +1,6 @@
 use std::collections::{BTreeMap, BTreeSet};
 
-use crate::identity::deduplicate;
+use crate::identity::resolve_tracks;
 use crate::model::{
     Coverage, IdentityOverride, Kind, LibraryManifest, Segment, SongFile, SongTrack, Station,
     StationCoverage, TrackCoverage,
@@ -135,23 +135,11 @@ pub fn build_with_identities<'a>(
         .into_iter()
         .map(|station| (station.id.as_str(), station))
         .collect();
-    let identities: BTreeMap<_, _> = identities
-        .into_iter()
-        .map(|identity| (identity.provisional_key.as_str(), identity))
-        .collect();
     let raw_tracks = manifests
         .iter()
         .flat_map(|manifest| manifest.tracks.iter().cloned())
         .collect();
-    let mut all_tracks = deduplicate(raw_tracks);
-    if !identities.is_empty() {
-        for track in &mut all_tracks {
-            if let Some(identity) = identities.get(track.track_key.as_str()) {
-                identity.apply(track);
-            }
-        }
-        all_tracks = deduplicate(all_tracks);
-    }
+    let all_tracks = resolve_tracks(raw_tracks, identities);
     let mut needs_identity = Vec::new();
     let mut tracks = Vec::new();
     for track in all_tracks {
