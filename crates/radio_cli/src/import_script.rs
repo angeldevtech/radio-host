@@ -63,6 +63,7 @@ pub(crate) fn run(options: Options, json_output: bool) -> Result<u8> {
     };
     let new_track = options.title.as_ref().map(|title| SongTrack {
         key: track_key(&options.artist, title),
+        key_metadata: None,
         artists: options.artist.clone(),
         title: title.clone(),
         album: None,

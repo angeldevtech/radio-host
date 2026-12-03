@@ -657,6 +657,7 @@ fn manifest_track(title: &str, languages: &[&str], genres: &[&str]) -> LibraryTr
     LibraryTrack {
         local_track_id: 1,
         track_key: track_key(&artists, title),
+        key_metadata: None,
         title: title.to_owned(),
         artists,
         album: None,
@@ -1014,7 +1015,7 @@ fn rescan_keeps_established_keys_by_video_id_and_refreshes_scan_metadata() {
     established.energy = Some(5);
     let mut ordinary = manifest_track("Previous Tags", &[], &[]);
     ordinary.youtube_id = Some("1Wrs5QeFWbE".into());
-    write_manifest(root, "test", vec![established.clone(), ordinary]);
+    write_manifest(root, "test", vec![established.clone(), ordinary.clone()]);
 
     for id in ["cR2XilcGYOo", "1Wrs5QeFWbE"] {
         fs::write(
@@ -1036,6 +1037,7 @@ fn rescan_keeps_established_keys_by_video_id_and_refreshes_scan_metadata() {
         );
         assert_eq!(stats["from_identity"], 1);
         assert_eq!(stats["from_tags"], 1);
+        assert_eq!(stats["retained_keys"], 1);
         let scanned: LibraryManifest = serde_json::from_slice(&fs::read(&output).unwrap()).unwrap();
         let pinned = scanned
             .tracks
@@ -1048,9 +1050,18 @@ fn rescan_keeps_established_keys_by_video_id_and_refreshes_scan_metadata() {
         assert_eq!(pinned.metadata_source, established.metadata_source);
         assert_eq!(pinned.playlists, ["new playlist"]);
         assert_eq!(pinned.energy, None);
-        assert!(scanned.tracks.iter().any(|track| {
-            track.track_key == track_key(&["New Artist"], "New Title 1Wrs5QeFWbE")
-        }));
+        let tagged = scanned
+            .tracks
+            .iter()
+            .find(|track| track.youtube_id == ordinary.youtube_id)
+            .unwrap();
+        assert_eq!(tagged.track_key, ordinary.track_key);
+        assert_eq!(tagged.artists, ["New Artist"]);
+        assert_eq!(tagged.title, "New Title 1Wrs5QeFWbE");
+        let original = tagged.key_metadata.as_ref().unwrap();
+        assert_eq!(original.artists, ordinary.artists);
+        assert_eq!(original.title, ordinary.title);
+        assert!(radio_core::validate::validate_manifest(&scanned, "test.json").is_empty());
     }
 }
 

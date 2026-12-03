@@ -187,6 +187,12 @@ defamatory material.
 }
 ```
 
+Keep existing song filenames, keys and segment IDs after tag corrections.
+When creating a song file from coverage, copy the full `track` object,
+including `key_metadata` if present. It contains the original `artists`
+and `title` used to validate the key. The top-level track metadata in that
+object describes the current recording.
+
 ## Identity override
 
 ```json
@@ -229,7 +235,7 @@ shows the complete format with synthetic data.
 | Field | Requirement |
 | --- | --- |
 | `youtube_id` | The 11-character, case-sensitive video ID that SHINO uses to target the recording. |
-| `track_key` | The Radio `meta-v1:` key at research time, or `yt-v1:<youtube_id>` for a provisional track. The key records provenance. Correcting artist credits can change the key on a subsequent scan. |
+| `track_key` | The Radio `meta-v1:` key at research time, or `yt-v1:<youtube_id>` for a provisional track. The key records provenance. SHINO locates the file by its video ID. |
 | `set` | One or more tag names mapped to arrays of non-blank strings. Use one value for `ALBUM`, `ALBUMARTIST` and `VERSION`. For `ARTIST`, use one value per credited artist in release order. Supply the release year as one four-digit string under `DATE` or `YEAR`. The latter is an alias for SHINO's `DATE`. |
 | `sources` | One or more HTTP(S) URLs supporting the corrections. |
 | `checked_at` | The date the sources were checked, in `YYYY-MM-DD`. |

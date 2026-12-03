@@ -59,13 +59,22 @@ union of all manifests.
   as null, or as an empty array for `moods`.
 - `playlists` contains the sorted, unique names of the containing folders.
   Copies with the same key or YouTube ID are deduplicated across scan
-  roots, including chains of matches. Tagged metadata wins. Ties use the
+  roots, including chains of matches. Tagged metadata wins, with a retained
+  key preferred among tagged copies. Remaining ties use the
   first copy in root argument order and then sorted traversal order.
   Another copy can supply energy or moods when the representative lacks them.
 - When `radio scan` writes over a v1 manifest for the same library ID, it
-  carries forward resolved entries marked `metadata_source: identity` by
-  matching YouTube IDs. It retains their artist, title, key and metadata
-  source and refreshes the remaining fields from the scan.
+  matches each file's YouTube ID to a unique previous row before deduplication.
+  Previous `metadata_source: identity` rows retain their artist, title, key
+  and source. For rows with complete current and previous tags, the scan
+  retains the previous `track_key` and reads the current artist and title
+  from the file. If those tags hash to a different key, the row has an
+  optional `key_metadata: {"artists": [...], "title": "..."}` object with the
+  original hash inputs. The validator requires a valid YouTube ID and
+  verifies the retained key against those inputs. A later scan carries the
+  same key through further tag edits. If the tags hash to the original key
+  again, it omits `key_metadata`. The scan reports the number of such rows
+  as `retained_keys` in JSON.
 - Delta form (`library_delta`): `{base_revision, op_id, added[], changed[], removed[]}`
   with the same track object. The full form is used on the first sync or when
   the base revision is lost.
@@ -86,6 +95,10 @@ inner whitespace collapsed to one space. Accents and version text such as
   share content, which is acceptable.
 - The reference implementation lives in `radio_core::track_key`. Sentio must
   use the same function (shared crate), not reimplement it.
+- Ingest and package use the retained key for rows across manifests with the
+  same YouTube ID and the same current tag hash when a single retained key
+  matches. This preserves coverage and playlist scope when another device
+  computes a fresh key from the corrected tags.
 
 Tracks without both artist and title tags have `needs_identity: true` and use
 `yt-v1:<youtube_id>` if available. Otherwise the key is

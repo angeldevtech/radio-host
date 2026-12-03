@@ -71,7 +71,12 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
   High- and medium-confidence identity overrides supply aliases. Resolved
   manifest rows also supply aliases from their YouTube IDs and from their
   filename titles and durations. Manifest evidence takes precedence over
-  overrides. An alias with conflicting manifest targets is omitted.
+  overrides. For tags corrected on a known video, the YouTube alias and
+  per-song segment targets both use the
+  [retained key](library-manifest.md#track-key). Sentio looks up the video ID
+  from the source URL or a SHINO Opus filename before hashing the tags.
+  A phone with neither uses the tag hash. An alias with conflicting manifest
+  targets is omitted. Heard counts use the segment ID and carry across tag edits.
 - The optional `track_fits` map carries energy and moods by resolved
   track key for tracks in scope with either field populated. File tags
   take precedence over [identity overrides](content-schema.md#identity-override)

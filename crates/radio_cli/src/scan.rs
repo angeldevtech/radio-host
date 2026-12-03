@@ -31,6 +31,7 @@ struct Stats {
     from_tags: usize,
     from_filename: usize,
     from_identity: usize,
+    retained_keys: usize,
     with_youtube_id: usize,
     without_youtube_id: usize,
     elapsed_ms: u128,
@@ -96,14 +97,13 @@ pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -
     }
 
     let found = tracks.len();
-    let mut tracks = deduplicate(tracks);
     if let Some(previous) = previous
         && previous.library_id == library_id
         && previous.schema_version == 1
-        && carry_forward_identities(&mut tracks, &previous.tracks) > 0
     {
-        tracks = deduplicate(tracks);
+        carry_forward_identities(&mut tracks, &previous.tracks);
     }
+    let tracks = deduplicate(tracks);
     stats.duplicates = found - tracks.len();
     stats.from_tags = tracks
         .iter()
@@ -114,6 +114,10 @@ pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -
         .filter(|track| track.metadata_source == MetadataSource::Identity)
         .count();
     stats.from_filename = tracks.len() - stats.from_tags - stats.from_identity;
+    stats.retained_keys = tracks
+        .iter()
+        .filter(|track| track.key_metadata.is_some())
+        .count();
     stats.with_youtube_id = tracks
         .iter()
         .filter(|track| track.youtube_id.is_some())
@@ -144,8 +148,9 @@ pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -
         println!("{}", serde_json::to_string_pretty(&report)?);
     } else {
         println!(
-            "From tags {}, from filename {}, from identity {}, with YouTube ID {}, without ID {}",
+            "From tags {} ({} retained keys), from filename {}, from identity {}, with YouTube ID {}, without ID {}",
             stats.from_tags,
+            stats.retained_keys,
             stats.from_filename,
             stats.from_identity,
             stats.with_youtube_id,
@@ -267,6 +272,7 @@ fn read_track(path: &Path, stats: &mut Stats) -> Result<Option<LibraryTrack>> {
     Ok(Some(LibraryTrack {
         local_track_id: 0,
         track_key,
+        key_metadata: None,
         title,
         artists,
         album: first(ItemKey::AlbumTitle),

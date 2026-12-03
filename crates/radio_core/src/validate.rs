@@ -10,7 +10,7 @@ use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, eligible_stations};
 use crate::identity::override_filename;
 use crate::model::{
     Confidence, IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona,
-    Segment, SongFile, Station, Status,
+    Segment, SongFile, Station, Status, TrackKeyMetadata,
 };
 use crate::track_fit::valid_energy;
 use crate::track_key::{
@@ -385,7 +385,12 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
             segment: None,
         };
         let key = &song.track.key;
-        if *key != track_key(&song.track.artists, &song.track.title) {
+        if !matches_metadata_key(
+            key,
+            &song.track.artists,
+            &song.track.title,
+            song.track.key_metadata.as_ref(),
+        ) {
             at.error(
                 &mut output,
                 "song_key",
@@ -967,6 +972,23 @@ fn has_artist_and_title(artists: &[String], title: &str) -> bool {
         && !normalize(title).is_empty()
 }
 
+fn matches_metadata_key(
+    key: &str,
+    artists: &[String],
+    title: &str,
+    key_metadata: Option<&TrackKeyMetadata>,
+) -> bool {
+    match key_metadata {
+        Some(original) => {
+            has_artist_and_title(artists, title)
+                && has_artist_and_title(&original.artists, &original.title)
+                && key == track_key(&original.artists, &original.title)
+                && key != track_key(artists, title)
+        }
+        None => key == track_key(artists, title),
+    }
+}
+
 pub fn validate_manifest(manifest: &LibraryManifest, file: &str) -> Vec<Diagnostic> {
     let at = Location {
         file,
@@ -1003,13 +1025,21 @@ pub fn validate_manifest(manifest: &LibraryManifest, file: &str) -> Vec<Diagnost
         let id = track.youtube_id.as_deref();
         let valid_key = if track.needs_identity {
             track.metadata_source == MetadataSource::Filename
+                && track.key_metadata.is_none()
                 && track.filename_title.as_deref().is_some_and(|title| {
                     track.track_key == provisional_key(id, title, track.duration_ms)
                 })
         } else {
             track.metadata_source != MetadataSource::Filename
                 && has_artist_and_title(&track.artists, &track.title)
-                && track.track_key == track_key(&track.artists, &track.title)
+                && (track.key_metadata.is_none()
+                    || (track.metadata_source == MetadataSource::Tags && id.is_some()))
+                && matches_metadata_key(
+                    &track.track_key,
+                    &track.artists,
+                    &track.title,
+                    track.key_metadata.as_ref(),
+                )
         };
         if !valid_key || id.is_some_and(|id| !is_youtube_id(id)) {
             at.error(

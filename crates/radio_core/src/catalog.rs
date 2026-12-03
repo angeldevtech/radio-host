@@ -2,7 +2,7 @@ use std::collections::{BTreeMap, BTreeSet};
 
 use serde::{Deserialize, Serialize};
 
-use crate::identity::{identity_aliases, resolve_tracks};
+use crate::identity::{identity_aliases, resolve_tracks, unify_retained_keys};
 use crate::model::{
     Catalog, CatalogEntry, CatalogPersona, CatalogStation, CatalogTrackFit, DialoguePlacement,
     Kind, LibraryTrack, Persona, Placement, Segment, Station, Status,
@@ -45,7 +45,9 @@ pub fn select<'a>(
     scope: Scope<'_>,
 ) -> Selection<'a> {
     let identities = content.identities.iter().map(|source| &source.data);
-    let aliases = identity_aliases(library, identities.clone());
+    let mut library = library.to_vec();
+    unify_retained_keys(&mut library);
+    let aliases = identity_aliases(&library, identities.clone());
     let tracks: BTreeSet<_> = library
         .iter()
         .filter(|track| {
@@ -56,10 +58,15 @@ pub fn select<'a>(
                     .any(|playlist| playlist.eq_ignore_ascii_case(name))
             })
         })
-        .map(|track| aliases.get(&track.track_key).unwrap_or(&track.track_key))
+        .map(|track| {
+            aliases
+                .get(&track.track_key)
+                .unwrap_or(&track.track_key)
+                .clone()
+        })
         .collect();
     let in_station = |id: &str| scope.stations.is_empty() || scope.stations.iter().any(|s| s == id);
-    let track_fits = resolve_tracks(library.to_vec(), identities)
+    let track_fits = resolve_tracks(library, identities)
         .into_iter()
         .filter(|track| {
             !track.needs_identity && (track.energy.is_some() || !track.moods.is_empty())
