@@ -1,0 +1,68 @@
+[
+  {
+    "id": "seg_01M8Y9MAW347GKNNJRR8NHPR3E",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "I call it {station} even when there's nobody to impress. Especially then.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:06Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MAW9NDK0Z9JKPWC7BV3A",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "It's {station}, baby. I can tell by how far I sunk into this chair.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:06Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MAWFPP2FG9Y9ATYS6KRY",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Speaker on. You got {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:06Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

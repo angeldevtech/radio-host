@@ -1,0 +1,577 @@
+[
+  {
+    "id": "seg_01M8Y9FVNW2GWVKAEJ1SVYHR84",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "A little slow pop to get us back. Take the weight off your feet.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "pop"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVP4M85G2X2DVHGNPQQY",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Enough booth noise. Steady synths.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVPC0GJV2BPJVV9TNAJT",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Back we go with a Latin groove. I can stop making my own sound effects.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVPPCA468GGXEE7FRTGC",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Middle speed on the dance cut. Them synths know how to share the road.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVPYAKEJ51HS4H2GMNJJ",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Speed back up. Electronic next.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVQ74D6RN54KCRRZB9BM",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "I could have kept up with that beat in my head. Mouth said absolutely not.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVQF34851KS7RT321S1Z",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Music that quick makes my old watch feel like a sundial.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVQQTPBWJHP75YYTT6FK",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Pop had a nice roll. I'm good with that.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "pop"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVQZ2R19QVST1K9GDR53",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "That slow one was lovely. I caught myself breathing in time.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVR7VNKPDKR2VWH74DH1",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Moon been out so long it's starting to look like a porch light.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "late_night"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVRFEQ1GTDHQ02JRSSK2",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "These birds ain't got a snooze button. I'ma meet 'em halfway with music.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "morning"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVRQ4W4AWNDZ21JTYF0D",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "A bit of rock next. Nothing wrong with letting the beat walk.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "rock_alt"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVRZQJ69A27DYA6HPZAE",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "My fingers can't turn a page this fast. Go on and play it.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVS7TCETYEAT0NAVDS5B",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Got a quick cut loaded. Hear it go.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVSEYQVD01CWPWVNK88W",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "I queued this one before the lads could say a word. Fast learner.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVSQPDZD8TESVYTM5C3X",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "On your mark, get set, never mind. That beat already gone.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVT1R1HRESY9TNXGAKVM",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Fast dance on deck. Feet gotta clock in.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": [
+        4,
+        5
+      ],
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9FVT9Q2QQXMP387T4HA52",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Something slow from the Latin pile. I'd quite like to stay in this bit.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:39Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

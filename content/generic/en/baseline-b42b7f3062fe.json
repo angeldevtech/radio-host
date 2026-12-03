@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seg_01M8Y9NWGHGYE2QVQB7V0DVY3Q",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Spare us the rest, lovely. It's time for a song.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9NWGR8EYNQCA4FQ49FPX3",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "That can stay with me. No rush.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9NWGYS33P9T427GK8HRBZ",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Next one's ready. I always line up the good stuff where I can reach it.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9NWH45CPRXY8B9VV2C9X2",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Switch plates. New track up.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

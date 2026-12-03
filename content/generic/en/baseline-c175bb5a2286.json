@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9S8XZNK66JGXD2RV1PF3Z",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I had somewhere to be before that played. Wherever it is, I'm late.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

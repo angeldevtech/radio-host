@@ -1,0 +1,46 @@
+[
+  {
+    "id": "seg_01M8Y9P61JJY2MT234P858Q6AD",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Houston in your ear. {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:06Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9P61SAHZ7T8YTVVJ5P4WH",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Here's {station}. I used to say it into a hairbrush. This is only slightly worse.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:06Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

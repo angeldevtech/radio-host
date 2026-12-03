@@ -1,0 +1,134 @@
+[
+  {
+    "id": "seg_01M8Y9GD3EGXAQ24KY3ER2QZA6",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "{station}. I did one take. That's why it sounds like me.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9GD3M87G1Z3TVVA4F5KM9",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "How you end up at {station} is your business. We keeping you either way.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9GD3V4GPF36BXKYT69GRA",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Good ear. Found {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9GD414QVRBV4S3NR8WTJQ",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "I was told to smile while I say {station}. Could you tell?",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9GD47G05KV2AC5KX01H6K",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Over here at {station}, the only thing that gets a dress rehearsal is my hat.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9GD4D7GDG62YBADB3598Q",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "{station}. Keep your spot. More on the way.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:57Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "seg_01M8Y9H03JYV6MXDEKESWQKXZ6",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Technically, this is my indoor voice. You're indoors with {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:49:17Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9H03SPS2S90WC3KQ1HPKD",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I keep one hand on the music. That other one's waving at you. {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:49:17Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9H0407JV9KFTEQCZAHR6N",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Slide through. {station}'s right here.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:49:17Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9H0464Y0P807B71W4GNA4",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "My mum says I mumble. {station}. There, that one was for her.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:49:17Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9H04D87ET84HNMXEHC23C",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "You're with {station}. I got company and nobody gotta take their shoes off.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:49:17Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

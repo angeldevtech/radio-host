@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9S44ZJWF1D9P9XKG8GG6Z",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Night got so quiet I heard the ice give up in my glass.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "late_night"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:43Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9R94NAQJYMDMMKWSPWFCR",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I ain't made up my mind about lunch. I know what I'm playing next.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
