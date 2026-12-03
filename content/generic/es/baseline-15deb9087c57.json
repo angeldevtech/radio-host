@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "seg_01M8WYZSVHWH3RR3XNASVKGXJV",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Mi primer apartamento, en Río Piedras. La ducha soltaba agua fría y el dueño siempre: «Mañana paso y te la arreglo»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Un clásico. ¿Y cuánto le duró ese mañana?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Me mudé hace cuatro años. Anoche me escribe: «¿Sigue el problema de la ducha?»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará. ¿Y qué le contestaste?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que sí. Que mañana paso y la miro."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:landlord-says-tomorrow/nostalgia"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZSW7GDRYXKWVXJ4G8AMS",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Última hora desde la cabina. En la premiación de anoche, el argentino ganó «Mejor freestyle en la ducha». Subió a dar las gracias y mi compañero le quitó el micrófono, como Kanye con Taylor en el dos mil nueve: «Te dejo terminar, pero mi abuela canta mejor que tú». La abuela estaba en primera fila. Se paró a aplaudir. Desde la alfombra roja, su corresponsal.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "Kanye West interrupted Taylor Swift's acceptance speech at the 2009 MTV Video Music Awards.",
+        "category": "event",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/2009_MTV_Video_Music_Awards"
+        ],
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:music_talk",
+      "seed:award-show-moments/mock_news"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZSWV05RJDG2HH3WS6G2B",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Salió el resumen del año de la app de música. Vamos a leer el del argentino, en vivo. Número tres: Duki."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Obvio. Respeto."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Número dos: la sesión de Bizarrap con Quevedo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Cultura general, loco."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Y número uno, con cuatrocientas reproducciones… «La vaca Lola»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Eso es de mi sobrino. Le presté el teléfono en un viaje largo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Cuatrocientas veces?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Era un viaje re largo. Y la parte del «mu» la hago yo."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2027-01-01T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:music-wrapped-embarrassment/ranking"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZSXGQ1RE8QK0F96JB5ND",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Lo próximo viene rapidito y con bajo. Si se te mueve el pie solo, no es culpa mía. Bueno… un poquito.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZSY44RDGSF80W4XF1H9Y",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Escuchá este audio de Yadiel, de Carolina. Armó su equipo para sobrevivir a los zombis. Tercero, Bear Grylls. Segundo, Goku. Y primero… su abuela."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿La abuela por encima de Goku?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Dice que Goku se va a entrenar y te deja solo. La abuela no te deja salir ni a la esquina."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Y cuando lleguen los zombis a la marquesina, ella les pregunta: «¿Y ustedes ya comieron?»."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y en una semana los zombis le están pidiendo la receta del arroz."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:hypothetical",
+      "seed:zombie-team-pick/ranking"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZSYS5SCCEQMW0CNM8KD3",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Yo tenía nueve años cuando descubrí que hay gente que odia el cilantro. Cumpleaños de mi primo. La tía que vino de Miami cogió el tenedor y empezó a sacar hojita por hojita del arroz con gandules. Cuarenta minutos, broder. Se le enfrió el plato. Mami la miraba desde la cocina como en novela. Hasta el día de hoy, en la familia le dicen «la cirujana».",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:food_travel",
+      "seed:cilantro-wars/nostalgia"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT01HTCNP262CJPCYZB1",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "¿Tu pana repite la misma camisa toda la semana? Como en Mean Girls: los miércoles, rosado. Llegó Miércoles Rosa, una camisa rosada que te llega a la casa cada semana."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Yo me suscribí. Ahora tengo una sola camisa, rosada, y me la pongo de lunes a lunes."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Miércoles Rosa. No cambia a tu pana, pero por lo menos ahora combina con algo."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:cinema_tv",
+      "seed:mean-girls-rules/roast"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT0PVBP6GAQX0N2T4NEA",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Volvemos con sintetizador y paso firme. No corre, pero el hombro se te va a mover igual.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT1BJWSTX723MF1E9GDE",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Ranking de deudas que yo le pasaría a Tom Nook, el mapache de Animal Crossing. Número tres: la luz."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Por qué la luz?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Porque el mapache no te cobra intereses y le pagas vendiendo frutas. Número dos: la tarjeta de crédito."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y el número uno?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Lo que le debo a mi mamá desde el dos mil quince."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ese no te lo cubre el mapache. Tu mamá no acepta frutas. Tu mamá acepta que la llames los domingos."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:anime_games",
+      "seed:animal-crossing-loans/ranking"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT1ZV7QS2HW0RVVWSJDP",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Escuchá: el celular te está quemando la cabeza. Por eso existe Finde Avión. Un fin de semana en la montaña, sin señal, sin wifi, vos y tus pensamientos. Incluye cabaña, mate y un guía que te esconde el cargador. Y ahora, con rescate incluido: a las dos horas te pasamos a buscar, porque nadie aguanta más. Posta, nadie. Finde Avión. Desconectate un rato. Un rato chiquito.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:tech_internet",
+      "seed:airplane-mode-weekend/hot_take"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT2M8YY52RP6BTD44XG7",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Mi vieja me decía que la Play no me iba a dar de comer. Y un pibe de dieciséis ganó tres millones de dólares en el Mundial de Fortnite."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Acho, ranking de mentiras de mamá, entonces. Número tres: «Si sigues haciendo esa cara, se te queda así»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Número dos: «Los videojuegos no dan de comer»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Y número uno, la más grande: «Hay comida en la casa»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Eso no era mentira, era amenaza. Arroz blanco y un huevo frito."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [
+      {
+        "claim": "A 16-year-old player won about US$3 million at the 2019 Fortnite World Cup solo final.",
+        "category": "event",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fortnite_World_Cup"
+        ],
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:sports",
+      "seed:esports-money/ranking"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT3B418SDTN35ZCF8529",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Eso fue suavecito, con el bajo grave y sin prisa. Si te pusiste romántico, yo no vi nada.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT3Z7RPGSQX7PZNGR3FP",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Me llegó un audio de Keila, de Bayamón: «Yo cocino con videos de Gordon Ramsay y, si me queda crudo, me grito “it's raw” a mí misma». Keila, eso no es nada. Yo pongo el video na' más pa' que alguien me grite mientras pido comida por la app. Me siento acompañada.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:pop_culture",
+      "seed:gordon-ramsay-raw/confession"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT4NXXKQCEQAHH74BAE0",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Viajar con el argentino es lo peor. En seguridad pita la máquina y le abren el bulto."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Era un termo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Un termo, un mate y una bolsa de un kilo de hierba verde."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Yerba. Se dice yerba."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Eso le dijiste al guardia. Cuarenta minutos explicándole que se toma caliente y se comparte."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y al final le convidé uno. Ahora somos amigos, me manda fotos de su mate."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Él pasó seguridad. Tú perdiste el vuelo."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:airport-security/roast"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT5CNFQNHSE6ZD6Z3K0W",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "En el dos mil cinco yo puse «Gasolina» como doscientas veces en una semana."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y los vecinos?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Doña Carmen, la de al lado, me tocó la puerta. Yo pensé que venía a quejarse."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Venía a pedirme que la subiera, que no oía el coro."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Una genia, Doña Carmen."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Veinte años después, cada vez que me ve: «Nene, ¿y la gasolina?». Y yo ya ni carro tengo."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:song-on-repeat-neighbors/nostalgia"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT61CTAEN454WB2WMY36",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Me llegó el reporte de tiempo de pantalla del argentino. Nueve horas al día. ¿Haciendo qué? Videos de gente haciendo asado. No haciendo asado, broder. Mirando a otro hacerlo. Nueve horas mirando carne. Yo fui a ver el mío pa' comparar. Doce horas. Pero eso es trabajo: estaba vigilando al argentino.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:booth_banter",
+      "seed:screen-time-report/roast"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT6NQ0ADTJEBBTJKCJTD",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Bancá, pregunta seria. Un día en la vida de Messi o de Shakira. Pero ojo: con tu talento, no con el de ellos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Shakira. Sin la voz, pero con las caderas que no mienten. Igual me salvo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Yo Messi. Me pongo la diez, salgo a la cancha y…"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y le das el primer pase al árbitro."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y el estadio me aplaude igual. Porque soy Messi, loco."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Por un día. Al otro, Messi se levanta con doscientos mensajes de Argentina preguntando qué le pasó."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:hypothetical",
+      "seed:swap-lives-with-a-star/would_you_rather"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT79CCBCFAPHRBS42E5G",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Ahora bajamos las revoluciones con algo latino y lentito. Ideal pa' extrañar a alguien que no se lo merece.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT7Y8MNWZNP344XR3TRN",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Pregunta de Jomar, de Ponce: ¿papitas frías ahora mismo, o papitas calientes, pero en una hora?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Frías ahora. Yo con hambre no negocio."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Yo calientes. Yo espero."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Tú no esperas ni que cambie el semáforo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Por papitas, sí. Y Jomar dice que él no escoge: las pide, llegan frías y las mete en la air fryer. Dice que la air fryer es su relación más estable."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:food_travel",
+      "seed:cold-delivery-fries/would_you_rather"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT8KT9TZ8MQ9FFHBJHGS",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Pregunta seria. ¿Qué preferís? ¿Jugar «Luz roja, luz verde» con la muñeca gigante de El juego del calamar, o cruzar la 9 de Julio en Buenos Aires a las seis de la tarde? Yo elijo la muñeca, loco. Por lo menos ella te avisa cuándo frenar. Los colectivos, no.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:cinema_tv",
+      "seed:squid-game-red-light/would_you_rather"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZT9799TYTVT2R2365GAT",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Último minuto. Un hombre en esta cabina lleva tres años viendo One Piece y por fin llegó… al capítulo cuatrocientos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Confirmado. Le pregunté qué pasaba y me dijo «no me hagas spoiler». De algo que salió en el dos mil nueve."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Son más de mil capítulos. Hay que laburarlos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los expertos calculan que termina en el dos mil treinta y ocho."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Si Luffy no se apura, yo tampoco."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Seguiremos informando. En unos doscientos capítulos."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [
+      {
+        "claim": "The One Piece anime premiered in October 1999 and reached its 1,000th episode in November 2021.",
+        "category": "film-tv",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/One_Piece"
+        ],
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:anime_games",
+      "seed:one-piece-thousand-episodes/mock_news"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTAHZW23VCRYEA1J4E7N",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Me llegó una notificación de la app de idiomas: «Te extrañamos». Hace dos años que no estudio nada."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Esa lechuza verde es más insistente que mi ex."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Qué preferís? ¿Que tu ex te escriba «te extraño» o que te escriba la lechuza?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "La lechuza. Por lo menos la lechuza me quiere enseñar algo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Mi ex también me enseñó algo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Qué?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "A silenciar notificaciones."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:tech_internet",
+      "seed:we-miss-you-notifications/would_you_rather"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTB7SVWGZTZAX62Z75YM",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Los Juegos de Los Ángeles dos mil veintiocho añaden flag football, críquet, lacrosse y squash. Y yo digo: ¿y el dominó? En Puerto Rico tenemos atletas de alto rendimiento. Cuatro tíos en la marquesina, doce horas sin pararse, el trash talk ya entrenadito. Oro seguro. La plata se pierde discutiendo quién barajeó.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "LA 2028 includes flag football and squash as debut sports, with cricket and lacrosse returning.",
+        "category": "event",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/2028_Summer_Olympics"
+        ],
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2028-07-14T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:sports",
+      "seed:la-2028-new-sports/hot_take"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTBYNB1N9YZNBXKQ2P9X",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "¿Quieres parecer famosa? Gafas Noche de Gala: gafas oscuras pa' usar adentro y de noche, como las estrellas. Tenemos un cliente en línea."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Hola, soy Bruno, de Rosario. Me las compré y ahora me reconocen en todos lados."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Como a un famoso?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "No. Como al que se chocó con la puerta de vidrio del cine."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Gafas Noche de Gala. No ves nada, pero te ves increíble."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:pop_culture",
+      "seed:sunglasses-at-night/call_in"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTCHC3SASKS0H2PSHS41",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Volvemos con la música. Algo latino, a paso tranqui. Dejá que el bajo te lleve.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTD6AJMBWKGPNE3D09RG",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "¿No sabes qué hacer este treinta y uno? El Kit de Fin de Año trae las tres costumbres que sí funcionan. En tercer lugar, las doce uvas. En segundo, la maleta pa' darle la vuelta a la cuadra. Y en primer lugar, el cubo de agua pa' tirar por la ventana a las doce. Advertencia: no nos hacemos responsables si el vecino de abajo iba saliendo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2027-01-05T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:new-years-eve-rituals/ranking"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTDTG4KDPWA9YN0Z7EDX",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Tengo que confesar algo. En el karaoke del cumpleaños de mi prima escogí «Despacito»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Bien. Un clásico."
+      },
+      {
+        "persona": "es_h1",
+        "text": "La parte rápida no me la sé. Cuando llegó, me hice el que me estaban llamando por teléfono."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Eso no es nada. Yo canté «Bohemian Rhapsody». Solo. Con todas las voces."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Los seis minutos?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Los seis. Cuando terminé no quedaba nadie. Hasta el del bar se había ido. Tuve que cerrar yo."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:karaoke-friendship-enders/confession"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WYZTEJTEXWDT6ZBNZ0FEEY",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Para el año nuevo lancé un producto: Propósitos Prerrotos. Te llegan ya rotos, así no sufrís en enero."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Cómo que ya rotos?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "«Ir al gimnasio» incluye la membresía y una excusa por semana. «Comer sano» incluye la ensalada y una pizza de rescate."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y el de dejar de escribirle al ex?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Ese viene con el mensaje ya escrito: «Hola, ¿cómo estás?». Solo apretás enviar."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ese no me sirve. Yo no pregunto cómo está. Yo pregunto dónde está."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2027-02-01T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:booth_banter",
+      "seed:resolutions-already-broken/fake_ad"
+    ],
+    "created_at": "2026-12-03T03:25:54Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

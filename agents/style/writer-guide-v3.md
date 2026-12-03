@@ -69,6 +69,31 @@ when the delivery uses only one detail. Apply the individual vetoes too,
 including `es_h2`'s “Ni ahí”, “Ey, ey” and “Mandale”, and `es_h3`'s
 retired pet names and stock flirt cues.
 
+## Comedy that lands
+
+Every bit and dialogue needs a **setup**, an **escalation** and a
+**payoff or button**. Read the last line alone. If it would work as the
+answer to any question ("I'm collecting the cables", "That's the printer,
+miss", "That's a laminator"), it is an anti-joke. Rewrite it so the
+ending surprises and still follows from the setup.
+
+- Start from something the listener recognizes: Dragon Ball, Messi, the
+  family group chat, the Titanic door, the ex who texts "hey". The
+  [topic bank](../../content/station/baseline-topics.json) gives a real
+  topic and a comedy format. Use both.
+- Let at least one host reveal who they are in each scene. Use the
+  confident verdict, the self-own, the teasing closer, the calm absurd
+  theory, the three-word answer, or the embarrassed host who lands the
+  sharpest line.
+- Escalate with concrete details, not with more words. Three to seven
+  short turns are usually enough. Cut any turn that only agrees.
+- Good payoffs: a reversal ("Que sí. Que mañana paso y la miro."), the
+  host caught doing the thing ("Doce horas. Pero eso es trabajo: estaba
+  vigilando al argentino."), a callback, a sincere line after the jokes,
+  or the quietest host's flat answer ("Mailman.").
+- Echoing famous real lines is fine ("Te dejo terminar, pero…",
+  "It's over nine thousand"). Never add a fiction disclaimer.
+
 ## Writing a batch
 
 - Keep an opener column in the writing sheet. Rotate immediate reaction,

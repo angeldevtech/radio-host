@@ -7,7 +7,16 @@
   "categories": {
     "everyday": {
       "umbrella": "Borrowing an umbrella",
-      "receipt": "Keeping a receipt"
+      "receipt": "Keeping a receipt",
+      "parranda": {
+        "prompt": "A parranda arrives at the door after midnight",
+        "stations": ["es"]
+      },
+      "old-final": {
+        "prompt": "Last season's final",
+        "angles": ["trial"],
+        "expires_at": "2001-01-01T00:00:00Z"
+      }
     }
   }
 }
