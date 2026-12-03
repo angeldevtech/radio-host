@@ -1,5 +1,9 @@
 # Two-day generic content budget
 
+The owner approved the [1,710-clip station baseline](../station-baseline.md)
+on 2026-12-02 using the host and imaging rate. This research records the earlier
+estimate at the full event rate and the library distribution used for fits.
+
 Build a **standalone bank of 1,953 usable generic clips per station**.
 Budget **2,150 per station** for production, including 197 alternatives
 weighted to the library. The baseline listener has **zero** per-song clips

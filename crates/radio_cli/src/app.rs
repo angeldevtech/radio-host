@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{input, package, render, retouch, scan};
+use crate::{baseline, input, package, render, retouch, scan};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -25,6 +25,11 @@ struct Args {
 
 #[derive(Subcommand)]
 enum Command {
+    /// Plan and review a station's generic baseline.
+    Baseline {
+        #[command(subcommand)]
+        command: baseline::Command,
+    },
     /// Check content schema and authoring rules.
     Validate {
         #[arg(default_value = "content")]
@@ -83,6 +88,7 @@ fn parse_library_id(input: &str) -> std::result::Result<String, &'static str> {
 pub fn run() -> ExitCode {
     let args = Args::parse();
     let result = match args.command {
+        Command::Baseline { command } => baseline::run(command, args.json),
         Command::Validate { path } => validate_command(&path, args.json),
         Command::Ingest { library, content } => ingest(&library, &content, None, args.json),
         Command::IdentifyQueue {

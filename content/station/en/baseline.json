@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "station": "en",
+  "lang": "en-US",
+  "hosts": [
+    "en_h1",
+    "en_h2",
+    "en_h3"
+  ],
+  "pools": {
+    "station_id": 120,
+    "next_up": 130,
+    "just_played": 80,
+    "back_to_music": 90,
+    "morning": 20,
+    "late_night": 20,
+    "bit": 450,
+    "dialogue": 800
+  },
+  "formats": {
+    "bit": {
+      "fake_ad": 100,
+      "call_in": 50,
+      "skit": 100,
+      "riff": 200
+    },
+    "dialogue": {
+      "fake_ad": 80,
+      "call_in": 120,
+      "skit": 120,
+      "exchange": 480
+    }
+  },
+  "topics": {
+    "anime_games": 115,
+    "booth_banter": 150,
+    "cinema_tv": 120,
+    "everyday": 160,
+    "food_travel": 125,
+    "hypothetical": 125,
+    "music_talk": 150,
+    "pop_culture": 100,
+    "sports": 100,
+    "tech_internet": 105
+  },
+  "deny_topics": [
+    "politics",
+    "religion",
+    "tragedies",
+    "defamation"
+  ],
+  "fits": [
+    {
+      "target": 1570
+    },
+    {
+      "genre_family": "electronic_dance",
+      "tempo": "slow",
+      "target": 6
+    },
+    {
+      "genre_family": "electronic_dance",
+      "tempo": "mid",
+      "target": 13
+    },
+    {
+      "genre_family": "electronic_dance",
+      "tempo": "fast",
+      "target": 53
+    },
+    {
+      "genre_family": "latin_urban",
+      "tempo": "slow",
+      "target": 9
+    },
+    {
+      "genre_family": "latin_urban",
+      "tempo": "mid",
+      "target": 8
+    },
+    {
+      "genre_family": "latin_urban",
+      "tempo": "fast",
+      "target": 2
+    },
+    {
+      "genre_family": "hiphop_rnb",
+      "tempo": "slow",
+      "target": 9
+    },
+    {
+      "genre_family": "hiphop_rnb",
+      "tempo": "mid",
+      "target": 6
+    },
+    {
+      "genre_family": "hiphop_rnb",
+      "tempo": "fast",
+      "target": 3
+    },
+    {
+      "genre_family": "pop",
+      "tempo": "slow",
+      "target": 3
+    },
+    {
+      "genre_family": "pop",
+      "tempo": "mid",
+      "target": 4
+    },
+    {
+      "genre_family": "pop",
+      "tempo": "fast",
+      "target": 6
+    },
+    {
+      "genre_family": "rock_alt",
+      "tempo": "slow",
+      "target": 2
+    },
+    {
+      "genre_family": "rock_alt",
+      "tempo": "mid",
+      "target": 3
+    },
+    {
+      "genre_family": "rock_alt",
+      "tempo": "fast",
+      "target": 6
+    },
+    {
+      "genre_family": "asian_screen",
+      "tempo": "slow",
+      "target": 1
+    },
+    {
+      "genre_family": "asian_screen",
+      "tempo": "mid",
+      "target": 3
+    },
+    {
+      "genre_family": "asian_screen",
+      "tempo": "fast",
+      "target": 2
+    },
+    {
+      "genre_family": "other",
+      "tempo": "slow",
+      "target": 1
+    }
+  ],
+  "fitted_pools": [
+    "next_up",
+    "just_played",
+    "back_to_music"
+  ],
+  "flavors": [
+    "Let the West Coast lead calmly declare a tiny matter settled. Give another host one concrete reason it isn't.",
+    "Find the one material or sound detail the Houston host can call out in a few words. Let his timing carry the reaction.",
+    "Give the London co-host a gentle correction on the way to the line that settles the argument.",
+    "Play the booth like friends quietly disputing who is responsible for a small inconvenience. Let the person most confident about it get caught.",
+    "Give a low-stakes booth decision an unofficial house rule. Let the listener hear the rule through what somebody does."
+  ]
+}

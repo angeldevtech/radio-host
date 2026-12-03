@@ -21,3 +21,4 @@ or GitHub Actions calling an agent). Each run:
 | `news.md` | daily, early morning local time | `content/news/**` |
 | `refresh.md` | weekly | `content/songs/**` (superseding stale facts) |
 | `generic-pack.md` | on demand | `content/generic/**`, `content/station/**` |
+| `station-baseline.md` | on demand, one chunk per station per run | `content/generic/<station>/**` |

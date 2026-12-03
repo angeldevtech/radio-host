@@ -17,8 +17,8 @@ pub(crate) struct Options {
     /// Include non-low-confidence drafts in a demo bundle.
     #[arg(long)]
     include_drafts: bool,
-    /// Limit the bundle to this station. Repeat to select both.
-    #[arg(long, value_parser = ["es", "en"])]
+    /// Limit the bundle to this station. Repeat to select multiple stations.
+    #[arg(long)]
     station: Vec<String>,
     /// Limit song segments to a manifest file or a playlist folder name in library/.
     #[arg(long)]
@@ -32,7 +32,6 @@ pub(crate) struct Options {
 pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
     let (content, mut diagnostics) = input::read_content(&options.content)?;
     diagnostics.extend(validate(&content));
-
     let mut manifest_path = Path::new("library");
     let mut playlist = None;
     if let Some(filter) = &options.tracks_from {
@@ -59,6 +58,15 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
     }
     if has_errors(&diagnostics) {
         return report_diagnostics(&mut diagnostics, json, None);
+    }
+    for station in &options.station {
+        if !content
+            .stations
+            .iter()
+            .any(|source| source.data.id == *station)
+        {
+            return Err(format!("unknown station {station}").into());
+        }
     }
 
     let selection = catalog::select(

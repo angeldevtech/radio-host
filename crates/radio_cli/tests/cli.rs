@@ -195,6 +195,7 @@ fn validates_the_content_fixtures() {
         "invalid_targets",
         "identity_key",
         "invalid_energy",
+        "baseline_config",
     ] {
         assert!(
             diagnostics
@@ -214,14 +215,172 @@ fn validates_the_content_fixtures() {
         "seg_00000000000000000000009001",
         "seg_00000000000000000000009002",
     ] {
-        assert!(diagnostics.iter().any(|item| {
-            item["segment_id"] == id && item["code"] == "invalid_schema"
-        }));
+        assert!(
+            diagnostics
+                .iter()
+                .any(|item| { item["segment_id"] == id && item["code"] == "invalid_schema" })
+        );
     }
     assert!(
         diagnostics
             .iter()
             .any(|item| item["code"] == "track_coverage" && item["severity"] == "warning")
+    );
+}
+
+#[test]
+fn baseline_cli_plans_for_a_new_station_and_audits_redundancy() {
+    let scratch = tempdir().unwrap();
+    let root = scratch.path();
+    let paths = [
+        "station/fr/station.json",
+        "station/fr/baseline.json",
+        "station/baseline-topics.json",
+        "personas/camille.json",
+        "personas/luc.json",
+        "personas/max.json",
+    ];
+    for path in paths {
+        let dest = root.join(path);
+        fs::create_dir_all(dest.parent().unwrap()).unwrap();
+        fs::copy(fixture("valid").join(path), dest).unwrap();
+    }
+    let run = |command, args: &[&str], code| {
+        report(
+            radio()
+                .args([
+                    "baseline",
+                    command,
+                    "--station",
+                    "fr",
+                    "--json",
+                    "--content",
+                ])
+                .arg(root)
+                .args(args)
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    let before = run("status", &[], 0);
+    assert_eq!(before["pools"]["bit"]["missing"], 1);
+    assert_eq!(before["topics"]["everyday"]["missing"], 2);
+
+    let chunk = run("next", &["--size", "60"], 0);
+    assert_eq!(run("next", &["--size", "60"], 0), chunk);
+    assert_eq!(chunk["lang"], "fr-FR");
+    assert_eq!(chunk["hosts"], serde_json::json!(["camille", "luc", "max"]));
+    let items = chunk["items"].as_array().unwrap();
+    assert_eq!(items.len(), 4);
+    let cue = items.iter().find(|item| item["pool"] == "next_up").unwrap();
+    assert_eq!(cue["fits"]["genre_families"], serde_json::json!(["pop"]));
+    assert_eq!(cue["fits"]["tempo"], serde_json::json!(["mid"]));
+    let bit = items.iter().find(|item| item["pool"] == "bit").unwrap();
+    let seed = &bit["topic"]["seed_id"];
+
+    let generic = root.join("generic/fr");
+    fs::create_dir_all(&generic).unwrap();
+    let make = |number: u32, text, tags: &Value, expires_at: Option<&str>| {
+        serde_json::json!({
+            "id": format!("seg_{number:026}"), "kind": "bit", "station": "fr", "lang": "fr-FR",
+            "persona": "camille", "text": text, "targets": {"tracks": []}, "tags": tags,
+            "confidence": "high", "status": "draft", "expires_at": expires_at,
+            "created_at": "2026-12-02T14:00:00Z", "created_by": "test"
+        })
+    };
+    let history = generic.join("expired.json");
+    fs::write(
+        &history,
+        serde_json::to_vec(&vec![make(
+            1,
+            "Un script déjà expiré.",
+            &bit["tags"],
+            Some("2000-01-01T00:00:00Z"),
+        )])
+        .unwrap(),
+    )
+    .unwrap();
+    let after_expiry = run("status", &[], 0);
+    assert_eq!(after_expiry["pools"]["bit"]["missing"], 1);
+    assert_eq!(after_expiry["available_seeds"]["everyday"], 3);
+    assert!(
+        run("next", &[], 0)["items"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .all(|item| item["topic"]["seed_id"] != *seed)
+    );
+
+    let batch = generic.join("batch.json");
+    let tags = serde_json::json!([]);
+    fs::write(
+        &batch,
+        serde_json::to_vec(&vec![
+            make(
+                2,
+                "Figure-toi que le carton attend toujours derrière la porte du studio.",
+                &tags,
+                None,
+            ),
+            make(
+                3,
+                "[pause] FIGURE-TOI que le carton attend toujours derrière la porte du studio !",
+                &tags,
+                None,
+            ),
+            make(
+                4,
+                "Figure-toi que le courrier attend toujours derrière la porte du studio.",
+                &tags,
+                None,
+            ),
+            make(5, "[pause] Un script déjà expiré.", &tags, None),
+        ])
+        .unwrap(),
+    )
+    .unwrap();
+    let findings = run("lint", &[], 0);
+    assert_eq!(findings["ok"], true);
+    let codes = findings["findings"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|finding| finding["code"].as_str().unwrap())
+        .collect::<std::collections::BTreeSet<_>>();
+    assert_eq!(
+        codes,
+        [
+            "baseline_duplicate_text",
+            "baseline_near_duplicate",
+            "baseline_repeated_opener",
+            "baseline_catchphrase_cap"
+        ]
+        .into_iter()
+        .collect()
+    );
+    let strict = run("lint", &["--strict"], 1);
+    assert_eq!(strict["ok"], false);
+    assert!(
+        strict["findings"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .all(|finding| finding["severity"] == "error")
+    );
+
+    fs::write(
+        &batch,
+        serde_json::to_vec(&vec![make(6, "Un nouveau script.", &bit["tags"], None)]).unwrap(),
+    )
+    .unwrap();
+    let conflict = run("status", &[], 1);
+    assert!(
+        conflict["diagnostics"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|item| item["code"] == "baseline_duplicate_seed")
     );
 }
 

@@ -1,4 +1,5 @@
 mod app;
+mod baseline;
 mod input;
 mod package;
 mod render;

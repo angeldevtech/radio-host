@@ -101,12 +101,20 @@ pub(crate) const STATION_IDS: [&str; 2] = ["en", "es"];
 pub(crate) fn eligible_stations<'a>(
     stations: &'a BTreeMap<&str, &Station>,
     languages: &'a [String],
-) -> impl Iterator<Item = &'static str> + 'a {
-    STATION_IDS.into_iter().filter(move |id| {
-        stations
-            .get(id)
-            .is_none_or(|station| is_eligible(station, languages))
-    })
+) -> impl Iterator<Item = &'a str> {
+    stations
+        .keys()
+        .copied()
+        .chain(
+            STATION_IDS
+                .into_iter()
+                .filter(|id| !stations.contains_key(id)),
+        )
+        .filter(move |id| {
+            stations
+                .get(id)
+                .is_none_or(|station| is_eligible(station, languages))
+        })
 }
 
 pub fn build<'a>(

@@ -6,10 +6,12 @@ small and lets routines run without conflicts.
 ```
 content/
   station/<station>/station.json        name, slogans, language, eligibility, frequency hints
+  station/<station>/baseline.json       optional generic baseline budget and writing inputs
+  station/baseline-topics.json           shared bank of evergreen premises and editorial angles
   station/news-interests.json           topics with include/exclude, timezone, budget, feeds (shared by both stations)
   personas/<persona>.json               host sheet + voice spec (persona.station says where it works)
   personas/<persona>.ref.wav            optional voice reference (only allowed audio in git, ≤ 2 MB)
-  generic/<station>/<slot>.json         array of segments for one generic slot
+  generic/<station>/<file>.json         array of generic segments for a slot or baseline chunk
   songs/<kk>/<track_key_hex>.json       one file per track: {track, segments[]} (segments of all stations)
   identity/<sanitized-key>.json        verified metadata for a provisional track
   news/<station>/<yyyy>/<mm>/<yyyymmdd>.json  segments of a day
@@ -52,7 +54,7 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_h3`, `en_h1`,
 | --- | --- |
 | `id` | `seg_` + ULID. Never reused. Stable across edits that keep the meaning. A new fact gets a new id plus `supersedes`. |
 | `kind` | `intro`, `outro`, `trivia`, `bridge`, `news`, `station_id`, `generic`, `bit`, `dialogue` |
-| `station` | `es` or `en`. The persona must belong to that station, and `lang` must match the station's language. |
+| `station` | A configured station ID. The persona must belong to that station, and `lang` must match the station's language. |
 | `persona` | Must name a host from the segment's station, including for news. For `dialogue`, it is `null` and `turns` is `[{persona, text}]`. |
 | `lang` | BCP 47; default `es-419`. |
 | `text` | Plain text, spoken as written. Numbers and acronyms are spelled the way they should be said when that is ambiguous. No SSML. Optional delivery tags from this closed set only: `[laughs]`, `[whispers]`, `[excited]`, `[sighs]`, `[pause]`; at most 2 per segment. Tags do not count toward the length limit. Length limit by kind (below). |
@@ -61,7 +63,7 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_h3`, `en_h1`,
 | `facts` | Required for `trivia`, `news` and `bridge`; each has ≥1 `sources` URL and `checked_at`. `volatile: true` for awards, charts and "latest" claims (refreshed after 30 days). |
 | `confidence` | `high` / `medium` / `low`. `low` is never rendered. |
 | `status` | `draft` → `approved` → (`superseded` / `rejected`). Routines write `draft`; CI or the studio promote it. Auto-approve: `high` confidence plus validate pass. |
-| `expires_at` | Required for `news` (default: published date + 48 h). |
+| `expires_at` | Required for `news` (default: published date + 48 h). Also set a deadline for generic pieces tied to a timely event. |
 | `max_plays` | `news`: 3. Otherwise `null`. |
 
 Use `fits` for lines that describe the adjacent song, including `next_up`,
@@ -270,3 +272,49 @@ For voices selected by a provider ID, `voice_id` is optional.
 ```
 
 `hints` are suggestions. Sentio's scheduler owns the final decision.
+
+Station IDs start with a lowercase ASCII letter or digit and can also contain
+hyphens and underscores. A station has three distinct host personas. Without
+a baseline config, use `<station>_h1` through `<station>_h3` for their IDs.
+
+## Station baseline
+
+`station/<station>/baseline.json` pins the station's writing budget. See the
+[future-station fixture](../../fixtures/valid/station/fr/baseline.json) for a
+complete example with a custom roster.
+
+| Field | Rules |
+| --- | --- |
+| `schema_version` | `1`. |
+| `station`, `lang` | Match the directory's station ID and the BCP 47 tag in `station.json`. |
+| `hosts` | Three distinct IDs from `personas/`, all on this station. Their order is used for writing assignments. |
+| `pools` | Positive integer totals keyed by `station_id` (required), `bit`, `dialogue` or a generic slot such as `next_up` or `morning`. A generic slot becomes a `kind: "generic"` assignment. |
+| `formats` | For each budgeted `bit` or `dialogue` pool, a map of format keys to clip totals. Each map adds up to its pool. `fake_ad`, `call_in` and `skit` can work in either pool. Use `riff` for a single-host take and `exchange` for a host conversation. |
+| `topics` | Allow list keyed by topic category with positive integer quotas. The shared bank must cover each category's quota. The sum equals the total bit and dialogue budget. |
+| `deny_topics` | Editorial exclusions. Always include `politics`, `religion`, `tragedies` and `defamation`. The routine applies these to the spoken premise. |
+| `fits` | Array of unique buckets with a positive `target` and optional `genre_family` and `tempo` (one value per axis). Omit both axes for the neutral bucket. Targets sum to all pools, with more than half neutral. |
+| `fitted_pools` | Pool keys eligible to receive fitted assignments. Their combined capacity covers all fitted targets. Keep station IDs in the neutral pool. |
+| `flavors` | Nonempty list of station-specific writing directions. The planner includes one in each assignment. |
+
+An editorial assignment puts three machine-readable strings in the segment's
+ordinary `tags` array. For example,
+`["format:skit", "topic:sports", "seed:imaginary-relay/first_attempt"]`.
+Keep the assigned tags together and use each full seed ID once per station,
+including across rejected, superseded and expired content. Existing generic
+scripts without these tags still count by pool and fit, and can be classified
+when their premise matches an unused seed. Station IDs, dayparts and
+transitions need no seed.
+
+`station/baseline-topics.json` contains `schema_version: 1`, an `angles` map
+from stable keys to writing instructions, and `categories`, a nested map of
+category keys to maps of premise keys and prompts. Premise keys are unique
+across categories. The work queue uses `<premise-key>/<angle-key>` as a seed
+ID. Keep keys stable after use. Quota, category, format, premise and angle keys
+use the same character rules as station IDs.
+
+A neutral script omits `fits` (or sets it to null). A fitted script counts
+toward one matching bucket when its family and tempo fields are exactly the
+assigned singleton arrays, with any unspecified axis omitted or null.
+Energy and mood constraints may narrow that bucket further. Multi-value
+genre or tempo filters and energy-only or mood-only fits without a matching
+bucket appear as unbudgeted fits in the report.
