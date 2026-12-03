@@ -44,6 +44,15 @@ worktree and content rules.
    - **No anti-jokes.** A scene that ends on a mundane non-answer ("Estoy
      recogiendo los cables", "That's the printer, miss") or a labelled
      object ("That's a laminator") has no payoff. Rewrite it.
+   - **Vary the joke shape.** The lint catches repeated wording, not repeated
+     shapes. Use any one payoff shape (the accuser is secretly guilty, a mom
+     or relative delivers the punchline, a host's signature food or habit) in
+     at most 1 of every 10 scripts. Vary how fake ads and call-ins open (cold
+     open mid-scene, a jingle line, a caller already arguing, a mangled
+     name). Other shapes: escalation to absurd scale, callback, literal
+     reading, a flaw exposed by the host's own pride, an unexpected expert, a
+     fake statistic, deadpan understatement. `[pause]` before the last line in
+     at most a third of scripts.
    For a premise with earlier variants, read those scripts and find a
    different source of the joke and a new ending. Preserve the three
    assignment tags verbatim. Keep fiction out of the fact list, verify and
