@@ -726,11 +726,11 @@
       },
       {
         "persona": "es_h2",
-        "text": "Dos: aceptar un cartel rojo en la cancha. En la Bombonera hasta el de Coca-Cola va en negro."
+        "text": "Dos: abrir un paraguas rojo y blanco en la cancha. Aunque se esté cayendo el cielo."
       },
       {
         "persona": "es_h3",
-        "text": "¿La Coca-Cola cambió de color por ustedes?"
+        "text": "¿Y prefiere empaparse?"
       },
       {
         "persona": "es_h2",
@@ -757,17 +757,7 @@
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "En la Bombonera la publicidad de Coca-Cola evita el rojo de River y se pinta en blanco y negro o azul oscuro.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://landingpadba.com/la-bombonera-stadium/"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
