@@ -1,0 +1,156 @@
+[
+  {
+    "id": "seg_01M8Y9MKQYGTBBFECER19H4ERC",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Music again? I'd quite like that before I say something I can't take back.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MKR5ZG25WSRPF6F944W3",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Hand the song the mic. Bet it know when to get off.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MKRCEYB2YTRYDHTVD2AE",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I could tune out a whole family argument with that one.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MKRJ06S59D38Z89PWZ50",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Felt good. That's all I got.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MKRS1ERGG9BAGAKTB4XC",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "I'm quietly quite pleased with what comes next. That may be all you get.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MKS11K7905MJ96DF8XM7",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "I put this next one in reach. Same place I keep the good remote.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MKS8W2Y4JZGGC5JE5130",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "This pick travels. Hit it.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
