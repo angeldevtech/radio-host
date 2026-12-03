@@ -339,7 +339,7 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "approved",
+      "status": "superseded",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -376,7 +376,7 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "approved",
+      "status": "superseded",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -413,7 +413,7 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "approved",
+      "status": "superseded",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
@@ -450,13 +450,221 @@
       },
       "facts": [],
       "confidence": "high",
-      "status": "approved",
+      "status": "superseded",
       "expires_at": null,
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-03T02:57:48Z",
       "created_by": "writer:songs-batch-01",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9RSX3DYYK1AFY7CX6EPXG",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Este riff se metió hasta en una película de lucha, «Ready to Rumble»."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo ese riff te lo hago entero con la boca."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Se nota. Te faltan cuerdas y te sobra saliva."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Es el efecto de la distorsión, che."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Es el efecto de que me mojaste el micrófono."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "position:intro",
+        "payoff:comeback",
+        "uses-fact:seg_01M8WXCCA7HJVY2XPZ42PJ612B"
+      ],
+      "created_at": "2026-12-03T15:53:32Z",
+      "created_by": "writer:song-dialogues-b01",
+      "supersedes": "seg_01M8WXCCA76W1V0N11S91XK66J"
+    },
+    {
+      "id": "seg_01M8Y9RSXAF3R7C82Q4TC4GBJC",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Jacoby contó que la escribió pensando en un amigo que estaba muy mal."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Eso cambia to' lo que uno oye."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Hay un pibe de mi grupo que anda re callado hace rato."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Pues no le mandes un meme. Llámalo."
+        },
+        {
+          "persona": "es_h2",
+          "text": "[pause] Ahora en el corte lo llamo."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Y sin apuro. El corte lo estiramos nosotros."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "position:outro",
+        "payoff:sincere",
+        "uses-fact:seg_01M8WXCCA7WW7KRNHJG94M77PW"
+      ],
+      "created_at": "2026-12-03T15:53:32Z",
+      "created_by": "writer:song-dialogues-b01",
+      "supersedes": "seg_01M8WXCCA73MZRHF5SJ08V6712"
+    },
+    {
+      "id": "seg_01M8Y9RSXMB2HEES6GCM8AGDJW",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "This riff got into a wrestling movie. «Ready to Rumble»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I walked outta that one ready."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Ready for what, exactly?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Didn't specify. That's what made me dangerous."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You were holding nachos."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Dangerous nachos."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "position:intro",
+        "payoff:logic",
+        "uses-fact:seg_01M8WXCCA7HJVY2XPZ42PJ612B"
+      ],
+      "created_at": "2026-12-03T15:53:32Z",
+      "created_by": "writer:song-dialogues-b01",
+      "supersedes": "seg_01M8WXCCA7RSYW4ZC1PS539H2A"
+    },
+    {
+      "id": "seg_01M8Y9RSXVX5FDC968F0CZC30C",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Jacoby's said he wrote it about a friend who was having a really hard time."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Hits different when you know that."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Text your people."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I was going to say that, actually, only with far more words."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Go ahead and say it."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[pause] No, he's done it. Text your people."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "position:outro",
+        "payoff:sincere",
+        "uses-fact:seg_01M8WXCCA7WW7KRNHJG94M77PW"
+      ],
+      "created_at": "2026-12-03T15:53:32Z",
+      "created_by": "writer:song-dialogues-b01",
+      "supersedes": "seg_01M8WXCCA7CAX7EZHKSXBGKZBP"
     }
   ]
 }
