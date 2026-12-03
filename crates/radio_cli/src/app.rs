@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{baseline, input, package, render, retouch, scan};
+use crate::{baseline, import_script, input, package, render, retouch, scan};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -69,6 +69,8 @@ enum Command {
     Render(Box<render::RenderArgs>),
     /// Remove dead air from clips already in the render cache. Uses no GPU.
     Retouch(retouch::RetouchArgs),
+    /// Import plain text or JSON scripts as validated drafts.
+    ImportScript(import_script::Options),
     /// Generate a segment ID.
     NewId,
 }
@@ -112,8 +114,9 @@ pub fn run() -> ExitCode {
         }
         Command::Render(options) => render::run(*options, args.json),
         Command::Retouch(options) => retouch::run(options, args.json),
+        Command::ImportScript(options) => import_script::run(options, args.json),
         Command::NewId => {
-            let id = format!("seg_{}", ulid::Ulid::new());
+            let id = new_segment_id();
             if args.json {
                 println!("{}", serde_json::json!({ "id": id }));
             } else {
@@ -226,6 +229,10 @@ pub(crate) fn report_diagnostics(
         }
     }
     Ok(u8::from(!ok))
+}
+
+pub fn new_segment_id() -> String {
+    format!("seg_{}", ulid::Ulid::new())
 }
 
 pub fn timestamp() -> Result<String> {

@@ -144,6 +144,192 @@ fn report(output: Output, expected: i32) -> Value {
 }
 
 #[test]
+fn imports_and_packages_dialogue_and_flags_fact_changes() {
+    let scratch = tempdir().unwrap();
+    let content = scratch.path().join("content");
+    let valid = fixture("valid");
+    for entry in walkdir::WalkDir::new(&valid) {
+        let entry = entry.unwrap();
+        let destination = content.join(entry.path().strip_prefix(&valid).unwrap());
+        if entry.file_type().is_dir() {
+            fs::create_dir_all(destination).unwrap();
+        } else {
+            fs::copy(entry.path(), destination).unwrap();
+        }
+    }
+
+    let track = track_key(&["Example Artist"], "Example Song");
+    let input = scratch.path().join("draft.json");
+    let mut script = serde_json::json!({
+        "kind": "dialogue",
+        "turns": [
+            {"persona": "en_h1", "text": "They used brushes for that snare."},
+            {"persona": "en_h2", "text": "That's how the drummer gets the dust out."}
+        ],
+        "placement": "outro",
+        "uses_facts": [
+            {"segment_id":"seg_00000000000000000000000003","fact":1,"checked_at":"2026-11-29"}
+        ],
+        "status": "approved"
+    });
+    let import = |script: &Value, code| {
+        fs::write(&input, serde_json::to_vec(script).unwrap()).unwrap();
+        report(
+            radio()
+                .arg("import-script")
+                .arg(&input)
+                .arg("--content")
+                .arg(&content)
+                .args(["--station", "en", "--track", &track, "--json"])
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    let imported = import(&script, 0);
+    let id = imported["ids"][0].as_str().unwrap();
+    let path = Path::new(imported["path"].as_str().unwrap());
+    let saved = fs::read(path).unwrap();
+    let mut song: Value = serde_json::from_slice(&saved).unwrap();
+    let dialogue = song["segments"].as_array().unwrap().last().unwrap();
+    assert_eq!(dialogue["id"], id);
+    assert_eq!(dialogue["status"], "draft");
+    assert_eq!(dialogue["targets"]["tracks"][0], track);
+
+    let cache = scratch.path().join("cache");
+    fs::create_dir(&cache).unwrap();
+    let fixtures = fixture("render-cache");
+    let index: Value =
+        serde_json::from_slice(&fs::read(fixtures.join("index.json")).unwrap()).unwrap();
+    let clip = &index["seg_00000000000000000000000001"];
+    let file = Path::new(clip["clip_path"].as_str().unwrap());
+    let audio = fs::read_to_string(fixtures.join(file.with_extension("txt"))).unwrap();
+    fs::write(cache.join(file), audio.trim()).unwrap();
+    let new_index = serde_json::json!({id: clip});
+    fs::write(
+        cache.join("index.json"),
+        serde_json::to_vec(&new_index).unwrap(),
+    )
+    .unwrap();
+    let bundle = scratch.path().join("bundle");
+    let packaged = report(
+        radio()
+            .current_dir(scratch.path())
+            .args(["package", "--include-drafts", "--json", "--out"])
+            .arg(&bundle)
+            .arg("--content")
+            .arg(&content)
+            .arg("--cache")
+            .arg(&cache)
+            .output()
+            .unwrap(),
+        0,
+    );
+    assert_eq!(packaged["segments"], 1);
+    let catalog: Value =
+        serde_json::from_slice(&fs::read(bundle.join("catalog.json")).unwrap()).unwrap();
+    assert_eq!(catalog["segments"][0]["id"], id);
+    assert_eq!(catalog["segments"][0]["placement"], "after");
+    assert_eq!(catalog["segments"][0]["talk_over"], false);
+
+    script["placement"] = "sideways".into();
+    assert_eq!(
+        import(&script, 1)["diagnostics"][0]["code"],
+        "invalid_script"
+    );
+    assert_eq!(fs::read(path).unwrap(), saved);
+
+    let validate = |song: &Value, expected| {
+        fs::write(path, serde_json::to_vec(song).unwrap()).unwrap();
+        let result = report(
+            radio()
+                .args(["validate", "--json"])
+                .arg(&content)
+                .output()
+                .unwrap(),
+            1,
+        );
+        assert!(
+            result["diagnostics"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|item| { item["segment_id"] == id && item["code"] == expected })
+        );
+    };
+    song["segments"][2]["facts"][0]["checked_at"] = "2026-12-01".into();
+    validate(&song, "refreshed_fact_reference");
+    song["segments"][2]["status"] = "rejected".into();
+    validate(&song, "invalid_fact_reference");
+}
+
+#[test]
+fn imports_plain_text_into_generic_content_and_creates_song_files() {
+    let scratch = tempdir().unwrap();
+    let root = scratch.path().join("content");
+    fs::create_dir_all(root.join("station/en")).unwrap();
+    fs::create_dir(root.join("personas")).unwrap();
+    fs::copy(
+        fixture("valid/station/en/station.json"),
+        root.join("station/en/station.json"),
+    )
+    .unwrap();
+    for host in ["en_h1", "en_h2", "en_h3"] {
+        let path = format!("personas/{host}.json");
+        fs::copy(fixture("valid").join(&path), root.join(path)).unwrap();
+    }
+    let input = scratch.path().join("host.txt");
+    let import = |args: &[&str]| {
+        let result = report(
+            radio()
+                .arg("import-script")
+                .arg(&input)
+                .arg("--content")
+                .arg(&root)
+                .args(["--station", "en", "--json"])
+                .args(args)
+                .output()
+                .unwrap(),
+            0,
+        );
+        let path = PathBuf::from(result["path"].as_str().unwrap());
+        let parsed: Value = serde_json::from_slice(&fs::read(&path).unwrap()).unwrap();
+        (path, parsed)
+    };
+
+    fs::write(&input, "Back for another round.").unwrap();
+    let (path, generic) = import(&[
+        "--kind",
+        "generic",
+        "--slot",
+        "back_to_music",
+        "--persona",
+        "en_h1",
+    ]);
+    assert!(path.parent().unwrap().ends_with("generic/en"));
+    assert_eq!(generic[0]["text"], "Back for another round.");
+    assert_eq!(generic[0]["targets"]["slot"], "back_to_music");
+
+    fs::write(&input, "en_h1: Cue the record.\nen_h2: Gladly.").unwrap();
+    let (path, song) = import(&[
+        "--kind",
+        "dialogue",
+        "--placement",
+        "intro",
+        "--artist",
+        "Example Artist",
+        "--title",
+        "New Song",
+    ]);
+    let track = track_key(&["Example Artist"], "New Song");
+    let digest = track.strip_prefix("meta-v1:").unwrap();
+    assert!(path.ends_with(format!("songs/{}/{digest}.json", &digest[..2])));
+    assert_eq!(song["track"]["key"], track);
+    assert_eq!(song["segments"][0]["placement"], "intro");
+    assert_eq!(song["segments"][0]["turns"][1]["persona"], "en_h2");
+}
+
+#[test]
 fn validates_the_content_fixtures() {
     let result = report(
         radio()
