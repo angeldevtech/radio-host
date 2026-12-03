@@ -1,6 +1,6 @@
 # Comedia en · tanda 06
 
-160 guiones nuevos de la emisora `en` (100 diálogos y 60 bits), escritos por Claude Sonnet en cuatro rondas de 40. La ronda 1 salió en `content/baseline-en-comedy-06`; las rondas 2 a 4, en `content/baseline-en-comedy-06b`. Todo está en `draft`. Los 9 guiones con `facts` citan sus fuentes (las de las rondas 2 a 4 se abrieron el 2026-12-03).
+160 guiones nuevos de la emisora `en` (100 diálogos y 60 bits), escritos por Claude Sonnet en cuatro rondas de 40. La ronda 1 salió en `content/baseline-en-comedy-06`; las rondas 2 a 4, en `content/baseline-en-comedy-06b`. Todo está en `draft`. Los 9 guiones con `facts` (rondas 3 y 4) tienen sus fuentes abiertas el 2026-12-03.
 
 `radio validate content/` pasa y `radio baseline lint --station en --strict` da 0 hallazgos. Hay `[pause]` en 43 de 160 guiones.
 
@@ -82,11 +82,11 @@ Ningún diálogo ni bit asignado traía `fits`: todos son neutros.
 
 ## Mis favoritas
 
-- R3 #012 «What you tell him?» / «[pause] Tomorrow.»
-- R4 #024 «Jamie's a man who really knows how to start over.»
-- R3 #039 «I told him, 'Moonlight wins.' And that's exactly what I been reading by.»
-- R4 #011 «He can't. He's on the free one.»
-- R2 #037 «Then he charged it a child's fare, and honestly, it's tall for its age.»
+- R3 #012 “What you tell him?” / “[pause] Tomorrow.”
+- R4 #024 “Jamie’s a man who really knows how to start over.”
+- R3 #039 “I told him, «Moonlight wins.» And that’s exactly what I been reading by.”
+- R4 #011 “He can’t. He’s on the free one.”
+- R2 #037 “Then he charged it a child’s fare, and honestly, it’s tall for its age.”
 
 ## Ronda 1 · chunk `f545e560e3bf`
 
