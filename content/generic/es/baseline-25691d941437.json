@@ -1,0 +1,805 @@
+[
+  {
+    "id": "seg_01M8Y9CDC6TKRM657AH9JH5SDP",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Agarrate que ahora entra rock y va ligero. Yo ya guardé el mate.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "rock_alt"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDCMRTZ9D4CTHEG7E77H",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Pues se acabó el break. Va pop del que te cuesta seguirle el paso.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "pop"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDCXA20DRBYPNX3KPAVF",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Ese pulso se me quedó aquí. Yo puedo hablar encima, pero sería una falta de respeto.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDD5DTXQ7DMG1S2TKFCV",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Viene electrónica sin apuro. Tú déjala que se te acerque.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDDKXMDXP4KW1KZMVB04",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Pop ahora, con pasito firme. Te puedes quedar ahí mismo escuchando.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "pop"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDDVVP8PZ90RENSJG6R0",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Me flasheó el pulso de esa. Cerrá los ojos y te armás la escena.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "asian_screen"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDE2D1MJ3WHJQQMY8Q6A",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Pon oído al paso que trae este rock. Va derechito, sin atropellar.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "rock_alt"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDEH1QBQM19JMD9C631F",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Te levantaste con el pelo de un cantante de punk. Salí así, es rock.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "morning"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDERW3PEDMGXHJJEE9P7",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Apagá la luz grande. Con la del pasillo y un tema estás joya.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "late_night"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDEZTQ2KG1Y6RR7TMKXN",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "A la que sigue escuchala cerquita. Es pop para ir despacio.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "pop"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDF61FNX3K96050455D9",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "De vuelta a la base, y viene ligera. Si tirás barras encima, respirá primero.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDFP3ZRN87RM6BQJ8K8Z",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Eso iba pa' los créditos. Yo me quedaba hasta que prendieran las luces.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "asian_screen"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDFXA7KAG7AP4AFHAG5G",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Un rock lento de camino. A mí me gusta cuando se cogen su tiempo.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "rock_alt"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDGBGN112R0BG7EE8AJ7",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Zumba lo latino, que esto viene ligerito. Yo guardo el cuento pa' luego.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDGKX0JJTB5H3Y3CDYDC",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Te voy a poner una sin corredera. Hasta el reloj puede esperar un chin.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "other"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDGS45MEHMB7QX6RCZZ0",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Con esa yo salía en los créditos como «tipo que se quedó callao».",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "asian_screen"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDH78DAH20VVTH68J201",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Ahora electrónica al trote. Dejá que te marque el paso el propio tema.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDHEFG8W817BWYJY4FWA",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Cierro el pico aquí. Viene electrónica de la que coge velocidad rápido.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDHVA03WKJ36VRQF4MBT",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Sin más preámbulo, que esa palabra ya duró más que yo. Va electrónica ligerita.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDJ2YH4W3WYQXGW7RHAZ",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Me quedó marcando el pulso esa electrónica. Hasta para sacarme los auris voy a tiempo.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDJ8GHT6V5Y76SBTVT9V",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Dale lugar a la electrónica. Esta va firme, escuchá el paso.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDJQ5D2M0HTE0W8ZEAYV",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Suelta el cuento, broder. Entra electrónica rapidita y yo quiero oírla.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:47Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDJZJT913GEX3SDF51B2",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Con ese beat sin prisa hasta yo dejo que se me enfríe la comida.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:47Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDKE5BR1C3YVT6M4XYE7",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Lo latino que viene va tranquilo. Escuchalo sin correr a la parte que conocés.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:47Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9CDKPY5AK6GWX1R80MA7D",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Ahora sí te dejo con la electrónica. Viene ligerita, y yo aquí estorbando.",
+    "fits": {
+      "energy": null,
+      "moods": null,
+      "not_moods": null,
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:46:47Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
