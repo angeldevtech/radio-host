@@ -1,0 +1,462 @@
+{
+  "track": {
+    "key": "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf",
+    "artists": [
+      "Papa Roach"
+    ],
+    "title": "Last Resort",
+    "album": "Infest",
+    "year": 2020,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8WXS3HP2GZCPYE1A8YW1W9W",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Primero te agarra el riff. Escuchá cómo le pasa el peso a la voz cuando arranca. Papa Roach, «Last Resort».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T03:04:45Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA7ZWGHBX8MMM3CFEFN",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Papa Roach, «Last Resort». Hear how the guitar keeps moving even when that voice gets stuck on a thought.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA75RGY7SFJF2VFNQN0",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Last Resort». Ese riff se queda, sí. Y si me quedo calladita después es por lo que acabo de oír.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXVMZSPFBZCCHXQJ0H97P0",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "I came to «Last Resort» for the riff. The way he says it stays longer.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T03:06:08Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA75SX5DE7H29XZKSJ7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Si alguien te vendió «Last Resort» como novedad pal veinte, dile que le sobran dos décadas. En dos mil fue que Papa Roach sacó «Infest» con ese tema al frente.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Last Resort led Papa Roach's original Infest release in 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://stereogum.com/2082053/papa-roach-last-resort-interview-jacoby-shaddix/interviews/qa",
+            "https://en.wikipedia.org/wiki/Last_Resort_(song)"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA757WKBSJ270BY6340",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "You might have got it off an anniversary edition. «Last Resort» was the lead single on «Infest» back in two thousand. Bit of a long anniversary, otherwise.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Last Resort led Papa Roach's original Infest release in 2000.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://stereogum.com/2082053/papa-roach-last-resort-interview-jacoby-shaddix/interviews/qa",
+            "https://en.wikipedia.org/wiki/Last_Resort_(song)"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA7WW7KRNHJG94M77PW",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Jacoby canta «Last Resort» en primera persona, pero él contó que estaba pensando en un pana que la estaba pasando feo. A mí me cambia cómo se oye ese coro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Jacoby Shaddix said he wrote Last Resort in the first person about a friend’s crisis.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.loudersound.com/features/papa-roach-infest-jacoby-shaddix-track-by-track",
+            "https://stereogum.com/2082053/papa-roach-last-resort-interview-jacoby-shaddix/interviews/qa"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA7KC00WP0J2A6P2WDP",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Jacoby sang in the first person. He said he was writing about a friend who was having a real bad time. Sit with that and listen again.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Jacoby Shaddix said he wrote Last Resort in the first person about a friend’s crisis.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.loudersound.com/features/papa-roach-infest-jacoby-shaddix-track-by-track",
+            "https://stereogum.com/2082053/papa-roach-last-resort-interview-jacoby-shaddix/interviews/qa"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA7HJVY2XPZ42PJ612B",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Imaginate ir al cine por la lucha libre y salir preguntando por ese riff. «Last Resort» estaba en el soundtrack de «Ready to Rumble».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Last Resort appeared on the soundtrack to Ready to Rumble in 2000.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Last_Resort_(song)"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA76ZG26T5753XZ0C2W",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "You could've found «Last Resort» through a wrestling movie. «Ready to Rumble», back in two thousand. That guitar's what I would've gone home remembering.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Last Resort appeared on the soundtrack to Ready to Rumble in 2000.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Last_Resort_(song)"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA76W1V0N11S91XK66J",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Con «Last Resort» el riff es lo primero que me aprendí."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Yo me aprendí el riff también. La letra fue la que me dejó un rato sin hablar."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA7RSYW4ZC1PS539H2A",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "I used to turn «Last Resort» up for the guitar."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Still do?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Yes. Now I leave it up for the words as well."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA73MZRHF5SJ08V6712",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Yo tengo el riff de «Last Resort»."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿En guitarra?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Por ahora con una sola cuerda. Vos traé la paciencia."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8WXCCA7CAX7EZHKSXBGKZBP",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "I can get the first part of that «Last Resort» riff."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Lemme hear the rest when you got it."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Give me till next week. Or the week after."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:895fedc86a403886ba26e88cfcbd1def2eaacb597ced1779e88e6a8e03294abf"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T02:57:48Z",
+      "created_by": "writer:songs-batch-01",
+      "supersedes": null
+    }
+  ]
+}
