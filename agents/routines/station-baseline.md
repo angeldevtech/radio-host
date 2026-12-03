@@ -27,14 +27,30 @@ worktree and content rules.
    `{station}` placeholder on IDs. Dialogues use two or three configured
    hosts in ordered turns, with null `persona` and `text`.
 4. Let the fact or premise be ammunition and the personality be the delivery.
-   Use the assigned flavor, topic seed and angle to pick a concrete situation,
-   then write the scene as people talking. Give each voice a reason to jump
-   in. Make the payoff follow from the setup, then cut. For a premise with
-   earlier variants, read those scripts and find a different source of the
-   joke and a new ending. Preserve the three assignment tags verbatim. Keep
-   fiction out of the fact list, verify and source factual claims, and date
-   out fast-aging topics with `expires_at`. Exclude politics, religion,
-   tragedies and defamation. Keep signatures sparse and within persona caps.
+   The seed is a real, recognizable topic. The angle is the comedy format
+   (hot take, ranking, nostalgia, would-you-rather, roast, fake ad, call-in,
+   mock news, confession). The pool format is the delivery shape. Write the
+   scene as people talking:
+   - **Setup.** One clear premise in the first line. The listener knows
+     what the bit is about in one listen.
+   - **Escalation.** Each turn raises the stakes or adds a sharper detail.
+     A turn that only agrees or asks "¿y entonces?" gets cut.
+   - **Payoff or button.** The last line lands a surprise that follows from
+     the setup: a reversal, a reveal, a callback, a self-own. Then cut.
+   - **Character.** At least one host shows who they are: El Martillo's
+     verdicts, the Argentine's pride and self-own, her teasing closer; the
+     OG's calm absurd logic, the Houston host's three-word answers, the
+     London host's embarrassment turning into the sharpest line.
+   - **No anti-jokes.** A scene that ends on a mundane non-answer ("Estoy
+     recogiendo los cables", "That's the printer, miss") or a labelled
+     object ("That's a laminator") has no payoff. Rewrite it.
+   For a premise with earlier variants, read those scripts and find a
+   different source of the joke and a new ending. Preserve the three
+   assignment tags verbatim. Keep fiction out of the fact list, verify and
+   source factual claims, and copy the assignment's `topic.expires_at` (if
+   any) into the script's `expires_at`. Date out other fast-aging topics the
+   same way. Exclude politics, religion, tragedies and defamation. Keep
+   signatures sparse and within persona caps.
 5. Check what the music line assumes. A neutral slot must work with any
    adjacent record. Preserve assigned genre and tempo constraints, and add
    energy or mood constraints when the words depend on them. Read each line

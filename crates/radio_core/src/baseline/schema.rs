@@ -1,6 +1,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 
 use serde::{Deserialize, Serialize};
+use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
 use crate::model::SegmentFits;
 use crate::track_classification::{GenreFamily, TempoBand};
@@ -85,56 +86,170 @@ fn single_value<T: Eq>(values: Option<&[T]>, expected: Option<T>) -> bool {
 pub struct TopicBank {
     pub schema_version: u32,
     pub angles: BTreeMap<String, String>,
-    pub categories: BTreeMap<String, BTreeMap<String, String>>,
+    pub categories: BTreeMap<String, BTreeMap<String, Seed>>,
+}
+
+/// A premise: either a bare prompt or a prompt with station, angle and expiry limits.
+#[derive(Clone, Debug, Deserialize)]
+#[serde(untagged)]
+pub enum Seed {
+    Prompt(String),
+    Detailed(SeedSpec),
+}
+
+#[derive(Clone, Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct SeedSpec {
+    pub prompt: String,
+    #[serde(default)]
+    pub stations: Option<Vec<String>>,
+    #[serde(default)]
+    pub angles: Option<Vec<String>>,
+    #[serde(default)]
+    pub expires_at: Option<String>,
+}
+
+impl Seed {
+    pub fn prompt(&self) -> &str {
+        match self {
+            Self::Prompt(prompt) => prompt,
+            Self::Detailed(spec) => &spec.prompt,
+        }
+    }
+
+    fn spec(&self) -> Option<&SeedSpec> {
+        match self {
+            Self::Prompt(_) => None,
+            Self::Detailed(spec) => Some(spec),
+        }
+    }
+
+    pub fn expires_at(&self) -> Option<&str> {
+        self.spec()?.expires_at.as_deref()
+    }
+
+    pub fn suits(&self, station: &str) -> bool {
+        self.spec()
+            .and_then(|spec| spec.stations.as_ref())
+            .is_none_or(|stations| stations.iter().any(|value| value == station))
+    }
+
+    pub fn allows(&self, angle: &str) -> bool {
+        self.spec()
+            .and_then(|spec| spec.angles.as_ref())
+            .is_none_or(|angles| angles.iter().any(|value| value == angle))
+    }
+
+    /// Without a clock every seed counts. An unparsable expiry never counts.
+    pub fn live(&self, now: Option<OffsetDateTime>) -> bool {
+        match (self.expires_at(), now) {
+            (Some(expires_at), Some(now)) => parse_time(expires_at).is_some_and(|date| date > now),
+            _ => true,
+        }
+    }
+
+    fn valid(&self, angles: &BTreeMap<String, String>) -> bool {
+        let list = |values: &Option<Vec<String>>, check: &dyn Fn(&String) -> bool| {
+            values.as_ref().is_none_or(|values| {
+                !values.is_empty()
+                    && values.iter().all(check)
+                    && values.iter().collect::<BTreeSet<_>>().len() == values.len()
+            })
+        };
+        !self.prompt().trim().is_empty()
+            && self.spec().is_none_or(|spec| {
+                list(&spec.stations, &|value| valid_key(value))
+                    && list(&spec.angles, &|value| angles.contains_key(value))
+                    && spec
+                        .expires_at
+                        .as_deref()
+                        .is_none_or(|value| parse_time(value).is_some())
+            })
+    }
+}
+
+fn parse_time(value: &str) -> Option<OffsetDateTime> {
+    OffsetDateTime::parse(value, &Rfc3339).ok()
 }
 
 impl TopicBank {
-    pub(super) fn seed_ids(&self, category: &str) -> impl Iterator<Item = String> {
-        self.categories.get(category).into_iter().flat_map(|seeds| {
-            seeds.keys().flat_map(|seed| {
-                self.angles
-                    .keys()
-                    .map(move |angle| format!("{seed}/{angle}"))
+    /// Seed IDs a station may use. `now` drops expired premises when given.
+    pub(super) fn seed_ids<'a>(
+        &'a self,
+        category: &str,
+        station: &'a str,
+        now: Option<OffsetDateTime>,
+    ) -> impl Iterator<Item = String> + 'a {
+        self.categories
+            .get(category)
+            .into_iter()
+            .flat_map(move |seeds| {
+                seeds
+                    .iter()
+                    .filter(move |(_, seed)| seed.suits(station) && seed.live(now))
+                    .flat_map(move |(key, seed)| {
+                        self.angles
+                            .keys()
+                            .filter(move |angle| seed.allows(angle))
+                            .map(move |angle| format!("{key}/{angle}"))
+                    })
             })
-        })
     }
 
-    pub(super) fn topics_for(&self, category: &str, station: &str) -> Vec<Topic> {
+    pub(super) fn topics_for(
+        &self,
+        category: &str,
+        station: &str,
+        now: Option<OffsetDateTime>,
+    ) -> Vec<Topic> {
         let Some(seeds) = self.categories.get(category) else {
             return Vec::new();
         };
         let order =
             |key| *blake3::hash(format!("{station}/{category}/{key}").as_bytes()).as_bytes();
-        let mut seeds: Vec<_> = seeds.iter().collect();
         let mut angles: Vec<_> = self.angles.iter().collect();
-        seeds.sort_by_key(|(key, _)| order(key.as_str()));
         angles.sort_by_key(|(key, _)| order(key.as_str()));
-        (0..angles.len())
+        let mut seeds: Vec<_> = seeds
+            .iter()
+            .filter(|(_, seed)| seed.suits(station) && seed.live(now))
+            .map(|(key, seed)| {
+                let allowed: Vec<_> = angles
+                    .iter()
+                    .filter(|(angle, _)| seed.allows(angle))
+                    .collect();
+                (key, seed, allowed)
+            })
+            .collect();
+        seeds.sort_by_key(|(key, _, _)| order(key.as_str()));
+        let rounds = seeds.iter().map(|(_, _, allowed)| allowed.len()).max();
+        (0..rounds.unwrap_or(0))
             .flat_map(|round| {
-                let angles = &angles;
                 seeds
                     .iter()
                     .enumerate()
-                    .map(move |(index, (seed, premise))| {
-                        let (angle_id, angle) = angles[(round + index) % angles.len()];
+                    .filter(move |(_, (_, _, allowed))| round < allowed.len())
+                    .map(move |(index, (key, seed, allowed))| {
+                        let (angle_id, angle) = allowed[(round + index) % allowed.len()];
                         Topic {
                             category: category.to_owned(),
-                            seed_id: format!("{seed}/{angle_id}"),
-                            premise: (*premise).clone(),
-                            angle: angle.clone(),
+                            seed_id: format!("{key}/{angle_id}"),
+                            premise: seed.prompt().to_owned(),
+                            angle: (*angle).clone(),
+                            expires_at: seed.expires_at().map(str::to_owned),
                         }
                     })
             })
             .collect()
     }
 
-    fn includes(&self, category: &str, id: &str) -> bool {
-        id.split_once('/').is_some_and(|(seed, angle)| {
+    pub(super) fn includes(&self, category: &str, station: &str, id: &str) -> bool {
+        id.split_once('/').is_some_and(|(key, angle)| {
             self.angles.contains_key(angle)
                 && self
                     .categories
                     .get(category)
-                    .is_some_and(|seeds| seeds.contains_key(seed))
+                    .and_then(|seeds| seeds.get(key))
+                    .is_some_and(|seed| seed.suits(station) && seed.allows(angle))
         })
     }
 }
@@ -210,11 +325,9 @@ fn config_errors(config: &BaselineConfig, bank: Option<&TopicBank>) -> Vec<&'sta
             "allowed topic quotas must add up to the editorial target and exclude denied topics",
         );
     }
-    if config
-        .topics
-        .iter()
-        .any(|(key, &target)| bank.is_none_or(|bank| bank.seed_ids(key).count() < target as usize))
-    {
+    if config.topics.iter().any(|(key, &target)| {
+        bank.is_none_or(|bank| bank.seed_ids(key, &config.station, None).count() < target as usize)
+    }) {
         errors
             .push("the topic bank needs at least as many seeds per allowed category as its target");
     }
@@ -281,7 +394,10 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
             || bank.categories.is_empty()
             || bank.categories.iter().any(|(category, seeds)| {
                 !valid_key(category)
-                    || !valid_labels(seeds)
+                    || seeds.is_empty()
+                    || !seeds
+                        .iter()
+                        .all(|(key, seed)| valid_key(key) && seed.valid(&bank.angles))
                     || !seeds.keys().all(|key| unique.insert(key))
             })
         {
@@ -289,7 +405,7 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
                 &source.file,
                 None,
                 "baseline_topic_bank",
-                "expected one version 1 topic bank with valid categories, angles and globally unique seed keys",
+                "expected one version 1 topic bank with valid categories, angles and globally unique seed keys; seed stations, angles and expiry must be valid",
             );
         }
     }
@@ -335,7 +451,7 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
                         .get(pool)
                         .is_some_and(|quotas| quotas.contains_key(*format))
                         && config.topics.contains_key(*category)
-                        && bank.is_some_and(|bank| bank.includes(category, seed));
+                        && bank.is_some_and(|bank| bank.includes(category, &config.station, seed));
                     if correct && let Some(previous) = seen_seeds.insert(*seed, &segment.id) {
                         emit(
                             file,

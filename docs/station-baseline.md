@@ -37,13 +37,21 @@ work when the premise stays grounded in verifiable public material. Prefer
 evergreen scenes. A current event or a recent final needs sourced facts
 and an expiry, just as a news item does.
 
-The shared [topic bank](../content/station/baseline-topics.json) provides
-280 evergreen starting premises and eight writing angles, for 2,240
-seed IDs. Each station gets its own assignment order and flavor notes.
-Run a premise through the assigned angle and the cast's habits until you
-have a concrete situation with a fresh consequence. When another angle
-revisits that premise, read the previous scripts and change the source
-of the joke, the conflict and the ending.
+The shared [topic bank](../content/station/baseline-topics.json) (v2,
+2026-12-02) holds 330 concrete, recognizable seeds (Dragon Ball, the
+World Cup, Titanic's door, the family group chat, Animal Crossing loans…)
+and nine comedy formats as angles: `hot_take`, `ranking`, `nostalgia`,
+`would_you_rather`, `roast`, `fake_ad`, `call_in`, `mock_news` and
+`confession`. Some seeds are limited to one station (a Puerto Rican
+parranda, a Houston cookout), to the angles that suit them, or by an
+expiry date. That gives about 2,870 seed IDs for `es` and 2,810 for `en`.
+Each station gets its own assignment order and flavor notes. Run the
+seed through the assigned format and the cast's habits until you have a
+setup, one escalation and a payoff. When another angle revisits that
+seed, read the previous scripts and change the source of the joke, the
+conflict and the ending. Grow the bank with real, recognizable topics.
+Leave out abstract sitcom premises ("a tennis ball keeps disappearing"),
+because they produce anti-jokes.
 
 Both station configs use the same measured library mix (about 36% electronic
 and dance, 29% unknown genre, 10% Latin urbano, 9% hip-hop and R&B, 7% pop,

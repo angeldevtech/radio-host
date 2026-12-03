@@ -4,7 +4,7 @@ mod lint;
 mod schema;
 
 pub use lint::lint;
-pub use schema::{BaselineConfig, FitQuota, TopicBank, valid_key, validate};
+pub use schema::{BaselineConfig, FitQuota, Seed, SeedSpec, TopicBank, valid_key, validate};
 
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
 
@@ -215,7 +215,10 @@ fn inventory(
         .topics
         .keys()
         .map(|key| {
-            let remaining = bank.seed_ids(key).filter(|id| !used.contains(id)).count();
+            let remaining = bank
+                .seed_ids(key, &config.station, Some(now))
+                .filter(|id| !used.contains(id))
+                .count();
             (key.clone(), remaining)
         })
         .collect();
@@ -271,6 +274,9 @@ pub struct Topic {
     pub seed_id: String,
     pub premise: String,
     pub angle: String,
+    /// Copy into the script's `expires_at` when present.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub expires_at: Option<String>,
 }
 
 fn priority(a: &Progress, b: &Progress) -> std::cmp::Ordering {
@@ -294,7 +300,7 @@ pub fn next(
         .keys()
         .map(|category| {
             let items = bank
-                .topics_for(category, &config.station)
+                .topics_for(category, &config.station, Some(now))
                 .into_iter()
                 .filter(|topic| !used.contains(&topic.seed_id))
                 .collect();
@@ -456,6 +462,46 @@ mod tests {
     use super::*;
     use crate::model::Confidence;
     use time::macros::datetime;
+
+    #[test]
+    fn seeds_respect_station_angle_and_expiry_limits() {
+        let bank: TopicBank = serde_json::from_value(serde_json::json!({
+            "schema_version": 1,
+            "angles": { "ranking": "Rank it.", "roast": "Roast a co-host." },
+            "categories": { "sports": {
+                "open": "Anything goes",
+                "es-only": { "prompt": "Only es", "stations": ["es"] },
+                "ranked": { "prompt": "Ranking only", "angles": ["ranking"] },
+                "dated": { "prompt": "Dated", "expires_at": "2027-01-01T00:00:00Z" }
+            } }
+        }))
+        .unwrap();
+        let before = datetime!(2026-12-02 18:00 UTC);
+        let after = datetime!(2027-01-02 00:00 UTC);
+        let ids = |station, now| {
+            bank.topics_for("sports", station, now)
+                .into_iter()
+                .map(|topic| topic.seed_id)
+                .collect::<BTreeSet<_>>()
+        };
+        assert_eq!(ids("es", Some(before)).len(), 7);
+        assert_eq!(ids("en", Some(before)).len(), 5);
+        assert!(!ids("en", Some(before)).contains("es-only/ranking"));
+        assert!(!ids("es", Some(before)).contains("ranked/roast"));
+        assert!(ids("es", Some(before)).contains("dated/roast"));
+        assert!(!ids("es", Some(after)).contains("dated/roast"));
+        assert_eq!(bank.seed_ids("sports", "es", None).count(), 7);
+        assert_eq!(bank.seed_ids("sports", "en", Some(after)).count(), 3);
+        let dated = bank
+            .topics_for("sports", "en", Some(before))
+            .into_iter()
+            .find(|topic| topic.seed_id.starts_with("dated/"))
+            .unwrap();
+        assert_eq!(dated.expires_at.as_deref(), Some("2027-01-01T00:00:00Z"));
+        assert!(bank.includes("sports", "es", "es-only/roast"));
+        assert!(!bank.includes("sports", "en", "es-only/roast"));
+        assert!(!bank.includes("sports", "en", "ranked/roast"));
+    }
 
     #[test]
     fn both_stations_fill_every_quota_over_successive_chunks() {

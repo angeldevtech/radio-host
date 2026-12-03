@@ -306,11 +306,37 @@ when their premise matches an unused seed. Station IDs, dayparts and
 transitions need no seed.
 
 `station/baseline-topics.json` contains `schema_version: 1`, an `angles` map
-from stable keys to writing instructions, and `categories`, a nested map of
-category keys to maps of premise keys and prompts. Premise keys are unique
+from stable keys to comedy formats (the engine of the joke, such as a hot
+take, a ranking or a mock news flash), and `categories`, a nested map of
+category keys to maps of premise keys and seeds. Premise keys are unique
 across categories. The work queue uses `<premise-key>/<angle-key>` as a seed
 ID. Keep keys stable after use. Quota, category, format, premise and angle keys
 use the same character rules as station IDs.
+
+A seed is either a prompt string or an object:
+
+```json
+{
+  "prompt": "Navidad boricua: lechón, pasteles, parrandas at two in the morning",
+  "stations": ["es"],
+  "angles": ["nostalgia", "confession", "call_in"],
+  "expires_at": "2027-01-20T00:00:00Z"
+}
+```
+
+| Field | Rules |
+| --- | --- |
+| `prompt` | Required, nonblank. A concrete, recognizable topic, not an abstract premise. |
+| `stations` | Optional nonempty list of unique station IDs. Other stations never receive the seed. Omit for both. |
+| `angles` | Optional nonempty list of unique keys from `angles`. Only these pairings become seed IDs. Omit for all. |
+| `expires_at` | Optional RFC 3339 time. `next` and `status` stop offering the seed after it, and the assignment carries it for the script's own `expires_at`. Validation still accepts tags from expired seeds. |
+
+The planner's pool `format` (`fake_ad`, `call_in`, `skit`, `riff`, `exchange`)
+is the delivery shape and the angle is the comic engine. They combine freely:
+a `fake_ad` with a `ranking` angle ranks the product's features, and a solo
+`riff` with a `call_in` angle reads a listener's voice note. The capacity
+check counts a station's seed IDs without expiry. A tag on another station's
+seed or on an angle the seed excludes fails validation.
 
 A neutral script omits `fits` (or sets it to null). A fitted script counts
 toward one matching bucket when its family and tempo fields are exactly the
