@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9V3Q1Z5SVMYPFRTQKR2ZT",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Seguimos con música. Poné vos cara de que era el plan desde el principio.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
