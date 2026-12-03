@@ -1,0 +1,46 @@
+[
+  {
+    "id": "seg_01M8Y9R95Q9T4WBVZD97C5AJDM",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Sintonizá {station} sin apuro. Total, ya estamos acá y tenemos temas.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9R96J7K5M7TXTZ64RQWWY",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "En {station} puedes quedarte de brazos cruza'os. Yo hago el trabajo de poner música.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

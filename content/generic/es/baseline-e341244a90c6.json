@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seg_01M8Y9R95Y8Z6502Y13RXEVFTB",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "La que viene la escogí sin preguntar. Qué linda se siente esa libertad.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9R965WQFDAW4X3844JV1T",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Ahora sigue un tema. Que nadie me ponga cara de «te quedaste a mitad».",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9R96CM20TNQV0HFTA3TKG",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Yo sí la escucharía de nuevo. Ves, ese era el problema de dejármela escoger.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9R96SA111DFQ85G46JB9Q",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Aguanta ese «ya me fui». Todavía me queda esta en fila.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
