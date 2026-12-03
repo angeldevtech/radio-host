@@ -81,7 +81,7 @@
         ],
         "title": "Somebody Told Me",
         "album": "Hot Fuss",
-        "year": 2006,
+        "year": 2004,
         "recording_mbid": null
       },
       "genres": [
@@ -90,22 +90,28 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "punchy",
+        "restless",
+        "urgent"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 2,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 2,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         }
       }
     },
@@ -424,22 +430,28 @@
       "languages": [
         "eng"
       ],
+      "energy": 3,
+      "moods": [
+        "brooding",
+        "eerie",
+        "restrained"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         }
       }
     },
@@ -666,7 +678,7 @@
         ],
         "title": "真夜中のドア〜Stay With Me",
         "album": "Pocket Park",
-        "year": null,
+        "year": 1980,
         "recording_mbid": null
       },
       "genres": [
@@ -675,22 +687,28 @@
       "languages": [
         "jpn"
       ],
+      "energy": 3,
+      "moods": [
+        "nostalgic",
+        "warm",
+        "yearning"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 2,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 2,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         }
       }
     },
@@ -752,22 +770,28 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "brooding",
+        "dark",
+        "tense"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 2,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 2,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         }
       }
     },
@@ -861,22 +885,28 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "bright",
+        "cheeky",
+        "groovy"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         }
       }
     },
@@ -888,7 +918,7 @@
         ],
         "title": "Last Resort",
         "album": "Infest",
-        "year": 2020,
+        "year": 2000,
         "recording_mbid": null
       },
       "genres": [
@@ -1013,6 +1043,12 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "punchy",
+        "swaggering",
+        "triumphant"
+      ],
       "stations": {
         "en": {
           "intro": 0,
@@ -1121,6 +1157,12 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "explosive",
+        "tense",
+        "theatrical"
+      ],
       "stations": {
         "en": {
           "intro": 0,
@@ -1226,7 +1268,7 @@
         ],
         "title": "Billie Jean",
         "album": "Number Ones",
-        "year": 2007,
+        "year": 2003,
         "recording_mbid": null
       },
       "genres": [
@@ -1235,22 +1277,28 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "nocturnal",
+        "smooth",
+        "tense"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 3,
+          "release_trivia": 1,
+          "distinct_facts": 3,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 3,
+          "release_trivia": 1,
+          "distinct_facts": 3,
+          "missing": 0
         }
       }
     },
@@ -1345,6 +1393,12 @@
       ],
       "languages": [
         "eng"
+      ],
+      "energy": 4,
+      "moods": [
+        "bright",
+        "urgent",
+        "yearning"
       ],
       "stations": {
         "en": {
@@ -1699,7 +1753,7 @@
         ],
         "title": "Astronaut in the Ocean",
         "album": "Astronaut In The Ocean",
-        "year": 2021,
+        "year": 2019,
         "recording_mbid": null
       },
       "genres": [
@@ -1708,22 +1762,28 @@
       "languages": [
         "eng"
       ],
+      "energy": 4,
+      "moods": [
+        "brooding",
+        "punchy",
+        "swaggering"
+      ],
       "stations": {
         "en": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         },
         "es": {
-          "intro": 0,
-          "outro": 0,
-          "trivia": 0,
-          "release_trivia": 0,
-          "distinct_facts": 0,
-          "missing": 4
+          "intro": 1,
+          "outro": 1,
+          "trivia": 2,
+          "release_trivia": 1,
+          "distinct_facts": 2,
+          "missing": 0
         }
       }
     },

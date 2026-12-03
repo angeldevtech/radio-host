@@ -1,7 +1,9 @@
 use std::collections::btree_map::Entry;
 use std::collections::{BTreeMap, BTreeSet};
 
-use crate::model::{Confidence, IdentityCandidate, IdentityOverride, LibraryTrack, MetadataSource};
+use crate::model::{
+    Confidence, IdentityCandidate, IdentityOverride, LibraryTrack, MetadataSource, TrackKeyMetadata,
+};
 use crate::track_fit::normalize_moods;
 use crate::track_key::{
     is_provisional_key, is_track_key, is_youtube_id, normalize, provisional_key, track_key,
@@ -197,25 +199,86 @@ pub(crate) fn identity_aliases<'a>(
     aliases
 }
 
-/// Retain established identities from the same library's previous scan.
-pub fn carry_forward_identities(tracks: &mut [LibraryTrack], previous: &[LibraryTrack]) -> usize {
-    let by_video: BTreeMap<_, _> = previous
-        .iter()
-        .filter(|track| track.metadata_source == MetadataSource::Identity && !track.needs_identity)
-        .filter_map(|track| Some((track.youtube_id.as_deref()?, track)))
-        .collect();
-    let mut carried = 0;
+/// Retain established keys from the same library's previous scan. Apply this
+/// before deduplication so a tag change cannot hide a known video ID.
+pub fn carry_forward_identities(tracks: &mut [LibraryTrack], previous: &[LibraryTrack]) {
+    let mut by_video = BTreeMap::new();
+    for track in previous {
+        let Some(id) = track.youtube_id.as_deref().filter(|id| is_youtube_id(id)) else {
+            continue;
+        };
+        // A scanner manifest has one row per video. An imported manifest can
+        // have conflicting rows, so only carry keys from a unique prior row.
+        by_video
+            .entry(id)
+            .and_modify(|prior| *prior = None)
+            .or_insert((!track.needs_identity && is_track_key(&track.track_key)).then_some(track));
+    }
     for track in tracks {
-        if let Some(prior) = track.youtube_id.as_deref().and_then(|id| by_video.get(id)) {
+        let Some(Some(prior)) = track.youtube_id.as_deref().and_then(|id| by_video.get(id)) else {
+            continue;
+        };
+        if prior.metadata_source == MetadataSource::Identity {
             track.track_key.clone_from(&prior.track_key);
             track.artists.clone_from(&prior.artists);
             track.title.clone_from(&prior.title);
+            track.key_metadata = None;
             track.metadata_source = MetadataSource::Identity;
             track.needs_identity = false;
-            carried += 1;
+        } else if track.metadata_source == MetadataSource::Tags
+            && !track.needs_identity
+            && track.track_key != prior.track_key
+        {
+            track.track_key.clone_from(&prior.track_key);
+            track.key_metadata =
+                Some(
+                    prior
+                        .key_metadata
+                        .clone()
+                        .unwrap_or_else(|| TrackKeyMetadata {
+                            artists: prior.artists.clone(),
+                            title: prior.title.clone(),
+                        }),
+                );
         }
     }
-    carried
+}
+
+/// Use a retained key for another device's row with the same video and tag
+/// hash. Leave conflicting evidence for the normal alias checks to handle.
+pub(crate) fn unify_retained_keys(tracks: &mut [LibraryTrack]) {
+    let mut retained = BTreeMap::<_, BTreeMap<_, Option<_>>>::new();
+    for track in tracks.iter() {
+        if let (Some(id), Some(metadata)) = (&track.youtube_id, &track.key_metadata) {
+            retained
+                .entry(id.clone())
+                .or_default()
+                .entry(track_key(&track.artists, &track.title))
+                .and_modify(|prior| {
+                    if let Some((key, _)) = prior
+                        && *key != track.track_key
+                    {
+                        *prior = None;
+                    }
+                })
+                .or_insert_with(|| Some((track.track_key.clone(), metadata.clone())));
+        }
+    }
+    if retained.is_empty() {
+        return;
+    }
+    for track in tracks {
+        if track.metadata_source == MetadataSource::Tags
+            && track.key_metadata.is_none()
+            && let Some(id) = &track.youtube_id
+            && let Some(Some((key, metadata))) = retained
+                .get(id)
+                .and_then(|by_hash| by_hash.get(&track.track_key))
+        {
+            track.track_key.clone_from(key);
+            track.key_metadata = Some(metadata.clone());
+        }
+    }
 }
 
 /// Group all matches before choosing a representative. A duplicate can link
@@ -253,7 +316,9 @@ pub fn deduplicate(tracks: Vec<LibraryTrack>) -> Vec<LibraryTrack> {
             }
             Entry::Occupied(mut entry) => {
                 let best = entry.get_mut();
-                if track.metadata_source > best.metadata_source {
+                if (track.metadata_source, track.key_metadata.is_some())
+                    > (best.metadata_source, best.key_metadata.is_some())
+                {
                     std::mem::swap(best, &mut track);
                 }
                 best.youtube_id = best.youtube_id.take().or(track.youtube_id);
@@ -304,6 +369,157 @@ mod tests {
     use std::path::Path;
 
     use super::*;
+    use crate::catalog::{self, Clip, Scope};
+    use crate::coverage;
+    use crate::model::{LibraryManifest, SongFile};
+    use crate::validate::{Content, Source, validate, validate_manifest};
+
+    fn manifest() -> LibraryManifest {
+        let mut manifest: LibraryManifest =
+            serde_json::from_str(include_str!("../../../library/example.json")).unwrap();
+        manifest.tracks[0].youtube_id = Some("dQw4w9WgXcQ".into());
+        manifest
+    }
+
+    fn retag(track: &LibraryTrack, artist: &str, title: &str) -> LibraryTrack {
+        let mut track = track.clone();
+        track.artists = vec![artist.into()];
+        track.title = title.into();
+        track.track_key = track_key(&track.artists, &track.title);
+        track.key_metadata = None;
+        track
+    }
+
+    #[test]
+    fn retains_the_original_key_across_repeated_tag_changes_and_reversion() {
+        let mut previous = manifest();
+        let original = previous.tracks[0].clone();
+        for (artist, title) in [
+            ("First Credit", "Corrected Title"),
+            ("Second Credit", "Corrected Title"),
+            ("Example Artist", "Example Song"),
+        ] {
+            let fresh = retag(&original, artist, title);
+            let mut next = [fresh.clone()];
+            carry_forward_identities(&mut next, &previous.tracks);
+            let [track] = next;
+            assert_eq!(track.track_key, original.track_key);
+            assert_eq!(track.artists, [artist]);
+            assert_eq!(track.title, title);
+            assert_eq!(track.metadata_source, MetadataSource::Tags);
+            if fresh.track_key == original.track_key {
+                assert!(track.key_metadata.is_none());
+            } else {
+                let metadata = track.key_metadata.as_ref().unwrap();
+                assert_eq!(metadata.artists, original.artists);
+                assert_eq!(metadata.title, original.title);
+            }
+            previous.tracks = vec![track];
+            assert!(validate_manifest(&previous, "manifest.json").is_empty());
+        }
+    }
+
+    #[test]
+    fn carries_keys_before_deduplication_and_skips_ambiguous_video_matches() {
+        let first = manifest().tracks.remove(0);
+        let mut second = retag(&first, "Another Artist", "Another Title");
+        second.youtube_id = Some("1Wrs5QeFWbE".into());
+        let corrected = [
+            retag(&first, "Corrected Artist", "Corrected Title"),
+            retag(&second, "Corrected Artist", "Corrected Title"),
+        ];
+        let mut next = corrected.clone();
+        carry_forward_identities(&mut next, &[first.clone(), second.clone()]);
+        assert_eq!(deduplicate(next.to_vec()).len(), 2);
+        assert_eq!(next[0].track_key, first.track_key);
+        assert_eq!(next[1].track_key, second.track_key);
+
+        second.youtube_id.clone_from(&first.youtube_id);
+        let mut next = corrected.clone();
+        carry_forward_identities(&mut next, &[first, second]);
+        for (actual, expected) in next.iter().zip(corrected) {
+            assert_eq!(actual.track_key, expected.track_key);
+            assert!(actual.key_metadata.is_none());
+        }
+    }
+
+    #[test]
+    fn ingest_and_scoped_catalog_use_the_retained_key_across_devices() {
+        let previous = manifest();
+        let original = &previous.tracks[0];
+        let mut fresh = retag(original, "Corrected Artist", "Corrected Title");
+        fresh.playlists.push("Phone Playlist".into());
+        let mut scanned = [fresh.clone()];
+        scanned[0].playlists.clear();
+        carry_forward_identities(&mut scanned, &previous.tracks);
+        let windows = LibraryManifest {
+            tracks: scanned.to_vec(),
+            ..previous.clone()
+        };
+        let phone = LibraryManifest {
+            library_id: "phone".into(),
+            tracks: vec![fresh.clone()],
+            ..previous.clone()
+        };
+        let song: SongFile = serde_json::from_str(include_str!(
+            "../../../fixtures/valid/songs/c1/c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json"
+        ))
+        .unwrap();
+        let report = coverage::build(&[phone, windows], [&song], []);
+        assert_eq!(report.tracks.len(), 1);
+        let covered = &report.tracks[0];
+        assert_eq!(covered.track.key, original.track_key);
+        assert_eq!(covered.track.title, "Corrected Title");
+        assert_eq!(covered.stations["en"].intro, 1);
+
+        let mut content = Content::default();
+        content.songs.push(Source::new("song.json".into(), song));
+        let selection = catalog::select(
+            &content,
+            &[fresh, scanned[0].clone()],
+            Scope {
+                restrict_tracks: true,
+                playlist: Some("Phone Playlist"),
+                ..Scope::default()
+            },
+        );
+        let intro = selection
+            .segments()
+            .iter()
+            .find(|s| s.kind == crate::model::Kind::Intro)
+            .unwrap();
+        let clips = BTreeMap::from([(
+            intro.id.clone(),
+            Clip {
+                hash: format!("sha256:{}", "a".repeat(64)),
+                bytes: 1,
+                duration_ms: 1000,
+            },
+        )]);
+        let id = intro.id.clone();
+        let catalog = catalog::build(
+            "test".into(),
+            previous.generated_at.clone(),
+            selection,
+            &clips,
+        );
+        assert_eq!(catalog.aliases["yt-v1:dQw4w9WgXcQ"], original.track_key);
+        assert_eq!(catalog.segments[0].tracks, [original.track_key.clone()]);
+        assert_eq!(catalog.segments[0].id, id);
+
+        content.songs[0].data.track = covered.track.clone();
+        assert!(
+            validate(&content)
+                .iter()
+                .all(|diagnostic| diagnostic.code != "song_key")
+        );
+        content.songs[0].data.track.key_metadata = None;
+        assert!(
+            validate(&content)
+                .iter()
+                .any(|diagnostic| diagnostic.code == "song_key")
+        );
+    }
 
     #[test]
     fn parses_library_filename_examples() {

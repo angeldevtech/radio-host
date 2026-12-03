@@ -34,6 +34,28 @@ old and new values in a text report.
   `no_local_files` or `files_needs_review`, check the ID and SHINO's plan.
   Accepted overrides stay on disk so downloads and retries use the same values.
 
+## Refresh Radio after the write
+
+Rescan the registered library roots using the existing manifest path and
+the same library ID. The previous manifest supplies the established keys.
+For the Windows library, run the following from the Radio checkout.
+
+```powershell
+cargo run -p radio_cli -- scan '../../Music/Library' --library-id dev_windows_main --out library/dev_windows_main.json --json
+cargo run -p radio_cli -- ingest --json
+cargo run -p radio_cli -- validate content/
+```
+
+`retained_keys` counts tracks whose current tags hash differently from
+their established key. Review those manifest rows and the ingested coverage.
+Song files and queue assignments use the established keys. Identity
+overrides use their provisional keys. In-progress batches can merge with
+their original keys, then ingest picks up the added segments.
+When packaging for Sentio, keep the refreshed manifest in scope so the
+bundle includes its YouTube aliases.
+
+## Test with a copy
+
 For a test, create an isolated SHINO metadata workspace and a separate library
 copy with its playlist paths intact. Copy relevant SHINO metadata inputs and
 `overrides.json` into the test workspace. Pass both paths on the preview and

@@ -153,11 +153,21 @@ pub struct SongFile {
 #[serde(deny_unknown_fields)]
 pub struct SongTrack {
     pub key: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub key_metadata: Option<TrackKeyMetadata>,
     pub artists: Vec<String>,
     pub title: String,
     pub album: Option<String>,
     pub year: Option<u32>,
     pub recording_mbid: Option<String>,
+}
+
+/// The original hash input for a track whose tags changed.
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct TrackKeyMetadata {
+    pub artists: Vec<String>,
+    pub title: String,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -287,6 +297,8 @@ pub struct LibraryManifest {
 pub struct LibraryTrack {
     pub local_track_id: u64,
     pub track_key: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub key_metadata: Option<TrackKeyMetadata>,
     pub title: String,
     pub artists: Vec<String>,
     pub album: Option<String>,
