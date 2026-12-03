@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9S7EKR1YH7ZDQ5Y1QE88E",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Si te piden que bajes, bajá un puntito. Esto sigue siendo {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:46Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
