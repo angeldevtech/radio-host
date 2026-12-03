@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seg_01M8Y9JEJHY72N88A3JDYHSVQK",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "For my next trick, I'll say {station} without knocking the mic. There we go.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:50:04Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JEJS7SV5THHHWX4NDG5G",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Hand the remote to whoever found {station}. They know what they're doing.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:50:04Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JEK0FVYRH3NBN0367G3X",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Clean connection. All {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:50:04Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JEK85XVQ77F7W8GY1SZY",
+    "kind": "station_id",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "We've got one sign in here. It says {station}. Saves getting lost.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:50:04Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
