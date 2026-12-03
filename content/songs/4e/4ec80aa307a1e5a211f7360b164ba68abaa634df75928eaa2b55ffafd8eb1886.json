@@ -1,0 +1,250 @@
+{
+  "track": {
+    "key": "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886",
+    "artists": [
+      "twenty one pilots"
+    ],
+    "title": "Heathens",
+    "album": "Heathens",
+    "year": 2016,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YTWAPDSK3FH9SP11H9JA1N",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Heathens». A mí esa vocecita tan bajita me asusta más que si me lo dijera a gritos.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPD7SWHEANH674Z2G6A",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Heathens». Si estuviste esperando que prendieran las luces, yo también. Todavía tengo la mano en el switch.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDBDPKK5G6B5ZF54M3",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Suicide Squad» abrió su soundtrack con «Heathens» en junio del dieciséis. Yo llego por la canción, la oigo así de bajita y ya quiero saber qué está mal en la película.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Heathens was the lead single from the Suicide Squad soundtrack in June 2016.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UprcpdwuwCg",
+            "https://en.wikipedia.org/wiki/Heathens_%28Twenty_One_Pilots_song%29"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDHT6R2ZQ6MA0RVFK4",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá el video. Metieron a los de twenty one pilots en la cárcel de «Suicide Squad». Yo les habría pedido que tocaran un toque más bajo para que no viniera el guardia.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official Heathens video puts the band in the Suicide Squad prison setting.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UprcpdwuwCg",
+            "https://www.upi.com/Entertainment_News/Music/2016/06/22/Twenty-One-Pilots-release-Suicide-Squad-infused-music-video-for-Heathens/2181466606957/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDXAQH47X0RZ7XGBHH",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Twenty one pilots, «Heathens». Lean in if you want. That's what the song wants you to do.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDAQNFG3YE4560YJT4",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Heathens». It got very quiet at the end, and I decided I was fine with the light on, actually.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPD2GHJT1938VD6AANF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Heathens» was the first single they put out for «Suicide Squad», June twenty sixteen. A fairly good way to tell me what sort of evening I'm in for.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Heathens was the lead single from the Suicide Squad soundtrack in June 2016.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UprcpdwuwCg",
+            "https://en.wikipedia.org/wiki/Heathens_%28Twenty_One_Pilots_song%29"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDY77YPE37W4R3571M",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Watch the «Heathens» video. They put the band in the «Suicide Squad» prison. Man, I'd have been packing up the kit every time I heard keys.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official Heathens video puts the band in the Suicide Squad prison setting.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UprcpdwuwCg",
+            "https://www.upi.com/Entertainment_News/Music/2016/06/22/Twenty-One-Pilots-release-Suicide-Squad-infused-music-video-for-Heathens/2181466606957/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "track": {
+    "key": "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49",
+    "artists": [
+      "Michael Jackson"
+    ],
+    "title": "Billie Jean",
+    "album": "Number Ones",
+    "year": 2007,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YTWAPD11WVV0ND6PA4MVQ3",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Deja que entren esos dos golpecitos de «Billie Jean». Eso es lo que yo aguanto antes de que se me vaya el pie.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDJPXS1NWVFCQQGFJK",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Pasó «Billie Jean». Yo me sé el bajo de memoria. Me faltan años para tocarlo sin apurarlo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDNDQNYS8T5C6P1R3Y",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¿Tú ibas a hacer «Number Ones» y dejar «Billie Jean» afuera? Michael la metió en esa recopilación del dos mil tres. Ponla y trata de saltártela.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Billie Jean appears on Michael Jackson's Number Ones compilation released in November 2003.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.michaeljackson.com/albums/number-ones/",
+            "https://music.apple.com/us/album/number-ones/273598907",
+            "https://www.youtube.com/watch?v=A9pd3M1Sxe8"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPD93QTYMY51MMPC1GT",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Michael hizo el moonwalk en «Billie Jean» en el especial de Motown. Yo lo intenté en medias y lo único que se deslizó fue la alfombra.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Jackson performed Billie Jean on Motown 25 and revealed his moonwalk during the performance.",
+          "category": "live/festival",
+          "volatile": false,
+          "sources": [
+            "https://classic.motown.com/video/michael-jackson-performs-at-motown-25/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDWNQD74208DY9BPAP",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Michael Jackson, «Billie Jean». Just give that bass some room. I can hear the whole song before he even gets on the mic.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDP87YGBN4A3DX0GGQ",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Billie Jean». I almost got out this chair like I knew how to move across the floor backwards.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDH4CYK2DE1DQ00ENN",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Michael put «Billie Jean» on «Number Ones» in oh-three. You leave that bass line off a greatest hits record and I'm bringing it back to the store.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Billie Jean appears on Michael Jackson's Number Ones compilation released in November 2003.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.michaeljackson.com/albums/number-ones/",
+            "https://music.apple.com/us/album/number-ones/273598907",
+            "https://www.youtube.com/watch?v=A9pd3M1Sxe8"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YTWAPDCTPHXY1WNF4PRBTV",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That's the song Michael moonwalked to on «Motown Twenty-Five». I've had quite a lot of practice in socks. Please don't ask for a demonstration.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Jackson performed Billie Jean on Motown 25 and revealed his moonwalk during the performance.",
+          "category": "live/festival",
+          "volatile": false,
+          "sources": [
+            "https://classic.motown.com/video/michael-jackson-performs-at-motown-25/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T20:52:34Z",
+      "created_by": "writer:songs-batch-06",
+      "supersedes": null
+    }
+  ]
+}
