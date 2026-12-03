@@ -1,0 +1,298 @@
+{
+  "track": {
+    "key": "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3",
+    "artists": [
+      "The Weeknd"
+    ],
+    "title": "The Hills",
+    "album": "Beauty Behind The Madness",
+    "year": 2015,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9E2TFP75D8YPV50VS0DFH",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "The Weeknd viene hablando bajito y tú vas a querer subirle. Dale un segundo. «The Hills».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF9TKES2VDBC4QM2VP",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«The Hills». Yo me sé el cantazo que viene y comoquiera me agarra mirando pa' otro lao.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFGN8H8SSV5RSSP51P",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá el disco «Beauty Behind the Madness». The Weeknd sacó esta como sencillo en mayo del quince. Si arrancás por acá, dejá las luces prendidas.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Weeknd put out The Hills as a single from Beauty Behind the Madness in May 2015.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Hills_%28song%29",
+            "https://www.upi.com/Entertainment_News/Music/2015/05/27/The-Weeknd-releases-chilling-new-video-for-The-Hills/2171432746646/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF21MFHSXJ8BE4ZPX0",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¿Y tú pensabas que ese bajo venía con problemas? Pon el video. The Weeknd sale de un carro virado y se va caminando. Yo estaría buscando el celular debajo del asiento.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The music video opens on an overturned car and The Weeknd walks away from the wreck.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=yzTuBuRdAyA",
+            "https://www.upi.com/Entertainment_News/Music/2015/05/27/The-Weeknd-releases-chilling-new-video-for-The-Hills/2171432746646/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF0454ZV39E6EX4E2N",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Keep an ear on that low end. Weeknd coming in quiet. «The Hills».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFXERY9TBNA98QGBQY",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was «The Hills». Man, I keep checking the volume like I did something wrong.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFJNST43XTRWF21Q21",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "I always think that one's far too unsettling to be a single. The Weeknd put it out in May twenty fifteen, off «Beauty Behind the Madness». Fair enough. I did press play.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Weeknd put out The Hills as a single from Beauty Behind the Madness in May 2015.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Hills_%28song%29",
+            "https://www.upi.com/Entertainment_News/Music/2015/05/27/The-Weeknd-releases-chilling-new-video-for-The-Hills/2171432746646/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFV4VTJS6NGH9C1MPM",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That Weeknd video starts with a car on its roof. He just walks off. I'd still be in there trying to get my garage opener.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The music video opens on an overturned car and The Weeknd walks away from the wreck.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=yzTuBuRdAyA",
+            "https://www.upi.com/Entertainment_News/Music/2015/05/27/The-Weeknd-releases-chilling-new-video-for-The-Hills/2171432746646/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFY24W8A8ERA43DVCZ",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Yo banco que «The Hills» aguante esos silencios. Te deja respirar justo cuando vos ya no querés.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFEHY9XF6HDVJ8ZKDD",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "For a second it sounds like he's singing just to you. Then the bass finds out. The Weeknd, «The Hills».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "track": {
+    "key": "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483",
+    "artists": [
+      "The Killers"
+    ],
+    "title": "Somebody Told Me",
+    "album": "Hot Fuss",
+    "year": 2006,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9E2TFD4H7T3D3BFV0HAMR",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Seguí ese golpeteo hasta el estribillo. The Killers, «Somebody Told Me».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF4Z19ZHFPCK1J91S5",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "The Killers. Yo empecé pendiente al chisme y acabé gritando el coro. Qué poco discreta.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFPZFYTAG1A96XSJ14",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Si pusiste «Hot Fuss» na' más por «Mr. Brightside», dale un chance a «Somebody Told Me». The Killers ya tenían las dos en su primer disco, en el dos mil cuatro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Somebody Told Me was on the Killers' 2004 debut album Hot Fuss.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=zgIfcF3WPA4",
+            "https://www.prnewswire.com/news-releases/ume-to-reissue-the-killers-acclaimed-2004-debut-album-hot-fuss-on-vinyl-january-13-300376247.html"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF7APVF9B29YAQ4ME4",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Brandon Flowers dice que esto va de intentar conocer a alguien en un club. Me tripea que armó un corazo de eso. A mí con ese ruido siempre me toca decir «¿qué?».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Brandon Flowers described Somebody Told Me as a story about trying to meet someone in a club.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Somebody_Told_Me"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFK23TJZ9ZCQ9BV54N",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "The Killers. «Somebody Told Me». Whatever the gossip is, get it out quick.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF108MTD8TWY0KT72G",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Somebody Told Me». That band got through a lot of business in three minutes. I barely got a breath.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF12DQVVQ8379S52WX",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "I put on «Hot Fuss» for «Mr. Brightside» and always stay for this. «Somebody Told Me» was right there on the Killers' first album in oh-four.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Somebody Told Me was on the Killers' 2004 debut album Hot Fuss.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=zgIfcF3WPA4",
+            "https://www.prnewswire.com/news-releases/ume-to-reissue-the-killers-acclaimed-2004-debut-album-hot-fuss-on-vinyl-january-13-300376247.html"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF1SD1TH2YY1K5538W",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Brandon Flowers says that's the story of trying to meet somebody at a club. Man, I get about as far as saying my name twice.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Brandon Flowers described Somebody Told Me as a story about trying to meet someone in a club.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Somebody_Told_Me"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFHJWTKMV1DEBR29DV",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Ese rumor se regó antes de que acabara el coro. The Killers, «Somebody Told Me».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF4VAYC83P6JN91CRK",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "You can ask me what the rumour was after I stop singing it. The Killers.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    }
+  ]
+}
