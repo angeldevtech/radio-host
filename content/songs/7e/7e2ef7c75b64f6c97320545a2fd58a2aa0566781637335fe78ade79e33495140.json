@@ -243,6 +243,230 @@
       "created_at": "2026-12-03T15:53:51Z",
       "created_by": "writer:songs-batch-02",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW35NH3QCS201PKXX3EYRC",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Atento a la melodía que viene: se fueron por la de «Please Mister Postman»."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Con razón me dan ganas de mirar el buzón."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Qué esperás?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Un paquete."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Las chancletas que pediste en enero."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Todavía las siento venir."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7e2ef7c75b64f6c97320545a2fd58a2aa0566781637335fe78ade79e33495140"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNHDT1GW7CM14ACCHG5",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:callback"
+      ],
+      "created_at": "2026-12-03T21:13:46.9296449Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW35NHBH9VNCMD5WN3WP6V",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Eso está en «Woodstock», el disco de Portugal. The Man del diecisiete. Yo soy re de festival con barro."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú no aguantas ni la llovizna esperando la guagua."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Con ese bajo aguanto tres días."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Sin cargar el celu?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Dos horas. Y con sombrilla."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7e2ef7c75b64f6c97320545a2fd58a2aa0566781637335fe78ade79e33495140"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNH8RKE7K0ETGME3HD0",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-03T21:13:46.9296449Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW36469S9V7WEDQYQYD210",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "This next one's off «Woodstock», twenty seventeen. Portugal. The Man. I wore my fringe vest."
+        },
+        {
+          "persona": "en_h3",
+          "text": "It's only the name of the album."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Vest don't know that."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And where did you even find mud?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "[pause] Planter by the front door."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7e2ef7c75b64f6c97320545a2fd58a2aa0566781637335fe78ade79e33495140"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNH0SQXFEDSEHVEV6F0",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-03T21:13:47.3985933Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW3646Q69AQ5BS6KSF0XY1",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "That melody's borrowed from «Please Mister Postman»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "So somebody been waiting on a letter this whole time."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Still waiting."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Feel it still."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[sighs] Will somebody please just text that man."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7e2ef7c75b64f6c97320545a2fd58a2aa0566781637335fe78ade79e33495140"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNHGYHS80ZBFJ5133YH",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:callback"
+      ],
+      "created_at": "2026-12-03T21:13:47.3985933Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
     }
   ]
 }
