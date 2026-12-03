@@ -1,0 +1,248 @@
+{
+  "track": {
+    "key": "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702",
+    "artists": [
+      "twenty one pilots"
+    ],
+    "title": "Stressed Out",
+    "album": "Blurryface",
+    "year": 2015,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YVPDR3SQ1TJVHKW2K5M7QR",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Twenty One Pilots con «Stressed Out». Qué mucho uno quería crecer pa' poder acostarse tarde. Ahora el sueño me sale caro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR3M1Q0B4DSVMDSSZ5H",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Stressed Out». Ay, yo cambiaba las siestas por cinco minutos más de recreo. ¿Quién me devuelve esas siestas?",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR3WN9MRDHT5BB7X7W3",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «Blurryface», el disco del quince. Ahí tenés «Stressed Out», por si querés cantar sobre las cuentas en vez de pagarlas.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Stressed Out appears on twenty one pilots' 2015 album Blurryface.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=Gc4sY98Jn9I",
+            "https://en.wikipedia.org/wiki/Stressed_Out"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR3SH1JWSYYTCAGFV4D",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Ese bajo de «Stressed Out» es contrabajo. Lo toca Mike Elizondo. Yo veo ese instrumento en el ascensor y cojo la escalera.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Mike Elizondo played upright bass on Stressed Out.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=Gc4sY98Jn9I"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR305DEW4DFJ7YHQQJR",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Twenty One Pilots, «Stressed Out». Look at your calendar. Now imagine the only thing on it is recess.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR3DZ2TSED8A45QSZKE",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Stressed Out». I miss when a bad day meant somebody else got the blue controller.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR3SGBRB4D2KCR3JWJK",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "You'll find «Stressed Out» on «Blurryface», from twenty fifteen. Put it on and try to remember what you thought was stressful before you had a direct debit.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Stressed Out appears on twenty one pilots' 2015 album Blurryface.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=Gc4sY98Jn9I",
+            "https://en.wikipedia.org/wiki/Stressed_Out"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR3P3EX390QBYPCC1AP",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That's Mike Elizondo on upright bass in «Stressed Out». Imagine carrying that up the stairs for a song about having an easier life.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Mike Elizondo played upright bass on Stressed Out.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=Gc4sY98Jn9I"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}

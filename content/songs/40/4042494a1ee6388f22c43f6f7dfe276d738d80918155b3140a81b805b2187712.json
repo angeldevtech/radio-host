@@ -1,0 +1,250 @@
+{
+  "track": {
+    "key": "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712",
+    "artists": [
+      "Tainy",
+      "Young Miko",
+      "The Marias"
+    ],
+    "title": "mañana",
+    "album": "DATA",
+    "year": 2023,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YVPDR100Q0YCQC955W9GJQ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Mañana». Yo tenía el mensaje escrito. Entraron esas voces y lo guardé pa' cuando se me quite lo valiente.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR19N5ZKDC52QWRA7WX",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Tainy con «Mañana». Si el carro dio otra vuelta a la manzana, dile al GPS que tú sabes por dónde vas.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR1DD5R23PKMVAJZ88J",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Dejá que ruede «Data» hasta la ocho. Ahí cae «Mañana», del veintitrés. A mí me baja las revoluciones sin que toque el volumen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "mañana is track eight on Tainy's 2023 album DATA.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=LK7eHoocQlE",
+            "https://musicbrainz.org/release/b8f779d3-d442-4742-8481-492198ed9f5b"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR1HZ77S0BABJJCK0VD",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "En «Mañana» ya van pasando por casa de quien extrañan. Di que te queda de camino y yo hago como que te creo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The lyrics of mañana open with wanting to see someone again and passing by their house.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=LK7eHoocQlE"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR1QRKKG7HJ5QDDXXJZ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Tainy and company with «Mañana». I would leave this on for the length of a very ill-advised walk past someone's house.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR1DPED0YWY4081BM6J",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Mañana». I got one rule about doubling back. If you gotta pass the same dog twice, that dog knows.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR1P9YFM1XJ6RVMQSZS",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Mañana» is eight deep on Tainy's «Data», from twenty twenty-three. That's where I take my foot off the gas.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "mañana is track eight on Tainy's 2023 album DATA.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=LK7eHoocQlE",
+            "https://musicbrainz.org/release/b8f779d3-d442-4742-8481-492198ed9f5b"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR1ZRCBPAH8WQ0X8PV1",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "The first thing they do in «Mañana» is miss someone and go past their house. Yes, I've taken the scenic route. Mind your business.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The lyrics of mañana open with wanting to see someone again and passing by their house.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=LK7eHoocQlE"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}

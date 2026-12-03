@@ -1,0 +1,248 @@
+{
+  "track": {
+    "key": "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c",
+    "artists": [
+      "Maluma"
+    ],
+    "title": "El Perdedor",
+    "album": "Maluma - Hits Pa' Siempre",
+    "year": 2026,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YVPDR9ZB5H26BFQSKH6QXA",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«El Perdedor», Maluma. Si tú dices que ya lo superaste, no tienes que subir el volumen pa' probármelo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR9AG0M6JE3HD5ZWYYT",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«El Perdedor». Ay, Maluma. A la amiga que te dijo que no llamaras le debes un almuerzo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR9E2K88E396TW626TA",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «El Perdedor» en «Pretty Boy, Dirty Boy». Maluma ya lo tenía ahí en octubre del quince. A mí me alcanzó el primer coro para saber cómo le fue.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Maluma's official El Perdedor audio dates to Pretty Boy, Dirty Boy, released in October 2015.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=1NPa3qotT4c",
+            "https://music.apple.com/us/song/1048181445"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR90Q2240FHWNEH6GWV",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«El Perdedor» abre con la llamada y la pregunta de si hay otro. A mí me llega ese «¿y a ti qué te importa?» y ahí mismo se me acaba la entrevista.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El Perdedor opens as a back-and-forth about a phone call and an ex seeing someone else.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=1NPa3qotT4c"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR9K7Q0EX219MTS92HQ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Maluma, «El Perdedor». Some calls oughta go to voicemail just to save everybody a little dignity.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR9XFQ9RE3K3BX4EXPR",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«El Perdedor». That man got the whole argument ready before the phone even rang.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR9QD6WYBBZJT106SQM",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Maluma had «El Perdedor» on «Pretty Boy, Dirty Boy» in October twenty fifteen. I'd have filed that one under things to listen to before you ring your ex.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Maluma's official El Perdedor audio dates to Pretty Boy, Dirty Boy, released in October 2015.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=1NPa3qotT4c",
+            "https://music.apple.com/us/song/1048181445"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVPDR9WNZSPMX6RPTTH4EW",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "He opens «El Perdedor» on the phone asking about the next guy. Man, I'd have started with hello and tried to buy myself a minute.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:4f8ea7064edfc180d323cd6cc175f6d76192ec890994bff0b64a17406cb85f1c"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El Perdedor opens as a back-and-forth about a phone call and an ex seeing someone else.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=1NPa3qotT4c"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}
