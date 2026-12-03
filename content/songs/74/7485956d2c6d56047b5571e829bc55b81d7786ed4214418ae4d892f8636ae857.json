@@ -1,0 +1,247 @@
+{
+  "track": {
+    "key": "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857",
+    "artists": [
+      "Arcangel",
+      "Bad Bunny"
+    ],
+    "title": "La Jumpa",
+    "album": "La Jumpa",
+    "year": 2022,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YVHRQRMQN1YP92SQDNWKA2",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Ahí va «La Jumpa». Si venías contando los segundos para que arranque, a ver si podés seguir contando después.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQR1P27CWJ537187C9Q",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Arcángel y Benito con «La Jumpa». Ese corre y corre y todavía tiene aire pa' tirarte otra. Yo pedí agua hace rato.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQR9MGM3XRF2CZ75113",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Antes de tenerla en el disco de Arca, ya podías poner «La Jumpa» solita. Rimas la soltó en noviembre del veintidós. Imagínate el primer tapón que se la ligó.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Rimas issued La Jumpa as a single on November 30, 2022.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=m6KCtGq5GuE"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQR19JZ18T8CCNXHCWT",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Ese trote se lo montaron MAG y JULiA LEWiS a «La Jumpa». Yo me aprendo la parte de Benito cuando inventen un botón pa' coger aire en medio.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MAG and JULiA LEWiS produced La Jumpa.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=m6KCtGq5GuE"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQR868RJ4GT9EC0F5SV",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Arcángel, Bad Bunny. «La Jumpa». Beat got another gear. See if your neck got one too.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQR1G49V6ZGVY52CVS3",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«La Jumpa». I was quite pleased with myself for keeping up. Then I tried to say one of the lines.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQRBYX0KKDYXVCRXAQE",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Rimas put «La Jumpa» out on its own in November twenty twenty-two. Whole single runs like somebody's holding the elevator.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Rimas issued La Jumpa as a single on November 30, 2022.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=m6KCtGq5GuE"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQRDYAH6NRGX6K6H2KZ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "MAG and JULiA LEWiS on the beat. They got «La Jumpa» moving so fast I need the replay just to catch where the verse started.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MAG and JULiA LEWiS produced La Jumpa.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=m6KCtGq5GuE"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "track": {
+    "key": "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "title": "WHERE SHE GOES",
+    "album": "WHERE SHE GOES",
+    "year": 2023,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YVHRQT4ATP4VPPD15JK9P9",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Where She Goes», de Benito. Tú dices «yo no voy detrás de nadie» y mira cómo está corriendo ese beat.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQTKXPFAS0550HVSTV7",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Pasó «Where She Goes». Ay, Benito, uno dice que se va y tú le pones ese bajo en el camino.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQTHXG2M44MZC4RF7XB",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si la buscás suelta, Rimas sacó «Where She Goes» así en mayo del veintitrés. Mirá el título en inglés y esperá que abra la boca Benito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Rimas released WHERE SHE GOES as a Bad Bunny single on May 18, 2023.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UdGMRQg5szM"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQTD99XGY46P1G4HS1S",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Pal video de «Where She Goes» le montaron un cuarto de motel en medio del desierto. Yo veo eso manejando y sigo. Ni pa' preguntar si hay hielo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The production design team built an isolated motel room in the desert for the WHERE SHE GOES video.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://assets.adg.org/media/submissions/2023-11-25_10-18-11/Where_She_Goes_ADG.pdf#page=3"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQT6PEG4CJGRT5EZWCX",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Bad Bunny. «Where She Goes». That kick sounds like somebody changed their mind and took off running.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQT7ATEK36AS2J5K3MG",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Where She Goes». Beat kept knocking like he knew somebody was home.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQT6AFVEKR4DJRFMYKR",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Bad Bunny put «Where She Goes» out on its own in May twenty twenty-three. English title. I knew just enough Spanish to make this my problem.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Rimas released WHERE SHE GOES as a Bad Bunny single on May 18, 2023.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UdGMRQg5szM"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVHRQT3H4KA16Z03B7H812",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "They built a motel room out in the desert for that video. One room, cuz. I'm driving straight past it. I know what happens in them movies.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The production design team built an isolated motel room in the desert for the WHERE SHE GOES video.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://assets.adg.org/media/submissions/2023-11-25_10-18-11/Where_She_Goes_ADG.pdf#page=3"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}
