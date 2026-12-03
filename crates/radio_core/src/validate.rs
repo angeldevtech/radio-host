@@ -9,8 +9,8 @@ use crate::baseline::{self, BaselineConfig, TopicBank};
 use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, eligible_stations};
 use crate::identity::override_filename;
 use crate::model::{
-    IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Segment,
-    SongFile, Station, Status,
+    Confidence, IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona,
+    Segment, SongFile, Station, Status,
 };
 use crate::track_fit::valid_energy;
 use crate::track_key::{
@@ -255,23 +255,31 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
     let segments: Vec<_> = content
         .songs
         .iter()
-        .map(|song| (&song.file, &song.data.segments))
+        .map(|song| {
+            (
+                &song.file,
+                &song.data.segments,
+                Some(song.data.track.key.as_str()),
+            )
+        })
         .chain(
             content
                 .standalone
                 .iter()
-                .map(|source| (&source.file, &source.data)),
+                .map(|source| (&source.file, &source.data, None)),
         )
-        .flat_map(|(file, segments)| segments.iter().map(move |segment| (file, segment)))
+        .flat_map(|(file, segments, track)| {
+            segments.iter().map(move |segment| (file, segment, track))
+        })
         .collect();
     let ids: BTreeSet<_> = segments
         .iter()
-        .map(|(_, segment)| segment.id.as_str())
+        .map(|(_, segment, _)| segment.id.as_str())
         .collect();
     let mut seen_ids = BTreeSet::new();
     let mut texts = BTreeSet::new();
     let mut claims = BTreeMap::new();
-    for (file, segment) in segments {
+    for (file, segment, song_key) in segments {
         let at = Location {
             file,
             segment: Some(&segment.id),
@@ -288,6 +296,22 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
                 &mut output,
                 "invalid_supersedes",
                 "supersedes must reference another existing segment",
+            );
+        }
+        let single_song = song_key.is_some_and(|key| segment.targets.tracks.as_slice() == [key])
+            && segment.targets.slot.is_none();
+        if segment.placement.is_some() && !(single_song && segment.kind == Kind::Dialogue) {
+            at.error(
+                &mut output,
+                "invalid_placement",
+                "placement requires a dialogue targeting only its song file's track",
+            );
+        }
+        if !segment.uses_facts.is_empty() && !single_song {
+            at.error(
+                &mut output,
+                "invalid_fact_reference",
+                "uses_facts requires a segment targeting only its song file's track",
             );
         }
         let spoken = validate_segment(segment, at, &stations, &personas, &mut output);
@@ -376,7 +400,22 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
             );
         }
         let mut counts = BTreeMap::<&str, Counts<'_>>::new();
+        let sources: BTreeMap<_, _> = song
+            .segments
+            .iter()
+            .map(|segment| (segment.id.as_str(), segment))
+            .collect();
         for segment in &song.segments {
+            validate_fact_references(
+                segment,
+                key,
+                &sources,
+                Location {
+                    segment: Some(&segment.id),
+                    ..at
+                },
+                &mut output,
+            );
             if !segment.targets.tracks.contains(key) {
                 Location {
                     segment: Some(&segment.id),
@@ -664,6 +703,51 @@ fn validate_targets(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagno
             "invalid_targets",
             "track keys or slot do not match this kind's targets",
         );
+    }
+}
+
+fn validate_fact_references(
+    segment: &Segment,
+    track: &str,
+    sources: &BTreeMap<&str, &Segment>,
+    at: Location<'_>,
+    output: &mut Vec<Diagnostic>,
+) {
+    if matches!(segment.status, Status::Superseded | Status::Rejected) {
+        return;
+    }
+    let mut seen = BTreeSet::new();
+    for reference in &segment.uses_facts {
+        let id = reference.segment_id.as_str();
+        let number = reference.fact;
+        let fact = sources
+            .get(id)
+            .filter(|source| {
+                id != segment.id
+                    && source.station == segment.station
+                    && source.targets.tracks.as_slice() == [track]
+                    && source.confidence != Confidence::Low
+                    && matches!(source.status, Status::Draft | Status::Approved)
+            })
+            .and_then(|source| source.facts.get(number.checked_sub(1)?));
+        match fact {
+            Some(_) if !seen.insert((id, number)) => {
+                at.error(output, "duplicate_fact_reference", format!("{id} fact {number} is listed more than once"));
+            }
+            Some(fact) if fact.checked_at != reference.checked_at => {
+                at.error(
+                    output,
+                    "refreshed_fact_reference",
+                    format!("{id} fact {number} was checked on {}; review this script before updating the reference", fact.checked_at),
+                );
+            }
+            Some(_) => {}
+            None => at.error(
+                output,
+                "invalid_fact_reference",
+                format!("{id} fact {number} must exist on an active, non-low segment for the same track and station"),
+            ),
+        }
     }
 }
 

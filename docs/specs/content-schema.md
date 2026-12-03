@@ -60,6 +60,8 @@ as `es` and `en`. Persona ids are `es_h1`, `es_h2`, `es_h3`, `en_h1`,
 | `text` | Plain text, spoken as written. Numbers and acronyms are spelled the way they should be said when that is ambiguous. No SSML. Optional delivery tags from this closed set only: `[laughs]`, `[whispers]`, `[excited]`, `[sighs]`, `[pause]`; at most 2 per segment. Tags do not count toward the length limit. Length limit by kind (below). |
 | `targets` | `tracks`: track keys (1 for intro/outro/trivia, 2 for bridge). `slot`: generic slot id. Both empty for news, station_id and bit. |
 | `fits` | Optional adjacent-track constraints for generic lines, IDs, bits and dialogue. An omitted or null value is neutral. |
+| `placement` | Optional for a dialogue targeting only the track in its song file. Use `intro` before the track, `outro` after it, or `any` on either side. Omission or null means `any`. Other kinds and untargeted dialogue use their existing playback rules. |
+| `uses_facts` | Optional list of references for a segment targeting only the track in its song file. Each reference records the source segment's ID, the one-based fact number and the date the source fact was checked. |
 | `facts` | Required for `trivia`, `news` and `bridge`; each has ≥1 `sources` URL and `checked_at`. `volatile: true` for awards, charts and "latest" claims (refreshed after 30 days). |
 | `confidence` | `high` / `medium` / `low`. `low` is never rendered. |
 | `status` | `draft` → `approved` → (`superseded` / `rejected`). Routines write `draft`; CI or the studio promote it. Auto-approve: `high` confidence plus validate pass. |
@@ -118,6 +120,24 @@ field.
 Keep most generic lines energy-neutral. Dance and party lines need
 `"energy": [4, 5]`. Use a lower range such as `[1, 2]` for mellow or sad
 lines. Keep references to the previous and next song consistent with the slot.
+
+If a dialogue riffs on a fact already recorded for its song and station, cite
+the original in `uses_facts` and keep the claim and sources in the original:
+
+```json
+"uses_facts": [
+  { "segment_id": "seg_00000000000000000000000003", "fact": 1, "checked_at": "2026-11-29" }
+]
+```
+
+The source must be another draft or approved segment with medium or high
+confidence that targets the same track alone and belongs to the same station.
+Keep existing fact positions stable. If a fact changes meaning, supersede its
+segment and give the revised claim a new segment ID. When a source is rejected,
+superseded, removed, lowered to low confidence, or given a new check date,
+`radio validate` reports an error on each active dependent script. Review the
+script and update the reference, revise the script, or retire it. Rejected and
+superseded scripts preserve their historical references.
 
 Use `release` for release dates, albums, and release context. Other song
 fact categories include `recording`, `chart`, `award`, `sample`, `cover`,

@@ -540,6 +540,8 @@ mod tests {
                         text: None,
                         turns: None,
                         targets: item.targets,
+                        placement: None,
+                        uses_facts: Vec::new(),
                         fits: item.fits,
                         facts: Vec::new(),
                         confidence: Confidence::High,

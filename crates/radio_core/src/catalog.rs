@@ -4,8 +4,8 @@ use serde::{Deserialize, Serialize};
 
 use crate::identity::{identity_aliases, resolve_tracks};
 use crate::model::{
-    Catalog, CatalogEntry, CatalogPersona, CatalogStation, CatalogTrackFit, Kind, LibraryTrack,
-    Persona, Placement, Segment, Station, Status,
+    Catalog, CatalogEntry, CatalogPersona, CatalogStation, CatalogTrackFit, DialoguePlacement,
+    Kind, LibraryTrack, Persona, Placement, Segment, Station, Status,
 };
 use crate::validate::Content;
 
@@ -168,8 +168,12 @@ pub fn build(
         .into_iter()
         .filter_map(|segment| {
             let clip = clips.get(&segment.id)?;
-            let (placement, talk_over) =
-                playback_hints(segment.kind, segment.targets.slot.as_deref());
+            let (placement, talk_over) = match segment.placement {
+                Some(DialoguePlacement::Intro) => (Placement::Before, false),
+                Some(DialoguePlacement::Outro) => (Placement::After, false),
+                Some(DialoguePlacement::Any) => (Placement::Any, false),
+                None => playback_hints(segment.kind, segment.targets.slot.as_deref()),
+            };
             Some(CatalogEntry {
                 id: segment.id.clone(),
                 kind: segment.kind,
@@ -305,6 +309,24 @@ mod tests {
                 "genre_families": ["electronic_dance"], "tempo": ["fast"]
             })
         );
+    }
+
+    #[test]
+    fn maps_dialogue_placement_without_enabling_talk_over() {
+        let clips = BTreeMap::from([("dialogue".to_owned(), clip("sha256:shared"))]);
+        for (authored, packaged) in [
+            (Some(DialoguePlacement::Intro), Placement::Before),
+            (Some(DialoguePlacement::Outro), Placement::After),
+            (Some(DialoguePlacement::Any), Placement::Any),
+            (None, Placement::Any),
+        ] {
+            let mut script = segment("dialogue", Status::Approved, Confidence::High);
+            script.kind = Kind::Dialogue;
+            script.placement = authored;
+            let catalog = build_test("11", &[script], &clips);
+            assert_eq!(catalog.segments[0].placement, packaged);
+            assert!(!catalog.segments[0].talk_over);
+        }
     }
 
     #[test]
