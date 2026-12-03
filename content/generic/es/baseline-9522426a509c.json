@@ -1,0 +1,156 @@
+[
+  {
+    "id": "seg_01M8Y9Q2KXXQB6KJ3902YWDSC9",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Me tripea lo que tengo en fila. A ver si me haces segunda.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9Q2MDJ5QW4H7AH26V5WV8",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Te cambio de aire con música. El resto del discurso te lo ahorro.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9Q2MKHFXH7HT8MP99NRYR",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Esa que sonó me sacó hasta un «anda». Eso fue to' lo que me salió.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9Q2MSMYX2KFXMMJ277XBH",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Guarda un chin de atención pa' lo que sigue. Te lo pongo ahora.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9Q2N6A9B58HJ83B5550KK",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Pichea lo que estaba diciendo. Ya vuelve la música y yo quiero oír.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9Q2NC48VJNEDQWKRNMNZT",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "¿A vos también te duró poco? Capaz es la primera que escucho sin mirar la hora.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9Q2NK6Y5S4ZTEVQMV0GZJ",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Saltá lo que estabas pensando y escuchá esto que sigue. Lo otro te vuelve solo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:36Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
