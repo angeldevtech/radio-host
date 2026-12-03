@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9SXFRJHTV5NEJT202WVZC",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Mete mano con la que viene. Yo ya hice la parte de escoger.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:09Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
