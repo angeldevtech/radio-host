@@ -1,0 +1,50 @@
+# Apply researched tags with SHINO
+
+Run from the Radio checkout in PowerShell 7 with Cargo and uv available.
+The SHINO checkout must include the `feat/apply-tags-id-filter` changes and
+have its library root configured. The wrapper defaults to
+`..\shino`. Pass `-Shino` to select another checkout.
+
+Preview the current batches and then apply the reviewed changes.
+
+```powershell
+pwsh -NoProfile -File .\scripts\apply-tag-corrections.ps1 -Json
+pwsh -NoProfile -File .\scripts\apply-tag-corrections.ps1 -Write -Json
+```
+
+Use the same `-File .\content\tag-corrections\<batch>.json` on both commands to
+limit the run to one batch. Without `-Json`, the script prints the same
+old and new values in a text report.
+
+- Review the proposed override changes and the actual file diffs. In the
+  preview, `files_pending` counts files eligible for a write.
+- `changed`, `unchanged`, `conflicting` and `forced` count override
+  fields. A conflict leaves that field's override and audio tag as-is.
+  Review the existing value before previewing and applying with `-Force`.
+  Low-confidence entries are counted and skipped.
+- After a write, check `files_written` and the `backup` path. A timestamped
+  backup sits next to `overrides.json` when existing overrides change.
+  SHINO's exporter refreshes `tag-plan.json` from the merged overrides. The
+  writer applies the tag diffs to eligible files for the selected video IDs.
+- Exit 0 means the run resolved all proposals. Exit 1 means some proposals
+  were skipped or remain pending. The report can include successful writes
+  in the same run. Exit 2 means validation, the job guard or another
+  operation failed. Check the `error` and file statuses before retrying.
+- Retry a recent file after SHINO's three-minute age guard expires. For
+  `no_local_files` or `files_needs_review`, check the ID and SHINO's plan.
+  Accepted overrides stay on disk so downloads and retries use the same values.
+
+For a test, create an isolated SHINO metadata workspace and a separate library
+copy with its playlist paths intact. Copy relevant SHINO metadata inputs and
+`overrides.json` into the test workspace. Pass both paths on the preview and
+write commands.
+
+```powershell
+pwsh -NoProfile -File .\scripts\apply-tag-corrections.ps1 -Work C:\Temp\shino-test-metadata -Root C:\Temp\shino-test-library -File C:\Temp\sample-corrections.json -Json
+pwsh -NoProfile -File .\scripts\apply-tag-corrections.ps1 -Work C:\Temp\shino-test-metadata -Root C:\Temp\shino-test-library -File C:\Temp\sample-corrections.json -Write -Json
+```
+
+Keep SHINO's downloader and enrichment idle while applying corrections. The
+script checks SHINO's PID files and serializes Radio writes to the same metadata
+workspace. Restore audio from a separate copy if you need to undo a file write.
+The overrides backup restores SHINO's source of truth for future exports.

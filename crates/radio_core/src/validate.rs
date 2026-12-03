@@ -1,6 +1,6 @@
 use std::collections::{BTreeMap, BTreeSet};
 
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use time::{
     Date, OffsetDateTime, format_description::well_known::Rfc3339, macros::format_description,
 };
@@ -51,6 +51,26 @@ pub struct Content {
     pub songs: Vec<Source<SongFile>>,
     pub standalone: Vec<Source<Vec<Segment>>>,
     pub identities: Vec<Source<IdentityOverride>>,
+    pub tag_corrections: Vec<Source<Vec<TagCorrection>>>,
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct TagCorrection {
+    youtube_id: String,
+    track_key: String,
+    set: BTreeMap<String, Vec<String>>,
+    sources: Vec<String>,
+    checked_at: String,
+    confidence: TagConfidence,
+    note: String,
+}
+
+#[derive(Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "lowercase")]
+enum TagConfidence {
+    High,
+    Low,
 }
 
 #[derive(Clone, Copy)]
@@ -83,6 +103,7 @@ impl Location<'_> {
 
 pub fn validate(content: &Content) -> Vec<Diagnostic> {
     let mut output = Vec::new();
+    validate_tag_corrections(&content.tag_corrections, &mut output);
     let mut identity_keys = BTreeSet::new();
     for Source { file, data } in &content.identities {
         let at = Location {
@@ -670,6 +691,91 @@ fn validate_facts(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnost
                 "invalid_checked_at",
                 format!("fact {number} needs a checked_at date (YYYY-MM-DD)"),
             );
+        }
+    }
+}
+
+fn validate_tag_corrections(batches: &[Source<Vec<TagCorrection>>], output: &mut Vec<Diagnostic>) {
+    let mut proposed = BTreeMap::new();
+    for Source { file, data } in batches {
+        for correction in data {
+            let id = &correction.youtube_id;
+            let at = Location {
+                file,
+                segment: Some(id),
+            };
+            if !is_youtube_id(id)
+                || !(is_track_key(&correction.track_key)
+                    || correction.track_key == format!("yt-v1:{id}"))
+            {
+                at.error(
+                    output,
+                    "invalid_correction_key",
+                    "expected a YouTube ID and a Radio track key",
+                );
+            }
+            if !valid_sources(&correction.sources) {
+                at.error(
+                    output,
+                    "invalid_sources",
+                    "correction needs HTTP(S) source URLs",
+                );
+            }
+            if Date::parse(
+                &correction.checked_at,
+                format_description!("[year]-[month]-[day]"),
+            )
+            .is_err()
+            {
+                at.error(
+                    output,
+                    "invalid_checked_at",
+                    "correction needs a checked_at date (YYYY-MM-DD)",
+                );
+            }
+            if correction.note.trim().is_empty() || correction.set.is_empty() {
+                at.error(
+                    output,
+                    "invalid_correction",
+                    "correction needs a note and at least one tag",
+                );
+            }
+            if correction.set.contains_key("DATE") && correction.set.contains_key("YEAR") {
+                at.error(output, "invalid_correction_tag", "use either DATE or YEAR");
+            }
+            for (tag, values) in &correction.set {
+                let valid = match tag.as_str() {
+                    "ARTIST" => !values.is_empty(),
+                    "ALBUM" | "ALBUMARTIST" | "VERSION" => values.len() == 1,
+                    "DATE" | "YEAR" => matches!(values.as_slice(), [year] if
+                        year.len() == 4 && year.bytes().all(|c| c.is_ascii_digit())
+                            && !year.starts_with('0')),
+                    _ => false,
+                };
+                if !valid
+                    || values
+                        .iter()
+                        .any(|value| value.trim().is_empty() || value.contains('\0'))
+                {
+                    at.error(
+                        output,
+                        "invalid_correction_tag",
+                        format!("invalid correction for {tag}"),
+                    );
+                }
+                let canonical = if tag == "YEAR" { "DATE" } else { tag.as_str() };
+                if correction.confidence == TagConfidence::High
+                    && proposed
+                        .insert((id, canonical), values)
+                        .is_some_and(|other| other != values)
+                {
+                    at.error(
+                        output,
+                        "conflicting_corrections",
+                        format!("high-confidence corrections disagree on {canonical}"),
+                    );
+                }
+            }
         }
     }
 }

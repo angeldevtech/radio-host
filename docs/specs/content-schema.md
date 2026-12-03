@@ -159,6 +159,28 @@ segment enum. High and medium confidence overrides resolve tracks during
 ingest. Low confidence leaves the track in the queue. Complete tags take
 precedence when they are available.
 
+## Tag correction batches
+
+Save a JSON array under `content/tag-corrections/<batch>.json`. Each entry
+has the following fields. The [example batch](../../fixtures/valid/tag-corrections/example.json)
+shows the complete format with synthetic data.
+
+| Field | Requirement |
+| --- | --- |
+| `youtube_id` | The 11-character, case-sensitive video ID that SHINO uses to target the recording. |
+| `track_key` | The Radio `meta-v1:` key at research time, or `yt-v1:<youtube_id>` for a provisional track. The key records provenance. Correcting artist credits can change the key on a subsequent scan. |
+| `set` | One or more tag names mapped to arrays of non-blank strings. Use one value for `ALBUM`, `ALBUMARTIST` and `VERSION`. For `ARTIST`, use one value per credited artist in release order. Supply the release year as one four-digit string under `DATE` or `YEAR`. The latter is an alias for SHINO's `DATE`. |
+| `sources` | One or more HTTP(S) URLs supporting the corrections. |
+| `checked_at` | The date the sources were checked, in `YYYY-MM-DD`. |
+| `confidence` | `high` to propose a write or `low` to record an uncertain finding. |
+| `note` | A short explanation distinguishing the recording or release and the evidence for the changes. |
+
+Each field in `set` replaces that tag's complete value list. Omit fields
+that need no correction. High-confidence entries for the same video ID and
+tag must agree, including when one uses `YEAR` and the other uses `DATE`.
+`radio validate` checks the batches alongside the other content. See the
+[apply workflow](../tag-corrections.md) for manual override conflicts.
+
 ## Persona
 
 ```json
