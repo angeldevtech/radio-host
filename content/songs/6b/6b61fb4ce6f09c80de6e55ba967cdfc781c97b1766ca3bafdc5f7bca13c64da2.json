@@ -1,0 +1,254 @@
+{
+  "track": {
+    "key": "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2",
+    "artists": [
+      "Wiz Khalifa",
+      "Snoop Dogg",
+      "Bruno Mars"
+    ],
+    "title": "Young, Wild & Free",
+    "album": "Mac and Devin Go to High School (Music From and Inspired by the Movie)",
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YW145BQ7WNFZMQASPKRQH6",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Young, Wild and Free». Ese pianito me da la confianza de entregar la tarea sin abrir el archivo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145B2Q6S8DMSEW1TERT5",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Snoop y Wiz con «Young, Wild and Free». A mí me vendieron el recreo y ahora fíjate quién tiene que volver a trabajar.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145BGVD036RNJYQRRDBQ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «Young, Wild and Free» con el soundtrack de «Mac and Devin». Snoop y Wiz sacaron ese adelanto en el once. El tema ya te deja claro quién va a llegar tarde a clase.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Young, Wild & Free was the lead single from the Mac and Devin Go to High School soundtrack in 2011.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=genQv4dic6M",
+            "https://www.webwire.com/ViewPressRel.asp?aId=149185",
+            "https://music.apple.com/us/song/480436529?l=en-US"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145BXW94X775F765KAXE",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Bruno te canta el coro y también está detrás de la producción con los Smeezingtons. Así cualquiera te convence con un plan a última hora.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Smeezingtons produced the track. Bruno Mars sings the hook and is a member of the production team.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=genQv4dic6M",
+            "https://news.pollstar.com/2011/11/14/snoop-wiz-go-to-high-school/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145BG1PYBW27V9CN2RCX",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Snoop and Wiz, «Young, Wild and Free». That's the piano you play when the bell went and you heard it just fine.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145B4D3T5ZB6J0Y5J5SF",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Young, Wild and Free». That hook got me feeling like I got a whole Saturday left. It is definitely later than that.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145B55K6HF9KF20DD2RS",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Snoop and Wiz put «Young, Wild and Free» out front of the «Mac and Devin» soundtrack in twenty eleven. Whole preview sounds like the bell rang for lunch.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Young, Wild & Free was the lead single from the Mac and Devin Go to High School soundtrack in 2011.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=genQv4dic6M",
+            "https://www.webwire.com/ViewPressRel.asp?aId=149185",
+            "https://music.apple.com/us/song/480436529?l=en-US"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145BN9K2NH5KBF1SX7AM",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Bruno sings the hook on «Young, Wild and Free». He helped produce it with his team, the Smeezingtons. That's a lot of work for a song that makes the rest of us want to take the afternoon off.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Smeezingtons produced the track. Bruno Mars sings the hook and is a member of the production team.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=genQv4dic6M",
+            "https://news.pollstar.com/2011/11/14/snoop-wiz-go-to-high-school/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}
