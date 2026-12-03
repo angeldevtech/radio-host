@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "seg_01M8Y9JBXHC2A0WA8KDTW7DJ8Y",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Breaking. Midnight. London woman, jogging."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Round the block with an empty suitcase, for travel luck. Very dignified."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Slippers."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Then a minicab pulls up, the man throws my case in the boot, and I'm too polite to correct him."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Destination."
+      },
+      {
+        "persona": "en_h3",
+        "text": "The airport. I tipped him."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa. Flew?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "With no passport? I stood at arrivals hugging strangers so it wasn't a wasted trip."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Luck. Works."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2027-01-05T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:everyday",
+      "seed:new-years-eve-rituals/mock_news"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBXSC8XM079VWH8JDH2M",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Saying no to Nan's leftovers is terribly rude. But if you must, hire Tub Bouncer, a very large man who stands at her door going, «No thank you, she's had enough.» I booked him for Sunday. He went in and came out with a shepherd's pie, two crumbles and a cardigan. He's moved into her spare room. When I knocked, he said, «No thank you. She's had enough.»",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:grandma-leftovers/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBY1BEDYCENFPP262X2Y",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Brett in Tulsa's rung. His brother-in-law grabs the mic at every family toast."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Way I see it, a mic belong to whoever touch it last. Kanye tested that in oh-nine."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And did it hold up?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "In court, no idea. At a cookout, every time. So Brett need Mic Chain. Locks the microphone to your own wrist."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's worn it since Saturday. The brother-in-law just talks into Brett's arm."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. Even at work?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "At work, in traffic, in the bath. Still thanking people."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Premium come with a key."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Brett would like the key now, please."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Tell Brett I'm real happy for him, and I'ma let that man finish."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [
+      {
+        "claim": "Kanye West interrupted Taylor Swift's acceptance speech at the 2009 MTV Video Music Awards.",
+        "category": "anecdote",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/2009_MTV_Video_Music_Awards"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:music_talk",
+      "seed:award-show-moments/fake_ad"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBY90J1SNGS0E0XNVPYA",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "I done ranked the booth group chat. Number three, Houston. Thumbs up."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He thumbs-upped the news that we were locked out."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Number two, me. Four minutes, with a intro."
+      },
+      {
+        "persona": "en_h3",
+        "text": "With a beat under it."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And number one is you, 'cause you send voice notes so quiet they need subtitles."
+      },
+      {
+        "persona": "en_h3",
+        "text": "I'm on the bus. People can hear."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Not no more. I played the last one at the barbershop, all the way up. Whole shop leaning in."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[whispers] Which one was that?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "The one about the new bass player's arms."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] Burn the barbershop."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:booth_banter",
+      "seed:voice-note-length/ranking"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBYHNNP7NDENN9AT5VRS",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "«Complain it in a so-o-ong!» That's Sing-It-Out. Now your landlord gotta tap dance to raise the rent. Your boss need jazz hands to ask about Saturday. We tried it on Houston. Spotlight hit, violins swelled, whole booth holding its breath. [pause] «Nah.» Man got a eight-minute standing ovation.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:hypothetical",
+      "seed:musical-theater-rules/fake_ad"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBYSVBPA8KVXWEQ7EAGH",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "You refilled the minibar."
+      },
+      {
+        "persona": "en_h1",
+        "text": "I restored it. Respectfully."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Vodka's tap water."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hydration."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Chocolate's a bar of soap."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Same shape, cuz. Same wrapper."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Peanuts."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Buttons off the bathrobe."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Next guest ate three."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. What he say?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Five stars. Chewy."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:food_travel",
+      "seed:hotel-minibar/roast"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBZ18555K3KMD9SPE78P",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Tonya from Fresno's rung. She opened the butter tub for her toast and it was last Tuesday's green beans."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Classic."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She needs Lid Peek. A tiny man who lives in the freezer and tells you what's in each tub before you look."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Got one."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Lovely. Is he accurate?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Peas. Gravy. Soup. Perfect."
+      },
+      {
+        "persona": "en_h3",
+        "text": "So what's she ringing about?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "The ice cream."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Don't tell me it's fish."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Empty. Him. Spoon."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:everyday",
+      "seed:ice-cream-tub-surprise/fake_ad"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBZB5FDPXK9FPJPX3F9G",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Breaking. London woman in the confessional. Says she's the only normal one here. Brought to you by Cry Chair. Ring light. Sad violin. One tissue. Pick your villain. Update. Camera was never on. Four hours. Nothing taped. She's asked for the chair again. Bringing notes.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:cinema_tv",
+      "seed:reality-confessional/mock_news"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBZKW0PS3YBSSGCY82HY",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "This man told the whole cookout his favorite beat was brand new."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Fresh."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Then my uncle Roosevelt walked up singing over it. Every word."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Lucky guess."
+      },
+      {
+        "persona": "en_h1",
+        "text": "He went to his truck and played you the record. Nineteen seventy-something. Flute and everything."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Old one's weaker."
+      },
+      {
+        "persona": "en_h1",
+        "text": "It's the same eight seconds, nephew. Yours just play 'em over and over."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Better over and over."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:sample-surprise/roast"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JBZT65T8AMYN7GYT8PRS",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Craig in Mesa rang about his boss's birthday. The candle wouldn't die, so Craig, a hero, restarted the song every time the flame came back. Eleven times, all flat. By round six, accounts had gone home. By round nine, the boss was begging the candle. Craig's been let go. They've kept the candle on, and it's got Fridays off.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:booth_banter",
+      "seed:birthday-candle-wont-die/roast"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC01CFG2QWN46CNQEZBZ",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Confession. Used my one trip."
+      },
+      {
+        "persona": "en_h3",
+        "text": "To where? Please say a legendary gig."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Yesterday. Lunch."
+      },
+      {
+        "persona": "en_h1",
+        "text": "You had all of history, cuz."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Wrong sauce."
+      },
+      {
+        "persona": "en_h3",
+        "text": "So you went back to swap it?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Met me. He liked it."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. What y'all do?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Fought. One of us left."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Hang on. Which one's been sitting here all week?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Wrong sauce."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:hypothetical",
+      "seed:time-machine-one-trip/confession"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC0804K3K4AGPFX8R6GS",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Hot take. The man who only eats at chains abroad is the real daredevil."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Girl, he ordering a cheeseburger in Bangkok."
+      },
+      {
+        "persona": "en_h3",
+        "text": "In a language he can't read. He could get anything."
+      },
+      {
+        "persona": "en_h1",
+        "text": "He got a picture menu. He pointing."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Pointing takes nerve."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Then what about the lady who ate a mystery skewer off a cart at two in the morning?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Reckless. Honestly, unforgivable."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That was you in Mexico City."
+      },
+      {
+        "persona": "en_h3",
+        "text": "I thought it was a chain. There were two of the same cart."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:street-food-courage/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC0GA037747VVESYD4RY",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Voicemail from Lonnie in Vegas. Man hit reply all to ask who ate his wings. Three hundred people. Lonnie, you started something. Accounting opened a investigation. HR bought a corkboard and red string. The big boss flew in from Denver with a alibi. Had sauce on his tie. So now Lonnie run the company, and first thing Monday, somebody ate his wings.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:everyday",
+      "seed:reply-all-disaster/call_in"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC0P72DMDB2P0G5JB63X",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Here's my science. A record with no player is the purest way to listen."
+      },
+      {
+        "persona": "en_h3",
+        "text": "You can't hear it."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Never skipped. Never scratched. Perfect every time."
+      },
+      {
+        "persona": "en_h3",
+        "text": "So what do you actually do with it?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hold it, stare at the cover, wait till the music come to me. Like Doctor Strange."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And has it come?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "«Rumours». Fleetwood Mac. Whole first side."
+      },
+      {
+        "persona": "en_h3",
+        "text": "That was me. I've been singing next to you since lunch."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Well, flip over, girl. I wanna hear side two."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:vinyl-no-record-player/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC0Y9KJ4YN11XR9N182B",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "News. Booth fridge. Burrito missing."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Investigators looking at a new theory. The burrito left."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Walked."
+      },
+      {
+        "persona": "en_h1",
+        "text": "It been in there since August, nephew. Plenty of time to grow legs."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Footprints."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Guacamole. Size four. Heading toward the freezer."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Found him."
+      },
+      {
+        "persona": "en_h1",
+        "text": "He cooperating?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Got a lawyer."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Oh, nah. Who representing a burrito?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Hot Pocket."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:fridge-food-thief/mock_news"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC15W0ZT06B1BM683AY8",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Booth got a laugh track. West Coast talks. Big laugh. London talks. «Aww.» I talk. Crickets. So I bought Laugh Pack. Real studio audience. In a van. Said «yeah». They lost it. Standing. Crying. Said «yeah» again. Lady in row four's heard it. Wants new material.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:cinema_tv",
+      "seed:sitcom-laugh-track/fake_ad"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC1CRZ99798TMNK7X7A4",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Josie in Tacoma's ranked her invisible day. Third, a long nap in a furniture shop."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Respect."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Second, standing by her ex while he tells the story wrong."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Number one."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Going to the gym."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Bold."
+      },
+      {
+        "persona": "en_h3",
+        "text": "It's so nobody watches her use the machines upside down."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Did it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Hang on, how do you know?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Rower. Rowing. Nobody on it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Oh, Josie."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whole gym quit."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:hypothetical",
+      "seed:invisible-for-a-day/ranking"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC1KWPX53S2X5EMC21NG",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Breaking news from gate twelve. A bottle of water just hit a new high."
+      },
+      {
+        "persona": "en_h2",
+        "text": "How high?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "So high it's boarding before first class."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa."
+      },
+      {
+        "persona": "en_h1",
+        "text": "One witness say he paid for it with his car."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Sandwich."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Sandwich travel with security now. Two dudes in earpieces."
+      },
+      {
+        "persona": "en_h2",
+        "text": "My flight."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Canceled, nephew. They sold the plane to cover a bag of chips."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:airport-food-prices/mock_news"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC1VVSP478WQ6ZSS9HA2",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Midnight search. Would you rather it says it's nothing, or something thrilling off «Grey's Anatomy»? Mine said my sore wrist might be a rare Victorian complaint. So I put on a long nightie, draped myself over the sofa and wrote farewell letters. Turns out I'd been holding my phone up for six hours. Too late. The letters are posted, and my landlord's in bits.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:everyday",
+      "seed:googling-symptoms/would_you_rather"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC22CB6QXRFP2G169EMW",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Miss CD skits."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Two minutes of a man arguing at a drive-through before the song starts?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Memorized it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And when has that ever come in useful?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Prom. Slow dance."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Oh, no. What did your date do?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Did the cashier. Word perfect."
+      },
+      {
+        "persona": "en_h3",
+        "text": "That's genuinely the most romantic thing I've heard on this station."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Still no fries."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:skipping-album-skits/nostalgia"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC29SFEYJ7Z905N4V8T6",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Confession. My go-to is «Wuthering Heights»."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Kate Bush? Them high notes?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "They've banned me from it, so I wait outside till the manager changes shift."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Girl, you got a karaoke stakeout."
+      },
+      {
+        "persona": "en_h3",
+        "text": "What about you? What are you banned from?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Ain't banned from nothing. Place just made me a offer."
+      },
+      {
+        "persona": "en_h3",
+        "text": "What sort of offer?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Free wings for life, long as I don't open my mouth near that mic."
+      },
+      {
+        "persona": "en_h3",
+        "text": "So you're a professional silent singer."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Best money I ever made in music."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:booth_banter",
+      "seed:karaoke-ban/confession"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC2HNW2A27J8T9GSE3NY",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Thirteen years between the first «Avatar» and the second. In that time, Houston said about fifty words and my London co-host drafted one text. So we printing certificates for what you did while you waited. His say «Sat». Hers say «Drafting». Mine say «Watched Avatar Two». Dozed off in the first hour, and I'm still waiting to find out about the water.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "Avatar was released in 2009 and its first sequel, Avatar: The Way of Water, in 2022, thirteen years later.",
+        "category": "film-tv",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avatar:_The_Way_of_Water"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:cinema_tv",
+      "seed:avatar-thirteen-years/roast"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC2S50SKSC5WZ5E1V64S",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Confession. My dog got his own chair at my table."
+      },
+      {
+        "persona": "en_h3",
+        "text": "That's quite sweet."
+      },
+      {
+        "persona": "en_h1",
+        "text": "It's my chair. I been eating standing up since spring."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Mine's worse. My cat has to approve what I wear."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Approve?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "If she looks away, I change. I can't leave till she holds eye contact."
+      },
+      {
+        "persona": "en_h1",
+        "text": "How many outfits today?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Nine. This is the one she liked."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Bin bag."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] She stared at it for a full minute. I've never felt so seen."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:pets-run-the-house/confession"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC31T0F8JNV1JGAA6T7M",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Robot did your shift."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hot take, he ain't gonna last. Machine can't chill."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Napping."
+      },
+      {
+        "persona": "en_h1",
+        "text": "On my couch?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Said «cuz»."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Oh, nah. He got the pace?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Slower."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Can't nobody be slower than me."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Still finishing Tuesday."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That's a gifted young man. I gotta learn from him."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:hypothetical",
+      "seed:robot-replaces-a-host/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC39JF8WK76MRFP4Q6MK",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Taco night. My little brother. Hates cilantro. So Mom hid it. In the rice. In the beans. In the birthday cake. Found it every time. Like a airport dog. Years go by. Brother's grown. Needs work. [pause] Airport hired him. Cute little vest.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:food_travel",
+      "seed:cilantro-wars/nostalgia"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC3G79K98F9REZSCKAQE",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Raj from Leeds has rung in. His gym song is «Mr. Brightside»."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Gym?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "It's a British rite. The whole weight room shouts the chorus and he finds ten extra kilos."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nah. Slow bass."
+      },
+      {
+        "persona": "en_h3",
+        "text": "You can't lift to slow bass. You'd doze off under the bar."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Control."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Control? That's just lying down. In public. With headphones."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Tell Raj try."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's rung back. He's been on the bench an hour, completely relaxed, with a hundred kilos on his chest."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Somebody help him."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:music_talk",
+      "seed:gym-playlist-power/call_in"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC3QP3YVV802GJTV41JM",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Zombies coming. I'm drafting the booth. Who got skills?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Me. Quiet. No sudden moves."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And London gonna apologize to the horde and make 'em a schedule."
+      },
+      {
+        "persona": "en_h2",
+        "text": "You."
+      },
+      {
+        "persona": "en_h1",
+        "text": "I'm head of strategy. I got one rule. Zombies only want brains."
+      },
+      {
+        "persona": "en_h2",
+        "text": "So."
+      },
+      {
+        "persona": "en_h1",
+        "text": "So I walk right past all of 'em with a plate. Ain't one even looked up."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Bragging?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hold up. Why ain't one looked up?"
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:booth_banter",
+      "seed:zombie-survival-tier-list/fake_ad"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC3Z7M00VEV5Z2JP4NHP",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Apparently the rain can't touch my West Coast colleague. First drop, he's crouched at the bus stop inside a black bin bag with two eye holes, whispering that his braids are an investment. A woman walked past and tied the top. He didn't argue. [pause] He's on the kerb now with the rest of the street's rubbish, waiting for Thursday.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:everyday",
+      "seed:sudden-downpour/roast"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC46SRKQN3WM8R152TS3",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Villains. Ranked. Three, Scar."
+      },
+      {
+        "persona": "en_h3",
+        "text": "To be fair, he sang beautifully while doing it."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Two, Cruella."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Absolutely not. Puppies."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Great coat."
+      },
+      {
+        "persona": "en_h3",
+        "text": "You're not allowed to say that. Who's number one?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Hades."
+      },
+      {
+        "persona": "en_h3",
+        "text": "The blue one? What's his point?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Overworked. Two idiots. No thanks."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] Oh. Oh, no. I'm Hades."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:cinema_tv",
+      "seed:disney-villain-had-a-point/ranking"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC4EMGQ0SY2N2A6NJ22P",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Confession. When you two ask about cricket, I make some of it up."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Some? Girl, you told me there's a position called silly mid-off."
+      },
+      {
+        "persona": "en_h3",
+        "text": "That one's real."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And the googly?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Real."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Leg before wicket?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "All the daft ones are real. I only invented the boring bits. Like stopping for lunch."
+      },
+      {
+        "persona": "en_h1",
+        "text": "My phone say they stop for lunch. Then they stop again for tea."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Blimey. I'm brilliant at this."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [
+      {
+        "claim": "Silly mid-off is a cricket fielding position, a googly is a type of delivery and leg before wicket is a method of dismissal.",
+        "category": "anecdote",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fielding_(cricket)",
+          "https://en.wikipedia.org/wiki/Googly",
+          "https://en.wikipedia.org/wiki/Leg_before_wicket"
+        ],
+        "checked_at": "2026-12-03"
+      },
+      {
+        "claim": "Test cricket days are broken by intervals for lunch and for tea.",
+        "category": "anecdote",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Test_cricket"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:sports",
+      "seed:cricket-explained-to-americans/confession"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC4NCF6Q428VY55R96XT",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Hot take. Carpool Karaoke is a hostage situation with harmonies. Doors locked, car moving, and a grown man want you to hit Whitney's high note. We tried it on Houston. I took the scenic route, cranked the track, and sang at him from the first light to the beach. At the key change he said «nah», stepped out at a stop sign and bought a bike.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:pop_culture",
+      "seed:talk-show-games/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC4XK3CWXSFB31YSWXX3",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "As a kid I had one superpower. I could find the remote, but only after the show ended."
+      },
+      {
+        "persona": "en_h3",
+        "text": "I've got one. I think of the perfect comeback exactly nine years late."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Still working?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Beautifully. One arrived yesterday, for a girl called Shannon."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What she say back then?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "That my backpack was enormous."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. Nine years in the oven. What you got?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] «So's your face.» I've already sent it."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:hypothetical",
+      "seed:useless-superpower/nostalgia"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC54HBB88H8EWV0WK7HR",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Confession. Passport photo came out looking wanted. So I made Photo Crew. One dude holds your eyebrows up. One dude tilts your chin. Looked amazing. Calm. Rested. Passport office loved it. Airport. Man checks the picture. Checks me. [pause] Asks where's the other two. Can't fly without 'em. Had to book a row.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:food_travel",
+      "seed:passport-photo/confession"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC5BVCS96TTTQ4HZF8WG",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Caller. Beto. Failed the captcha. Traffic lights."
+      },
+      {
+        "persona": "en_h1",
+        "text": "How many tries, Beto?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Seventy."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. That computer starting to think you a robot."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Beto agrees."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Agrees with who?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Computer. He's started beeping."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Beto, man, step outside. Drink some water."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Can't. Rust."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:tech_internet",
+      "seed:captcha-traffic-lights/call_in"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC5KCB404S923C0MWG4A",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Dylan's rung from the desert, ranking his festival disasters. Third, he lost a shoe in the mud."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Classic."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Second, he watched the headliner on a stranger's phone, till she flipped to selfie."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And what's number one?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "He lost his group and followed the wrong one home."
+      },
+      {
+        "persona": "en_h2",
+        "text": "How wrong."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's in Arizona, at a wedding. Somehow he's the best man."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Way I see it, you can't walk out on a wedding, Dylan. You got a speech?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's giving it now. He's opening with the shoe."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:music_talk",
+      "seed:festival-survival/ranking"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC5TTC7XXQNP16D5FEX7",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Lauren in Boise asks, would you rather match the bride, or match the DJ? The DJ. Lauren, I've done it. Same pineapple shirt. Nobody could tell us apart, so when he nipped out, I did his set. Played one song four times. Got a tip. He never came back. He's seen the gap in the booth rota, put on a posh accent and started doing my links.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:booth_banter",
+      "seed:matching-outfits/would_you_rather"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC626VBRZVEW55AY1B5C",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Remember when a hour on the 405 felt like a long time? I'm bringing that back. Freeway Classics."
+      },
+      {
+        "persona": "en_h2",
+        "text": "What's in it."
+      },
+      {
+        "persona": "en_h1",
+        "text": "We rent you a lane like it's nineteen ninety-four. Tape deck, and a map big as a tablecloth."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Moving?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Not a inch. That's authentic."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Booked Tuesday."
+      },
+      {
+        "persona": "en_h1",
+        "text": "How far you get, nephew?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Same exit. Met the lady behind."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "We built a porch."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:la-freeway-traffic/nostalgia"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC69X2RBC6TD5D8TK6XE",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Played your Sim. Took the ladder."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Out of the pool? With her in it?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Builds character."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She can't get out. She's just doing laps in her party dress. You're a monster."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Built her a house after."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Oh. That's actually lovely. What's in it?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nice kitchen. Big sofa. Upstairs."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And how does she get upstairs?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Builds character."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:anime_games",
+      "seed:the-sims-pool-ladder/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC6GPXFM1YE7S2VJCMMN",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Marisol in Fresno asked for the booth Mean Girls rules. On Wednesdays we wear pink. Houston wear the same pink Thursday, 'cause he ain't been home. My London co-host wear it and say sorry. And me, I went head to toe. Pink velour, pink shades, pink slides, little pink comb. Marisol, I glow so hard they made me eat lunch in the car. Best Wednesday of my life.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:cinema_tv",
+      "seed:mean-girls-rules/call_in"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9JC6Q13095XQYRBH9YC53",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Desert island. Three albums, one food. London says no cheating. Aight. Album one, mine. Album two, mine, slowed. Three, mine, instrumental. Food, cereal. London says that's the loneliest island she ever heard. [pause] Snuck her demo in the box. Under the cereal. Don't tell her.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:hypothetical",
+      "seed:desert-island-albums/hot_take"
+    ],
+    "created_at": "2026-12-03T15:50:01Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
