@@ -751,18 +751,121 @@ fn scan_and_ingest_resolve_identity_without_guessing_and_merge_aliases() {
     );
     assert_eq!(run("identify-queue", &[]).as_array().unwrap().len(), 1);
 
-    // A copy with complete tags takes priority over an override for its ID.
+    // A copy with complete tags keeps its identity and fills missing fit metadata.
     let mut tagged = manifest_track("Owner Title", &[], &[]);
     tagged.youtube_id = Some("cR2XilcGYOo".into());
+    let tagged_key = tagged.track_key.clone();
     let mut other = manifest_track("Bangarang", &[], &[]);
     other.artists = vec!["Skrillex".into(), "Sirah".into()];
     other.track_key = resolved_key;
-    write_manifest(&library, "dev_tagged", vec![tagged, other]);
+    other.youtube_id = Some("1Wrs5QeFWbE".into());
+    let other_key = other.track_key.clone();
+    let mut copy_with_fit_tags = other.clone();
+    copy_with_fit_tags.local_track_id = 3;
+    copy_with_fit_tags.energy = Some(2);
+    copy_with_fit_tags.moods = vec!["calm".into()];
+    identity["confidence"] = "medium".into();
+    identity["provisional_key"] = "yt-v1:1Wrs5QeFWbE".into();
+    fs::write(
+        content.join("identity/yt-v1_1Wrs5QeFWbE.json"),
+        serde_json::to_vec(&identity).unwrap(),
+    )
+    .unwrap();
+    write_manifest(
+        &library,
+        "dev_tagged",
+        vec![tagged, other, copy_with_fit_tags],
+    );
     run("ingest", &[]);
     let coverage: Coverage =
         serde_json::from_slice(&fs::read(content.join("coverage.json")).unwrap()).unwrap();
     assert_eq!(coverage.tracks.len(), 3);
     assert_eq!(coverage.needs_identity.len(), 1);
+    let tagged = coverage
+        .tracks
+        .iter()
+        .find(|track| track.track.key == tagged_key)
+        .unwrap();
+    assert_eq!(tagged.track.title, "Owner Title");
+    assert!(tagged.genres.is_empty());
+    assert_eq!(tagged.energy, Some(5));
+    assert_eq!(tagged.moods, ["energetic", "playful"]);
+
+    let bundle = root.join("bundle");
+    report(
+        radio()
+            .current_dir(root)
+            .args(["package", "--json", "--out"])
+            .arg(&bundle)
+            .output()
+            .unwrap(),
+        0,
+    );
+    let catalog: Value =
+        serde_json::from_slice(&fs::read(bundle.join("catalog.json")).unwrap()).unwrap();
+    assert_eq!(catalog["aliases"]["yt-v1:cR2XilcGYOo"], tagged_key);
+    assert_eq!(
+        catalog["track_fits"][&tagged_key],
+        serde_json::json!({"energy": 5, "moods": ["energetic", "playful"]})
+    );
+    assert_eq!(
+        catalog["track_fits"][&other_key],
+        serde_json::json!({"energy": 2, "moods": ["calm"]})
+    );
+}
+
+#[test]
+fn rescan_keeps_established_keys_by_video_id_and_refreshes_scan_metadata() {
+    let scratch = tempdir().unwrap();
+    let root = scratch.path();
+    let music = root.join("new playlist");
+    fs::create_dir(&music).unwrap();
+
+    let mut established = manifest_track("Established Title", &[], &[]);
+    established.metadata_source = radio_core::model::MetadataSource::Identity;
+    established.youtube_id = Some("cR2XilcGYOo".into());
+    established.playlists = vec!["old playlist".into()];
+    established.energy = Some(5);
+    let mut ordinary = manifest_track("Previous Tags", &[], &[]);
+    ordinary.youtube_id = Some("1Wrs5QeFWbE".into());
+    write_manifest(root, "test", vec![established.clone(), ordinary]);
+
+    for id in ["cR2XilcGYOo", "1Wrs5QeFWbE"] {
+        fs::write(
+            music.join(format!("Renamed [{id}].wav")),
+            wave(Some(&format!("New Title {id}")), Some("New Artist")),
+        )
+        .unwrap();
+    }
+    let output = root.join("test.json");
+    for _ in 0..2 {
+        let stats = report(
+            radio()
+                .args(["scan", "--library-id", "test", "--json", "--out"])
+                .arg(&output)
+                .arg(&music)
+                .output()
+                .unwrap(),
+            0,
+        );
+        assert_eq!(stats["from_identity"], 1);
+        assert_eq!(stats["from_tags"], 1);
+        let scanned: LibraryManifest = serde_json::from_slice(&fs::read(&output).unwrap()).unwrap();
+        let pinned = scanned
+            .tracks
+            .iter()
+            .find(|track| track.youtube_id == established.youtube_id)
+            .unwrap();
+        assert_eq!(pinned.track_key, established.track_key);
+        assert_eq!(pinned.artists, established.artists);
+        assert_eq!(pinned.title, established.title);
+        assert_eq!(pinned.metadata_source, established.metadata_source);
+        assert_eq!(pinned.playlists, ["new playlist"]);
+        assert_eq!(pinned.energy, None);
+        assert!(scanned.tracks.iter().any(|track| {
+            track.track_key == track_key(&["New Artist"], "New Title 1Wrs5QeFWbE")
+        }));
+    }
 }
 
 fn wave(title: Option<&str>, artist: Option<&str>) -> Vec<u8> {

@@ -8,7 +8,7 @@ use lofty::file::{AudioFile, TaggedFileExt};
 use lofty::ogg::tag::VorbisComments;
 use lofty::probe::Probe;
 use lofty::tag::{Accessor, ItemKey, Tag, TagType};
-use radio_core::identity::{deduplicate, parse_filename};
+use radio_core::identity::{carry_forward_identities, deduplicate, parse_filename};
 use radio_core::model::{LibraryManifest, LibraryTrack, MetadataSource};
 use radio_core::track_fit::{normalize_moods, valid_energy};
 use radio_core::track_key::{provisional_key, track_key};
@@ -30,6 +30,7 @@ struct Stats {
     duplicates: usize,
     from_tags: usize,
     from_filename: usize,
+    from_identity: usize,
     with_youtube_id: usize,
     without_youtube_id: usize,
     elapsed_ms: u128,
@@ -50,6 +51,14 @@ pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -
         }
     }
     let destination = resolve_destination(&roots, out)?;
+    let previous = match fs::read(&destination) {
+        Ok(data) => Some(
+            serde_json::from_slice::<LibraryManifest>(&data)
+                .map_err(|error| format!("{}: {error}", destination.display()))?,
+        ),
+        Err(error) if error.kind() == ErrorKind::NotFound => None,
+        Err(error) => return Err(error.into()),
+    };
 
     let mut stats = Stats::default();
     let mut tracks = Vec::new();
@@ -87,13 +96,24 @@ pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -
     }
 
     let found = tracks.len();
-    let tracks = deduplicate(tracks);
+    let mut tracks = deduplicate(tracks);
+    if let Some(previous) = previous
+        && previous.library_id == library_id
+        && previous.schema_version == 1
+        && carry_forward_identities(&mut tracks, &previous.tracks) > 0
+    {
+        tracks = deduplicate(tracks);
+    }
     stats.duplicates = found - tracks.len();
     stats.from_tags = tracks
         .iter()
         .filter(|track| track.metadata_source == MetadataSource::Tags)
         .count();
-    stats.from_filename = tracks.len() - stats.from_tags;
+    stats.from_identity = tracks
+        .iter()
+        .filter(|track| track.metadata_source == MetadataSource::Identity)
+        .count();
+    stats.from_filename = tracks.len() - stats.from_tags - stats.from_identity;
     stats.with_youtube_id = tracks
         .iter()
         .filter(|track| track.youtube_id.is_some())
@@ -124,8 +144,12 @@ pub fn run(music_dirs: &[PathBuf], library_id: String, out: &Path, json: bool) -
         println!("{}", serde_json::to_string_pretty(&report)?);
     } else {
         println!(
-            "From tags {}, from filename {}, with YouTube ID {}, without ID {}",
-            stats.from_tags, stats.from_filename, stats.with_youtube_id, stats.without_youtube_id
+            "From tags {}, from filename {}, from identity {}, with YouTube ID {}, without ID {}",
+            stats.from_tags,
+            stats.from_filename,
+            stats.from_identity,
+            stats.with_youtube_id,
+            stats.without_youtube_id
         );
         println!(
             "Wrote {} unique tracks from {} audio files to {} in {} ms",

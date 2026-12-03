@@ -41,6 +41,7 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
   ],
   "personas": [{"id": "es_h1", "name": "El Martillo", "role": "host", "station": "es"}],
   "aliases": {"yt-v1:dQw4w9WgXcQ": "meta-v1:3f9a..."},
+  "track_fits": {"meta-v1:3f9a...": {"energy": 4, "moods": ["playful"]}},
   "segments": [
     {
       "id": "seg_01JF8Z3K7Q2W5X",
@@ -71,6 +72,11 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
   manifest rows also supply aliases from their YouTube IDs and from their
   filename titles and durations. Manifest evidence takes precedence over
   overrides. An alias with conflicting manifest targets is omitted.
+- The optional `track_fits` map carries energy and moods by resolved
+  track key for tracks in scope with either field populated. File tags
+  take precedence over [identity overrides](content-schema.md#identity-override)
+  for each field. Missing energy is null and missing moods are an empty array.
+  Playback can look up the resolved track key here to fill missing local values.
 - The studio and the history read script text
   from git.
 - Synced catalogs include approved, non-low-confidence segments whose tracks

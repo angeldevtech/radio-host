@@ -383,7 +383,16 @@ pub struct Catalog {
     pub stations: Vec<CatalogStation>,
     pub personas: Vec<CatalogPersona>,
     pub aliases: BTreeMap<String, String>,
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub track_fits: BTreeMap<String, CatalogTrackFit>,
     pub segments: Vec<CatalogEntry>,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+pub struct CatalogTrackFit {
+    pub energy: Option<u8>,
+    #[serde(default, deserialize_with = "crate::track_fit::deserialize_moods")]
+    pub moods: Vec<String>,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]

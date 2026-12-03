@@ -185,12 +185,20 @@ Save this example as `identity/yt-v1_cR2XilcGYOo.json`. Replace the colon
 in the provisional key with an underscore to form the filename. Preserve
 artist order and provide one artist per array element. Optional fields are
 `album`, `year`, `genres`, `languages`, `energy` (integer 1–5), and
-`moods` (array of strings normalized as in the library manifest). Omitted
-or null `energy` and `moods` preserve values already scanned. The override
+`moods` (array of strings normalized as in the library manifest). The override
 must have at least one HTTP(S) source URL and a `YYYY-MM-DD` check date. Confidence uses the
 segment enum. High and medium confidence overrides resolve tracks during
-ingest. Low confidence leaves the track in the queue. Complete tags take
-precedence when they are available.
+ingest. Low confidence leaves the track in the queue and supplies no metadata.
+
+On an already-resolved track, an override can fill `energy` and `moods`
+through the same aliases used by the catalog. Unambiguous YouTube ID or
+filename-and-duration evidence takes precedence over the key computed from
+the override's artist and title. A YouTube override takes precedence over
+a filename override for each field. The track retains its existing key
+and identity. Each field uses the manifest's file tags when present, then
+the override, for both provisional and resolved tracks.
+Omitted or null override values leave missing energy unknown and missing
+moods empty.
 
 ## Tag correction batches
 

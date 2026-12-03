@@ -2,11 +2,11 @@ use std::collections::{BTreeMap, BTreeSet};
 
 use serde::{Deserialize, Serialize};
 
+use crate::identity::{identity_aliases, resolve_tracks};
 use crate::model::{
-    Catalog, CatalogEntry, CatalogPersona, CatalogStation, Confidence, Kind, LibraryTrack, Persona,
-    Placement, Segment, Station, Status,
+    Catalog, CatalogEntry, CatalogPersona, CatalogStation, CatalogTrackFit, Kind, LibraryTrack,
+    Persona, Placement, Segment, Station, Status,
 };
-use crate::track_key::{is_provisional_key, is_track_key, provisional_key, track_key};
 use crate::validate::Content;
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -20,6 +20,7 @@ pub struct Selection<'a> {
     stations: Vec<&'a Station>,
     personas: Vec<&'a Persona>,
     aliases: BTreeMap<String, String>,
+    track_fits: BTreeMap<String, CatalogTrackFit>,
     segments: Vec<&'a Segment>,
 }
 
@@ -43,7 +44,8 @@ pub fn select<'a>(
     library: &[LibraryTrack],
     scope: Scope<'_>,
 ) -> Selection<'a> {
-    let aliases = aliases(content, library);
+    let identities = content.identities.iter().map(|source| &source.data);
+    let aliases = identity_aliases(library, identities.clone());
     let tracks: BTreeSet<_> = library
         .iter()
         .filter(|track| {
@@ -57,6 +59,22 @@ pub fn select<'a>(
         .map(|track| aliases.get(&track.track_key).unwrap_or(&track.track_key))
         .collect();
     let in_station = |id: &str| scope.stations.is_empty() || scope.stations.iter().any(|s| s == id);
+    let track_fits = resolve_tracks(library.to_vec(), identities)
+        .into_iter()
+        .filter(|track| {
+            !track.needs_identity && (track.energy.is_some() || !track.moods.is_empty())
+        })
+        .filter(|track| scope.playlist.is_none() || tracks.contains(&track.track_key))
+        .map(|track| {
+            (
+                track.track_key,
+                CatalogTrackFit {
+                    energy: track.energy,
+                    moods: track.moods,
+                },
+            )
+        })
+        .collect();
     let segments = content
         .songs
         .iter()
@@ -87,59 +105,9 @@ pub fn select<'a>(
             .filter(|persona| in_station(&persona.station))
             .collect(),
         aliases,
+        track_fits,
         segments,
     }
-}
-
-fn aliases(content: &Content, library: &[LibraryTrack]) -> BTreeMap<String, String> {
-    let mut aliases: BTreeMap<_, _> = content
-        .identities
-        .iter()
-        .map(|source| &source.data)
-        .filter(|identity| {
-            identity.confidence != Confidence::Low && is_provisional_key(&identity.provisional_key)
-        })
-        .map(|identity| {
-            (
-                identity.provisional_key.clone(),
-                track_key(&identity.artists, &identity.title),
-            )
-        })
-        .collect();
-    let mut evidence = BTreeMap::<_, BTreeSet<_>>::new();
-    for track in library
-        .iter()
-        .filter(|track| !track.needs_identity && is_track_key(&track.track_key))
-    {
-        if let Some(id) = track
-            .youtube_id
-            .as_deref()
-            .filter(|id| crate::track_key::is_youtube_id(id))
-        {
-            evidence
-                .entry(provisional_key(Some(id), "", track.duration_ms))
-                .or_default()
-                .insert(&track.track_key);
-        }
-        if let Some(title) = track
-            .filename_title
-            .as_deref()
-            .filter(|title| !title.trim().is_empty())
-        {
-            evidence
-                .entry(provisional_key(None, title, track.duration_ms))
-                .or_default()
-                .insert(&track.track_key);
-        }
-    }
-    for (key, targets) in evidence {
-        if targets.len() == 1 {
-            aliases.insert(key, (*targets.first().unwrap()).clone());
-        } else {
-            aliases.remove(&key);
-        }
-    }
-    aliases
 }
 
 /// Generic next-up and back-announcement lines express their kind via their slot.
@@ -232,6 +200,7 @@ pub fn build(
         stations,
         personas,
         aliases: selection.aliases,
+        track_fits: selection.track_fits,
         segments,
     }
 }
@@ -303,7 +272,9 @@ mod tests {
         ];
         segments[1].fits = Some(crate::model::SegmentFits {
             energy: Some([4, 5]),
-            genre_families: Some(vec![crate::track_classification::GenreFamily::ElectronicDance]),
+            genre_families: Some(vec![
+                crate::track_classification::GenreFamily::ElectronicDance,
+            ]),
             tempo: Some(vec![crate::track_classification::TempoBand::Fast]),
             ..Default::default()
         });

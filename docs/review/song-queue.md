@@ -90,8 +90,9 @@ The manifest retains the artist, title and key from existing song files for
 17 demo tracks and four tracks from later playlists whose current SHINO tags
 produce different keys. Those entries are marked `metadata_source: identity`.
 The other metadata and playlist memberships come from the current file scan.
-After a fresh scan, carry forward the artist, title, key and metadata source for
-these 21 entries by matching their YouTube IDs before running ingest.
+When rescanning into the existing manifest for this library, `radio scan`
+carries forward the artist, title, key and metadata source for these 21
+entries by matching their YouTube IDs.
 
 The earlier demo manifest used 34 provisional YouTube keys. All 34 still identify
 the same files through `youtube_id`. Their manifest entries now use the resolved
