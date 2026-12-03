@@ -1,0 +1,296 @@
+{
+  "track": {
+    "key": "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5",
+    "artists": [
+      "Panic! At The Disco"
+    ],
+    "title": "I Write Sins Not Tragedies",
+    "album": "A Fever You Can't Sweat Out",
+    "year": 2005,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9XP5Z019DK5XGJRCAS42H",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Escuchá esas cuerdas picaditas. Parecen re tranquilas hasta que se arma el lío. Panic! At The Disco.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5Z8YYS06DM67YNY002",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Panic! At The Disco, «I Write Sins Not Tragedies». Yo ni espero a salir de esa boda. Llamo a mami desde el baño.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5ZG52R6ND4TGENJW1K",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Si tú también volviste por ese corito, busca «A Fever You Can't Sweat Out». Panic lo tenía ahí desde el dos mil cinco.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "release",
+          "claim": "I Write Sins Not Tragedies appears on Panic! At The Disco’s debut album A Fever You Can't Sweat Out from 2005.",
+          "sources": [
+            "https://www.youtube.com/watch?v=vc6vs-l5dkc",
+            "https://en.wikipedia.org/wiki/I_Write_Sins_Not_Tragedies"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5ZG37T6Y6W9DSNYM3Q",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "En el video de «I Write Sins» llega un corillo de circo a la boda. Dame un asiento al lao' de la tía que vino a criticar el vestido. Ahí está el show de verdad.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "film-tv",
+          "claim": "The official music video stages the song at a wedding where the groom's party wears circus costumes.",
+          "sources": [
+            "https://www.youtube.com/watch?v=vc6vs-l5dkc"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5ZYG5RR6Z9ZV5HV169",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Era «I Write Sins Not Tragedies». Yo quiero a alguien que me mire como yo miro el parlante cuando entran esas cuerdas. Callaíta, pero pendiente.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5ZW5B7YHHBYPH61ACK",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Those plucked strings are holding it together for about three seconds. Panic! At The Disco.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5Z8E4MCM9C3WBRB8WE",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«I Write Sins Not Tragedies». I got questions about the wedding. First one, did anybody get to eat?",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5ZSMPM8208A9FTEPGQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Look up that first Panic album. «A Fever You Can't Sweat Out». This cut was on there in oh-five.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "release",
+          "claim": "I Write Sins Not Tragedies appears on Panic! At The Disco’s debut album A Fever You Can't Sweat Out from 2005.",
+          "sources": [
+            "https://www.youtube.com/watch?v=vc6vs-l5dkc",
+            "https://en.wikipedia.org/wiki/I_Write_Sins_Not_Tragedies"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5Z5ZF402PEQ7CMEQD9",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "In the video, one side of the wedding turns up dressed for the circus. I'd be quite relieved. I always worry I've overdone it for a wedding.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "film-tv",
+          "claim": "The official music video stages the song at a wedding where the groom's party wears circus costumes.",
+          "sources": [
+            "https://www.youtube.com/watch?v=vc6vs-l5dkc"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9XP5ZYW41PX1N77H7NND6",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Panic! At The Disco. That little pluck gave the whole thing away. Still hits when the drums get there.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:56:12Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    }
+  ]
+}

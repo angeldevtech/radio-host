@@ -1,0 +1,297 @@
+{
+  "track": {
+    "key": "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4",
+    "artists": [
+      "Lil Nas X",
+      "Jack Harlow"
+    ],
+    "title": "INDUSTRY BABY",
+    "album": "INDUSTRY BABY 2.0",
+    "year": 2021,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9QSVBC258875TPFXJWDHY",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¿Y esa entrada con metales? Así quiero llegar yo cuando sí traje algo pa' la fiesta. Lil Nas X con Jack Harlow.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB3X6EM8S26D3G9MZ5",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Industry Baby». Escuchá cómo aguanta el bajo hasta cuando se callan los metales.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBEVKQTGWXARPFX17W",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Si te ibas a bajar cuando acaba la otra, espérate. Lil Nas X puso la extendida en «Industry Baby Dos Punto Cero», en octubre del veintiuno.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "release",
+          "claim": "The extended Industry Baby is on Columbia’s October 2021 Industry Baby 2.0 single.",
+          "sources": [
+            "https://music.apple.com/us/song/1589534785",
+            "https://www.youtube.com/watch?v=SAPjGROKpyo"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBAVGZ4V3492KWC5PQ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Mira quién armó el beat con Take A Daytrip. Kanye. Yo oigo esos metales y quiero anunciar hasta que llegó la compra.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "recording",
+          "claim": "Kanye West and Take A Daytrip produced Industry Baby (Extended).",
+          "sources": [
+            "https://www.youtube.com/watch?v=SAPjGROKpyo"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBY7Q7BBAV1W85VAS7",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Industry Baby», la larguita. Yo estaba posando desde el primer metal. Qué bueno que nadie me pidió que bailara.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBA1G9JV6G6XZJHBCJ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Man, them horns sound like somebody just made the team. Lil Nas X and Jack Harlow. «Industry Baby».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB79HPJZ0CGMMNF45A",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was the longer «Industry Baby». I did briefly think I was walking into an arena. It's a very small studio.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBH45FWAHCSXM4GDXP",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Stick around for the extra bit. It's on the «Industry Baby Two Point Oh» single. October twenty twenty-one.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "release",
+          "claim": "The extended Industry Baby is on Columbia’s October 2021 Industry Baby 2.0 single.",
+          "sources": [
+            "https://music.apple.com/us/song/1589534785",
+            "https://www.youtube.com/watch?v=SAPjGROKpyo"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBTYSE7HT2KJJ6A21E",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Ye and Take A Daytrip produced that. I'd play them horns when the pizza guy comes up the stairs. Man earned an entrance.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "recording",
+          "claim": "Kanye West and Take A Daytrip produced Industry Baby (Extended).",
+          "sources": [
+            "https://www.youtube.com/watch?v=SAPjGROKpyo"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBES55F45SH92BYR63",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Industry Baby». That low end under the brass. That's the part I run back.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    }
+  ]
+}
