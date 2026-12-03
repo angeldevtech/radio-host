@@ -243,6 +243,234 @@
       "created_at": "2026-12-03T15:53:51Z",
       "created_by": "writer:songs-batch-02",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVWBC21M6HM54VNEZNAJ3K",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "«Astronaut in the Ocean» ya andaba afuera en junio del diecinueve. Yo practico el rapidito desde entonces."
+        },
+        {
+          "persona": "es_h1",
+          "text": "A ver, tíralo."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Ahora no, que está por entrar él."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Tantos años y na'?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Es que le tengo muchísimo respeto."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNHJTK09MBNSNC5J4ZV",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self-own"
+      ],
+      "created_at": "2026-12-03T21:10:03.3942563Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVWBC2CT1D9DPDVX9BC5V5",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Masked Wolf contó que esta va de sentirse fuera de lugar."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo en una fiesta donde no conozco a nadie, agarrao al vaso como si fuera el pasaporte."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo cuando llegué a esta cabina y no les cazaba ni la mitad."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y ahora?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Ahora digo «chavos» sin pensarlo. Se me pegó el lugar."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNHSDQJVNHZT05MNWSK",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-03T21:10:03.3942563Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVWBTE3VSQ0XFKPMZ5WQVR",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "«Astronaut in the Ocean». Teamwrk had it out June nineteen."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And you've been practising that fast bit ever since?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Quietly."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Let's hear it, then."
+        },
+        {
+          "persona": "en_h2",
+          "text": "He's about to do it."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[pause] How terribly convenient for you."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNHQK739CMJ6MTC88VB",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-03T21:10:03.8542157Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVWBTE053H1T4WVVJEYKKC",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "He said he wrote that one about feeling out of place."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I been there. Wine and cheese night. Held one grape for a hour."
+        },
+        {
+          "persona": "en_h2",
+          "text": "My first day in here."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You? You looked completely calm."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Didn't know where to sit."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[pause] You can have the good chair today."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f7b36c2def9d57e007000f5b5f08d79e95877615f6126400fbde92025009c2d3"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9SBNH5NPD2MS022F4P37B",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-03T21:10:03.8542157Z",
+      "created_by": "writer:song-dialogues-b02",
+      "supersedes": null
     }
   ]
 }
