@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9TZ8JTB5MH3JE2AR9AY78",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Mira qué cosa, cuando esa acabó fue que me acordé que estaba en el aire.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:43Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
