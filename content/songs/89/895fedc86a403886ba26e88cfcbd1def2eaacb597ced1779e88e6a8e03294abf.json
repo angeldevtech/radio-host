@@ -499,13 +499,19 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "position:intro",
-        "payoff:topper",
-        "uses-fact:seg_01M8WXCCA7HJVY2XPZ42PJ612B"
+        "payoff:topper"
       ],
       "created_at": "2026-12-03T15:53:32Z",
       "created_by": "writer:song-dialogues-b01",
-      "supersedes": "seg_01M8WXCCA76W1V0N11S91XK66J"
+      "supersedes": "seg_01M8WXCCA76W1V0N11S91XK66J",
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8WXCCA7HJVY2XPZ42PJ612B",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ]
     },
     {
       "id": "seg_01M8Y9RSXAF3R7C82Q4TC4GBJC",
@@ -552,13 +558,19 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "position:outro",
-        "payoff:sincere",
-        "uses-fact:seg_01M8WXCCA7WW7KRNHJG94M77PW"
+        "payoff:sincere"
       ],
       "created_at": "2026-12-03T15:53:32Z",
       "created_by": "writer:song-dialogues-b01",
-      "supersedes": "seg_01M8WXCCA73MZRHF5SJ08V6712"
+      "supersedes": "seg_01M8WXCCA73MZRHF5SJ08V6712",
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8WXCCA7WW7KRNHJG94M77PW",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ]
     },
     {
       "id": "seg_01M8Y9RSXMB2HEES6GCM8AGDJW",
@@ -605,13 +617,19 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "position:intro",
-        "payoff:comeback",
-        "uses-fact:seg_01M8WXCCA7HJVY2XPZ42PJ612B"
+        "payoff:comeback"
       ],
       "created_at": "2026-12-03T15:53:32Z",
       "created_by": "writer:song-dialogues-b01",
-      "supersedes": "seg_01M8WXCCA7RSYW4ZC1PS539H2A"
+      "supersedes": "seg_01M8WXCCA7RSYW4ZC1PS539H2A",
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8WXCCA76ZG26T5753XZ0C2W",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ]
     },
     {
       "id": "seg_01M8Y9RSXVX5FDC968F0CZC30C",
@@ -658,13 +676,19 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "position:outro",
-        "payoff:sincere",
-        "uses-fact:seg_01M8WXCCA7WW7KRNHJG94M77PW"
+        "payoff:sincere"
       ],
       "created_at": "2026-12-03T15:53:32Z",
       "created_by": "writer:song-dialogues-b01",
-      "supersedes": "seg_01M8WXCCA7CAX7EZHKSXBGKZBP"
+      "supersedes": "seg_01M8WXCCA7CAX7EZHKSXBGKZBP",
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8WXCCA7KC00WP0J2A6P2WDP",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ]
     }
   ]
 }

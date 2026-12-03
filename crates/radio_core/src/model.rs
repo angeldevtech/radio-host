@@ -54,6 +54,10 @@ pub struct Segment {
     pub turns: Option<Vec<Turn>>,
     pub targets: Targets,
     #[serde(skip_serializing_if = "Option::is_none")]
+    pub placement: Option<DialoguePlacement>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub uses_facts: Vec<FactReference>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     pub fits: Option<SegmentFits>,
     #[serde(default)]
     pub facts: Vec<Fact>,
@@ -66,6 +70,23 @@ pub struct Segment {
     pub created_at: String,
     pub created_by: String,
     pub supersedes: Option<String>,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum DialoguePlacement {
+    Intro,
+    Outro,
+    Any,
+}
+
+#[derive(Clone, Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct FactReference {
+    pub segment_id: String,
+    /// One-based position in the source segment's facts.
+    pub fact: usize,
+    pub checked_at: String,
 }
 
 fn default_language() -> String {
@@ -411,11 +432,12 @@ pub struct CatalogPersona {
     pub station: String,
 }
 
-#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[derive(Clone, Copy, Debug, Default, Deserialize, Eq, PartialEq, Serialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Placement {
     Before,
     After,
+    #[default]
     Any,
 }
 
@@ -427,6 +449,7 @@ pub struct CatalogEntry {
     pub persona: Option<String>,
     pub tracks: Vec<String>,
     pub slot: Option<String>,
+    #[serde(default)]
     pub placement: Placement,
     pub talk_over: bool,
     #[serde(skip_serializing_if = "Option::is_none")]

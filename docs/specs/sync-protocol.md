@@ -90,7 +90,13 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
 | `intro`, `generic` with slot `next_up` | `before` | `true` |
 | `outro`, `generic` with slot `just_played` | `after` | `true` (over the outgoing track's instrumental ending only) |
 | `trivia` | `any` | `true` |
-| `station_id`, `bit`, `dialogue`, `bridge`, `news`, other generic slots (including `back_to_music`) | `any` | `false` |
+| Track-targeted `dialogue` | `intro` maps to `before`, `outro` to `after`, omitted or `any` to `any` | `false` |
+| `station_id`, `bit`, untargeted `dialogue`, `bridge`, `news`, other generic slots (including `back_to_music`) | `any` | `false` |
+
+Readers default a missing catalog `placement` to `any`. Track-targeted
+dialogue competes in the existing track-specific pools, with any `fits`
+evaluated against the targeted adjacent track. Fact references stay in the
+source content.
 
 For entries that allow talk-over, the phone uses the rendered duration and
 the next track's vocal start. The clip plays between tracks when the vocal
