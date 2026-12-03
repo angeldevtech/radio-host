@@ -1,0 +1,2147 @@
+[
+  {
+    "id": "seg_01M8YBXV8J9JAZDZETYBG00M0K",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Stuck with a bad travel buddy? Trade 'em in at Buddy Swap."
+      },
+      {
+        "persona": "en_h3",
+        "text": "We price them by rank. Third, the man who's at the airport five hours early. That gets you a neck pillow."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Second, the overpacker, nephew."
+      },
+      {
+        "persona": "en_h3",
+        "text": "A luggage trolley and our deepest sympathy."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And number one?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "The friend who says \"I don't mind\" and then sighs all the way round the Colosseum."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What's that one worth?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "A hundred dollars. From you. [pause] And they still get the window."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:worst-travel-buddy/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXV8VNJEBDJ0RKN98WMFV",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Brit Decoder. Clip it on."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Your London homegirl say \"not bad.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Means incredible."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She say \"it's fine.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Run."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She say \"with all due respect.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "None coming."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Premium translate \"interesting.\" I tried it. Played her my new beat."
+      },
+      {
+        "persona": "en_h2",
+        "text": "What she say?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "\"Interesting.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Decoder?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Smoke came out, cuz."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:teaching-the-uk-host-slang/roast"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXV91VCS7YY232EVWRZTJ",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Streaming recap about to ruin you? Try Alibi Wrapped. It builds you a lovely fake one. Obscure jazz, an Icelandic trio, a poet."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Need that."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Why, what's yours?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Can't."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Is it worse than the children's choir?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Top song. Not music."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Then what is it?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Your voice note. \"Sorry, can't make it.\" Eight hundred plays."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[whispers] Right. Put me down for two of those alibis."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2027-01-01T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:music-wrapped-embarrassment/fake_ad"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXV983RN1VYH482XR58AP",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "All right. Horoscope that's always right but show up a day late, or one that's early and always wrong?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Late."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Here go yesterday's. \"Don't wear white.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Wore white."
+      },
+      {
+        "persona": "en_h1",
+        "text": "\"Skip the soup.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Had soup."
+      },
+      {
+        "persona": "en_h1",
+        "text": "\"Under no circumstances text her back.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Nephew. What you doing?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Today's ain't here yet."
+      },
+      {
+        "persona": "en_h1",
+        "text": "So put the phone down."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Gotta use the window."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:booth-horoscopes/would_you_rather"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXV9FBDN8XSNPB6331WF2",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Remember chain messages? Forward to ten."
+      },
+      {
+        "persona": "en_h3",
+        "text": "My auntie still believes them. So we've built Auntie Buffer."
+      },
+      {
+        "persona": "en_h2",
+        "text": "What's in it?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Ten pretend relatives. You forward to them, and they're all terribly grateful."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Names?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Uncle Colin. Cousin Bev. A spare twin, for emergencies."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Bev reply?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Bev's started sending them back."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa."
+      },
+      {
+        "persona": "en_h3",
+        "text": "With a glittery rose. And it says if I don't forward Bev to ten people, I'll have bad luck till Easter."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Subscribe again."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:family-group-chat/nostalgia"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXV9PVBW2GCYD4J26S3VB",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "\"Whatever\" is a perfectly good food order. It's an act of trust."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Then why you send the burrito back?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "I trusted you to guess better."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Noodles."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Noodles are a bit Tuesday."
+      },
+      {
+        "persona": "en_h1",
+        "text": "It is Tuesday."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Exactly. Too much."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Pizza."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Shouty."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Girl, then I just won't get nothing. I'll sit here hungry with you."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Oh, lovely. That. Hungry together. That's what I fancied."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:booth-food-order-whatever/hot_take"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXV9WV71WVXPNVQ6K6315",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Driver circling your house? Lap Tracker ranks every pass."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Lap three, he's reading door numbers."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Lap nine, he waving at your neighbor."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Neighbor waving back."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Lap twenty, there's a small parade."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Lap thirty, they gave him a nickname on the block."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Fries?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Your fries have moved in with the family at number six."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Premium let you go outside and join."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Lap forty."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] You're in the passenger seat. Neither of you can find your house."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:delivery-driver-circles/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVA3YRS1J8CG62V3ECKC",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Line one. Still talking."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Who is it?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Don't know. Minute nine."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Tell him we gotta get to the point."
+      },
+      {
+        "persona": "en_h2",
+        "text": "He said \"anyway.\""
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. \"Anyway\" is a whole new chapter."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Got a cousin now."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hang up, nephew."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Can't. Fridge just opened."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Whose fridge?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Not his."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Turn him all the way up."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:voice-note-length/call_in"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVA9352CZWEWM8A021FH",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Hot take. Answer \"what's your biggest weakness\" honestly."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Try it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Mine's email. I get one, panic, and quietly move to another town."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Next question. Why us?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "You haven't emailed me yet."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Strong."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Where do I see myself in five years? Somewhere you can't find my inbox."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Offer's coming."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Sorry, coming how?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Email."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] Right. Does anyone have a van?"
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:everyday",
+      "seed:job-interview-classics/hot_take"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVAFGYG7HGNH86VQG1TP",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Wanna look like you cooked? Houston proud to present."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Fake Pot."
+      },
+      {
+        "persona": "en_h1",
+        "text": "It's a pot. You hide the takeout in it."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Add smudge."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Flour handprint on your cheek, free of charge."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Apron."
+      },
+      {
+        "persona": "en_h1",
+        "text": "With a stain from somebody who actually tried."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Premium's Yvonne."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Premium is a lady who say, \"He been at it all afternoon.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Yvonne good."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Yvonne told the whole table you cried over the onions."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Method."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:who-can-actually-cook/roast"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVAN5YQ7VR3KQBJBMX7D",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Breaking. Waffle held hostage."
+      },
+      {
+        "persona": "en_h3",
+        "text": "A man at a diner in Ohio has been photographing breakfast since sunrise."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Family?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "His little girl's moved up a year at school."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Eggs?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "They've started developing a personality."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa."
+      },
+      {
+        "persona": "en_h3",
+        "text": "A negotiator offered him a ring light."
+      },
+      {
+        "persona": "en_h2",
+        "text": "He take it?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "He says the angle's finally right. And could the negotiator hold the toast."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Back to you."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[whispers] I can't, I'm holding the toast."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:food_travel",
+      "seed:photographing-every-plate/mock_news"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVAV1H2RY9KFXHCM3H1K",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Sorry, sir, say that again. You're the voice on an album skit?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Terrence. Line two. Left a voicemail on a record in oh-four, and he think folks skip him."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Never, Terrence. We'd never."
+      },
+      {
+        "persona": "en_h1",
+        "text": "He say prove it. Recite his part."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Easy. It starts \"yo, it's your boy,\" and then it's something about socks, and then."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Girl."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And then there's a car door, and."
+      },
+      {
+        "persona": "en_h1",
+        "text": "You just hung up on him."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Did I?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Thumb hit the button mid-sentence."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] It's been trained since school."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:music_talk",
+      "seed:skipping-album-skits/call_in"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVB2499GC6964TZE2FKC",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "This just in. Man's birthday cake still lit since March."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Brought to you by Forever Flame, the candle that won't commit to a date."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Firefighters showed up."
+      },
+      {
+        "persona": "en_h3",
+        "text": "They sang."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Folks on his street moving their birthdays to it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's turned forty-one twice off one wish."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What he wish for, though?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "A candle that goes out. [pause] And Forever Flame doesn't do refunds."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:birthday-candle-wont-die/mock_news"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVB8NR6AC0W68YKARHW0",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Cheat days. Ranked."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Uh oh. This week had seven."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Sunday. Cake."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That's legal."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Monday. Leftover cake."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Allowed under cookout law."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Wednesday. Lettuce."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That ain't cheating."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Dipped in cake."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Now we getting somewhere. What's number one?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Friday. Had a salad."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Man, you cheated on the cheat day? Do the cake know?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] She saw."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:cheat-day-to-cheat-week/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVBEZ7Y6NB9DDRHJW176",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Gym songs, ranked by damage. Third, «Lose Yourself». You mouth every word and drop all your dignity."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Second."
+      },
+      {
+        "persona": "en_h3",
+        "text": "«Let It Go». You do, mid-lift, straight onto your foot."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Oh, nah."
+      },
+      {
+        "persona": "en_h2",
+        "text": "First."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Enya. I went completely calm under a barbell and forgave everyone I've ever met."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Even me, from Tuesday?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Not you. It's only a short song."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:gym-playlist-power/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVBM83KXXZS1QWSZC1FH",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Hector on line one, calling from grandma kitchen. Whispering."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Why?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "He opened the cookie tin."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Buttons."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Buttons. He opened the second tin."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Thread."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Third one got a note. \"Hector, I know it's you.\""
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa."
+      },
+      {
+        "persona": "en_h1",
+        "text": "So he opened the ice cream tub."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Beans."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Beans, and a second note."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Saying?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] \"Wash your hands.\""
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:everyday",
+      "seed:ice-cream-tub-surprise/call_in"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVBT6H23VCJ6PJ4WTJ9N",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Beto got a new satnav. Telenovela narrator."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Oh, go on."
+      },
+      {
+        "persona": "en_h2",
+        "text": "\"Turn left. If you dare.\""
+      },
+      {
+        "persona": "en_h3",
+        "text": "That's gorgeous."
+      },
+      {
+        "persona": "en_h2",
+        "text": "\"Your exit was never truly yours.\""
+      },
+      {
+        "persona": "en_h3",
+        "text": "Did he cry?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Pulled over."
+      },
+      {
+        "persona": "en_h3",
+        "text": "I'd rank it above the sports commentator. Anything else?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "\"The car behind you is your long-lost twin.\""
+      },
+      {
+        "persona": "en_h3",
+        "text": "Is it?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Beto braked."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Now they share a deductible."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:hypothetical",
+      "seed:celebrity-gps-voice/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVC0KD35NG0N847EPTAH",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Live from the desert, where a queue for the loos has become a small village."
+      },
+      {
+        "persona": "en_h1",
+        "text": "How long they been in there?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Since the opening act. They've got a shade rota, a snack tax and one wedding."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Anybody leave the line?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "One man tried to go and see the headliner."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Banished. He lost his place and his folding chair."
+      },
+      {
+        "persona": "en_h1",
+        "text": "So what happen when they reach the front?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] Nobody knows. Nobody's ever wanted to find out."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:festival-survival/mock_news"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVC8VVP1VS8MND9E4WAX",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Hot take. Complaint mail the best fan mail."
+      },
+      {
+        "persona": "en_h3",
+        "text": "A man wrote in that my voice is mostly air."
+      },
+      {
+        "persona": "en_h1",
+        "text": "See? He was listening."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He listened for four hours and counted every breath."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That's commitment, girl."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He sent a graph."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What it show?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "A massive spike every time you start a joke."
+      },
+      {
+        "persona": "en_h1",
+        "text": "'Cause they so funny?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "He's labelled that column \"sighs\"."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:booth_banter",
+      "seed:fan-mail-and-dms/hot_take"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVCEKHYAJHKK82WZ9T1W",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Woke up. Bank thinks I'm you."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Nice. What I got?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Overdrawn."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Now hold on."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Forty dollars. Incense."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That's self-care."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Pizza. Four a.m."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Which four a.m.?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Both."
+      },
+      {
+        "persona": "en_h1",
+        "text": "All right, close the account, cuz."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Security question."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What it ask?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Your real age."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hang up."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:hypothetical",
+      "seed:accent-swap/roast"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVCNVMJFY6BWSTTW2KVH",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h1",
+        "text": "Tattoos I almost got, ranked. Three, a rack of ribs on my ribs."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Smart."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Two, \"chill\" on my neck. In case I forget."
+      },
+      {
+        "persona": "en_h2",
+        "text": "One."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Your name. On my back. Real big."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Why."
+      },
+      {
+        "persona": "en_h1",
+        "text": "So when you stand behind me I ain't gotta introduce you."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa. Do it."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Ten dollars a letter, cuz. Best I can do is \"Hou\"."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] I'll chip in."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:almost-tattoo/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVCYA9P116WW18DNGJ2M",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Confession. Googled hiccups."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Same thing a medieval king had."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Eurgh. Which king?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Didn't say. Bought a cloak."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hold up. Dude on line one say he googled hiccups too, and he got that exact king."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Is that possible?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "He wearing a crown right now. Say y'all can't both have it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "So this is a medical call, or a fight over a throne?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Both."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:everyday",
+      "seed:googling-symptoms/confession"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVD5VFR882Y234F7P5P9",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h2",
+        "text": "Middle seat? Armrest Attorney."
+      },
+      {
+        "persona": "en_h1",
+        "text": "He sit on your lap and file the paperwork."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Objection."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Window man lean in, objection. Aisle man sneeze, objection."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Premium."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Premium he settle the case. You get the front half of both armrests."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Back half?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Back half go to the lawyer."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Fee?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Your pretzels, nephew. All of 'em, and the little cookie."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:middle-seat-armrest/fake_ad"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVDBFRVKF9QPWTABZW8B",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Did you ever hold your school folder over your head in the rain?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Homework inside."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Mine turned to porridge. The teacher didn't believe me."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Proof?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "I brought it in a sandwich bag."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Grade?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "She marked it. Circled one spelling mistake through the mush."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Cold."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Years later, I still check that word every single time."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Which word?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[whispers] \"Umbrella.\""
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:sudden-downpour/nostalgia"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVDHET4EZ8KW14472MKN",
+    "kind": "dialogue",
+    "station": "en",
+    "persona": null,
+    "lang": "en-US",
+    "text": null,
+    "turns": [
+      {
+        "persona": "en_h3",
+        "text": "Noel in Cork wants to rank us as «Shrek» characters."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Go ahead, Noel."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Third, you. Lord Farquaad."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hold up. I'm tall."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He says it's the haircut. Second, me. Gingerbread Man."
+      },
+      {
+        "persona": "en_h1",
+        "text": "You do crumble."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Rude. And first is Houston."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Shrek?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "The onion. Loads of layers, hasn't said a word, and he's made me cry twice."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:cinema_tv",
+      "seed:shrek-cast-the-booth/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVDQ3P2K6GZ6NGHCYWAT",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Nina from Flagstaff, your boyfriend nods off on every road trip? Meet Passenger Pal, a lifelike doll who stays wide awake and says \"ooh, cows.\" Nina's been driving with him a week. Lovely company. Only now the boyfriend's sat in the back, bolt upright, red-eyed, shouting \"cows\" first every time. He's not slept since Tuesday. He's determined to be her favourite.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:road-trip-first-asleep/call_in"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVDXN5ADBSCHFMDHV0ZA",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Houston say he listen to everything except country. So we brought in the Genre Hound, a little dog that sniff your headphones. He sniffed Houston's. He howled. We pulled the history. Four hundred plays of one banjo song. Houston say it's research. Dog say it's a lifestyle. [pause] Houston ain't denied nothing. He just tipped his hat.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:music_talk",
+      "seed:everything-except/roast"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVE3B0RCY42TR5RE9C0Q",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Breaking. One song. Whole building. Mailman humming. Dog harmonizing. Elevator got the chorus. Man responsible finally pressed skip. Silence. Neighbors broke down his door. Demanded it back. He now playing it in shifts. Mrs. Ortiz does nights.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:music_talk",
+      "seed:song-on-repeat-neighbors/mock_news"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVE8D53367BX3V6VFP2M",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Right, small admission with a product attached. I sneaked my own song into a wedding queue and an auntie caught me. So I've made the Lanyard. It says \"DJ's assistant\", and nobody questions you. Except the auntie, who now thinks I work there. I've done nine weddings. I've got a christening in June. I still can't mix. I just nod very seriously at the laptop.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:music_talk",
+      "seed:wedding-playlist-politics/confession"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVEE223SPQD2S4BW7TZV",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Introducing the Shower Pitch Head. Auto-tune right out the spout. I tried it. Sounded so good my mirror asked for tickets. Then the hot water ran out and that thing started tuning my screams. Neighbor knocked, say the new single go hard. [pause] Now he want it every morning, cold.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:music_talk",
+      "seed:auto-tune-debate/fake_ad"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVENX1BFXTGJPQ401B0D",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Tomorrow Insurance. Two plans. Plan one. Landlord shows today. Costs your deposit. Plan two. Landlord never shows. Free snacks. I took two. Great plan. Snacks arrive tomorrow.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:landlord-says-tomorrow/would_you_rather"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVEVE9FV66A8PT47D92A",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Day one at the gym, I didn't know the lockers. Picked one, forgot the code and went home in my kit. Next day, same again. I've now got two outfits, a winter coat and a lasagne dish in there. Genuinely, I don't go to exercise any more. [pause] I go to visit.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:everyday",
+      "seed:first-day-at-the-gym/confession"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVF1S43CXDB60W66330A",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Banned from your karaoke song? Get Karaoke Alias. Fake mustache, new name, whole backstory. I'm Gerald. Gerald sell carpet. Gerald never sang «Careless Whisper» for nine minutes. They bought it. Gerald got a standing ovation, then the bartender asked Gerald to do his stairs Thursday. Y'all, anybody know how to lay a carpet?",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:booth_banter",
+      "seed:karaoke-ban/fake_ad"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVF79GS5CVKPKRENS4VT",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Backpack Brag Kit. One bag. One shirt. Wear it Monday. Wear it Friday. Smell it Friday. Premium adds nose clip. For your seatmate. She bought premium. For me.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:food_travel",
+      "seed:overpacker-vs-backpack/fake_ad"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVFDM32CNY452H67XYTC",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "Sent a reply-all you regret? Under your desk, we install the Quiet Fire Drill. Press, everyone files out, you delete in peace. I've used it six times this month. They've had to appoint a fire warden. It's me. I'm brilliant. I've got a vest, a whistle and a pay rise, and now I'm too frightened to ever tell anyone why we're all stood in the car park.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:everyday",
+      "seed:reply-all-disaster/would_you_rather"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVFKMCA57EJN7MV8XXRV",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Rather wait on a drop that never come, or get it while you in the bathroom? Bathroom. At least it happened. I been waiting on one build-up since my cousin's party. Snare still rolling. Knees locked in the squat. Folks setting drinks on me. A lady hung her coat on my arm. I'm furniture now, cuz, and I'm real comfortable.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:music_talk",
+      "seed:waiting-for-the-drop/would_you_rather"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVFRT06Y9G4MS8HVZG1F",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "London's cat. Runs the flat. Knocks her tea. Knocks her phone. Looks at her. She apologizes. Went over Saturday. Cat looked at me. Looked at my drink. Long stare. Whoa. Respect. [pause] Knocked it over myself. Cat nodded.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:everyday",
+      "seed:pets-run-the-house/roast"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVFYEZD93FD0FRPE37C2",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h1",
+    "lang": "en-US",
+    "text": "Terrence in Tacoma say he been singing \"hold me closer, Tony Danza\" since high school. Brother, we selling Lyric Lock-In. We teach your version to the whole family till it's official. Terrence bought deluxe. Every cousin sing it his way. And now I'm at the cookout saying \"tiny dancer,\" and they all looking at me like I need help.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:music_talk",
+      "seed:misheard-lyrics/call_in"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVG4H1HDVCV6BVDTS044",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h2",
+    "lang": "en-US",
+    "text": "Rental rules. Rather. Mow the lawn. Or fold towel swans. Swans. Folded one. Looked lonely. Folded nine. Family. Gave 'em names. Checkout day. Host says leave no trace. Can't. Denise just had a baby.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:food_travel",
+      "seed:rental-house-rules/would_you_rather"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8YBXVGA93VRKDS9C04RCCP8",
+    "kind": "bit",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "My guilty pleasures, ranked. Third, Christmas music in July with the curtains drawn. Second, the theme from an antiques programme, which I find terribly stirring. And first, our Houston man singing a Disney ballad when he thinks the booth's empty. I've recorded it. It's not blackmail. I'm simply keeping it, very warmly, until my birthday.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:music_talk",
+      "seed:guilty-pleasure-songs/ranking"
+    ],
+    "created_at": "2026-12-03T16:31:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
