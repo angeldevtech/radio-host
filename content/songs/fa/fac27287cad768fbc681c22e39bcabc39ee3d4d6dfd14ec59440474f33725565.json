@@ -1,0 +1,319 @@
+{
+  "track": {
+    "key": "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565",
+    "artists": [
+      "Calvin Harris",
+      "Disciples"
+    ],
+    "title": "How Deep Is Your Love",
+    "album": "How Deep Is Your Love",
+    "year": 2015,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YVRTYAEWFDGKMSV72CYEH7",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«How Deep Is Your Love». Tú haz esa pregunta con la misma calma y mira si no te contestan hasta lo que no preguntaste.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYAZJ1NZW3W930AD74B",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Calvin Harris y Disciples. Yo vine a marcar el bajo y salí pensando qué respuesta iba a dar si me preguntan eso de frente.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYAYK7XVVNAE1B459Q6",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si la querés buscar, es la que Calvin hizo con Disciples y sacó en julio del quince. Poné los dos nombres. Te ahorrás terminar en otra pregunta completamente distinta.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Calvin Harris and Disciples released How Deep Is Your Love in July 2015.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=qWWSM3wCiKY",
+            "https://reservoir-media.com/ina-wroldsen-on-calvin-harris-cut-how-deep-is-your-love/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYA5QE2097H70ZN04JR",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "¿Quién te está preguntando eso en «How Deep Is Your Love»? Ina Wroldsen. Ella también la escribió. Se nota que sabía cómo te la iba a decir desde antes de coger el micro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Ina Wroldsen sings on and co-wrote How Deep Is Your Love.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=84gR3A0AHIw",
+            "https://reservoir-media.com/ina-wroldsen-on-calvin-harris-cut-how-deep-is-your-love/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYARTDPF5PG6GCWC603",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Gigi Hadid se montó en un jet ski pa'l video de «How Deep Is Your Love». Yo con ese bajo y un jet ski probablemente me pasaba del sitio donde tenía que virar.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Gigi Hadid appears in the official music video for How Deep Is Your Love.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://time.com/3983770/calvin-harris-how-deep-is-your-love-video/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYAGMQ0TYMZW704GWPH",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«How Deep Is Your Love». Ask me anything in that tone of voice and I'll probably tell you more than you wanted.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYAKXVJB6MNZWPTDKYS",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Calvin Harris and Disciples. Look, I was following the bass fine till she asked a question I started trying to answer.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYAMGVJ7EHA0WZYXHBQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Calvin and Disciples put «How Deep Is Your Love» out in July twenty fifteen. Put both their names in if you want this version of that question.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Calvin Harris and Disciples released How Deep Is Your Love in July 2015.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=qWWSM3wCiKY",
+            "https://reservoir-media.com/ina-wroldsen-on-calvin-harris-cut-how-deep-is-your-love/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYARRCR4154QW735QK9",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Ina Wroldsen sings «How Deep Is Your Love» and helped write it, too. I like that the person who thought of the question gets to decide exactly how to ask it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Ina Wroldsen sings on and co-wrote How Deep Is Your Love.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=84gR3A0AHIw",
+            "https://reservoir-media.com/ina-wroldsen-on-calvin-harris-cut-how-deep-is-your-love/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YVRTYA8DS3HYR99841FD7W",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That's Gigi Hadid in the «How Deep Is Your Love» video. She gets a jet ski. I hear that bass and forget I was gonna ask how long we gotta give it back in.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Gigi Hadid appears in the official music video for How Deep Is Your Love.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://time.com/3983770/calvin-harris-how-deep-is-your-love-video/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:08:08Z",
+      "created_by": "writer:songs-batch-07",
+      "supersedes": null
+    }
+  ]
+}
