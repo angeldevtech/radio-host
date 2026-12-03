@@ -22,6 +22,7 @@
     "persona": "en_h1",
     "lang": "en-US",
     "text": "[pause] Back to the music after this.",
+    "fits": { "genre_families": ["pop", "rock_alt"], "tempo": ["mid", "fast"] },
     "targets": {
       "tracks": [],
       "slot": "next_up"

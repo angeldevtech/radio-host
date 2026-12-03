@@ -208,8 +208,16 @@ fn validates_the_content_fixtures() {
             .iter()
             .filter(|item| item["code"] == "invalid_schema" && item["segment_id"].is_string())
             .count(),
-        2
+        4
     );
+    for id in [
+        "seg_00000000000000000000009001",
+        "seg_00000000000000000000009002",
+    ] {
+        assert!(diagnostics.iter().any(|item| {
+            item["segment_id"] == id && item["code"] == "invalid_schema"
+        }));
+    }
     assert!(
         diagnostics
             .iter()

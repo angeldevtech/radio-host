@@ -2,6 +2,8 @@ use std::collections::BTreeMap;
 
 use serde::{Deserialize, Serialize};
 
+use crate::track_classification::{GenreFamily, TempoBand, genre_family, tempo_band};
+
 #[derive(Clone, Copy, Debug, Deserialize, Eq, Ord, PartialEq, PartialOrd, Serialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Kind {
@@ -103,6 +105,10 @@ pub struct SegmentFits {
     pub energy: Option<[u8; 2]>,
     pub moods: Option<Vec<String>>,
     pub not_moods: Option<Vec<String>>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub genre_families: Option<Vec<GenreFamily>>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub tempo: Option<Vec<TempoBand>>,
 }
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -284,6 +290,16 @@ pub struct LibraryTrack {
     pub playlists: Vec<String>,
     #[serde(default)]
     pub needs_identity: bool,
+}
+
+impl LibraryTrack {
+    pub fn genre_family(&self) -> Option<GenreFamily> {
+        genre_family(self.genres.iter().map(String::as_str))
+    }
+
+    pub fn tempo(&self) -> Option<TempoBand> {
+        tempo_band(self.bpm)
+    }
 }
 
 #[derive(Clone, Copy, Debug, Default, Deserialize, Eq, Ord, PartialEq, PartialOrd, Serialize)]
