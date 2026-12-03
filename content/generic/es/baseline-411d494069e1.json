@@ -560,7 +560,17 @@
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "En la escena de la cocina de «Jurassic Park», los velocirraptores logran abrir una puerta.",
+        "category": "film-tv",
+        "volatile": false,
+        "sources": [
+          "https://faroutmagazine.co.uk/jurassic-park-raptors-in-kitchen/"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
