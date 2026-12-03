@@ -71,16 +71,47 @@ and `next_up` and `back_to_music` against the next track. Use the next
 track for fitted bits, IDs, and generic dialogue outside those slots.
 
 ```json
-{ "energy": [4, 5], "moods": ["playful"], "not_moods": ["sad"] }
+{
+  "energy": [4, 5],
+  "moods": ["playful"],
+  "not_moods": ["sad"],
+  "genre_families": ["latin_urban", "electronic_dance"],
+  "tempo": ["mid", "fast"]
+}
 ```
 
 Each member can be omitted or set to null. The energy range is inclusive
 and must satisfy `1 <= min <= max <= 5`. If `moods` is supplied, at least
 one label must match. If `not_moods` is supplied, none may match. Mood
-comparisons ignore case and surrounding whitespace. All supplied
-constraints must pass. When track energy is missing, only neutral segments
-or segments with a range covering 3 are eligible, and mood constraints
-still apply.
+comparisons ignore case and surrounding whitespace. For `genre_families`
+and `tempo`, at least one listed value must match the track's family or
+tempo band respectively. An empty array matches no track. All supplied
+constraints must pass. A required family or tempo with missing track data
+makes the clip ineligible. A supplied energy range must include 3 when
+track energy is missing. Genre and tempo constraints can be used without
+energy data when the segment has no energy range.
+
+Families are assigned in the priority below across all of a track's genre
+tags. Compare complete labels ignoring ASCII case and surrounding whitespace.
+
+| Family | Genre labels |
+| --- | --- |
+| `latin_urban` | Latin Music, Latin Pop, Reggaeton, Dembow, Trap Latino, Bachata, Salsa, Cumbia, Regional Mexican |
+| `asian_screen` | Asian Music, J-Pop, K-Pop, City Pop, Anime, Films/Games, Film Scores, Soundtrack |
+| `rock_alt` | Rock, Hard Rock, Metal, Alternative, Punk, Grunge |
+| `hiphop_rnb` | Rap/Hip Hop, Hip-Hop, Trap, Grime, R&B, Contemporary R&B, Soul & Funk |
+| `electronic_dance` | Dance, Electro, Techno/House, House, Electro House, Big Room House, EDM, Disco, Drum & Bass, Dubstep, Trance, Hardstyle |
+| `pop` | Pop, International Pop, Indie Pop, Indie Pop/Folk |
+| `other` | At least one nonblank genre tag and no match above |
+
+Tracks without a nonblank genre tag have an unknown family. Tempo uses the
+stored positive, finite BPM. The bands are `slow` below 90, `mid` from
+90 inclusive to 125 exclusive, and `fast` at 125 and above.
+
+The catalog carries `fits` with the clip. Sentio derives the track's family
+and tempo band from its local library genres and BPM. Sentio's Rust booth
+preserves playback eligibility for existing entries that supply neither new
+field.
 
 Keep most generic lines energy-neutral. Dance and party lines need
 `"energy": [4, 5]`. Use a lower range such as `[1, 2]` for mellow or sad

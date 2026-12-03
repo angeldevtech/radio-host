@@ -303,6 +303,8 @@ mod tests {
         ];
         segments[1].fits = Some(crate::model::SegmentFits {
             energy: Some([4, 5]),
+            genre_families: Some(vec![crate::track_classification::GenreFamily::ElectronicDance]),
+            tempo: Some(vec![crate::track_classification::TempoBand::Fast]),
             ..Default::default()
         });
         let clips = ["a", "z", "draft", "low"]
@@ -325,6 +327,13 @@ mod tests {
         assert_eq!(entry.bytes, 3200);
         assert_eq!(entry.duration_ms, 800);
         assert_eq!(entry.fits.as_ref().unwrap().energy, Some([4, 5]));
+        assert_eq!(
+            serde_json::to_value(entry).unwrap()["fits"],
+            serde_json::json!({
+                "energy": [4, 5], "moods": null, "not_moods": null,
+                "genre_families": ["electronic_dance"], "tempo": ["fast"]
+            })
+        );
     }
 
     #[test]
