@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "station": "fr",
+  "lang": "fr-FR",
+  "hosts": [
+    "camille",
+    "luc",
+    "max"
+  ],
+  "pools": {
+    "station_id": 1,
+    "next_up": 1,
+    "bit": 1,
+    "dialogue": 1
+  },
+  "formats": {
+    "bit": {
+      "riff": 1
+    },
+    "dialogue": {
+      "exchange": 1
+    }
+  },
+  "topics": {
+    "everyday": 2
+  },
+  "deny_topics": [
+    "politics",
+    "religion",
+    "tragedies",
+    "defamation"
+  ],
+  "fits": [
+    {
+      "target": 3
+    },
+    {
+      "genre_family": "pop",
+      "tempo": "mid",
+      "target": 1
+    }
+  ],
+  "fitted_pools": [
+    "next_up"
+  ],
+  "flavors": [
+    "Une petite règle de la cabine tourne au débat."
+  ]
+}

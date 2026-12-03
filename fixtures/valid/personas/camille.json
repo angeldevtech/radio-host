@@ -1,0 +1,23 @@
+{
+  "id": "camille",
+  "name": "camille",
+  "station": "fr",
+  "role": "host",
+  "personality": "Voix de test",
+  "catchphrases": [
+    {
+      "text": "Figure-toi",
+      "max_per_hour": 1
+    }
+  ],
+  "avoid": [],
+  "pronunciation": {},
+  "voice": {
+    "engine": "elevenlabs",
+    "model": "eleven_v3",
+    "voice_id": "fixture",
+    "settings": {
+      "stability": 0.5
+    }
+  }
+}

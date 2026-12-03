@@ -1,0 +1,650 @@
+[
+  {
+    "id": "seg_01M8WXGDXVTHPVWMSM46BZ2Z0D",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "El autocobro dijo «artículo inesperado» y me movió a la caja cinco. Ahora soy la que saca a la gente de ahí."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y cómo te está yendo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Súper. Estoy en la cuatro. De ahí las saco con la mirada."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:a-self-checkout-acts-like-it-knows-what-you-did-last-summer/one_job"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDY14EJ56KH5M7ZRDQWY",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Me pasó la carátula por encima del mostrador. La abrí y me enseñó todos los discos que me faltaban pa' completar la colección. Yo venía por uno. Ahora tengo que comprar otro mueble.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:music_talk",
+      "seed:a-record-shop-clerk-hands-over-the-sleeve-before-the-disc/hidden_cost"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDY7ZPH36G4MF4G5YVB9",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "¿Por qué se apagó la luz de aire cuando te pedí que prendieras el pasillo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Probé el interruptor sin etiqueta. Después escribí «pasillo» para que no se vuelva a confundir nadie."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Te quedó linda la etiqueta. Quítala del micrófono."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:booth_banter",
+      "seed:the-studio-light-switch-has-no-label/after_the_reveal"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDYE40DC8GYFHH3M75Q0",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Viene electrónica rapidita. Me tripea cuando el pulso va así y te queda espacio pa' perder la cuenta.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "fast"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDYM7P4THCTGRP8MQPZD",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Tenemos a alguien en línea por el banco de la plaza. ¿A quién buscás?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Al último que se sentó. Mi regla era dejarlo a mitad de la sombra. Él lo corrió y ahora el sol me da de frente."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Estaba buscando señal. Si aquí se oyó la llamada, de nada."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:hypothetical",
+      "seed:you-can-see-who-last-used-a-public-bench/defend_the_rule"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDYT7AGT22P55CMZBEWF",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Prueba de maleta. Galletitas entre dos medias pa' que no se rompan. Uno, dos, cierro. [pause] Bueno. Si la aerolínea pregunta, yo traje pan rallado.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:food_travel",
+      "seed:a-trip-depends-on-a-snack-surviving-the-suitcase/booth_trial"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDZ85VN4PSCVF1V4AMDE",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Se me cayó una gomita y le pusiste música de suspenso. Ahora no la puedo sacar de debajo de la consola."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Por eso te vendo Silencio de Escena. Tú te agachas y yo no pongo nada."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Cuánto?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Si la puedes despegar, la gomita."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:cinema_tv",
+      "seed:a-sound-engineer-gives-a-boring-task-an-ominous-soundtrack/after_the_reveal"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDZEK3TWX134TKSJ8D3G",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "De vuelta al beat electrónico. Uno de esos que cogen el paso sin tener que salir a las millas.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "fits": {
+      "genre_families": [
+        "electronic_dance"
+      ],
+      "tempo": [
+        "mid"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDZMY9PPXRW17RGFNZTH",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "La pantalla decía que guardara antes de salir. Guardé el café en el cajón."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Era el juego. ¿Tú oíste que sonó cuando le diste a guardar?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Oí que se cerró el cajón. Para mí guardó."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:anime_games",
+      "seed:a-loading-tip-becomes-advice-for-the-actual-booth/first_attempt"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGDZT3VAFWV2FFJMMY2AD",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Buscador Discreto. Empezás a escribir «cómo pedir perdón» y él pregunta si querés borrar el historial. Mi viejo puso que sí. Después dejó una reseña: «Me borró lo de Marta. Cinco estrellas».",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:tech_internet",
+      "seed:a-search-box-suggests-the-search-somebody-was-avoiding/first_attempt"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE00WMWXHZCHZTPZDNNK",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Te vendí tres pelotas. ¿Por qué me pedís una moneda?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "La verde se fue debajo de la máquina de snacks. Tengo que comprarle algo al muchacho pa' que me la mueva."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Comprá lo liviano. Igual la vas a tener que empujar vos."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:sports",
+      "seed:a-tennis-ball-keeps-disappearing-into-the-least-helpful-place/hidden_cost"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE06Z9QR62R2YYMSG0RR",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Ese hip hop iba despacito. El ritmo se acabó y yo todavía tenía un golpecito pendiente.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "fits": {
+      "genre_families": [
+        "hiphop_rnb"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE0CHBK7JKQPDPVQ0WP6",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Línea abierta. Me preguntan dónde compré la base redonda pa' exhibir la pelota firmada. Bebé, es un plato hondo. Sí, el que ahora te falta en la cocina.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:pop_culture",
+      "seed:a-fan-makes-a-display-stand-for-something-that-normally-rolls-away/first_attempt"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE0JXKTRCJTWQ4E7E8F3",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Tu bulto está pitando desde que apagamos la música."
+      },
+      {
+        "persona": "es_h2",
+        "text": "El bolsillo chiquito era pa' la alarma del parqueo. Puse una nueva porque pensé que la vieja no sonaba."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ah. La vieja empieza en cinco segundos."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:a-backpack-has-a-hidden-compartment-with-a-forgotten-purpose/after_the_reveal"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE0RKP0QWB6ZZKTPRXKQ",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Le di al invitado un botón pa' que escogiera canciones por cómo acaban. Puso una lista entera."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿De finales?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Sí. Se fue contento. Los del carro arrancaron como siete veces pensando que ya nos íbamos."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:a-radio-guest-wants-to-pick-a-track-entirely-by-its-ending/one_job"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE0Y29116P339QMV286D",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Le puse un cojín al asiento que nadie quiere. Viene con subida y todo. Te sientas más alto y por fin ves el letrero que dice «mojado».",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:booth_banter",
+      "seed:one-host-brings-a-cushion-for-the-least-popular-seat/tiny_upgrade"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE14VF4S930Z81PX9C6N",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Señora, el perro de la esquina decide los nombres. Puso «Palo» en la calle larga."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y al callejón le puso «Palo» también. ¿Dónde dejo esta pizza?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "En el único balcón sin perro. Si te ladran, seguí."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:hypothetical",
+      "seed:a-neighborhood-lets-pets-choose-its-street-names/one_job"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE1AF0BK5WGK5NZSWTF6",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Ahora viene una latina, a paso tranquilo. Déjala entrar sin apurarla, que ya sabe dónde va.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "fits": {
+      "genre_families": [
+        "latin_urban"
+      ],
+      "tempo": [
+        "slow"
+      ]
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8WXGE1J8EJSYAC85GVAD4XH",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Llamada rápida. ¿Cómo pongo ajo y comino si la cocina del hotel tiene una hornilla?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Júntalos en la tapita y échalos cuando arranque el arroz."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Me adelanté. Usé la tapita pa' medir el agua y ahora el vaso huele a pollo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Ese vaso ya es del arroz."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:food_travel",
+      "seed:someone-packs-spices-for-a-kitchen-with-one-burner/first_attempt"
+    ],
+    "created_at": "2026-12-03T03:05:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

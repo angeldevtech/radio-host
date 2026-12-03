@@ -1,5 +1,9 @@
 # Routine: generic pack
 
+For the owner-approved 48-hour station baseline, use the
+[station baseline routine](station-baseline.md). The targets below describe
+the small embedded fallback pack.
+
 Goal: the offline pack that ships inside the app and covers songs with no trivia.
 
 Write for each host persona, without repeating within a slot:

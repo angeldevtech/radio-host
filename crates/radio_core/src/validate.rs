@@ -5,7 +5,8 @@ use time::{
     Date, OffsetDateTime, format_description::well_known::Rfc3339, macros::format_description,
 };
 
-use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, STATION_IDS, eligible_stations};
+use crate::baseline::{self, BaselineConfig, TopicBank};
+use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, eligible_stations};
 use crate::identity::override_filename;
 use crate::model::{
     IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Segment,
@@ -46,12 +47,28 @@ impl<T> Source<T> {
 #[derive(Default)]
 pub struct Content {
     pub stations: Vec<Source<Station>>,
+    pub baselines: Vec<Source<BaselineConfig>>,
+    pub baseline_topics: Vec<Source<TopicBank>>,
     pub personas: Vec<Source<Persona>>,
     pub news_interests: Vec<Source<NewsInterests>>,
     pub songs: Vec<Source<SongFile>>,
     pub standalone: Vec<Source<Vec<Segment>>>,
+    pub generic_files: BTreeSet<String>,
     pub identities: Vec<Source<IdentityOverride>>,
     pub tag_corrections: Vec<Source<Vec<TagCorrection>>>,
+}
+
+impl Content {
+    pub fn add_generic(&mut self, source: Source<Vec<Segment>>) {
+        self.generic_files.insert(source.file.clone());
+        self.standalone.push(source);
+    }
+
+    pub fn generic_sources(&self) -> impl Iterator<Item = &Source<Vec<Segment>>> {
+        self.standalone
+            .iter()
+            .filter(|source| self.generic_files.contains(&source.file))
+    }
 }
 
 #[derive(Deserialize)]
@@ -129,8 +146,12 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
             file,
             segment: None,
         };
-        if !STATION_IDS.contains(&station.id.as_str()) {
-            at.error(&mut output, "station_id", "station id must be es or en");
+        if !baseline::valid_key(&station.id) {
+            at.error(
+                &mut output,
+                "station_id",
+                "station id needs lowercase ASCII letters, digits, hyphens or underscores",
+            );
         }
         if stations.insert(station.id.as_str(), station).is_some() {
             at.error(
@@ -185,17 +206,18 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
         data: station,
     } in &content.stations
     {
-        let host_ids = [1, 2, 3].map(|number| format!("{}_h{number}", station.id));
-        let hosts = personas
+        let default_ids = [1, 2, 3].map(|number| format!("{}_h{number}", station.id));
+        let host_ids = content
+            .baselines
+            .iter()
+            .find(|source| source.data.station == station.id)
+            .map_or(&default_ids, |source| &source.data.hosts);
+        let hosts: BTreeSet<_> = personas
             .values()
-            .filter(|persona| persona.station == station.id);
-        if hosts.count() != host_ids.len()
-            || !host_ids.iter().all(|id| {
-                personas
-                    .get(id.as_str())
-                    .is_some_and(|persona| persona.station == station.id)
-            })
-        {
+            .filter(|persona| persona.station == station.id)
+            .map(|persona| &persona.id)
+            .collect();
+        if hosts.len() != host_ids.len() || hosts != host_ids.iter().collect() {
             Location {
                 file,
                 segment: None,
@@ -403,6 +425,7 @@ pub fn validate(content: &Content) -> Vec<Diagnostic> {
             }
         }
     }
+    output.extend(baseline::validate(content));
     output
 }
 
@@ -535,7 +558,8 @@ fn validate_persona(
     }
 }
 
-const DELIVERY_TAGS: [&str; 5] = ["[laughs]", "[whispers]", "[excited]", "[sighs]", "[pause]"];
+pub(crate) const DELIVERY_TAGS: [&str; 5] =
+    ["[laughs]", "[whispers]", "[excited]", "[sighs]", "[pause]"];
 
 fn validate_delivery(
     parts: Vec<&str>,

@@ -93,6 +93,33 @@ pub fn read_content(root: &Path) -> Result<(Content, Vec<Diagnostic>)> {
                     content.news_interests.push(Source::new(file, value));
                 }
             }
+            Some("station") if relative == Path::new("station/baseline-topics.json") => {
+                if let Some(value) = parse(&file, &data, None, &mut diagnostics) {
+                    content.baseline_topics.push(Source::new(file, value));
+                }
+            }
+            Some("station") if path.file_name().is_some_and(|name| name == "baseline.json") => {
+                if let Some(value) = parse::<radio_core::baseline::BaselineConfig>(
+                    &file,
+                    &data,
+                    None,
+                    &mut diagnostics,
+                ) {
+                    let expected = Path::new("station")
+                        .join(&value.station)
+                        .join("baseline.json");
+                    if relative != expected {
+                        diagnostics.push(Diagnostic {
+                            file: file.clone(),
+                            segment_id: None,
+                            code: "baseline_path",
+                            message: "expected station/<station>/baseline.json".to_owned(),
+                            severity: Severity::Error,
+                        });
+                    }
+                    content.baselines.push(Source::new(file, value));
+                }
+            }
             Some("station") if path.file_name().is_some_and(|name| name == "station.json") => {
                 if let Some(value) = parse(&file, &data, None, &mut diagnostics) {
                     content.stations.push(Source::new(file, value));
@@ -113,10 +140,27 @@ pub fn read_content(root: &Path) -> Result<(Content, Vec<Diagnostic>)> {
                         .push(Source::new(file, SongFile { track, segments }));
                 }
             }
-            Some("generic" | "news") => {
+            Some(group @ ("generic" | "news")) => {
                 if let Some(raw) = parse(&file, &data, None, &mut diagnostics) {
                     let segments = read_segments(&file, raw, &mut diagnostics);
-                    content.standalone.push(Source::new(file, segments));
+                    if group == "generic" {
+                        let station = components.next().and_then(|part| part.to_str());
+                        for segment in &segments {
+                            if station != Some(segment.station.as_str()) {
+                                diagnostics.push(Diagnostic {
+                                    file: file.clone(),
+                                    segment_id: Some(segment.id.clone()),
+                                    code: "generic_path",
+                                    message: "generic segment must be under generic/<station>/"
+                                        .to_owned(),
+                                    severity: Severity::Error,
+                                });
+                            }
+                        }
+                        content.add_generic(Source::new(file, segments));
+                    } else {
+                        content.standalone.push(Source::new(file, segments));
+                    }
                 }
             }
             _ => diagnostics.push(Diagnostic {

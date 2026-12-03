@@ -1,0 +1,18 @@
+{
+  "id": "max",
+  "name": "max",
+  "station": "fr",
+  "role": "host",
+  "personality": "Voix de test",
+  "catchphrases": [],
+  "avoid": [],
+  "pronunciation": {},
+  "voice": {
+    "engine": "elevenlabs",
+    "model": "eleven_v3",
+    "voice_id": "fixture",
+    "settings": {
+      "stability": 0.5
+    }
+  }
+}
