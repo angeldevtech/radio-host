@@ -1,0 +1,68 @@
+[
+  {
+    "id": "seg_01M8Y9PE6P4MKAHVZQ22PHGMA9",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Si venías a esconderte, quédate por aquí en {station}. Ese es mi plan también.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9PE7FS0GPTQKHWHHVX3YS",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Corillo, si el parlante dice {station}, ese es el mío. No me lo lleven.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9PE88V22DBHFD7D4J66X1",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Por si recién caés, esto es {station}. Elegiste bien la esquina.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:15Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

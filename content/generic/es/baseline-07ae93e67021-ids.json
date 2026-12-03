@@ -1,0 +1,200 @@
+[
+  {
+    "id": "seg_01M8Y9DFX45WQF00N2H4BGFAER",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Para hacer zapping estás re cómodo acá, ¿no? {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DFY4WZRJG0VSDY3FFK5B",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Si te gusta cómo suena {station}, dile a alguien que te dé un ride. Así tú coges el aux.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DFZ6J82NNV5QWWBKD0BJ",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "¿Quién dejó el dial aquí? Dale las gracias. Suena {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DG0C5KN18VR0KHQB9R2D",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Escuchás {station}. El que te pida cambiar que se arme su propia lista.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DG11MH1VYSGBW6M4772H",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Entra a {station}. El espejo está ahí si quieres ensayar la cara de «yo conocía esa».",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DG1Y2KB5J97M39MBPWHG",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Sintoniza {station}. Aquí «baja un chin» es una negociación.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DG2KXD13EDR5Q1A1ZVXP",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "¿Querés saber qué pongo cuando tengo el aux? Estás en {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DG3H52TH8Y3TQVA7XXQ9",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Quédate en {station}. Si alguien pregunta, fui yo la que te distrajo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9DG45DS7CSFRXMN69RREX",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Pásale {station} al pana que te pide recomendaciones. Que por fin te haga caso.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:47:22Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

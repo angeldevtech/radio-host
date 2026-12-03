@@ -1,0 +1,178 @@
+[
+  {
+    "id": "seg_01M8Y9F2KVYHM0J9EGVAFX9NKY",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Si quedás pegado a {station}, bueno, yo también. Haceme lugar.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2MWXH973D3E1CK56PE7",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Mi parte favorita de {station} es cuando me preguntan quién escogió esa. Pues, ¿quién va a ser?",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2NXZMG7FZSR38NGNMM9",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "{station}. Ven pa' acá, que hay sitio hasta pa'l que vino a mirar.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2Q5VEMMK0017564ZCV4",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Si te preguntan qué escuchás, deletreales {station}. Bueno, decíselo normal.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2QWXY6Q5QX696EV9NQW",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Tú trajiste los audífonos. Yo me invento la excusa pa' que te quedes en {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2RPRKFCTTPKAE9VAJPT",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Si el parlante tiene dueño, que se reporte. Está sonando {station} bien puesto.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2SBZQBWX0VMSPX5996H",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Tu pibe te pregunta dónde sacás los temas. Que anote {station}.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9F2T62BQZTWKR0KXD6GJW",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Te doy un minuto pa' acordarte del nombre. {station}. Ay, era más fácil si te lo decía.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:48:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

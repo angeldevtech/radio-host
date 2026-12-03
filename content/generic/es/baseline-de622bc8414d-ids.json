@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seg_01M8Y9MJMWX8JPQ9H0RJGX5VV3",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Viniste por un tema y te quedaste en {station}. Ay, yo también hago eso.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MJNRDEAJZS3V1XY2G1TW",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "{station}. Se acepta queja en persona. Por favor trae pan.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MJPMA7YMSPY7A6GPDAR4",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Escapate un rato a {station}. Si te gusta, volvés cuando pinten ganas.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9MJQRW87WFPFN8TQRN59Q",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "{station} te queda bien. Y ni siquiera vi el outfit.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:51:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

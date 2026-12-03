@@ -1,0 +1,68 @@
+[
+  {
+    "id": "seg_01M8Y9RHT4ED34SGGQQQ1EMR8T",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Vos ni te apures, que lo que viene ya lo tengo listo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:24Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9RHTB9ZKW4PMJV5HS8DR4",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Que se oiga música por aquí, que ya escuché hasta el aire prender.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:24Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9RHTJSF9W3XN6M6PR5Q0T",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Esa que acabó yo la pondría en el tape que uno nunca presta.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:24Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

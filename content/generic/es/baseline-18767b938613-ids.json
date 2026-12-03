@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9SMEKTW0525498AYP6TXD",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "¿Qué suena del otro lado de la pared? Si es {station}, deja al vecino quieto.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:00Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9T2NHTQFCPGRTD0ZJ3229",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Anota {station} donde tú pones las cosas que sí quieres encontrar.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]

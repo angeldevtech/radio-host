@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9W3GQB9V12NG1N9F5339E",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "¿Cómo te suena {station} con un audífono en cada oído? Mejor, ¿verdad?",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:55:20Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
