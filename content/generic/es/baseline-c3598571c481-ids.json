@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9TD8DSFT6WNYGP1JAD4AQ",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Encontraste {station}. Sentate un rato, que la silla que hace ruido la tengo yo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:25Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
