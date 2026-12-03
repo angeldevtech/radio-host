@@ -1,0 +1,46 @@
+[
+  {
+    "id": "seg_01M8Y9R1D0M8JKQZACQYBBNKP2",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Si dejas {station} puesto, yo te guardo compañía hasta que vuelvas.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:07Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9R1DSXBKX9FMH78WX689Q",
+    "kind": "station_id",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Deja a {station} sonando. Cuando vuelvas te cuento quién tocó el volumen.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:07Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
