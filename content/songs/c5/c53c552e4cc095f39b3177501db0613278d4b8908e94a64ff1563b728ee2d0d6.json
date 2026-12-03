@@ -1,0 +1,297 @@
+{
+  "track": {
+    "key": "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6",
+    "artists": [
+      "The Kid LAROI",
+      "Justin Bieber"
+    ],
+    "title": "STAY",
+    "album": "STAY",
+    "year": 2021,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9QSVB90CWV5ZR5ZDFG593",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "El corito te sale bien fácil pa' lo difícil que es mandar ese mensaje. The Kid Laroi con Bieber, «Stay».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB2YH901RTR4ANP6W2",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eso fue «Stay». Dije que le iba a dar un minuto al celular. Mira, ya abrí el chat.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBKZVECMDQKV8A3RMN",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "¿Querés volver a ese estribillo? Laroi y Bieber sacaron «Stay» en sencillo en julio del veintiuno.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "release",
+          "claim": "The Kid LAROI and Justin Bieber released STAY as a July 2021 single.",
+          "sources": [
+            "https://musicbrainz.org/release/9edb549d-b9cd-47b8-8b33-523b0bf8e301",
+            "https://music.apple.com/us/song/1579787410"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB0WJ2TVZ340XAZMYX",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ese tecladito que no te suelta tiene a Charlie Puth en los créditos. Yo que iba a soltar el teléfono. Qué abuso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "recording",
+          "claim": "Charlie Puth is credited on keyboards and as a producer of STAY.",
+          "sources": [
+            "https://www.youtube.com/watch?v=rkYlZnIbe2E"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB0SSH9BP1KYJRB189",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Stay». Te queda ese tecladito dando vueltas. Fijate si podés tararear otra cosa ahora.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB6R38C87P62YHHKTK",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Rather fast for someone asking you to stay put. The Kid Laroi and Justin Bieber.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBWME5DSS118D7HSQT",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That was «Stay». The keys keep running even after the hook lets go.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBSP0C08KDXESKGR04",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Laroi and Bieber dropped the «Stay» single in July twenty twenty-one. Two dudes pleading on one track. Efficient.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "release",
+          "claim": "The Kid LAROI and Justin Bieber released STAY as a July 2021 single.",
+          "sources": [
+            "https://musicbrainz.org/release/9edb549d-b9cd-47b8-8b33-523b0bf8e301",
+            "https://music.apple.com/us/song/1579787410"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVB2GWXJRMMJAV59C25",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That's Charlie Puth in the keyboard credits. If he could programme it to stop playing in my head while I'm trying to sleep, that'd be lovely.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "category": "recording",
+          "claim": "Charlie Puth is credited on keyboards and as a producer of STAY.",
+          "sources": [
+            "https://www.youtube.com/watch?v=rkYlZnIbe2E"
+          ],
+          "checked_at": "2026-12-03",
+          "volatile": false
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9QSVBBTDN5KQ43683XMF6",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Laroi and Bieber with «Stay». I got a reply drafted and everything. The phone can keep it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:53:00Z",
+      "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    }
+  ]
+}
