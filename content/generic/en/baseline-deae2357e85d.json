@@ -436,16 +436,16 @@
     },
     "facts": [
       {
-        "claim": "Bennifer became a tabloid nickname for Ben Affleck and Jennifer Lopez in the early 2000s.",
+        "claim": "Bennifer is the nickname the media gave Ben Affleck and Jennifer Lopez, whose first widely publicized romance ran from 2002 to 2004.",
         "category": "anecdote",
         "volatile": false,
         "sources": [
           "https://en.wikipedia.org/wiki/Bennifer"
         ],
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-03"
       }
     ],
-    "confidence": "medium",
+    "confidence": "high",
     "status": "draft",
     "expires_at": null,
     "max_plays": null,
@@ -1714,16 +1714,17 @@
     },
     "facts": [
       {
-        "claim": "In the Animal Crossing games the player pays off a home loan to Tom Nook.",
+        "claim": "In Animal Crossing the player gathers things such as fruit from trees to sell, and pays off an interest-free home loan from Tom Nook, a tanuki described as a raccoon in America.",
         "category": "anecdote",
         "volatile": false,
         "sources": [
+          "https://en.wikipedia.org/wiki/Animal_Crossing",
           "https://nookipedia.com/wiki/Home_loan"
         ],
-        "checked_at": "2026-12-02"
+        "checked_at": "2026-12-03"
       }
     ],
-    "confidence": "medium",
+    "confidence": "high",
     "status": "draft",
     "expires_at": null,
     "max_plays": null,
