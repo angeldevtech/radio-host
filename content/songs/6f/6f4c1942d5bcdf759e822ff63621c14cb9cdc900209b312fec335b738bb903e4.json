@@ -1,0 +1,298 @@
+{
+  "track": {
+    "key": "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4",
+    "artists": [
+      "Miki Matsubara"
+    ],
+    "title": "真夜中のドア〜Stay With Me",
+    "album": "Pocket Park",
+    "year": null,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8Y9E2TFPF17THXFE77R4M0C",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Oye cómo se va abriendo el coro. Yo siempre espero esa parte. Miki Matsubara, «Stay With Me».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFZDE846B2PRAA1X7P",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Quedate un segundo con ese bajo de «Stay With Me». Yo lo empecé a seguir y casi me pierdo la voz.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF2ZC2Q99MVJHMV63J",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "¿Tú debutarías cantando algo así de tranquilo? Miki Matsubara arrancó con «Stay With Me» en el setenta y nueve. Yo habría llegao sin aire al coro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Stay With Me was Miki Matsubara's debut single in November 1979 before the album version appeared on Pocket Park in January 1980.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://pcusa-official.com/products/matsubara-miki-7-inch-single-vinyl-mayonaka-no-door-stay-with-me",
+            "https://worldshop.ponycanyon.net/en/product/1429/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFP0A23GBQ3MCX21ZX",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Escuchá cómo el arreglo le abre espacio a Miki cuando sube. Tetsuji Hayashi compuso y armó esa vuelta. Yo banco que la voz siempre quede adelante.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Tetsuji Hayashi composed and arranged Stay With Me.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://prtimes.jp/a/?c=25445&f=d25445-725-pdf-0.pdf&r=725#page=3",
+            "https://www.tokyoweekender.com/entertainment/music/miki-matsubara-a-city-pop-icon-spotlight/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF8MM4MMYXRD6QB257",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Keep that one up a little longer. Miki Matsubara, «Stay With Me».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFVSKTZ91QDBZ7W9AM",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "I always think I'm ready for that last chorus. And then I don't really want it to end. Miki Matsubara.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFXQFRHQQ37T40KKYV",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That was her first single. Miki Matsubara put «Stay With Me» out in seventy-nine. «Pocket Park» had the album version the next year.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Stay With Me was Miki Matsubara's debut single in November 1979 before the album version appeared on Pocket Park in January 1980.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://pcusa-official.com/products/matsubara-miki-7-inch-single-vinyl-mayonaka-no-door-stay-with-me",
+            "https://worldshop.ponycanyon.net/en/product/1429/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFVDTSB3SG169N8YBR",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Listen to how much space that chorus gives her. Tetsuji Hayashi wrote the music and did the arrangement. I'd have to stop myself coming in early.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Tetsuji Hayashi composed and arranged Stay With Me.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://prtimes.jp/a/?c=25445&f=d25445-725-pdf-0.pdf&r=725#page=3",
+            "https://www.tokyoweekender.com/entertainment/music/miki-matsubara-a-city-pop-icon-spotlight/"
+          ],
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TFJHZVDEDX96CMM6HF",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Miki Matsubara. Puse «Stay With Me» pa' que sonara de fondo. Acabé sentado al frente del parlante.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8Y9E2TF70JJ86880XASDYCX",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Can we leave a little room for the bass to do its thing? Miki Matsubara, «Stay With Me».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T15:47:41Z",
+      "created_by": "writer:songs-batch-03",
+      "supersedes": null
+    }
+  ]
+}
