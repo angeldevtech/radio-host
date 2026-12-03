@@ -291,6 +291,226 @@
       "created_at": "2026-12-03T15:47:41Z",
       "created_by": "writer:songs-batch-03",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWKY2CBM1XZMX5XYHPQ6N9",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Brandon Flowers contó que «Somebody Told Me» va de tratar de conocer a alguien en un club. Suban la voz."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿QUÉ?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "Que suban la voz."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Que si quiero arroz?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ya se conocieron. Ahora van pa' la fonda."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TF7APVF9B29YAQ4ME4",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-03T21:22:56.204747Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWKY2CVYW47ZXHPH6MFV9H",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Esa venía en «Hot Fuss», el primer disco de The Killers, del dos mil cuatro. Con ese coro yo me animo a hablarle a cualquiera."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Habla claro, ¿a quién?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "A la máquina de gaseosas."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Me devolvió el billete."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TFPZFYTAG1A96XSJ14",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-03T21:22:56.204747Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWM33GDRBPDEPHH34A7GPR",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Brandon Flowers described this one as a story about trying to meet somebody at a club. Speak up."
+        },
+        {
+          "persona": "en_h2",
+          "text": "What."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I said speak up."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Cheese cup?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Congratulations, you've met. Neither of you caught a thing."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TF1SD1TH2YY1K5538W",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-03T21:23:01.3603796Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWM33GFNGG370DE7TK9BC2",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "That was on «Hot Fuss», the Killers' first album, oh-four. A chorus like that makes me think I could chat up anybody."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Who'd you try?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "The vending machine."
+        },
+        {
+          "persona": "en_h1",
+          "text": "How'd it go?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "It gave me my coin back."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:090d3b6cc9ed8fe314a8df80d8c9ebd5639cf8301d88eaf8d89428d2efd89483"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TF12DQVVQ8379S52WX",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-03T21:23:01.3603796Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
     }
   ]
 }

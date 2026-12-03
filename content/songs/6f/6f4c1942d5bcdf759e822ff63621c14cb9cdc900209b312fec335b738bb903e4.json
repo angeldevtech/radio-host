@@ -293,6 +293,226 @@
       "created_at": "2026-12-03T15:47:41Z",
       "created_by": "writer:songs-batch-03",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWKX2B8KY58Q3W0KZS1RHR",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Esto fue el primer sencillo de Miki Matsubara, en noviembre del setenta y nueve. Después entró en «Pocket Park», en enero del ochenta."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Tú te acuerdas de la primera vez que la oíste?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Sí. Me quedé quieto con el abrigo puesto."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Pues quítate el abrigo y quédate quieto otra vez."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TF2ZC2Q99MVJHMV63J",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-03T21:22:55.1797798Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWKX2C12S1CEBKEQB3P9E8",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "La música y el arreglo de «Stay With Me» son de Tetsuji Hayashi. Cada cosa en su sitio."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo arreglo así."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Tú qué has arreglao?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "La silla."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Le pusiste una revista debajo."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Un arreglo de cuerdas no es. Pero lleva tres años sin sonar."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TFP0A23GBQ3MCX21ZX",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-03T21:22:55.1797798Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWM23A2PE1N38KH7CGQ5SH",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Miki Matsubara's first single, November seventy-nine. Album version landed on «Pocket Park» that January."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Do you remember the first time you heard it?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Yeah. Sat in the car till it finished."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Then let's not talk over it. Not one word."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TFXQFRHQQ37T40KKYV",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-03T21:23:00.3306278Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YWM23ASH7ABWGFCM1557ZT",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Tetsuji Hayashi wrote the music and arranged it. Everything's exactly where it should be."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I arrange like that."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Name one arrangement."
+        },
+        {
+          "persona": "en_h1",
+          "text": "My sneakers. By mood."
+        },
+        {
+          "persona": "en_h3",
+          "text": "They're in a pile."
+        },
+        {
+          "persona": "en_h1",
+          "text": "It's been a moody week."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f4c1942d5bcdf759e822ff63621c14cb9cdc900209b312fec335b738bb903e4"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9E2TFVDTSB3SG169N8YBR",
+          "fact": 1,
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-03T21:23:00.3306278Z",
+      "created_by": "writer:song-dialogues-b03",
+      "supersedes": null
     }
   ]
 }
