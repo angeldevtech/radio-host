@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9T2NRVHGQPKS357FQVG9Z",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Estoy por tirar otra. Si te copa, esta vez no te cobro la recomendación.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:54:14Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
