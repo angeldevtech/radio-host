@@ -1,0 +1,134 @@
+[
+  {
+    "id": "seg_01M8Y9QEDSPBWD4FDJ2N9163R8",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "A la próxima le dije que entrara sin tocar. Pasa, que es contigo.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9QEE0AKZS95QBB1CD7XW1",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Vuelve la música, mi gente. El que me iba a interrumpir llegó tarde.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9QEE7DHVR7TZ61PBHY8RQ",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Mejor no me preguntes qué pensé con esa. Se me nota to' en la cara.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "just_played"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9QEEMYTT0VECEGMPJN1CZ",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "Déjate de eso un chin, que suelto la que sigue y quiero que la oigas.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9QEEVVM7H8QM1KM22DRDD",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Volvemos al parlante. Si querés seguir hablando, hablá sobre mi parte.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "back_to_music"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8Y9QEF208H9H31ZGFQ064J9",
+    "kind": "generic",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Qué mucho se oye de noche con todo lo demás callado. Ven, quédate un rato.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "late_night"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:52:48Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
