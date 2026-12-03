@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seg_01M8Y9R2NS7CSXKMSWN46GHJ0G",
+    "kind": "generic",
+    "station": "en",
+    "persona": "en_h3",
+    "lang": "en-US",
+    "text": "A small change of subject. I picked a song instead of an argument.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": "next_up"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [],
+    "created_at": "2026-12-03T15:53:09Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
