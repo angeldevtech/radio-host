@@ -316,6 +316,324 @@
       "created_at": "2026-12-03T21:08:08Z",
       "created_by": "writer:songs-batch-07",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEEMTY086Z5WVRGVEZ4M86",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "La que canta es Ina Wroldsen, que también la co-escribió. Y viene preguntando cuán hondo es tu amor."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Hondísimo. Pileta olímpica."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Tú entras a la piscina con flotadores."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Es que tanto amor pesa, loco."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVRTYA5QE2097H70ZN04JR",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-04T02:34:37.2777913Z",
+      "created_by": "writer:song-dialogues-b07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEEMTYSP9Q62Q93ZTCPT7F",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "En el video, Gigi Hadid anda en jet ski. Terminó el tema y yo quiero uno."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Tú sabes guiar eso?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Posta que sé andar en bici."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Con rueditas."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Se las saco antes de meterme al agua."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVRTYARTDPF5PG6GCWC603",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-04T02:34:37.2777913Z",
+      "created_by": "writer:song-dialogues-b07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEEMTY5YJ3KHE14H6987X0",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Calvin Harris y Disciples la sacaron en julio del quince. Julio. Calor, playa, y la preguntita."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y tú qué contestas?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "«Depende»."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿De qué?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "De quién pregunte, de la hora y de si hay aire acondicionado."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVRTYAYK7XVVNAE1B459Q6",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-04T02:34:37.2777913Z",
+      "created_by": "writer:song-dialogues-b07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEEMTY0ACTX3RPJZXSWYJ5",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Gigi Hadid's out on a jet ski in the video for this one."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Looking ever so calm on it."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Ain't no calm on a jet ski."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Have you been on one?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Once. Circles. Twenty minutes. Lifeguard started clapping."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVRTYA8DS3HYR99841FD7W",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-04T02:34:37.2777913Z",
+      "created_by": "writer:song-dialogues-b07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEEMTY3N1P9AXCVG0QZFQ7",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Ina Wroldsen sings that, and co-wrote it. Imagine writing down your nosiest question and then belting it."
+        },
+        {
+          "persona": "en_h1",
+          "text": "How deep. That take nerve."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I can't even ask the neighbours which week is recycling."
+        },
+        {
+          "persona": "en_h1",
+          "text": "This one."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Brilliant. That's been a month."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVRTYARRCR4154QW735QK9",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-04T02:34:37.2777913Z",
+      "created_by": "writer:song-dialogues-b07",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEEMTY05ZJV023F5K1JX5C",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Calvin Harris and Disciples, July twenty fifteen. According to my phone, that question mostly get asked after two A M."
+        },
+        {
+          "persona": "en_h3",
+          "text": "How big is your sample?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "One man. Asking the pizza place."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:fac27287cad768fbc681c22e39bcabc39ee3d4d6dfd14ec59440474f33725565"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVRTYAMGVJ7EHA0WZYXHBQ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:statistic"
+      ],
+      "created_at": "2026-12-04T02:34:37.2777913Z",
+      "created_by": "writer:song-dialogues-b07",
+      "supersedes": null
     }
   ]
 }
