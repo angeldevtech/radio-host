@@ -1,0 +1,316 @@
+{
+  "track": {
+    "key": "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f",
+    "artists": [
+      "Maroon 5"
+    ],
+    "title": "One More Night",
+    "album": "Overexposed",
+    "year": 2012,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8ZDNFM7WS9DCQYN7Y8Y36WJ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«One More Night», Maroon Five. Yo iba a decir que una más y me iba. Mira, mejor ponla primero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7V6G9F0224NRQ99PT",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«One More Night». Eso fue lo que dije ayer. La canción por lo menos tiene la decencia de acabarse.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM75SQ6MXY3DDFF0M60",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si te quedó el estribillo, buscá «Overexposed», el disco que Maroon Five sacó en el doce. Ahí tenés «One More Night» para ponerte en problemas otra vez.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "One More Night forma parte de Overexposed, el disco de Maroon 5 de 2012.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=d_3voqjDxAg"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7J48D0C1MPEFKC5ZP",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Peter Berg dirigió el video de «One More Night» y puso a Adam Levine de boxeador. Yo también doy tres vueltas antes de admitir que perdí una discusión.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Adam Levine hace de boxeador en el video de One More Night, que dirigió Peter Berg.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=fwK7ggA3-bU",
+            "https://www.capitalfm.com/artists/maroon-5/videos/one-more-night/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7K483BT9BWHFGKC4T",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Max Martin y Shellback produjeron «One More Night». Mira ese rebote debajo de Adam. Si yo tuviera que contar que volví con alguien, pediría ese ritmo pa' que me perdonen rápido.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Max Martin y Shellback figuran como productores de One More Night.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=d_3voqjDxAg"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7C62JN4M7AVNKSX9B",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Maroon Five, «One More Night». I was doing quite well at saying no to things today.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7XXT9FESZME0EJRM4",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«One More Night». I know that number. That's how I ended up with a drawer full of takeaway menus.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7J1TFJ5Y7ZFH51Y4P",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Overexposed», twenty twelve. That's where Maroon Five put «One More Night». You can go straight to it if the hook's still there.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "One More Night forma parte de Overexposed, el disco de Maroon 5 de 2012.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=d_3voqjDxAg"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7C78CNR66VPDKQJCY",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Peter Berg put Adam Levine in the ring for the «One More Night» video. I would've called for a timeout halfway through that relationship.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Adam Levine hace de boxeador en el video de One More Night, que dirigió Peter Berg.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=fwK7ggA3-bU",
+            "https://www.capitalfm.com/artists/maroon-5/videos/one-more-night/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM78MVWQVMZ1DE0AY3F",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Max Martin and Shellback produced «One More Night». I like the ridiculous bounce they gave a song about making the same mistake again.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Max Martin y Shellback figuran como productores de One More Night.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=d_3voqjDxAg"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    }
+  ]
+}

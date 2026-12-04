@@ -1,0 +1,316 @@
+{
+  "track": {
+    "key": "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3",
+    "artists": [
+      "Bruno Mars"
+    ],
+    "title": "Treasure",
+    "album": "Unorthodox Jukebox",
+    "year": 2012,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8ZDNFM7AE5BZWRKCXJYWQEX",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Bruno Mars, «Treasure». Qué peligro. Ese bajo me pone a caminar como si la cámara me estuviera siguiendo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7R0E31AM6AV1XXZ5Z",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Treasure». Yo salí de ahí con ganas de ponerme un traje rojo. En la tienda ni me van a pedir el nombre del tema.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7HEEC3KWMZXY94G06",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «Treasure» en «Unorthodox Jukebox», el disco de Bruno del doce. Si la ponés para ordenar la casa, ojo con terminar ensayando enfrente del espejo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Treasure apareció en Unorthodox Jukebox, el álbum de Bruno Mars de 2012.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=cy6Arnjp-hQ",
+            "https://musicbrainz.org/release/1afd0318-1049-4156-ba12-aeb7ed770d08"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7K4TX6E961FNN0FKF",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ari Levine ayudó a escribir «Treasure» y también se encargó de grabarla. Yo con ese groove habría dejado correr la cinta aunque ya tuviéramos la toma.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Ari Levine coescribió Treasure y fue su ingeniero de grabación.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=cy6Arnjp-hQ"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7MZHDP32W560HGR3Q",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Mírate el video de «Treasure». Bruno y la banda en rojo, como si agarraras un canal viejo. Ponen eso en vez de los anuncios y yo hasta espero que vuelva el programa.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial de Treasure muestra a Bruno y su banda de rojo en un set que imita una actuación televisiva de otra época.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=nPvuNsRccVw"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7C58WDJ3FKTPV839D",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Bruno Mars, «Treasure». Check that bass. I just remembered I own shoes with a shine on 'em.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7G09BF58DDSDM3HK2",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Treasure». I tried a very small shoulder move. Unfortunately the mic stand saw the whole thing.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7H1PAY57475SXJXNF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Treasure» is on «Unorthodox Jukebox», Bruno's album from twenty twelve. That's the one I keep handy for the bassline.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Treasure apareció en Unorthodox Jukebox, el álbum de Bruno Mars de 2012.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=cy6Arnjp-hQ",
+            "https://musicbrainz.org/release/1afd0318-1049-4156-ba12-aeb7ed770d08"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM7TECTFJFQXMA81CKM",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Ari Levine helped write «Treasure» and engineered the recording. I imagine it was quite hard to keep your hands on the controls through that bassline.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Ari Levine coescribió Treasure y fue su ingeniero de grabación.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=cy6Arnjp-hQ"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZDNFM777956M94G9ZEWVHX",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Bruno and the band dressed in red for the «Treasure» video. Looks like one of those TV performances you'd catch by accident and then miss your bus for.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video oficial de Treasure muestra a Bruno y su banda de rojo en un set que imita una actuación televisiva de otra época.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=nPvuNsRccVw"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:20:52Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    }
+  ]
+}
