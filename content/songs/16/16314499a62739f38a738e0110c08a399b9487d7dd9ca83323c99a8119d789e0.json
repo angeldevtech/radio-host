@@ -64,7 +64,7 @@
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "Si tenés ganas de volver a esa Katy, buscá «One of the Boys». «I Kissed a Girl» salió de sencillo de ese disco en el dos mil ocho. Qué manera de abrir la charla.",
+      "text": "Qué manera de presentarte, loco. Katy abrió la vuelta de «One of the Boys» con «I Kissed a Girl», en el dos mil ocho. Imaginate que esa es la primera que te ponen.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -125,6 +125,40 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCPQ6RB4MWA4VT4HM9H761",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Siete semanas arriba del Hot cien con «I Kissed a Girl». Katy tenía el corito pega'o en el dos mil ocho. Tú te escapabas de la radio y salía sonando en casa de un pana.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "I Kissed a Girl spent seven weeks at number one on Billboard's Hot 100 in 2008.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-01-31.pdf#page=22"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:04:04Z",
       "created_by": "writer:songs-batch-09",
       "supersedes": null
     },
@@ -243,6 +277,40 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCPQ6RM2RMWJ7MB00G1ZZ9",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Katy held the Hot One Hundred top spot for seven weeks with «I Kissed a Girl». Summer oh-eight. I knew the hook before I knew who sang it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "I Kissed a Girl spent seven weeks at number one on Billboard's Hot 100 in 2008.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-01-31.pdf#page=22"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T02:04:04Z",
       "created_by": "writer:songs-batch-09",
       "supersedes": null
     }
