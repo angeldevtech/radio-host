@@ -1,0 +1,318 @@
+{
+  "track": {
+    "key": "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e",
+    "artists": [
+      "50 Cent"
+    ],
+    "title": "In Da Club",
+    "album": "00s Middle School Dance",
+    "year": 2003,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YW145A9374713Z9N2WM8B8",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Viene «In Da Club». Si digo que hoy cumplo, ¿me guardas bizcocho? Ponla primero y averiguas después.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145AVXFR0K8JBV30QEP6",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Fifty con «In Da Club». Yo con ese corito celebro hasta el día que me acuerdo de renovar el seguro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145A81X32RZBZ2QX5WD5",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Oye, la de «In Da Club» que tienes está en el compilado de baile escolar del diecinueve. Fifty ya la tenía en «Get Rich or Die Tryin'», del dos mil tres.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "UMG dates this compilation cut of In Da Club to 00s Middle School Dance in August 2019. The song originally appeared on Get Rich or Die Tryin' in 2003.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=iFhRgDLWS8A",
+            "https://www.universalmusic.ca/2020/11/16/50-cents-in-da-club-reaches-1-billion-views-on-youtube/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145AVSY3PBNC9WTNGE20",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Mirá el video de «In Da Club». Fifty rapea colgado cabeza abajo. Yo hago dos abdominales y ya se me corta la frase.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "50 Cent raps while hanging upside down in the official In Da Club video.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=5qm8PH4xAss",
+            "https://www.buzzsprout.com/807917/episodes/2587750-50-cent-in-da-club"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145ANV9G8C6N09XQSQ08",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Dre produjo y mezcló «In Da Club». Mike Elizondo también está en la producción. Me gusta que el golpe entra y una ya sabe qué cara poner.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Dr. Dre is credited as producer and mixer of In Da Club, with Mike Elizondo credited as co-producer.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=iFhRgDLWS8A"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145A50AT1Z7PKVZ751K1",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Fifty, «In Da Club». Birthday or not, I know somebody about to start pointing at you.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145APEXCH3Q989HZD87C",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«In Da Club». It isn't even my birthday and I would absolutely take a piece of cake now.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145AC706Q3W1KZBQWEZF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That «In Da Club» copy's on the school dance comp from twenty nineteen. Fifty had it on «Get Rich or Die Tryin'» in oh-three. Been claiming birthdays ever since.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "UMG dates this compilation cut of In Da Club to 00s Middle School Dance in August 2019. The song originally appeared on Get Rich or Die Tryin' in 2003.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=iFhRgDLWS8A",
+            "https://www.universalmusic.ca/2020/11/16/50-cents-in-da-club-reaches-1-billion-views-on-youtube/"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145A9VZWAYWRKWJ9CZ98",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Fifty raps upside down in the «In Da Club» video. I could do the upside-down bit. Briefly. I'd need someone else to finish the verse.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "50 Cent raps while hanging upside down in the official In Da Club video.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=5qm8PH4xAss",
+            "https://www.buzzsprout.com/807917/episodes/2587750-50-cent-in-da-club"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW145A19QWG6TGM1PX1BGZ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Dre produced and mixed «In Da Club», with Mike Elizondo on production too. That kick comes in and the whole room knows what record it is.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Dr. Dre is credited as producer and mixer of In Da Club, with Mike Elizondo credited as co-producer.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=iFhRgDLWS8A"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}

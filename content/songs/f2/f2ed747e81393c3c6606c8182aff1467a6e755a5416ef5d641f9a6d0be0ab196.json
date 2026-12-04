@@ -1,0 +1,320 @@
+{
+  "track": {
+    "key": "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196",
+    "artists": [
+      "Eminem"
+    ],
+    "title": "Without Me",
+    "album": "Curtain Call: The Hits",
+    "year": 2002,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8YW1459JVR63MM86C6CD16W",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eminem con «Without Me». Este abre la puerta con el pie y encima pregunta si lo extrañamos.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW1459FQKG0ZEW0F9Q81DV",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Pasó «Without Me». Cuando querés contar cuántos personajes hizo, el loco ya va por el próximo verso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW1459STX3700K26P7H23H",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si la tenés guardada en «Curtain Call», esa recopilación es del dos mil cinco. «Without Me» ya venía del dos mil dos. Dale play y se te arma el recreo de nuevo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Without Me appears on Eminem's 2005 compilation Curtain Call: The Hits after its 2002 original release.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=fsG39JgqTmo",
+            "https://www.eminem.com/releases/curtain-call/",
+            "https://en.wikipedia.org/wiki/Without_Me_%28Eminem_song%29"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW1459SWKWFNCZF6PSVV1G",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "En el video de «Without Me», Eminem anda de Rap Boy con Dre. A mí alguien me dice «te tengo un disfraz» y yo primero pregunto quién más se lo puso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Without Me video pairs Eminem as Rap Boy with Dr. Dre in a comic-book adventure.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.eminem.com/video/eminem-without-me/",
+            "https://en.wikipedia.org/wiki/Without_Me_%28Eminem_song%29"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW14590ZYQW0ACGAGYC29B",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eminem se produjo «Without Me» con Jeff Bass de coproductor. Con razón le dejaron sitio pa' hablar hasta cuando parece que ya acabó.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Eminem produced Without Me, with Jeff Bass credited as co-producer.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=fsG39JgqTmo"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW14595ZSZX8EYE5SB16DT",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Eminem, «Without Me». Everybody got a cousin who walks in like the room was waiting on him. Here he come.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW1459J1633J80W9DAXBG3",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Without Me». Tried to count the voices. Same dude got me starting over.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW1459XFPEGDFQWCHT6E7W",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "If you got «Without Me» on «Curtain Call», that collection came out in oh-five. The song had been causing problems since oh-two.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Without Me appears on Eminem's 2005 compilation Curtain Call: The Hits after its 2002 original release.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=fsG39JgqTmo",
+            "https://www.eminem.com/releases/curtain-call/",
+            "https://en.wikipedia.org/wiki/Without_Me_%28Eminem_song%29"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW14593ZC0TNP03J75W1GG",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Em put on the Rap Boy suit for that video and had Dre right there with him. You try pitching that idea with a straight face.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Without Me video pairs Eminem as Rap Boy with Dr. Dre in a comic-book adventure.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.eminem.com/video/eminem-without-me/",
+            "https://en.wikipedia.org/wiki/Without_Me_%28Eminem_song%29"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8YW1459Q09S9255PAZFFKQ5",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Em produced «Without Me» with Jeff Bass co-producing. I'd put some space after the joke too if I knew I was gonna keep talking.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Eminem produced Without Me, with Jeff Bass credited as co-producer.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=fsG39JgqTmo"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    }
+  ]
+}
