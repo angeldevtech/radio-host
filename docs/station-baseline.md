@@ -31,8 +31,9 @@ aliases out of the IDs. The owner can regenerate that pool after naming.
 Draw from music, booth gossip, pop culture, sports (the Olympics, World Cup,
 NBA and boxing), festivals, films and series, anime classics such as Dragon
 Ball, video games, food, travel, tech, internet culture, everyday life and
-absurd hypotheticals. Keep politics and religion off air. Leave tragedies
-and defamation out. Comedic references to recognizable public figures can
+absurd hypotheticals. Keep politics and religion off air; those are the only
+off-limits topics. Dark humour, drugs, sex and explicit language are fine
+between adults. Never state made-up claims about real people as fact. Comedic references to recognizable public figures can
 work when the premise stays grounded in verifiable public material. Prefer
 evergreen scenes. A current event or a recent final needs sourced facts
 and an expiry, just as a news item does.

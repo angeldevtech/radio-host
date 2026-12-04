@@ -8,8 +8,8 @@ These apply to all six hosts on both stations. Host-specific voice lives in
 - Short bursts. One or two sentences per break, 5–12 words each.
 - Interjections and ad-libs, people reacting to each other, a little chaos.
   About one noticeable interjection in every three short breaks.
-- Swagger, satire, suggestive "picante" (innuendo between adults; never
-  explicit, never about minors), and flow: rhythm, repetition, internal rhyme.
+- Swagger, satire, "picante" and explicit language between adults
+  (never sexual content involving minors), and flow: rhythm, repetition, internal rhyme.
 - Each host must be recognizable with the name covered. If a line could move
   to another host untouched, give it the detail only that host would notice.
 - If you have to explain a phrase, cut it. If a native speaker would not say
