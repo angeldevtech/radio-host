@@ -15,6 +15,7 @@ library functions.
 | `radio scan <DIR>... --library-id <id> [--out library/<id>.json]` | Scan audio tags and filename metadata, then write a v1 manifest outside all input roots |
 | `radio identify-queue [--limit N] [--json]` | List unresolved tracks by descending playlist count. Uses the same `--library` and `--content` options as ingest |
 | `radio import-script <FILE> --station <id>` | Validate and import draft scripts into song or generic content |
+| `radio facts --track <key-or-query> [--station <id>]` | List numbered song facts and their references |
 | `radio new-id` | Generate a segment ID |
 
 Scan uses the track artist when present and falls back to the album artist.
@@ -65,6 +66,26 @@ The command validates the resulting content tree before writing the file.
 JSON output includes the saved path, generated IDs and diagnostics. Exit 0
 means the drafts were written, 1 means validation failed, and 2 indicates
 a usage or I/O error.
+
+## Numbered song facts
+
+```powershell
+radio facts --track "Example Artist - Example Song" --station en --json
+```
+
+Use a track key or a unique title or artist query. Matching ignores case and
+accents. Including the full artist and title can resolve an ambiguous match.
+Without `--station`, the command lists each configured station. Numbering
+starts at 1 for each station and follows song-file order. Each entry includes
+the claim and its `reference` object for `uses_facts`. It uses sourced facts
+from draft and approved segments of medium or high confidence.
+
+The track heading includes editorial flags and notes when supplied by the
+[song queue](../../docs/review/song-queue.md). Use `--queue` to select a
+different queue file and `--content` to select a different content root.
+Exit 0 means the lookup succeeded, including a track with zero facts. Exit 1
+means the content could not be parsed, and 2 means a lookup, usage, or I/O
+error.
 
 ## Planned commands
 

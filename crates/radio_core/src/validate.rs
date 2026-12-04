@@ -10,13 +10,14 @@ use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, eligible_stations};
 use crate::dialogue::{PAYOFFS, vetoed_phrases};
 use crate::identity::override_filename;
 use crate::model::{
-    Confidence, IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona,
-    Segment, SongFile, Station, Status, TrackKeyMetadata,
+    IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Segment,
+    SongFile, Station, Status, TrackKeyMetadata,
 };
 use crate::track_fit::valid_energy;
 use crate::track_key::{
     is_provisional_key, is_track_key, is_youtube_id, normalize, provisional_key, track_key,
 };
+use crate::writer::is_fact_source;
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Serialize)]
 #[serde(rename_all = "snake_case")]
@@ -775,13 +776,7 @@ fn validate_fact_references(
         let number = reference.fact;
         let fact = sources
             .get(id)
-            .filter(|source| {
-                id != segment.id
-                    && source.station == segment.station
-                    && source.targets.tracks.as_slice() == [track]
-                    && source.confidence != Confidence::Low
-                    && matches!(source.status, Status::Draft | Status::Approved)
-            })
+            .filter(|source| id != segment.id && is_fact_source(source, track, &segment.station))
             .and_then(|source| source.facts.get(number.checked_sub(1)?));
         match fact {
             Some(_) if !seen.insert((id, number)) => {
@@ -841,12 +836,7 @@ fn validate_facts(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnost
                 format!("fact {number} needs valid HTTP(S) source URLs"),
             );
         }
-        if Date::parse(
-            &fact.checked_at,
-            format_description!("[year]-[month]-[day]"),
-        )
-        .is_err()
-        {
+        if !valid_checked_at(&fact.checked_at) {
             at.error(
                 output,
                 "invalid_checked_at",
@@ -941,7 +931,11 @@ fn validate_tag_corrections(batches: &[Source<Vec<TagCorrection>>], output: &mut
     }
 }
 
-fn valid_sources(sources: &[String]) -> bool {
+pub(crate) fn valid_checked_at(date: &str) -> bool {
+    Date::parse(date, format_description!("[year]-[month]-[day]")).is_ok()
+}
+
+pub(crate) fn valid_sources(sources: &[String]) -> bool {
     !sources.is_empty()
         && sources.iter().all(|source| {
             fluent_uri::Iri::parse(source.as_str()).is_ok_and(|url| {

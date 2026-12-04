@@ -139,6 +139,12 @@ superseded, removed, lowered to low confidence, or given a new check date,
 script and update the reference, revise the script, or retire it. Rejected and
 superseded scripts preserve their historical references.
 
+`radio facts` numbers structurally valid sourced claims per track and station
+in song-file order. The display number selects a claim from this list. The
+stored `fact` field is the claim's position in its source segment instead.
+The [song queue](../review/song-queue.md) can supply optional editorial
+`sensitive` and `notes` fields for the track.
+
 A `payoff:<shape>` tag classifies the ending. The supported shapes are
 `escalation`, `reversal`, `deadpan`, `literal`, `callback`, `self_own`,
 `pride`, `counter_roast`, `misunderstanding`, `expert`, `statistic`,

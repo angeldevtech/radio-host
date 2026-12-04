@@ -9,3 +9,4 @@ pub mod track_classification;
 pub mod track_fit;
 pub mod track_key;
 pub mod validate;
+pub mod writer;
