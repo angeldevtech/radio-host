@@ -19,6 +19,27 @@ writing choices when an older script or JSON example uses a retired phrase.
 Keep [vetoed.json](vetoed.json) in sync with the profiles' "Do not use" lists.
 `radio validate` uses this table to check draft and approved scripts.
 
+## Veto entries
+
+Each host maps to a list of strings or objects. A string matches anywhere
+outside quoted text. An object requires a `phrase` string and accepts the
+options below.
+
+| Option | Behavior |
+| --- | --- |
+| `position` | `any` (default) matches anywhere. `clause_end` requires the end of the line or clause punctuation before the next word. `standalone` requires the whole sentence or turn, so a bare “Lush.” matches even in a longer turn. |
+| `accent_sensitive` | Defaults to `false`. Set it to `true` to distinguish `laburo` from `laburó`. Case and equivalent Unicode spellings still fold. |
+| `except_preceded_by`, `except_followed_by` | Lists of single words, empty by default. Skip a match if the adjacent word on that side matches one of them without intervening clause punctuation. Exceptions use the entry’s case and accent rules. |
+
+For example, `{"phrase": "viste", "position": "clause_end", "except_preceded_by": ["la"]}`
+catches “Llegamos, ¿viste?” and allows “¿La viste?” Clause punctuation
+includes commas, semicolons, colons and en or em dashes. A period, question
+mark, exclamation mark, ellipsis or line break ends a sentence for this check.
+
+Validation ignores delivery tags and skips matches inside or crossing paired
+`«…»`, `“…”` or `"…"` spans. Use those delimiters for titles such as `«B. Fam»`.
+The check uses punctuation and neighboring words as cues for literal senses.
+
 The public references are for private script writing. Every host has an
 original voice design. The vocabulary and examples come from the
 [speech research](../../docs/research/tone-voices.md#verified-speech-interviews)

@@ -158,8 +158,9 @@ counts each shape at most once per dialogue for the station's quota.
 
 Draft and approved scripts must respect the speaking host's
 [veto list](../../agents/hosts/vetoed.json). Validation checks each spoken line
-for whole words and phrases, folding case and accents and ignoring delivery
-tags. This lexical check also flags matches in a title or a literal use.
+for whole words and phrases, folding case and ignoring delivery tags and
+paired title quotes. The [veto entry format](../../agents/hosts/README.md#veto-entries)
+defines accent handling, positional rules and adjacent-word exceptions.
 
 Use `release` for release dates, albums, and release context. Other song
 fact categories include `recording`, `chart`, `award`, `sample`, `cover`,
