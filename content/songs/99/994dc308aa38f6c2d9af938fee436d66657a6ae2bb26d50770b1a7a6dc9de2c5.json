@@ -74,14 +74,14 @@
       },
       "facts": [
         {
-          "category": "release",
           "claim": "I Write Sins Not Tragedies appears on Panic! At The Disco’s debut album A Fever You Can't Sweat Out from 2005.",
+          "category": "release",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=vc6vs-l5dkc",
             "https://en.wikipedia.org/wiki/I_Write_Sins_Not_Tragedies"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -109,13 +109,13 @@
       },
       "facts": [
         {
-          "category": "film-tv",
           "claim": "The official music video stages the song at a wedding where the groom's party wears circus costumes.",
+          "category": "film-tv",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=vc6vs-l5dkc"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -215,14 +215,14 @@
       },
       "facts": [
         {
-          "category": "release",
           "claim": "I Write Sins Not Tragedies appears on Panic! At The Disco’s debut album A Fever You Can't Sweat Out from 2005.",
+          "category": "release",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=vc6vs-l5dkc",
             "https://en.wikipedia.org/wiki/I_Write_Sins_Not_Tragedies"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -250,13 +250,13 @@
       },
       "facts": [
         {
-          "category": "film-tv",
           "claim": "The official music video stages the song at a wedding where the groom's party wears circus costumes.",
+          "category": "film-tv",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=vc6vs-l5dkc"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -290,6 +290,218 @@
       "tags": [],
       "created_at": "2026-12-03T15:56:12Z",
       "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCD6M5Z32B98M2DKZ5Z134",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "En el video de esta hay una boda y el corillo del novio llega vestido de circo. ¿Ustedes de qué irían?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "De domador."
+        },
+        {
+          "persona": "es_h2",
+          "text": "De tragafuegos."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Yo, de la que cobra en la puerta. Si va a haber show, que se pague."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9XP5ZG37T6Y6W9DSNYM3Q",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-04T01:58:52.8054728Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCD6M57D6MZ3RBZP50HJ61",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Esa está en «A Fever You Can't Sweat Out», el primer disco, del dos mil cinco. Yo en esa época me delineaba los ojos."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Y te quedaba?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Lo que no se quedaba era el delineador."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Adónde se iba?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "A los cachetes. Llegaba a la escuela hecho un mapache."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9XP5ZG52R6ND4TGENJW1K",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-04T01:58:52.8054728Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCD781A9ZQCNZMY1Z7G7TV",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "This is from their first album, «A Fever You Can't Sweat Out», two thousand five."
+        },
+        {
+          "persona": "en_h1",
+          "text": "They try soup?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "It's a record."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Ginger tea. Two blankets."
+        },
+        {
+          "persona": "en_h2",
+          "text": "He's writing it down."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[pause] It's been going since two thousand five. I think they've made peace with it."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9XP5ZSMPM8208A9FTEPGQ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:misunderstanding"
+      ],
+      "created_at": "2026-12-04T01:58:53.4418177Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCD782GCETVFJ71B1A87WM",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "In the video, the groom's side showed up to the wedding dressed for the circus. Imagine them photos."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Imagine being the one cousin in a normal suit. All day, people asking what you've come as."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Normal suit at a circus wedding. That's the scariest costume in the building."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:994dc308aa38f6c2d9af938fee436d66657a6ae2bb26d50770b1a7a6dc9de2c5"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9XP5Z5ZF402PEQ7CMEQD9",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-04T01:58:53.4418177Z",
+      "created_by": "writer:song-dialogues-b04",
       "supersedes": null
     }
   ]

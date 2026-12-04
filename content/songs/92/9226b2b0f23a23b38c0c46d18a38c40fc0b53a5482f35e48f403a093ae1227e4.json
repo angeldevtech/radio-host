@@ -75,14 +75,14 @@
       },
       "facts": [
         {
-          "category": "release",
           "claim": "The extended Industry Baby is on Columbia’s October 2021 Industry Baby 2.0 single.",
+          "category": "release",
+          "volatile": false,
           "sources": [
             "https://music.apple.com/us/song/1589534785",
             "https://www.youtube.com/watch?v=SAPjGROKpyo"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -110,13 +110,13 @@
       },
       "facts": [
         {
-          "category": "recording",
           "claim": "Kanye West and Take A Daytrip produced Industry Baby (Extended).",
+          "category": "recording",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=SAPjGROKpyo"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -216,14 +216,14 @@
       },
       "facts": [
         {
-          "category": "release",
           "claim": "The extended Industry Baby is on Columbia’s October 2021 Industry Baby 2.0 single.",
+          "category": "release",
+          "volatile": false,
           "sources": [
             "https://music.apple.com/us/song/1589534785",
             "https://www.youtube.com/watch?v=SAPjGROKpyo"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -251,13 +251,13 @@
       },
       "facts": [
         {
-          "category": "recording",
           "claim": "Kanye West and Take A Daytrip produced Industry Baby (Extended).",
+          "category": "recording",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=SAPjGROKpyo"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -291,6 +291,214 @@
       "tags": [],
       "created_at": "2026-12-03T15:53:00Z",
       "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB6R3AJ3117C33TT2EDA7",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Kanye y Take A Daytrip produjeron esta de Lil Nas X y Jack Harlow. Con esos metales yo tengo que entrar a la cabina otra vez."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Pero ya estás adentro."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Salgo pa' entrar como se debe."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Dale, salí. Yo le paso llave."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVBAVGZ4V3492KWC5PQ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-04T01:57:47.3948044Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB6R3YHEDVX06M6YHHZW0",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Esa extendida salió en octubre del veintiuno y todavía me tiene caminando como si hubiera ganao algo. ¿Qué tú ganaste hoy?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Encontré dos medias iguales."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Eso no cuenta."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Mismo color y sin agujero. Que vuelvan los metales."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVBEVKQTGWXARPFX17W",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-04T01:57:47.3948044Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB7C8QXJWGTKP5W2S47AP",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "This longer one's from the «Industry Baby Two Point Oh» single on Columbia, October twenty twenty-one. Brace for trumpets."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Roll out the red carpet."
+        },
+        {
+          "persona": "en_h3",
+          "text": "We've got a bath mat."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Then roll it out with respect."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVBH45FWAHCSXM4GDXP",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-04T01:57:48.0401133Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB7C8CD3WXK41X8QQXVW1",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Kanye and Take A Daytrip produced that. I want the same team producing me getting up off the couch."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Full horns."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Both knees."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You'd only be going for the remote."
+        },
+        {
+          "persona": "en_h1",
+          "text": "[pause] Victoriously."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:9226b2b0f23a23b38c0c46d18a38c40fc0b53a5482f35e48f403a093ae1227e4"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVBTYSE7HT2KJJ6A21E",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-04T01:57:48.0401133Z",
+      "created_by": "writer:song-dialogues-b04",
       "supersedes": null
     }
   ]

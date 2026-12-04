@@ -75,14 +75,14 @@
       },
       "facts": [
         {
-          "category": "release",
           "claim": "The Kid LAROI and Justin Bieber released STAY as a July 2021 single.",
+          "category": "release",
+          "volatile": false,
           "sources": [
             "https://musicbrainz.org/release/9edb549d-b9cd-47b8-8b33-523b0bf8e301",
             "https://music.apple.com/us/song/1579787410"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -110,13 +110,13 @@
       },
       "facts": [
         {
-          "category": "recording",
           "claim": "Charlie Puth is credited on keyboards and as a producer of STAY.",
+          "category": "recording",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=rkYlZnIbe2E"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -216,14 +216,14 @@
       },
       "facts": [
         {
-          "category": "release",
           "claim": "The Kid LAROI and Justin Bieber released STAY as a July 2021 single.",
+          "category": "release",
+          "volatile": false,
           "sources": [
             "https://musicbrainz.org/release/9edb549d-b9cd-47b8-8b33-523b0bf8e301",
             "https://music.apple.com/us/song/1579787410"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -251,13 +251,13 @@
       },
       "facts": [
         {
-          "category": "recording",
           "claim": "Charlie Puth is credited on keyboards and as a producer of STAY.",
+          "category": "recording",
+          "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=rkYlZnIbe2E"
           ],
-          "checked_at": "2026-12-03",
-          "volatile": false
+          "checked_at": "2026-12-03"
         }
       ],
       "confidence": "high",
@@ -291,6 +291,214 @@
       "tags": [],
       "created_at": "2026-12-03T15:53:00Z",
       "created_by": "writer:songs-batch-04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB5G06Y5185KGPQXY4ADE",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Ojo con las teclas: en «Stay» está Charlie Puth en los teclados y en la producción."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo también tengo buen dedo pa'l teclado."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Para cuál teclado?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "El del celular. Mando «dónde tú estás» sin mirar."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVB0WJ2TVZ340XAZMYX",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-04T01:57:46.11255Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB5G040C6K0EC8XPSDH7C",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Julio del veintiuno salió ese sencillo, y Laroi con Bieber siguen pidiendo que alguien se quede."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Así me pongo yo cuando la visita dice que se va."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Vos les escondés los zapatos."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Uno solo. Pa' que lo piensen con calma."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVBKZVECMDQKV8A3RMN",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-04T01:57:46.11255Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB643RFF0WV02VASWCWBT",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Laroi and Bieber, single from July twenty twenty-one. «Stay». Don't nobody get up."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I really need the loo."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Title."
+        },
+        {
+          "persona": "en_h3",
+          "text": "It's a song, it isn't a court order."
+        },
+        {
+          "persona": "en_h2",
+          "text": "[pause] Sit."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVBSP0C08KDXESKGR04",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-04T01:57:46.7555553Z",
+      "created_by": "writer:song-dialogues-b04",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZCB643CCTQG96ZGY30E6PV",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Charlie Puth in the credits. Keys and production."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Those keys are so urgent I've just answered an email from March."
+        },
+        {
+          "persona": "en_h2",
+          "text": "What'd you say."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[pause] «Only just seeing this.»"
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c53c552e4cc095f39b3177501db0613278d4b8908e94a64ff1563b728ee2d0d6"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8Y9QSVB2GWXJRMMJAV59C25",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-04T01:57:46.7555553Z",
+      "created_by": "writer:song-dialogues-b04",
       "supersedes": null
     }
   ]
