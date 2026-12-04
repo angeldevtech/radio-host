@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{baseline, import_script, input, package, render, retouch, scan};
+use crate::{baseline, import_script, input, package, render, retouch, scan, writer};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -71,6 +71,10 @@ enum Command {
     Retouch(retouch::RetouchArgs),
     /// Import plain text or JSON scripts as validated drafts.
     ImportScript(import_script::Options),
+    /// List a song's verified facts and their script references.
+    Facts(writer::FactsOptions),
+    /// Report dialogue counts, distributions and quota violations.
+    DialogueReport(writer::ReportOptions),
     /// Generate a segment ID.
     NewId,
 }
@@ -115,6 +119,8 @@ pub fn run() -> ExitCode {
         Command::Render(options) => render::run(*options, args.json),
         Command::Retouch(options) => retouch::run(options, args.json),
         Command::ImportScript(options) => import_script::run(options, args.json),
+        Command::Facts(options) => writer::facts(options, args.json),
+        Command::DialogueReport(options) => writer::report(options, args.json),
         Command::NewId => {
             let id = new_segment_id();
             if args.json {
@@ -240,6 +246,13 @@ pub fn timestamp() -> Result<String> {
 }
 
 pub fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
+    stage_json(path, data)?
+        .persist(path)
+        .map_err(|error| format!("{}: {}", path.display(), error.error))?;
+    Ok(())
+}
+
+pub(crate) fn stage_json(path: &Path, data: &impl Serialize) -> Result<tempfile::NamedTempFile> {
     let parent = path
         .parent()
         .filter(|path| !path.as_os_str().is_empty())
@@ -253,7 +266,5 @@ pub fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
     writer.flush()?;
     drop(writer);
     File::sync_all(temp.as_file())?;
-    temp.persist(path)
-        .map_err(|error| format!("{}: {}", path.display(), error.error))?;
-    Ok(())
+    Ok(temp)
 }

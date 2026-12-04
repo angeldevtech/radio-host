@@ -16,6 +16,9 @@ Use the profiles for delivery, word choice and examples. Use the persona JSON
 for voice settings and hourly catchphrase caps. The profiles record current
 writing choices when an older script or JSON example uses a retired phrase.
 
+Keep [vetoed.json](vetoed.json) in sync with the profiles' "Do not use" lists.
+`radio validate` uses this table to check draft and approved scripts.
+
 The public references are for private script writing. Every host has an
 original voice design. The vocabulary and examples come from the
 [speech research](../../docs/research/tone-voices.md#verified-speech-interviews)

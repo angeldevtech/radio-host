@@ -7,15 +7,17 @@ use time::{
 
 use crate::baseline::{self, BaselineConfig, TopicBank};
 use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, eligible_stations};
+use crate::dialogue::{PAYOFFS, vetoed_phrases};
 use crate::identity::override_filename;
 use crate::model::{
-    Confidence, IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona,
-    Segment, SongFile, Station, Status, TrackKeyMetadata,
+    IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona, Segment,
+    SongFile, Station, Status, TrackKeyMetadata,
 };
 use crate::track_fit::valid_energy;
 use crate::track_key::{
     is_provisional_key, is_track_key, is_youtube_id, normalize, provisional_key, track_key,
 };
+use crate::writer::is_fact_source;
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Serialize)]
 #[serde(rename_all = "snake_case")]
@@ -484,6 +486,19 @@ fn validate_segment(
     personas: &BTreeMap<&str, &Persona>,
     output: &mut Vec<Diagnostic>,
 ) -> String {
+    for shape in segment
+        .tags
+        .iter()
+        .filter_map(|tag| tag.strip_prefix("payoff:"))
+    {
+        if !PAYOFFS.contains(&shape) {
+            at.error(
+                output,
+                "unknown_payoff",
+                format!("unknown payoff tag payoff:{shape}"),
+            );
+        }
+    }
     if let Some([min, max]) = segment.fits.as_ref().and_then(|fits| fits.energy)
         && (!valid_energy(min) || !valid_energy(max) || min > max)
     {
@@ -528,6 +543,16 @@ fn validate_segment(
         for persona in speakers {
             validate_persona(persona, segment, at, personas, output);
         }
+        for (index, turn) in turns.iter().enumerate() {
+            validate_vetoes(
+                segment,
+                at,
+                &turn.persona,
+                &turn.text,
+                Some(index + 1),
+                output,
+            );
+        }
         turns.iter().map(|turn| turn.text.as_str()).collect()
     } else {
         if segment.turns.is_some() {
@@ -539,6 +564,9 @@ fn validate_segment(
         }
         if let Some(persona) = &segment.persona {
             validate_persona(persona, segment, at, personas, output);
+            if let Some(text) = &segment.text {
+                validate_vetoes(segment, at, persona, text, None, output);
+            }
         } else {
             at.error(output, "missing_persona", "segment needs a persona");
         }
@@ -576,6 +604,27 @@ fn validate_segment(
         );
     }
     spoken
+}
+
+fn validate_vetoes(
+    segment: &Segment,
+    at: Location<'_>,
+    host: &str,
+    text: &str,
+    turn: Option<usize>,
+    output: &mut Vec<Diagnostic>,
+) {
+    if !matches!(segment.status, Status::Draft | Status::Approved) {
+        return;
+    }
+    for phrase in vetoed_phrases(host, text) {
+        let speaker = turn.map_or_else(|| host.to_owned(), |turn| format!("{host} (turn {turn})"));
+        at.error(
+            output,
+            "vetoed_phrase",
+            format!("{speaker} uses vetoed phrase {phrase:?}"),
+        );
+    }
 }
 
 fn validate_persona(
@@ -727,13 +776,7 @@ fn validate_fact_references(
         let number = reference.fact;
         let fact = sources
             .get(id)
-            .filter(|source| {
-                id != segment.id
-                    && source.station == segment.station
-                    && source.targets.tracks.as_slice() == [track]
-                    && source.confidence != Confidence::Low
-                    && matches!(source.status, Status::Draft | Status::Approved)
-            })
+            .filter(|source| id != segment.id && is_fact_source(source, track, &segment.station))
             .and_then(|source| source.facts.get(number.checked_sub(1)?));
         match fact {
             Some(_) if !seen.insert((id, number)) => {
@@ -793,12 +836,7 @@ fn validate_facts(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnost
                 format!("fact {number} needs valid HTTP(S) source URLs"),
             );
         }
-        if Date::parse(
-            &fact.checked_at,
-            format_description!("[year]-[month]-[day]"),
-        )
-        .is_err()
-        {
+        if !valid_checked_at(&fact.checked_at) {
             at.error(
                 output,
                 "invalid_checked_at",
@@ -893,7 +931,11 @@ fn validate_tag_corrections(batches: &[Source<Vec<TagCorrection>>], output: &mut
     }
 }
 
-fn valid_sources(sources: &[String]) -> bool {
+pub(crate) fn valid_checked_at(date: &str) -> bool {
+    Date::parse(date, format_description!("[year]-[month]-[day]")).is_ok()
+}
+
+pub(crate) fn valid_sources(sources: &[String]) -> bool {
     !sources.is_empty()
         && sources.iter().all(|source| {
             fluent_uri::Iri::parse(source.as_str()).is_ok_and(|url| {

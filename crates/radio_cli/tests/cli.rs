@@ -330,6 +330,205 @@ fn imports_plain_text_into_generic_content_and_creates_song_files() {
 }
 
 #[test]
+fn imports_header_scripts_across_tracks_using_numbered_facts() {
+    let scratch = tempdir().unwrap();
+    let content = scratch.path().join("content");
+    let valid = fixture("valid");
+    for entry in walkdir::WalkDir::new(&valid) {
+        let entry = entry.unwrap();
+        let destination = content.join(entry.path().strip_prefix(&valid).unwrap());
+        if entry.file_type().is_dir() {
+            fs::create_dir_all(destination).unwrap();
+        } else {
+            fs::copy(entry.path(), destination).unwrap();
+        }
+    }
+    let first = track_key(&["Example Artist"], "Example Song");
+    let second = track_key(&["Example Artist"], "Second Song");
+    let queue = scratch.path().join("queue.json");
+    fs::write(
+        &queue,
+        serde_json::to_vec(&serde_json::json!({
+            "tracks": [{
+                "track_key": first, "artists": ["Example Artist"], "title": "Example Song",
+                "batch": "01", "sensitive": true, "notes": "Focus on the recording."
+            }]
+        }))
+        .unwrap(),
+    )
+    .unwrap();
+    let command = || {
+        let mut cmd = radio();
+        cmd.current_dir(scratch.path());
+        cmd
+    };
+    let facts = report(
+        command()
+            .args([
+                "facts",
+                "--track",
+                "éxample song",
+                "--station",
+                "en",
+                "--json",
+                "--content",
+            ])
+            .arg(&content)
+            .arg("--queue")
+            .arg(&queue)
+            .output()
+            .unwrap(),
+        0,
+    );
+    let reference = &facts["stations"]["en"][0]["reference"];
+    assert_eq!(facts["stations"]["en"][0]["number"], 1);
+    assert_eq!(facts["track"]["sensitive"], true);
+    assert_eq!(facts["track"]["notes"], "Focus on the recording.");
+    assert_eq!(reference["segment_id"], "seg_00000000000000000000000002");
+
+    let input = scratch.path().join("scripts.txt");
+    fs::write(&input, "The next record is Second Song.").unwrap();
+    report(
+        command()
+            .arg("import-script")
+            .arg(&input)
+            .args([
+                "--station",
+                "en",
+                "--artist",
+                "Example Artist",
+                "--title",
+                "Second Song",
+                "--kind",
+                "intro",
+                "--persona",
+                "en_h1",
+                "--json",
+                "--content",
+            ])
+            .arg(&content)
+            .output()
+            .unwrap(),
+        0,
+    );
+    let import = |scripts: &str, code| {
+        fs::write(&input, scripts).unwrap();
+        report(
+            command()
+                .arg("import-script")
+                .arg(&input)
+                .args(["--json", "--content"])
+                .arg(&content)
+                .arg("--queue")
+                .arg(&queue)
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    let scripts = format!(
+        "---
+queue: 1
+station: en
+kind: dialogue
+placement: outro
+payoff: deadpan
+uses_facts: 1
+hosts: h1, h2
+h1: They used brushes for that snare.
+h2: That's how the drummer gets the dust out.
+---
+track: {second}
+station: en
+kind: dialogue
+placement: intro
+payoff: sincere
+hosts: h3, h1
+h3: [pause] I'm looking forward to the quiet part.
+h1: Let it breathe.
+"
+    );
+    let song_paths: Vec<_> = [&first, &second]
+        .into_iter()
+        .map(|key| {
+            let digest = key.strip_prefix("meta-v1:").unwrap();
+            content
+                .join("songs")
+                .join(&digest[..2])
+                .join(format!("{digest}.json"))
+        })
+        .collect();
+    let before: Vec<_> = song_paths
+        .iter()
+        .map(|path| fs::read(path).unwrap())
+        .collect();
+    let invalid = scripts
+        .replace("Let it breathe.", "FÁM, let it breathe.")
+        .replace("payoff: sincere", "payoff: surprise");
+    let failure = import(&invalid, 1);
+    let codes: Vec<_> = failure["diagnostics"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter(|diagnostic| diagnostic["severity"] == "error")
+        .map(|diagnostic| diagnostic["code"].as_str().unwrap())
+        .collect();
+    assert_eq!(codes, ["unknown_payoff", "vetoed_phrase"]);
+    for (path, bytes) in song_paths.iter().zip(before) {
+        assert_eq!(fs::read(path).unwrap(), bytes);
+    }
+    let imported = import(&scripts, 0);
+    assert_eq!(imported["ids"].as_array().unwrap().len(), 2);
+    assert_eq!(imported["paths"].as_array().unwrap().len(), 2);
+    let song: Value = serde_json::from_slice(&fs::read(&song_paths[0]).unwrap()).unwrap();
+    let saved = song["segments"].as_array().unwrap().last().unwrap();
+    assert_eq!(&saved["uses_facts"][0], reference);
+    assert_eq!(saved["turns"][1]["persona"], "en_h2");
+    assert_eq!(saved["tags"][0], "payoff:deadpan");
+
+    let dialogue_report = |args: &[&str]| {
+        report(
+            command()
+                .args(["dialogue-report", "--json", "--content"])
+                .arg(&content)
+                .arg("--queue")
+                .arg(&queue)
+                .args(args)
+                .output()
+                .unwrap(),
+            1,
+        )
+    };
+    let batch = dialogue_report(&["--batch", "01"]);
+    assert_eq!(batch["tracks"][0]["sensitive"], true);
+    assert_eq!(batch["tracks"][0]["notes"], "Focus on the recording.");
+    assert_eq!(batch["stations"]["en"]["tracks"][&first], 1);
+    let both = dialogue_report(&["--tracks", &first, &second, &first]);
+    let station = &both["stations"]["en"];
+    assert_eq!(station["dialogues"], 2);
+    assert_eq!(station["placement"]["intro"]["count"], 1);
+    assert_eq!(station["pairs"]["en_h1+en_h3"]["percent"], 50.0);
+    assert_eq!(station["closers"]["en_h2"]["count"], 1);
+    assert_eq!(station["payoffs"]["sincere"]["count"], 1);
+    assert_eq!(station["pause"]["count"], 1);
+    assert_eq!(station["closer_pause"]["count"], 0);
+    assert!(
+        station["violations"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|item| { item["metric"] == "pair:en_h2+en_h3" && item["minimum"] == true })
+    );
+    assert!(
+        station["violations"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|item| { item["metric"] == "pause" && item["limit_percent"] == 33 })
+    );
+}
+
+#[test]
 fn validates_the_content_fixtures() {
     let result = report(
         radio()

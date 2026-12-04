@@ -139,6 +139,28 @@ superseded, removed, lowered to low confidence, or given a new check date,
 script and update the reference, revise the script, or retire it. Rejected and
 superseded scripts preserve their historical references.
 
+`radio facts` numbers structurally valid sourced claims per track and station
+in song-file order. The display number selects a claim from this list. Each
+entry also gives the claim's position in its source segment as `fact`.
+The [song queue](../review/song-queue.md) can supply optional editorial
+`sensitive` and `notes` fields for the track.
+
+The [header text importer](../../crates/radio_cli/README.md#import-scripts)
+resolves these display numbers when it builds a draft's `uses_facts`
+references. It copies the source fact's ID, index, and check date at import.
+
+A `payoff:<shape>` tag classifies the ending. The supported shapes are
+`escalation`, `reversal`, `deadpan`, `literal`, `callback`, `self_own`,
+`pride`, `counter_roast`, `misunderstanding`, `expert`, `statistic`,
+`broken_list`, `topper`, `caught`, and `sincere`. Validation rejects other
+`payoff:` values. [`radio dialogue-report`](../../crates/radio_cli/README.md#dialogue-quotas)
+counts each shape at most once per dialogue for the station's quota.
+
+Draft and approved scripts must respect the speaking host's
+[veto list](../../agents/hosts/vetoed.json). Validation checks each spoken line
+for whole words and phrases, folding case and accents and ignoring delivery
+tags. This lexical check also flags matches in a title or a literal use.
+
 Use `release` for release dates, albums, and release context. Other song
 fact categories include `recording`, `chart`, `award`, `sample`, `cover`,
 `collaboration`, `film-tv`, `meaning`, and `anecdote`. News categories
