@@ -466,20 +466,16 @@
       "text": null,
       "turns": [
         {
-          "persona": "en_h2",
-          "text": "In the video, the groom's side showed up circus."
-        },
-        {
           "persona": "en_h1",
-          "text": "That's a lot of family to marry into."
+          "text": "In the video, the groom's side showed up to the wedding dressed for the circus. Imagine them photos."
         },
         {
           "persona": "en_h3",
-          "text": "I'd sit with them. Nobody at that table asks what you do for work."
+          "text": "Imagine being the one cousin in a normal suit. All day, people asking what you've come as."
         },
         {
-          "persona": "en_h2",
-          "text": "They might ask you to hold the ladder."
+          "persona": "en_h1",
+          "text": "Normal suit at a circus wedding. That's the scariest costume in the building."
         }
       ],
       "targets": {
@@ -502,7 +498,7 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "payoff:topper"
+        "payoff:reversal"
       ],
       "created_at": "2026-12-04T01:58:53.4418177Z",
       "created_by": "writer:song-dialogues-b04",
