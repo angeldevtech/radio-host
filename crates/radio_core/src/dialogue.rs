@@ -6,6 +6,9 @@ use unicode_normalization::{UnicodeNormalization, char::is_combining_mark};
 use crate::track_key::normalize;
 use crate::validate::DELIVERY_TAGS;
 
+mod report;
+pub use report::{Share, StationReport, dialogue_report};
+
 pub const PAYOFFS: [&str; 15] = [
     "escalation",
     "reversal",

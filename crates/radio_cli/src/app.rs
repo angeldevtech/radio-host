@@ -73,6 +73,8 @@ enum Command {
     ImportScript(import_script::Options),
     /// List a song's verified facts and their script references.
     Facts(writer::FactsOptions),
+    /// Report dialogue counts, distributions and quota violations.
+    DialogueReport(writer::ReportOptions),
     /// Generate a segment ID.
     NewId,
 }
@@ -118,6 +120,7 @@ pub fn run() -> ExitCode {
         Command::Retouch(options) => retouch::run(options, args.json),
         Command::ImportScript(options) => import_script::run(options, args.json),
         Command::Facts(options) => writer::facts(options, args.json),
+        Command::DialogueReport(options) => writer::report(options, args.json),
         Command::NewId => {
             let id = new_segment_id();
             if args.json {

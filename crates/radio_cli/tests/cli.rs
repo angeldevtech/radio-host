@@ -444,7 +444,7 @@ kind: dialogue
 placement: intro
 payoff: sincere
 hosts: h3, h1
-h3: I'm looking forward to the quiet part.
+h3: [pause] I'm looking forward to the quiet part.
 h1: Let it breathe.
 "
     );
@@ -485,6 +485,47 @@ h1: Let it breathe.
     assert_eq!(&saved["uses_facts"][0], reference);
     assert_eq!(saved["turns"][1]["persona"], "en_h2");
     assert_eq!(saved["tags"][0], "payoff:deadpan");
+
+    let dialogue_report = |args: &[&str]| {
+        report(
+            command()
+                .args(["dialogue-report", "--json", "--content"])
+                .arg(&content)
+                .arg("--queue")
+                .arg(&queue)
+                .args(args)
+                .output()
+                .unwrap(),
+            1,
+        )
+    };
+    let batch = dialogue_report(&["--batch", "01"]);
+    assert_eq!(batch["tracks"][0]["sensitive"], true);
+    assert_eq!(batch["tracks"][0]["notes"], "Focus on the recording.");
+    assert_eq!(batch["stations"]["en"]["tracks"][&first], 1);
+    let both = dialogue_report(&["--tracks", &first, &second, &first]);
+    let station = &both["stations"]["en"];
+    assert_eq!(station["dialogues"], 2);
+    assert_eq!(station["placement"]["intro"]["count"], 1);
+    assert_eq!(station["pairs"]["en_h1+en_h3"]["percent"], 50.0);
+    assert_eq!(station["closers"]["en_h2"]["count"], 1);
+    assert_eq!(station["payoffs"]["sincere"]["count"], 1);
+    assert_eq!(station["pause"]["count"], 1);
+    assert_eq!(station["closer_pause"]["count"], 0);
+    assert!(
+        station["violations"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|item| { item["metric"] == "pair:en_h2+en_h3" && item["minimum"] == true })
+    );
+    assert!(
+        station["violations"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .any(|item| { item["metric"] == "pause" && item["limit_percent"] == 33 })
+    );
 }
 
 #[test]

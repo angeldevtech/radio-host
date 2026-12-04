@@ -8,7 +8,8 @@ See [song-queue.json](song-queue.json).
 Each row may include `"sensitive": true` for a track that needs care and
 `"notes": "…"` for editorial guidance, such as a title ambiguity or an angle
 to avoid. Omission means false and no notes. These fields are shown by
-`radio facts` and do not change track eligibility. The queue index is the
+`radio facts` and `radio dialogue-report` and do not change track eligibility.
+The queue index is the
 one-based position in the JSON `tracks` array, across all batches.
 
 ## Batches

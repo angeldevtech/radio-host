@@ -16,6 +16,7 @@ library functions.
 | `radio identify-queue [--limit N] [--json]` | List unresolved tracks by descending playlist count. Uses the same `--library` and `--content` options as ingest |
 | `radio import-script <FILE> [--station <id>]` | Validate and import draft scripts into song or generic content |
 | `radio facts --track <key-or-query> [--station <id>]` | List numbered song facts and their references |
+| `radio dialogue-report --batch <NN>` or `--tracks <key-or-query> ...` | Report dialogue distributions and writer quotas |
 | `radio new-id` | Generate a segment ID |
 
 Scan uses the track artist when present and falls back to the album artist.
@@ -124,6 +125,32 @@ different queue file and `--content` to select a different content root.
 Exit 0 means the lookup succeeded, including a track with zero facts. Exit 1
 means the content could not be parsed, and 2 means a lookup, usage, or I/O
 error.
+
+## Dialogue quotas
+
+```powershell
+radio dialogue-report --batch 02 --json
+radio dialogue-report --tracks "Bangarang" "The Hills"
+```
+
+Choose a queue batch or a set of track keys or queries. The report includes
+queue notes and counts per track for each station, including zeroes. It counts
+draft and approved dialogues targeting only that song. Use the same
+`--content` and `--queue` options as for `facts`.
+
+Shares use the station's total number of selected dialogues. Pairs count
+dialogues with exactly those two hosts, and the final turn determines the
+closer. The report shows both the share with a `[pause]` anywhere and the
+share with one in the closing turn. Spoken length sums the trimmed Unicode
+character counts of the turns after removing delivery tags. An omitted
+placement counts as `any`.
+
+The report flags three-host share above 50%, any pair below 10%, any closer
+above 45%, any payoff above 15%, and any-position pause share above 33%.
+Checks use exact counts so rounding the displayed percentages cannot change
+the result. A station with no dialogues has no quota violations. Exit 0
+means the report met all quotas, 1 means it found a quota violation or a
+content parse error, and 2 means a lookup, usage, or I/O error.
 
 ## Planned commands
 

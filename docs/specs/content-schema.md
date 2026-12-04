@@ -153,7 +153,8 @@ A `payoff:<shape>` tag classifies the ending. The supported shapes are
 `escalation`, `reversal`, `deadpan`, `literal`, `callback`, `self_own`,
 `pride`, `counter_roast`, `misunderstanding`, `expert`, `statistic`,
 `broken_list`, `topper`, `caught`, and `sincere`. Validation rejects other
-`payoff:` values.
+`payoff:` values. [`radio dialogue-report`](../../crates/radio_cli/README.md#dialogue-quotas)
+counts each shape at most once per dialogue for the station's quota.
 
 Draft and approved scripts must respect the speaking host's
 [veto list](../../agents/hosts/vetoed.json). Validation checks each spoken line
