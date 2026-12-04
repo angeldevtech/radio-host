@@ -378,23 +378,19 @@
       "turns": [
         {
           "persona": "es_h2",
-          "text": "En el video, Gigi Hadid anda en jet ski. Terminó el tema y yo quiero uno."
-        },
-        {
-          "persona": "es_h1",
-          "text": "¿Tú sabes guiar eso?"
-        },
-        {
-          "persona": "es_h2",
-          "text": "Posta que sé andar en bici."
+          "text": "En el video, Gigi Hadid anda en jet ski. Terminó el tema y yo quiero una vida así."
         },
         {
           "persona": "es_h3",
-          "text": "Con rueditas."
+          "text": "Tú te mareas en la guagua."
         },
         {
           "persona": "es_h2",
-          "text": "Se las saco antes de meterme al agua."
+          "text": "Porque el bondi no tiene vista."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tiene. Al sobaco del de al lado."
         }
       ],
       "targets": {
@@ -417,7 +413,7 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "payoff:literal"
+        "payoff:topper"
       ],
       "created_at": "2026-12-04T02:34:37.2777913Z",
       "created_by": "writer:song-dialogues-b07",
