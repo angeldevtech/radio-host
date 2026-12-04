@@ -64,7 +64,7 @@
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "Si la buscás suelta, Rimas sacó «Where She Goes» así en mayo del veintitrés. Mirá el título en inglés y esperá que abra la boca Benito.",
+      "text": "Mirá el título en inglés y esperá que abra la boca Benito. Si querés guardarla suelta, Rimas la sacó en mayo del veintitrés.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -98,7 +98,7 @@
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Pal video de «Where She Goes» le montaron un cuarto de motel en medio del desierto. Yo veo eso manejando y sigo. Ni pa' preguntar si hay hielo.",
+      "text": "Pa'l video de «Where She Goes» le montaron un cuarto de motel en medio del desierto. Yo veo eso manejando y sigo. Ni pa' preguntar si hay hielo.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -123,6 +123,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBG97X28E4B3CXKRVE3ZSF",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "MAG también hizo base en «La Jumpa». Tú oyes el trote que le montó a Benito aquí y entiendes por qué yo nunca termino de sentarme.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MAG is a producer on both WHERE SHE GOES and La Jumpa.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UdGMRQg5szM",
+            "https://www.youtube.com/watch?v=m6KCtGq5GuE"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
     },
@@ -239,6 +274,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-03T21:04:16Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBG97XGPMBRRHR30SQZ7FR",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "MAG produced on this one and «La Jumpa». Different kicks. Same feeling I oughta get out the way and let Benito run.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ed19ad658572d91e4a8638e9d031aa446754deb42dbd22d85fc6a4a95ce7d3a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MAG is a producer on both WHERE SHE GOES and La Jumpa.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=UdGMRQg5szM",
+            "https://www.youtube.com/watch?v=m6KCtGq5GuE"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
     }

@@ -132,6 +132,41 @@
       "supersedes": null
     },
     {
+      "id": "seg_01M8ZBG989MXBJFWR7HC4ZFEED",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Snoop y Wiz grabaron el video de «Young, Wild and Free» en un autocine. Yo llego por la película y me quedo mirando qué revolú hay en el parking.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Young, Wild & Free video was filmed at a California drive-in.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Young%2C_Wild_%26_Free",
+            "https://popcrush.com/snoop-dogg-wiz-khalifa-young-wild-and-free-video/"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:43:05Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
       "id": "seg_01M8YW145BG1PYBW27V9CN2RCX",
       "kind": "intro",
       "station": "en",
@@ -247,6 +282,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-03T21:12:39Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBG989G75QTK588TB0QJEQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "They shot «Young, Wild and Free» at a California drive-in. I'd have showed up with popcorn and watched what was going on three cars over.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The Young, Wild & Free video was filmed at a California drive-in.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Young%2C_Wild_%26_Free",
+            "https://popcrush.com/snoop-dogg-wiz-khalifa-young-wild-and-free-video/"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
     }

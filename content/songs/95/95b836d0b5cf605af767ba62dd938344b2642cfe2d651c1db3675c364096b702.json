@@ -99,7 +99,7 @@
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Ese bajo de «Stressed Out» es contrabajo. Lo toca Mike Elizondo. Yo veo ese instrumento en el ascensor y cojo la escalera.",
+      "text": "Ese bajo de «Stressed Out» es contrabajo. Lo toca Mike Elizondo. Yo escucho ese contrabajo y pienso en los vecinos de abajo. A ellos también les llegó el coro.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -124,6 +124,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBG97ZC09QQDEXZTDCFZZH",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "En el video de «Stressed Out» salen en triciclos talla adulto. Diablo, ahora sí le puedo prestar uno a mi sobrino en vez de pedírselo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Tyler Joseph and Josh Dun ride adult-size trikes in the Stressed Out video.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=pXRviuL6vMY",
+            "https://diffuser.fm/twenty-one-pilots-stressed-out-music-video/"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
     },
@@ -241,6 +276,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-03T21:06:49Z",
+      "created_by": "writer:songs-batch-08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBG97ZPWT1M0EHTJDRDSGA",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Those trikes in the «Stressed Out» video are adult-sized. I'd quite like one, which is a horrible thing to find out about yourself on air.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Tyler Joseph and Josh Dun ride adult-size trikes in the Stressed Out video.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=pXRviuL6vMY",
+            "https://diffuser.fm/twenty-one-pilots-stressed-out-music-video/"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
     }

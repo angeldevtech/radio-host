@@ -64,7 +64,7 @@
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Al que llegó por una recopilación, le tengo el disco. Bruno ya tenía «That's What I Like» en «Twenty-Four K Magic», en el dieciséis. Ese sí lo pongo entero.",
+      "text": "Si la tienes por el compilado de Rhino, esa vuelta es del diecinueve. Bruno ya tenía «That's What I Like» en «Twenty-Four K Magic», en el dieciséis.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -74,13 +74,14 @@
       },
       "facts": [
         {
-          "claim": "That's What I Like first appeared on Bruno Mars's 2016 album 24K Magic. This library audio is credited to a Rhino compilation.",
+          "claim": "That's What I Like appeared on 24K Magic in 2016. The exact audio is on Rhino's 2019 compilation.",
           "category": "release",
           "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=tGrYYJUAfLM",
             "https://www.youtube.com/watch?v=PMivT7MJ41M",
-            "https://en.wikipedia.org/wiki/That%27s_What_I_Like_%28Bruno_Mars_song%29"
+            "https://en.wikipedia.org/wiki/That%27s_What_I_Like_%28Bruno_Mars_song%29",
+            "https://music.amazon.co.uk/albums/B082VR9FHM"
           ],
           "checked_at": "2026-12-03"
         }
@@ -193,13 +194,14 @@
       },
       "facts": [
         {
-          "claim": "That's What I Like first appeared on Bruno Mars's 2016 album 24K Magic. This library audio is credited to a Rhino compilation.",
+          "claim": "That's What I Like appeared on 24K Magic in 2016. The exact audio is on Rhino's 2019 compilation.",
           "category": "release",
           "volatile": false,
           "sources": [
             "https://www.youtube.com/watch?v=tGrYYJUAfLM",
             "https://www.youtube.com/watch?v=PMivT7MJ41M",
-            "https://en.wikipedia.org/wiki/That%27s_What_I_Like_%28Bruno_Mars_song%29"
+            "https://en.wikipedia.org/wiki/That%27s_What_I_Like_%28Bruno_Mars_song%29",
+            "https://music.amazon.co.uk/albums/B082VR9FHM"
           ],
           "checked_at": "2026-12-03"
         }
