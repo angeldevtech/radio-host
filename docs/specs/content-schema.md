@@ -145,6 +145,10 @@ stored `fact` field is the claim's position in its source segment instead.
 The [song queue](../review/song-queue.md) can supply optional editorial
 `sensitive` and `notes` fields for the track.
 
+The [header text importer](../../crates/radio_cli/README.md#import-scripts)
+resolves these display numbers when it builds a draft's `uses_facts`
+references. It copies the source fact's ID, index, and check date at import.
+
 A `payoff:<shape>` tag classifies the ending. The supported shapes are
 `escalation`, `reversal`, `deadpan`, `literal`, `callback`, `self_own`,
 `pride`, `counter_roast`, `misunderstanding`, `expert`, `statistic`,

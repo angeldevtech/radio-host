@@ -6,6 +6,9 @@ use crate::dialogue::fold_accents;
 use crate::model::{Confidence, Fact, FactReference, Segment, SongFile};
 use crate::validate::{Content, valid_checked_at, valid_sources};
 
+mod script;
+pub use script::{ScriptTrack, TextScript, parse_text_scripts};
+
 #[derive(Default, Deserialize)]
 pub struct SongQueue {
     pub tracks: Vec<QueueTrack>,

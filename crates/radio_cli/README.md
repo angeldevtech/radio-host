@@ -14,7 +14,7 @@ library functions.
 | `radio validate [path]` | Check the content tree (default `content`) and report coverage warnings |
 | `radio scan <DIR>... --library-id <id> [--out library/<id>.json]` | Scan audio tags and filename metadata, then write a v1 manifest outside all input roots |
 | `radio identify-queue [--limit N] [--json]` | List unresolved tracks by descending playlist count. Uses the same `--library` and `--content` options as ingest |
-| `radio import-script <FILE> --station <id>` | Validate and import draft scripts into song or generic content |
+| `radio import-script <FILE> [--station <id>]` | Validate and import draft scripts into song or generic content |
 | `radio facts --track <key-or-query> [--station <id>]` | List numbered song facts and their references |
 | `radio new-id` | Generate a segment ID |
 
@@ -47,8 +47,9 @@ to calculate the track key and create its song file if needed. Repeat
 command writes a new file under `generic/<station>/`. `--content` selects a
 content root (default `content`).
 
-A UTF-8 text file contains one script. Supply `--kind` and use `--persona`
-for a single speaker. For dialogue, put one `persona: text` turn on each
+A UTF-8 text file without headers contains one script. Supply `--station`,
+`--kind` and, for a single speaker, `--persona`.
+For dialogue, put one `persona: text` turn on each
 nonblank line in speaking order. Use `--slot` for generic lines and
 `--placement intro|outro|any` for track dialogue.
 
@@ -62,8 +63,45 @@ station language and confidence to `medium`. The importer generates a new
 ID and creation timestamp and sets `status` to `draft` for each script. It
 sets `created_by` from `--created-by` (default `import`).
 
-The command validates the resulting content tree before writing the file.
-JSON output includes the saved path, generated IDs and diagnostics. Exit 0
+For several scripts or destinations, run `radio import-script scripts.txt`
+with a `---` line before each script:
+
+```text
+---
+queue: 40
+station: en
+kind: dialogue
+placement: intro
+payoff: deadpan
+uses_facts: 1
+hosts: h2, h1
+h2: Ready for the next record?
+h1: I put it on three minutes ago.
+---
+track: meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946
+station: en
+kind: dialogue
+placement: outro
+payoff: callback
+uses_facts: 1, 2
+hosts: h1, h3
+h1: That record picked up a songwriting prize.
+h3: I hope it remembered to thank the rest of the album.
+```
+
+Use either `track` for an existing song key or `queue` for its one-based
+position in `docs/review/song-queue.json` (override with `--queue`). Each
+script has its own station and kind. The comma-separated `hosts` lists speakers
+in order of first appearance. Use the matching `h1:`, `h2:` or `h3:` label
+for each turn. Omit optional `placement`, `payoff` or `uses_facts` headers
+when unused. Fact numbers come from `radio facts` for that track and station.
+A single-host kind uses one spoken line. Both text formats and JSON accept
+`--created-by` and `--content`.
+
+The command validates the resulting content before writing any draft.
+Vetoed phrases on existing scripts are warnings during import and errors in
+`radio validate`. JSON includes generated IDs, saved `paths`, and diagnostics.
+Single-destination imports also include `path`. Exit 0
 means the drafts were written, 1 means validation failed, and 2 indicates
 a usage or I/O error.
 

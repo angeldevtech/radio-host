@@ -243,6 +243,13 @@ pub fn timestamp() -> Result<String> {
 }
 
 pub fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
+    stage_json(path, data)?
+        .persist(path)
+        .map_err(|error| format!("{}: {}", path.display(), error.error))?;
+    Ok(())
+}
+
+pub(crate) fn stage_json(path: &Path, data: &impl Serialize) -> Result<tempfile::NamedTempFile> {
     let parent = path
         .parent()
         .filter(|path| !path.as_os_str().is_empty())
@@ -256,7 +263,5 @@ pub fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
     writer.flush()?;
     drop(writer);
     File::sync_all(temp.as_file())?;
-    temp.persist(path)
-        .map_err(|error| format!("{}: {}", path.display(), error.error))?;
-    Ok(())
+    Ok(temp)
 }
