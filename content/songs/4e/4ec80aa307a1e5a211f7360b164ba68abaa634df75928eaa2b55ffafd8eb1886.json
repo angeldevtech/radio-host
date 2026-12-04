@@ -245,6 +245,222 @@
       "created_at": "2026-12-03T20:52:34Z",
       "created_by": "writer:songs-batch-06",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41SFSG7D7EX3ME3FNS",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Heathens» fue el primer sencillo del soundtrack de «Suicide Squad», en junio del dieciséis. Yo quiero mi propio escuadrón."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Dale. ¿Quién entra?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Tú, ella y yo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿A hacer qué?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "A llegar tarde."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Ese escuadrón ya existe, che. Se llama este programa."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPDBDPKK5G6B5ZF54M3",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:callback"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41JRJ46QSM3QG7G0DD",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "En el video de «Heathens» meten a la banda en la prisión de «Suicide Squad». Terminó y a mí me quedó el cuerpo apretaíto."
+        },
+        {
+          "persona": "es_h1",
+          "text": "A mí me dio con pensar en la gente que desconfía de uno antes de oírlo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Mira quién se puso profundo."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Cinco minutos. No te acostumbres."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPDHT6R2ZQ6MA0RVFK4",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK417M2FXR9N9KETMYKC",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "First single off the «Suicide Squad» soundtrack, June twenty sixteen. Lead singles are tricky, you've got to set the tone for the whole lot."
+        },
+        {
+          "persona": "en_h2",
+          "text": "How you know?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "I'm always first one sent into the shop when we've all forgotten something."
+        },
+        {
+          "persona": "en_h2",
+          "text": "And you set the tone?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "I buy the wrong milk with enormous confidence."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPD2GHJT1938VD6AANF",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41K341PJ3PVP23SSQQ",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "The «Heathens» video got the band in that «Suicide Squad» prison. You wouldn't last an hour in there."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I'd be fine. You find who runs the kettle, you compliment their tattoo, you never take the last biscuit."
+        },
+        {
+          "persona": "en_h2",
+          "text": "[pause] Why she know that?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Girls' school."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4ec80aa307a1e5a211f7360b164ba68abaa634df75928eaa2b55ffafd8eb1886"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPDY77YPE37W4R3571M",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
     }
   ]
 }
