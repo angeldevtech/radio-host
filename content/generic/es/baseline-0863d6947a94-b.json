@@ -1,0 +1,1606 @@
+[
+  {
+    "id": "seg_01M8ZCZ4ZKB3KXB0G4AV68SVP5",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "«¿Tú gritas en el bungee?», me escriben. Falso. Yo no grito, yo interpreto. Salté en Orocovis con una balada completa en la garganta, afinada, con vibrato en cada rebote. Cuando paré de brincar, los instructores estaban en silencio, limpiándose un ojo. Me dejaron guindando. Dicen que no me suben hasta que termine la segunda estrofa, y yo no me la sé.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:sports",
+      "seed:extreme-sports-screamer/call_in"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZKQ6GVTYD8SDXS9GMY",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Tu entrevista de alitas picantes, ahora en tu cocina. Te mandamos un conductor muy serio y salsas numeradas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Yo lo pedí. Llegó con cartulinas y cara de investigador."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y aguantaste las diez?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con la primera ya estaba llorando, soplando y confesando."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Re picante, entonces."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Era kétchup. El muchacho se equivocó de frasco."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y por qué llorabas?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Porque me preguntó por mi primer perro. Le di hasta la clave del banco."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:pop_culture",
+      "seed:talk-show-games/fake_ad"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZKV6NE02DXPZ4CZVFV",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Argentino, tu aspiradora robot ya aprendió tu rutina."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Es inteligentísima. Se adapta."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Arranca a las dos de la tarde, se mete debajo del sofá y no sale hasta que alguien pida comida."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Está pensando. Es un proceso creativo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ayer pidió empanadas desde la aplicación."
+      },
+      {
+        "persona": "es_h2",
+        "text": "La tuya persigue al perro del vecino y lo regaña por la ventana."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Exacto. Alguien tiene que poner orden en esta urbanización, y ella tiene vocación."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:tech_internet",
+      "seed:robot-vacuum-stuck/roast"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZKZ9VP3Y93WKPCT2QM",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "De chamaquito, el barbero me ponía una tabla en la silla pa' que alcanzara el espejo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y te daban un chupetín si no llorabas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "«Un chin arriba», decía mi pai, y yo salía como un coco."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Qué época. ¿Seguís yendo al mismo señor?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "El mismo. Todavía me pone la tabla."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Boricua, medís más que la puerta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Es la única forma de que me trate bonito. Me siento arriba, doblado, con el chupetín."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y el corte?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Un coco brutal. Como siempre."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:everyday",
+      "seed:just-a-little-off-the-top/nostalgia"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZKHSG72JQ4H6GRJGES",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "¿Tu casita de «Minecraft» no sobrevive una noche? Seguro Bloque tiene tres planes. Plan Tierra: te ponemos una puerta. Plan Piedra: puerta, antorchas y una ventana re piola. Y el Plan Diamante, el de verdad: sacamos del grupo al amigo que construye «sin querer» una torre de explosivos al lado de tu cama. Pagalo en cuotas. Yo ofrecí pagar el doble, porque el amigo soy yo y quiero volver.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:anime_games",
+      "seed:minecraft-first-build/ranking"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZKM04HC7BGM35TMY15",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Llamada a todo ruido, che: «¡Ahí viene, ahí viene, no corten!». Lleva así cuarenta minutos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Habla claro, eso es una subida brutal. ¿Qué DJ es?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "No dice. Solo que cada vez gira más rápido."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Me tripea. Pregúntale si ya tiene las manos arriba."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Las dos, y está en calzoncillos en la cocina."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ay, bendito. Que me deje oír bien."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará... eso no es un drop."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Es la lavadora centrifugando."
+      },
+      {
+        "persona": "es_h2",
+        "text": "No le digamos. Se le ve re feliz."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:music_talk",
+      "seed:waiting-for-the-drop/call_in"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZKD9DZYDMK0XZ2APJE",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Escoge tatuaje: la letra de tu temón favorito o la cara de tu perro."
+      },
+      {
+        "persona": "es_h1",
+        "text": "La cara del perro, que no tiene ortografía."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Seguro? Tu perro pone cara de juez."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Esa cara es la que más yo respeto."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues consulté a un experto: el tatuador de la esquina."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Qué recomendó el maestro?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que te hagas la letra. El perro ya vio el boceto, pidió no salir y trajo abogado."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:booth_banter",
+      "seed:almost-tattoo/would_you_rather"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM0CAZMWXRER3D82Q8",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "«Cambio, cambio, ¿me copias?». Así me explica una oyente que compró walkie-talkies pa' hablar con su pana, bien «Stranger Things». Primera noche, alguien contestó. Le contó to': el ex, el flequillo, la deuda del salón. Ayer su pana le preguntó cuándo estrenan las radios. Resulta que la que contesta es un camionero de Ponce, y ya le está recomendando que no vuelva con ese muchacho.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:cinema_tv",
+      "seed:stranger-things-eighties/fake_ad"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM7VJYVP45M7DPNKK6",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Les confieso, corillo: el lunes y el martes mandé un robot a hacer mi turno."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Con razón llegaste a tiempo dos días corridos."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y no interrumpió a nadie, ni habló de sus tenis. Una joya."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Eso no es ser joya. Eso es no tener personalidad."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Votamos anoche. Se queda con tu micrófono."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y yo qué hago?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Vos sos el repuesto. Cuando él se canse, te prendemos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[sighs] Por lo menos el robot me va a extrañar."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Preguntó quién eras."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:hypothetical",
+      "seed:robot-replaces-a-host/confession"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMMN3PDGVEA929R7XP",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Elegí en el todo incluido: cinco platos chiquitos o uno solo, pero gigante."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Cinco. Uno en cada mano, dos en los antebrazos y el quinto en la cabeza."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y la bebida?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "La amarro a la pulsera."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Cómo caminás así?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Despacito, haciendo equilibrio, saludando con las cejas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Re circense."
+      },
+      {
+        "persona": "es_h1",
+        "text": "El hotel me vio y me puso en el show de las nueve."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Ya cobrás?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Me pagan en postres. Tengo que equilibrarlos también."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:all-inclusive-buffet/would_you_rather"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMM7PNAKZ8QZPH48AK",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Tú no tienes cargador, argentino. Tienes un mapa mental de enchufes ajenos."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Es conocimiento del territorio."
+      },
+      {
+        "persona": "es_h3",
+        "text": "La panadería, la farmacia, el baño del cine y el de la oficina de correos."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Ese de correos carga una locura."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y en mi casa usaste el del microondas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Estaba desocupado."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Estaba cocinando mi arroz, argentino."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Un momento nomás, para subir de dos a ocho."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Lo dejaste desconectado el viernes. Hoy es jueves, y ese arroz ya pidió vecindad."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:phone-at-two-percent/roast"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMSKPGJEZ9B9GB23C4",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "La celebración de gol del argentino dura más que el partido. Mete uno en el parque, besa un escudo que no tiene, hace el avión, saluda al público de un señor paseando un perro, se arrodilla y posa pa' una foto que nadie está tomando. Ayer, cuando terminó, el otro equipo ya había metido seis, se había bañado, y él seguía agradeciéndole al césped, con la voz quebrada.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:sports",
+      "seed:goal-celebrations/roast"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMVYCW6Z59XECVTEQ6",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Argentino, escucha mi tiradera: tú cambias el canal como cambias de opinión."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Fría. La mía: vos ni sabés dónde está el volumen."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Eso es golpe bajo. Tus barras tienen señal de dos rayitas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Las tuyas vienen con subtítulos para que se entiendan."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Diablo! ¿Quién decide?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Mandemos las dos al chat del edificio."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Contestó doña Elba. Dice que las dos son flojas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y quién se queda el control?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Ella. Bajó, lo recogió y puso la novela."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:pop_culture",
+      "seed:beef-diss-tracks/roast"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMCH988ZTH0231BTBA",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Compartir la clave de las series es una tradición y hay que protegerla."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ya la plataforma pide que to's vivan en la misma casa."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Perfecto. Ya estoy resolviendo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Habla claro. ¿Resolviendo cómo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Hice la valija. Me mudo el sábado."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Argentino, la cuenta es de la compañera de apartamento de la ex de un primo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Re buena gente. Ya me dijo que el sofá no."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y dónde vas a dormir?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "En la sección «Continuar viendo»."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:tech_internet",
+      "seed:password-sharing-chain/hot_take"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMW3F8QDHY6F8JAT6H",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Noticia comercial: abrió el Examen «Escucho de To'», pa' comprobar si es verdad."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Le ponemos bachata, cumbia, metal, jazz y un tema de flauta."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y anotamos cada vez que dice «bueno, menos esto»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Hay resultados?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "De cada diez que escuchan de to', once se saltan la flauta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Cómo que once?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Uno que ni estaba haciendo el examen pidió que la quitaran desde el estacionamiento."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Ese fui yo. Y la flauta me debe una disculpa."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:music_talk",
+      "seed:everything-except/mock_news"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM7S2YCJAMWP8YVEH7",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Defiendo los mensajes raros de la cabina, pero hay categorías. El que propone casamiento quiere atención, re entendible. El que pide receta quiere charla, joya. Y el que pide la clave del wifi es el único honesto: quiere wifi. Se la di. Ahora está acampando en la vereda de la emisora con una silla, un cargador y un ventilador, y me escribe que el router le queda lejos.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:booth_banter",
+      "seed:fan-mail-and-dms/hot_take"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMG8MD1TWHECNE4PYB",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Última hora: un jugador de botones al azar ganó el torneo municipal de «Street Fighter»."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Informan que el estilo fue impredecible: ningún golpe se repitió."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los expertos analizan la repetición cuadro por cuadro."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y qué descubrieron?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Que estaba buscando el botón de pausa."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Pa' qué quería pausar?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Tenía que ir al baño desde la primera ronda."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Se confirma: lleva el trofeo y la misma urgencia."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:anime_games",
+      "seed:street-fighter-button-mashing/mock_news"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMD0FQ02Q5FNM0PZHJ",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Ranking de claves de wifi en casa ajena. Tercera: la del papelito en el router, con cuarenta caracteres."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con una letra que parece número. Brutal."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Segunda: el nombre del perro, pero con signos y una arroba en la mitad."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Hay que preguntarle al perro. ¿Y la primera?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "La que no existe. Te la dictan seria, la escribís cuatro veces y nunca entra."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Cómo que no existe?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "El router está desenchufado desde agosto. Nadie quería decirlo, por respeto."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:relatives-wifi-password/ranking"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMKXSS4X2S430MPVE6",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h3",
+    "lang": "es-419",
+    "text": "Llama un muchacho que en el dos mil nueve se puso en fila pa' ver la secuela de «Avatar» antes que nadie, con su silla playera. Trece años en el lobby, mi gente. Entró de visitante, lo contrataron, subió a gerente, se casó con la de las palomitas. Llegó el dos mil veintidós, se estrenó la segunda, to' el cine aplaudiendo. ¿Qué le pareció? No la vio. Le tocaba cerrar caja.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "«Avatar» se estrenó en 2009 y su primera secuela, «Avatar: The Way of Water», en 2022.",
+        "category": "release",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avatar:_The_Way_of_Water"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:skit",
+      "topic:cinema_tv",
+      "seed:avatar-thirteen-years/call_in"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMAGZFM90CGZ81MMAE",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Mi teoría: si un marciano pide una canción de los humanos, no le mandes la mejor. Mándale la que lo haga irse."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Una estrategia re militar. ¿Cuál?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Ya la probé: le puse mi alarma del lunes."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y qué hizo el visitante?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Estiró un tentáculo, apretó «posponer» y se acomodó."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Es de los nuestros, che."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Lleva siete posposiciones. La nave llega tarde a la invasión."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:hypothetical",
+      "seed:alien-asks-for-one-song/hot_take"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMDE5HGWMG5K5TMEZE",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "La parada de cuarenta y cinco minutos en la gasolinera es cultura, no pérdida de tiempo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Qué hacés tanto ahí adentro?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Estudio las papitas, saludo al cajero, comparo bebidas, uso el baño y pido un café."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Impresionante itinerario. ¿Y la nafta?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "La gasolina es un detalle secundario."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Boricua, estamos parados en la autopista."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Con razón me sentí tan libre sin el tanque."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:gas-station-stop/hot_take"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM2BEJXJWSEP1BR4FZ",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h1",
+    "lang": "es-419",
+    "text": "¡Feliz cumpleaños! Llegó la Vela Eterna: soplas, vuelve; soplas, vuelve. La estrenamos con una compañera de oficina. Tres semanas de fiesta, el bizcocho ya es patrimonio y la gente trae regalo en turnos. Llamé a un bombero experto pa' que la apagara. Llegó, la miró en silencio, respiró hondo, cerró los ojos [pause] y pidió un deseo. Ahora el cumpleaños es de él.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:booth_banter",
+      "seed:birthday-candle-wont-die/mock_news"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM9DN8P17DQHDDYRVP",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Escoge Mundial dos mil treinta: ver la inauguración en Montevideo o la final por allá, al otro lado del charco."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los dos. En el medio tiempo salgo de Uruguay y llego pa'l pitazo en Marruecos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿En qué vas a llegar?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "En guagua."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Hay un océano entre un sitio y otro."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Pues la guagua va a dar la vuelta larga."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y cuánto se tarda?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Hasta el próximo Mundial. Salimos hoy pa' no perdernos nada."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [
+      {
+        "claim": "El Mundial de 2030 tendrá como sedes principales a España, Portugal y Marruecos, con partidos conmemorativos del centenario en Uruguay, Argentina y Paraguay.",
+        "category": "event",
+        "volatile": true,
+        "sources": [
+          "https://en.wikipedia.org/wiki/2030_FIFA_World_Cup"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": "2030-07-22T00:00:00Z",
+    "max_plays": null,
+    "tags": [
+      "format:call_in",
+      "topic:sports",
+      "seed:world-cup-2030-three-continents/would_you_rather"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMJJR44N5D71WY3E78",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Fandoms que no se molestan ni en broma. Tercero: los Swifties, que llevan cuentas con fechas."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Con fecha, hora y captura. Segundo: ARMY, que se organiza en un minuto."
+      },
+      {
+        "persona": "es_h1",
+        "text": "En treinta segundos. ¿Y el primero?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Las señoras que apoyan al señor de las empanadillas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Diablo. ¿Tan fuertes son?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Dije al aire que ayer estaban tibias."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y qué pasó?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Hay cuatro doñas en la puerta con la sartén, y una trajo termómetro."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:pop_culture",
+      "seed:fandom-armies/ranking"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMHBFANRH0CYBQ2RJ5",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Elegí reloj: el que te pide que te pares o el que te pide que te sientes. Agarré el de sentarse, re inteligente. Me senté, felicitaciones. A la media hora: «Sentate más». Me bajé a un banquito. «Más». Al piso. «Más». Me acosté, loco, y sigue vibrando. Ayer bajé al sótano del edificio. Estoy negociando con el de mantenimiento si hay un pozo, porque no quiero perder la racha.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:tech_internet",
+      "seed:smartwatch-stand-up/would_you_rather"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM157JC9FPPYQF51YQ",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Elegí: que te canten diez mozos, o el cocinero solo, mirándote fijo, sin aplaudir."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los diez mozos, pa' poder pararme y cantar más duro que ellos."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Es tu cumpleaños, boricua."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con más razón. ¿Quién canta mi canción mejor que yo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Casi todos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "La semana pasada les robé el coro y la mesa del fondo me tiró propina."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y los mozos?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Ofendidos. El sábado me contrataron pa' cantarle a otros, y a esos yo les subo un tono."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:everyday",
+      "seed:restaurant-birthday-song/would_you_rather"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMQ559QNNJGQRDF1TV",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Última hora: dos locutores llevan tres horas señalándose, cada cual jurando que él dijo «temón» primero."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Informan que ninguno baja el dedo, por principio."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Testigos aseguran que ya comen con la otra mano."
+      },
+      {
+        "persona": "es_h2",
+        "text": "La compañera ofreció revisar la grabación."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los dos acusados la rechazaron sin bajar el brazo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "A esta hora vino el municipio."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Y nos instaló en la esquina de la emisora como flechas de desvío."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pagan por hora, che. No pienso ceder."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:cinema_tv",
+      "seed:spider-man-pointing/mock_news"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM0Y06D4AD404D49H1",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h2",
+        "text": "Boletín desde Bangkok: el valiente de la comida callejera probó su primer grillo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¡Brutal! ¿Y qué dijo el aventurero?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Yo estoy aquí, testigo: lo masticó con cara de héroe."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Informan que pidió una segunda ración."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará, hay corrección. Eso no era grillo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Eran maníes con salsa oscura."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y el grillo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Está sentado en su hombro desde el mercado."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Última hora: el caballero acaba de mirarlo y soltó un grito de ocho segundos."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:food_travel",
+      "seed:street-food-courage/mock_news"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMZCD98N8F8G8M0V45",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Me hago cargo: le vendí a un productor un remake de «Karate Kid» para que me laven el auto gratis. «Encerar, pulir», ya está el guion. Le defendí cada escena, re apasionado: el alumno tiene que sufrir, el auto es el camino. Le encantó tanto que me eligió de protagonista. Llevo cuatro meses encerando el auto del productor, a lo largo de su calle, y todavía no filmamos nada.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [
+      {
+        "claim": "En «The Karate Kid», de 1984, el primer día de entrenamiento de Daniel consiste en encerar los autos del señor Miyagi.",
+        "category": "film-tv",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Karate_Kid"
+        ],
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:riff",
+      "topic:pop_culture",
+      "seed:pitch-a-reboot/confession"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMG86TYEXTJZNS06MD",
+    "kind": "bit",
+    "station": "es",
+    "persona": "es_h2",
+    "lang": "es-419",
+    "text": "Simulador de Sesión con Bizarrap, para que sepas si sobrevivís en la silla. Prueba uno: rimar con «colectivo» sin trabarte. Prueba dos: mirar a la cámara con gafas sin tentarte. Y la tres, la más brava: que la silla giratoria no dé la vuelta entera en mitad de la barra. Yo la fallé. Hice cuatro vueltas, grabé el estribillo mirando la pared y el pibe de atrás la sacó como remix.",
+    "turns": null,
+    "targets": {
+      "tracks": [],
+      "slot": null
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:fake_ad",
+      "topic:music_talk",
+      "seed:bizarrap-session-request/ranking"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZMJABDJ3G1T2XFD0WC",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h3",
+        "text": "Los audífonos en la playa son un delito. El mar es social."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Yo escucho el mar con los audífonos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "El mar está ahí, a tres pasos. Mojándote los pies."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Suena muy fuerte. Le bajé."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ay, no. ¿Y qué estás oyendo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Un audio de playa, bien grabadito, con gaviotas."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y las gaviotas de verdad?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Se llevaron mi sándwich mientras escuchaba las de mentira."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:music_talk",
+      "seed:speaker-at-the-beach/hot_take"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  },
+  {
+    "id": "seg_01M8ZCZ4ZM75XVBWD82D1V3FG6",
+    "kind": "dialogue",
+    "station": "es",
+    "persona": null,
+    "lang": "es-419",
+    "text": null,
+    "turns": [
+      {
+        "persona": "es_h1",
+        "text": "Cambiarle la vida a LeBron un día es trampa: te toca levantarte a las cinco a entrenar."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Igual lo hago, por la cama. Seguro tiene cuatro metros."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y él en la tuya?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Me da lo mismo. Que se acomode."
+      },
+      {
+        "persona": "es_h1",
+        "text": "A las cinco despierta en tu monoambiente, doblado, con el pie en la nevera."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y se va a encontrar mi cuota atrasada pegada en la puerta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Qué hace?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "La paga. Por eso lo quiero, boricua. Un día me alcanza y sobra."
+      }
+    ],
+    "targets": {
+      "tracks": [],
+      "slot": "dialogue"
+    },
+    "facts": [],
+    "confidence": "high",
+    "status": "draft",
+    "expires_at": null,
+    "max_plays": null,
+    "tags": [
+      "format:exchange",
+      "topic:hypothetical",
+      "seed:swap-lives-with-a-star/hot_take"
+    ],
+    "created_at": "2026-12-04T02:08:40.9472044Z",
+    "created_by": "routine:station-baseline",
+    "supersedes": null
+  }
+]
