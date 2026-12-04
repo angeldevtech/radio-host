@@ -313,6 +313,332 @@
       "created_at": "2026-12-03T20:54:58Z",
       "created_by": "writer:songs-batch-06",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41T3QQGJDC2P2TWPHQ",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Billie Jean» está en «Number Ones», la recopilación del dos mil tres. Ahí me siento identificado. Yo soy un número uno."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿En qué?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "En lo mío. Pregunta por ahí."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Pregunté. Eres el número uno que to' tus ex tienen bloqueado."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPDNDQNYS8T5C6P1R3Y",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41VCRTK58MDGTAV844",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Michael reveló el moonwalk cantando esta en Motown Veinticinco. Lo intenté recién. Me salió perfecto, pero para adelante."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Eso se llama caminar."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Con intención."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Cuál intención?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "[pause] Llegar a la heladera."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPD93QTYMY51MMPC1GT",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41PEZJM934R10748Q9",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "El bajo de «Billie Jean» lo toca Louis Johnson. Ese bajo camina con más seguridad que to' el que yo conozco."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo me lo sé."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo me lo sé con los ojos cerra'os."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo dormido."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Ustedes lo tararean. Y los dos en la nota equivocada."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YV0QFE7X46YQV6B84PHMM7",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK4135RQJZTGTQQ6K22F",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Michael Jackson's «Billie Jean», which went on «Number Ones» in two thousand three. If I did a compilation it'd be «Number Fours»."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Fours?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Fourth on sports day. Fourth choice for karaoke."
+        },
+        {
+          "persona": "en_h2",
+          "text": "There's only three of us."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And yet."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPDH4CYK2DE1DQ00ENN",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41SQVHD9N6XY1Y20SN",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Michael unveiled that moonwalk doing this on «Motown Twenty-Five». That's how I leave parties now."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Smooth."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Backwards, facing the host, holding a plate. Look like I'm still arriving."
+        },
+        {
+          "persona": "en_h3",
+          "text": "With their telly under your arm?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Then I'm delivering it."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YTWAPDCTPHXY1WNF4PRBTV",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZEAK41AHRJGWAN0FFXNEW8",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Louis Johnson on bass. That line. Don't talk over it."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I was gon' say something real nice."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Say it after."
+        },
+        {
+          "persona": "en_h3",
+          "text": "[whispers] He's actually emotional."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Man made four strings sound like somebody's walking up. Yeah. I'm good now."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:af4364b8a3f757b5169cd4ed4e94830281c5e3d038d8d83d5c0638f96384be49"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YV0QFEVFRXNBGEEG4G8YJQ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-04T02:32:24.4486767Z",
+      "created_by": "agent:song-dialogues-b06",
+      "supersedes": null
     }
   ]
 }
