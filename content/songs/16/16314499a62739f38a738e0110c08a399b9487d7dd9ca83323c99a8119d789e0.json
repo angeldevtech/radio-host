@@ -1,0 +1,250 @@
+{
+  "track": {
+    "key": "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0",
+    "artists": [
+      "Katy Perry"
+    ],
+    "title": "I Kissed A Girl",
+    "album": "I Kissed A Girl (3-Track)",
+    "year": 2008,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M8ZBYH2DSWM8FRZJBC0ZY31Q",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Katy Perry con «I Kissed a Girl». A ese corito le basta una vuelta pa' sacarte el secreto que ibas a contar bajito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2DHTVYCJ8HR2MMA8WD",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Esa fue Katy Perry. Lo chiquito que iba a ser el chisme antes de que entrara esa batería.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2D14M56G5RWW62N3G3",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si tenés ganas de volver a esa Katy, buscá «One of the Boys». «I Kissed a Girl» salió de sencillo de ese disco en el dos mil ocho. Qué manera de abrir la charla.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "I Kissed a Girl was a 2008 single from Katy Perry's One of the Boys.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=usvTbqTHwyw",
+            "https://music.apple.com/us/album/i-kissed-a-girl-single/716036033",
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-01-31.pdf#page=22"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2DS6NYASHE3593JWYV",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Katy también escribió en «I Kissed a Girl». Yo quiero saber la cara que puso el resto del cuarto cuando les cantó el corito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Katy Perry has a writing credit alongside Cathy Dennis, Max Martin and Lukasz Gottwald on I Kissed a Girl.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=usvTbqTHwyw"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2DZ9YNDSFG6Y6GBZSC",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Katy Perry, «I Kissed a Girl». That hook ain't waiting for the room to quiet down first.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2DW2EWT01TX4SXKWSH",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That was Katy. Played it low. Still felt like the whole room heard the confession.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2D6ZFQD9JV9P995AWW",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "If you want that particular era of Katy, «I Kissed a Girl» was the first single off «One of the Boys» in oh-eight. Quite an opening line, really.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "I Kissed a Girl was a 2008 single from Katy Perry's One of the Boys.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=usvTbqTHwyw",
+            "https://music.apple.com/us/album/i-kissed-a-girl-single/716036033",
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2009/BB-2009-01-31.pdf#page=22"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M8ZBYH2DK6DJ5KNPPXZB1NPT",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Katy helped write that one. I respect anybody who can read the room and still decide to sing that part louder.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Katy Perry has a writing credit alongside Cathy Dennis, Max Martin and Lukasz Gottwald on I Kissed a Girl.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=usvTbqTHwyw"
+          ],
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T01:50:51Z",
+      "created_by": "writer:songs-batch-09",
+      "supersedes": null
+    }
+  ]
+}
