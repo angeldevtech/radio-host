@@ -58,7 +58,9 @@ worktree and content rules.
    assignment tags verbatim. Keep fiction out of the fact list, verify and
    source factual claims, and copy the assignment's `topic.expires_at` (if
    any) into the script's `expires_at`. Date out other fast-aging topics the
-   same way. Exclude politics, religion, tragedies and defamation. Keep
+   same way. Exclude politics and religion, and never state made-up claims about real
+   people as fact. Everything else is fair game: dark humour, drugs, sex and
+   explicit language included. Keep
    signatures sparse and within persona caps.
 5. Check what the music line assumes. A neutral slot must work with any
    adjacent record. Preserve assigned genre and tempo constraints, and add
