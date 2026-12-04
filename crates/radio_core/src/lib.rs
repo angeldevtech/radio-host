@@ -1,6 +1,7 @@
 pub mod baseline;
 pub mod catalog;
 pub mod coverage;
+pub mod dialogue;
 pub mod identity;
 pub mod model;
 pub mod render_cache;

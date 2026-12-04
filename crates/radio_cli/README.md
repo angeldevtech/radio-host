@@ -30,6 +30,10 @@ without regenerating coverage.
 
 ## Import scripts
 
+`radio validate` checks active scripts against the
+[host veto lists](../../agents/hosts/vetoed.json) and rejects unknown
+[`payoff:` tags](../../docs/specs/content-schema.md#segment).
+
 ```powershell
 radio import-script lead-in.txt --station en --track <track-key> --kind dialogue --placement intro --json
 radio import-script reaction.json --station es --artist "Example Artist" --title "Example Song" --json

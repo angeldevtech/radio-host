@@ -7,6 +7,7 @@ use time::{
 
 use crate::baseline::{self, BaselineConfig, TopicBank};
 use crate::coverage::{Counts, MAX_TRACK_SEGMENTS, eligible_stations};
+use crate::dialogue::{PAYOFFS, vetoed_phrases};
 use crate::identity::override_filename;
 use crate::model::{
     Confidence, IdentityOverride, Kind, LibraryManifest, MetadataSource, NewsInterests, Persona,
@@ -484,6 +485,19 @@ fn validate_segment(
     personas: &BTreeMap<&str, &Persona>,
     output: &mut Vec<Diagnostic>,
 ) -> String {
+    for shape in segment
+        .tags
+        .iter()
+        .filter_map(|tag| tag.strip_prefix("payoff:"))
+    {
+        if !PAYOFFS.contains(&shape) {
+            at.error(
+                output,
+                "unknown_payoff",
+                format!("unknown payoff tag payoff:{shape}"),
+            );
+        }
+    }
     if let Some([min, max]) = segment.fits.as_ref().and_then(|fits| fits.energy)
         && (!valid_energy(min) || !valid_energy(max) || min > max)
     {
@@ -528,6 +542,16 @@ fn validate_segment(
         for persona in speakers {
             validate_persona(persona, segment, at, personas, output);
         }
+        for (index, turn) in turns.iter().enumerate() {
+            validate_vetoes(
+                segment,
+                at,
+                &turn.persona,
+                &turn.text,
+                Some(index + 1),
+                output,
+            );
+        }
         turns.iter().map(|turn| turn.text.as_str()).collect()
     } else {
         if segment.turns.is_some() {
@@ -539,6 +563,9 @@ fn validate_segment(
         }
         if let Some(persona) = &segment.persona {
             validate_persona(persona, segment, at, personas, output);
+            if let Some(text) = &segment.text {
+                validate_vetoes(segment, at, persona, text, None, output);
+            }
         } else {
             at.error(output, "missing_persona", "segment needs a persona");
         }
@@ -576,6 +603,27 @@ fn validate_segment(
         );
     }
     spoken
+}
+
+fn validate_vetoes(
+    segment: &Segment,
+    at: Location<'_>,
+    host: &str,
+    text: &str,
+    turn: Option<usize>,
+    output: &mut Vec<Diagnostic>,
+) {
+    if !matches!(segment.status, Status::Draft | Status::Approved) {
+        return;
+    }
+    for phrase in vetoed_phrases(host, text) {
+        let speaker = turn.map_or_else(|| host.to_owned(), |turn| format!("{host} (turn {turn})"));
+        at.error(
+            output,
+            "vetoed_phrase",
+            format!("{speaker} uses vetoed phrase {phrase:?}"),
+        );
+    }
 }
 
 fn validate_persona(

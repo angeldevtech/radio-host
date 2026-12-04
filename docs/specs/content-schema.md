@@ -139,6 +139,17 @@ superseded, removed, lowered to low confidence, or given a new check date,
 script and update the reference, revise the script, or retire it. Rejected and
 superseded scripts preserve their historical references.
 
+A `payoff:<shape>` tag classifies the ending. The supported shapes are
+`escalation`, `reversal`, `deadpan`, `literal`, `callback`, `self_own`,
+`pride`, `counter_roast`, `misunderstanding`, `expert`, `statistic`,
+`broken_list`, `topper`, `caught`, and `sincere`. Validation rejects other
+`payoff:` values.
+
+Draft and approved scripts must respect the speaking host's
+[veto list](../../agents/hosts/vetoed.json). Validation checks each spoken line
+for whole words and phrases, folding case and accents and ignoring delivery
+tags. This lexical check also flags matches in a title or a literal use.
+
 Use `release` for release dates, albums, and release context. Other song
 fact categories include `recording`, `chart`, `award`, `sample`, `cover`,
 `collaboration`, `film-tv`, `meaning`, and `anecdote`. News categories
