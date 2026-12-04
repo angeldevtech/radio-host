@@ -404,16 +404,24 @@
       "text": null,
       "turns": [
         {
+          "persona": "en_h2",
+          "text": "Laroi and Bieber, single from July twenty twenty-one. «Stay». Don't nobody get up."
+        },
+        {
           "persona": "en_h3",
-          "text": "Laroi and Bieber put this single out in July twenty twenty-one. It's called «Stay», and it's in a terrible hurry."
+          "text": "I really need the loo."
         },
         {
           "persona": "en_h2",
-          "text": "Wants you to stay. Fast."
+          "text": "Title."
         },
         {
           "persona": "en_h3",
-          "text": "That's me having people round, then checking the time while they take their coats off."
+          "text": "It's a song, it isn't a court order."
+        },
+        {
+          "persona": "en_h2",
+          "text": "[pause] Sit."
         }
       ],
       "targets": {
@@ -436,7 +444,7 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "payoff:self_own"
+        "payoff:deadpan"
       ],
       "created_at": "2026-12-04T01:57:46.7555553Z",
       "created_by": "writer:song-dialogues-b04",
