@@ -365,11 +365,11 @@ fn config_errors(config: &BaselineConfig, bank: Option<&TopicBank>) -> Vec<&'sta
     }
     if config.flavors.is_empty()
         || config.flavors.iter().any(|value| value.trim().is_empty())
-        || !["politics", "religion", "defamation"]
+        || !["politics", "religion", "tragedies", "defamation"]
             .iter()
             .all(|word| config.deny_topics.iter().any(|value| value == word))
     {
-        errors.push("provide station flavor and deny politics, religion and defamation");
+        errors.push("provide station flavor and deny politics, religion, tragedies and defamation");
     }
     errors
 }
