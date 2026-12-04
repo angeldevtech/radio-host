@@ -64,8 +64,8 @@ station language and confidence to `medium`. The importer generates a new
 ID and creation timestamp and sets `status` to `draft` for each script. It
 sets `created_by` from `--created-by` (default `import`).
 
-For several scripts or destinations, run `radio import-script scripts.txt`
-with a `---` line before each script:
+For several scripts or destinations, run `radio import-script scripts.txt`.
+Start each script with a `---` line.
 
 ```text
 ---
@@ -76,8 +76,10 @@ placement: intro
 payoff: deadpan
 uses_facts: 1
 hosts: h2, h1
-h2: Ready for the next record?
-h1: I put it on three minutes ago.
+h2: Gorillaz put out «Feel Good Inc.» as a single in May two thousand five.
+h1: That's when I said I'd clear out my watch list.
+h2: How's that going?
+h1: I made a second list.
 ---
 track: meta-v1:7011d911055c007425079af988a278941580002c3a4cbf0b577e89106ad66946
 station: en
@@ -86,8 +88,8 @@ placement: outro
 payoff: callback
 uses_facts: 1, 2
 hosts: h1, h3
-h1: That record picked up a songwriting prize.
-h3: I hope it remembered to thank the rest of the album.
+h1: That one dropped in oh-five and won a Grammy the next year.
+h3: Good. It had time to practise the acceptance speech.
 ```
 
 Use either `track` for an existing song key or `queue` for its one-based
