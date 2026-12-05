@@ -249,6 +249,214 @@
       "created_at": "2026-12-03T21:04:16Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGRECERYZE3V9MKF3FB",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "En el video, mientras Bruno baila, le van dibujando cosas alrededor. Hasta un carro."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Qué elegante."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Un match me mandó una foto igualita: él al lado de un carro dibujado."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Y no saliste?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "Claro que salí. El carro estaba lindísimo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:96be0f03e02ab458b39b8fa52b84c6b0469e53363178b841fb634b4974175db4"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQPTWVP5WNRJEX9QQSE",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGR25YQ98VDEA8NP8K1",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Bruno la puso en «24K Magic», del dieciséis, y en el diecinueve Rhino la metió en una recopilación."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Veinticuatro quilates. Yo me compré una cadena así a un tipo en un semáforo."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Y?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "El cuello verde me duró hasta la recopilación."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:96be0f03e02ab458b39b8fa52b84c6b0469e53363178b841fb634b4974175db4"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQPMB07SFD1Y3469F73",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGR7H80D2VTJN08SPDW",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Started on «Twenty-Four K Magic», twenty sixteen. Rhino put this audio back out on a comp in nineteen."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Imagine your best look getting reissued three years later. Mine was a mugshot."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Yeah. Seen the remaster. They fixed one eye."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:96be0f03e02ab458b39b8fa52b84c6b0469e53363178b841fb634b4974175db4"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQPXBK10Z0SH9Q1RH7Z",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGRQK2D79WMHB06ABH7",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "That video got little drawings popping up all around Bruno while he dance. Car and everything."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Did you actually watch it?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "I see that without the video."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Last Tuesday you saw a giraffe in a waistcoat."
+        },
+        {
+          "persona": "en_h1",
+          "text": "He was very polite."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:96be0f03e02ab458b39b8fa52b84c6b0469e53363178b841fb634b4974175db4"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQPHJ6EAY4WRV94S7SS",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }

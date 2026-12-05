@@ -319,6 +319,304 @@
       "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ941DZDKDDR5X3WW11CM",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "El video de «Young, Wild & Free» se filmó en un autocine en California."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Ahí la película no la ve nadie."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Vidrio empañao y uno buscando el freno de mano."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Lo encontré una vez, loco. No era el freno."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBG989MXBJFWR7HC4ZFEED",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ941B0SQ8WX21YD3DFZW",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Esta fue el primer sencillo de la banda sonora de «Mac and Devin Go to High School», en el once."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y tú viste la película?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Tres veces."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿De qué trata?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ni idea. Pero me reí cantidá y se me acabaron dos bolsas de papitas."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145BGVD036RNJYQRRDBQ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ9410MJNX3FXNEQDPJDR",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Los Smeezingtons produjeron el tema, y Bruno Mars, que es del equipo, canta el coro."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Canta y encima cobra por la pista. Yo podría hacer lo mismo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú cantas y la gente cobra por quedarse."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145BXW94X775F765KAXE",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942APEDFGDZAZ4QS9XT",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "This video got shot at a drive-in out in California."
+        },
+        {
+          "persona": "en_h3",
+          "text": "In England a drive-in is a McDonald's car park and a grown man weeping into a dip pot."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Same ticket price?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Worse. You have to talk to him."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBG989G75QTK588TB0QJEQ",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942QK44ZA7J08W8NYES",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "That was the lead single off the «Mac and Devin Go to High School» soundtrack, twenty eleven."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You seen the movie?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "I took the whole course. Attendance, zero. Homework, eaten. Snacks, valedictorian."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145B55K6HF9KF20DD2RS",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942FSEQ55BX7AD2XK2Z",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "The Smeezingtons produced that, and Bruno Mars, who's one of them, sang the hook."
+        },
+        {
+          "persona": "en_h1",
+          "text": "So the man hired himself."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And presumably had to chase himself for payment."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6b61fb4ce6f09c80de6e55ba967cdfc781c97b1766ca3bafdc5f7bca13c64da2"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145BN9K2NH5KBF1SX7AM",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }

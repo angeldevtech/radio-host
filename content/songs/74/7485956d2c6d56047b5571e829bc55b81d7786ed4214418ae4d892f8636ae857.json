@@ -244,6 +244,206 @@
       "created_at": "2026-12-03T21:04:16Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGRW29SRH1DJSTRTXV1",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Arcángel y Benito, single del treinta de noviembre del veintidós. Si la vas a brincar, calienta las rodillas."
+        },
+        {
+          "persona": "es_h3",
+          "text": "A ti ya te sonaron esta mañana."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Bajando de una cama ajena."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Bajando por la ventana, que no es lo mismo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQR9MGM3XRF2CZ75113",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGR5W2HPRJ955KYQ93Y",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Esa la producen MAG y JULiA LEWiS."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Julia? Yo salí con una Julia que me bloqueó hasta del banco."
+        },
+        {
+          "persona": "es_h3",
+          "text": "No es esa Julia."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Qué bueno, porque a la mía le debo trescientos."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQR19JZ18T8CCNXHCWT",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:misunderstanding"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGRFRA0MGEYHHYH2Z7V",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Rimas dropped this November thirtieth, twenty twenty-two. Arcángel put it on «SR. SANTOS»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Mister Santos. Man sold me a watch out his trunk last week."
+        },
+        {
+          "persona": "en_h2",
+          "text": "That ain't him."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Then who I been calling Arcángel all week?"
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQRBYX0KKDYXVCRXAQE",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:misunderstanding"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEEGR1CE5CGSFJG8KMWM6",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "MAG and JULiA LEWiS produced that, and the capitals in her name go absolutely wherever they like."
+        },
+        {
+          "persona": "en_h2",
+          "text": "That's style."
+        },
+        {
+          "persona": "en_h3",
+          "text": "My texts after four tequilas have the exact same style. Two people have asked who my designer is."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:7485956d2c6d56047b5571e829bc55b81d7786ed4214418ae4d892f8636ae857"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVHRQRDYAH6NRGX6K6H2KZ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-05T19:21:11.4477411Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }

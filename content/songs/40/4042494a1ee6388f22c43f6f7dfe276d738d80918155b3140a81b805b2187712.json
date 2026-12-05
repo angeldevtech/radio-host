@@ -245,6 +245,214 @@
       "created_at": "2026-12-03T21:06:49Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5JHNP6CZGRSC8GBPNK",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "La letra de «Mañana» arranca con ganas de volver a ver a alguien."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Eso es recaída, che."
+        },
+        {
+          "persona": "es_h1",
+          "text": "No es recaída si esta vez voy con protección."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Con condón?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Con un pana que me quite el celular y las llaves."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR1HZ77S0BABJJCK0VD",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5JPV9AW1N8KKPJ7ZZE",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "«Mañana» es la ocho de «DATA», el disco de Tainy."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Estadística de cabina: en la canción ocho de la noche ya estás borracho o enamorado."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Y vos?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "En el cien por ciento de los casos, las dos."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Y una vez con tatuaje."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR1DD5R23PKMVAJZ88J",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:statistic"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5JABQPFVD7AZKT6V26",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«mañana» open with wanting to see somebody again and rolling past they crib."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Everybody got doorbell cameras now."
+        },
+        {
+          "persona": "en_h1",
+          "text": "So your whole heartbreak got footage."
+        },
+        {
+          "persona": "en_h3",
+          "text": "There's eleven minutes of me on a stranger's phone. He's added music."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR1ZRCBPAH8WQ0X8PV1",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5K5746W0HAZDH60BPW",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«mañana». Track eight on «DATA», twenty twenty-three."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Means tomorrow."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Man, I been saying that about the gym since twenty fifteen."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:4042494a1ee6388f22c43f6f7dfe276d738d80918155b3140a81b805b2187712"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR1P9YFM1XJ6RVMQSZS",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }
