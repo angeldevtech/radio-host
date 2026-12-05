@@ -1,0 +1,316 @@
+{
+  "track": {
+    "key": "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a",
+    "artists": [
+      "Bad Bunny"
+    ],
+    "title": "MONACO",
+    "album": "nadie sabe lo que va a pasar mañana",
+    "year": 2023,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M93TQWVB0Y1E98594453THPF",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Mónaco», Bad Bunny. Mira, me vas a ver abrir el menú con toda la calma del mundo. Si no tiene precios, me voy con la misma calma.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBN45H99J2Q3RQT2ZE",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Mónaco». Yo mientras suena me creo que me vienen a buscar en un Ferrari. Entonces miro el mapa y mi Uber todavía está dando vueltas en la esquina.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBAHVVBEZ1TY1AHQTG",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «Mónaco» en la dos de «Nadie Sabe Lo Que Va a Pasar Mañana», del veintitrés. Si arrancás ahí, te perdés el desahogo de la primera. Vos elegí con qué cara entrás.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MONACO ocupa la segunda pista de nadie sabe lo que va a pasar mañana, de 2023.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/un-preview/1710982865"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBV53S5ES6KRB1Y42C",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Ese francés que oyes en «Mónaco» es Charles Aznavour. Benito se trajo un canto de «Hier Encore». Yo venía a oír trap y terminé buscando cómo se escribe «Aznavour».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MONACO samplea Hier encore de Charles Aznavour.",
+          "category": "sample",
+          "volatile": false,
+          "sources": [
+            "https://www.nme.com/news/music/watch-bad-bunny-team-up-with-al-pacino-on-new-song-monaco-3515291"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBDER4SCV1NKVWXFCJ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "En el video de «Mónaco» Benito está comiendo con Al Pacino. Si yo estoy en esa mesa, al mesero le digo que lo que él pida. Al Pacino, no Benito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Al Pacino comparte una escena en un restaurante con Bad Bunny en el videoclip de MONACO.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://pitchfork.com/news/bad-bunny-dines-with-al-pacino-in-new-monaco-video-watch/",
+            "https://www.nme.com/news/music/watch-bad-bunny-team-up-with-al-pacino-on-new-song-monaco-3515291"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBRR19X004M1GE38QK",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Bad Bunny, «Monaco». I hear those strings and start walking like I got a table under a different name.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVB5MS9J7X630E6JSGB",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Monaco». Hear the strings come back in on «Monaco»? I always want to give the people in the back their own round of applause.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBHR136Z2HP357D505",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Monaco» sits second on Bad Bunny's twenty twenty-three album. You hear how fast it goes from him getting things off his chest to him straightening the jacket?",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MONACO ocupa la segunda pista de nadie sabe lo que va a pasar mañana, de 2023.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/un-preview/1710982865"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVB21D5SBZPF1F4AD0X",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That's Charles Aznavour you hear in «Monaco». They took a bit of «Hier Encore». I came for Bad Bunny and ended up trying to pronounce the title in the kitchen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "MONACO samplea Hier encore de Charles Aznavour.",
+          "category": "sample",
+          "volatile": false,
+          "sources": [
+            "https://www.nme.com/news/music/watch-bad-bunny-team-up-with-al-pacino-on-new-song-monaco-3515291"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQWVBT81CR9XWP96HH59Y",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Bad Bunny sits down with Al Pacino in the «Monaco» video. See, if that's my table, I'm letting Pacino handle it when they bring one check.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Al Pacino comparte una escena en un restaurante con Bad Bunny en el videoclip de MONACO.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://pitchfork.com/news/bad-bunny-dines-with-al-pacino-in-new-monaco-video-watch/",
+            "https://www.nme.com/news/music/watch-bad-bunny-team-up-with-al-pacino-on-new-song-monaco-3515291"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:26:21Z",
+      "created_by": "writer:songs-batch-14",
+      "supersedes": null
+    }
+  ]
+}
