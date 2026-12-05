@@ -1,5 +1,5 @@
 {
-  "en_h1": ["fam", "what it do", "what's crackin'", "what's crackin", "you dig", "grown folks music", "check his pulse", "homie", "homies", "the munchies", "baked"],
+  "en_h1": ["fam", "what it do", "what's crackin'", "what's crackin", "you dig", "grown folks music", "check his pulse", "homie", "homies"],
   "en_h2": [
     "say less",
     {
@@ -15,7 +15,7 @@
     {"phrase": "lush", "position": "standalone"},
     "so lush", "that's lush", "that is lush", "it's lush", "is lush", "sounds lush", "proper lush", "well lush", "really lush", "quite lush", "very lush", "bit lush", "how lush"
   ],
-  "es_h1": ["bocina", "bocinas", "pa'l carajo", "puñeta", "jodedera", "bicho", "bichote"],
+  "es_h1": ["bocina", "bocinas"],
   "es_h2": [
     "ni ahí", "ey, ey",
     {"phrase": "mandale", "except_followed_by": ["el", "la", "los", "las", "un", "una", "unos", "unas", "mi", "tu", "su", "este", "esta", "ese", "esa"]},
@@ -27,7 +27,7 @@
       "except_preceded_by": ["me", "te", "lo", "la", "los", "las", "nos", "se", "qué", "quién", "cuál", "dónde"]
     },
     {"phrase": "laburo", "accent_sensitive": true},
-    "la posta", "ni en pedo", "boludo"
+    "la posta"
   ],
   "es_h3": [
     "papi", "reina", "diosa", "preciosa", "bebesota", "jevito", "baddie", "coqueta",

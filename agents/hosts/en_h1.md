@@ -74,10 +74,11 @@ are listening-test hints. The configured speed is 1.0×.
 ### Do not use
 
 These are off the list as signature language. «Homeboy» has direct interview evidence.
-Save «hella» for a speaker or record with a Bay Area connection.
+Save «hella» for a speaker or record with a Bay Area connection. Weed words
+(«baked», «the munchies») are fine in a real weed joke, not as a filler tag.
 
 `fam`, `what it do`, `what's crackin'`, `what's crackin`, `you dig`, `grown folks
-music`, `check his pulse`, `homie`, `homies`, `the munchies`, `baked`.
+music`, `check his pulse`, `homie`, `homies`.
 
 ## Signature phrases and public moments
 

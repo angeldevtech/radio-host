@@ -13,8 +13,8 @@ Write for each host persona, without repeating within a slot:
   `late_night` (8), `morning` (8), `genre:<g>` (5 each for the owner's top 10
   genres in coverage.json), `decade:<d>` (5 each for 70s–20s).
 - `bit`: 20 original jokes, fake ads or absurd PSAs in the GTA-radio spirit
-  (for example: "si no sientes el ritmo, tómate el pulso"). Clearly fictional,
-  no real brands or real people as targets.
+  (for example: "si no sientes el ritmo, tómate el pulso"). Invented brands (no real
+  brands or slogans); comedic references to well-known public figures are fine.
 
 No facts needed (`facts: []`). Target 200–300 segments in total. Respect the
 length limits.

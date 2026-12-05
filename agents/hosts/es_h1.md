@@ -61,10 +61,10 @@ are listening-test hints. The configured speed is 1.0×.
 
 ### Do not use
 
-«Bocina» is the owner's rejected speaker word. The rest are off the writing list for
-their coarse or loaded senses. «Cabrón» is verified and belongs outside daily rotation.
+«Bocina» is the owner's rejected speaker word. Coarse words («cabrón», «puñeta», «pa'l
+carajo», «bicho», «jodedera») are allowed when they land; don't use them as filler.
 
-`bocina`, `bocinas`, `pa'l carajo`, `puñeta`, `jodedera`, `bicho`, `bichote`.
+`bocina`, `bocinas`.
 
 ## Signature phrases and public moments
 

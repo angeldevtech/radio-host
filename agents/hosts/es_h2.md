@@ -77,10 +77,11 @@ are listening-test hints. The configured speed is 1.0×.
 ### Do not use
 
 These are retired as booth cues or kept for research. Count «viste» as a tag and «la
-rompe» as praise when reviewing hits. The recorded «boludo» is coarse.
+rompe» as praise when reviewing hits. Coarse words («boludo», «ni en pedo», «la concha»)
+are allowed when they land; don't use them as filler.
 
 `ni ahí`, `ey, ey`, `mandale`, `mandále`, `de una`, `de toque`, `la rompe`, `romperla`,
-`bardo`, `viste`, `laburo`, `la posta`, `ni en pedo`, `boludo`.
+`bardo`, `viste`, `laburo`, `la posta`.
 
 ## Signature phrases and public moments
 
