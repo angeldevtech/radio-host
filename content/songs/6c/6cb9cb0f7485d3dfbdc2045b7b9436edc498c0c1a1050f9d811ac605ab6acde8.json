@@ -1,0 +1,315 @@
+{
+  "track": {
+    "key": "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8",
+    "artists": [
+      "Bad Bunny",
+      "Feid"
+    ],
+    "title": "PERRO NEGRO",
+    "album": "nadie sabe lo que va a pasar mañana",
+    "year": 2023,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M93V98718GG1MAA979BQNG7S",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ya viene «Perro Negro», con Feid y Benito. Si tú quieres mantener el misterio, no seas el primero en gritar el coro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V9871FEN2Q82YZX28ZK4Z",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Perro Negro». Yo iba pa' casa temprano. Ese dembow me sale más caro que salir con alguien que sí pide postre.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V9871W1C7AQ1B26GCAGE8",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si querés ir directo al perreo con Feid, buscá «Perro Negro». Está en «Nadie sabe lo que va a pasar mañana», el que Benito largó en octubre del veintitrés.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Perro Negro, de Bad Bunny y Feid, se publicó en nadie sabe lo que va a pasar mañana en octubre de 2023.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/nadie-sabe-lo-que-va-a-pasar-ma%C3%B1ana/1710982865"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V9871PSS1534J4GACM1J5",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Perro Negro» se llevó el Latin Grammy de reguetón en el veinticuatro. Qué fino decirlo así. Tú y yo sabemos pa' qué se pone eso bajito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Perro Negro ganó el Latin Grammy de 2024 a mejor interpretación reggaetón.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.latingrammy.com/en/awards/categories/best-reggaeton-performance/2024/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V9871GN8R48X4AYJTWWME",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Tú oyes «Perro Negro» y Benito te menciona a Belinda. ¿Después de ese shout out qué le vas a dar tú? ¿Un fueguito por mensaje?",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Perro Negro menciona a Belinda en la letra.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://elpais.com/mexico/gente/2025-08-26/pr-es-otra-cosa-belinda-perrea-y-hace-suya-la-residencia-de-bad-bunny.html"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V98717HMYWNZZ2Q73CE7Q",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Feid and Bad Bunny. «Perro Negro». Bass in your chest. Let the hips have the rest.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V987112624SMA38J1K42J",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Perro Negro». I think I've just agreed to go out. Best to tell me where before the next song.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V9871SP5FWW60JRGQ8BR5",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "If you digging through «Nadie sabe lo que va a pasar mañana» for the Feid cut, that's «Perro Negro». Benito put the album out in October twenty twenty-three.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Perro Negro, de Bad Bunny y Feid, se publicó en nadie sabe lo que va a pasar mañana en octubre de 2023.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/nadie-sabe-lo-que-va-a-pasar-ma%C3%B1ana/1710982865"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V98719M6TEPRN14S6YQ6X",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Perro Negro» got that twenty twenty-four Latin Grammy for reggaeton performance. Put the trophy down first. This one's for both hands.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Perro Negro ganó el Latin Grammy de 2024 a mejor interpretación reggaetón.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.latingrammy.com/en/awards/categories/best-reggaeton-performance/2024/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93V9871W5DJHSAFT3R95D7C",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Benito name-checks Belinda on «Perro Negro». Imagine hearing your name in that. I'd make everyone be quiet so I could pretend I hadn't noticed.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Perro Negro menciona a Belinda en la letra.",
+          "category": "meaning",
+          "volatile": false,
+          "sources": [
+            "https://elpais.com/mexico/gente/2025-08-26/pr-es-otra-cosa-belinda-perrea-y-hace-suya-la-residencia-de-bad-bunny.html"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:35:49Z",
+      "created_by": "writer:songs-batch-15",
+      "supersedes": null
+    }
+  ]
+}
