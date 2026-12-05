@@ -153,39 +153,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "El audio largo es un abuso. Un texto lo lees en dos segundos."
+        "text": "Enseña el chat con tu jefa: le mandaste la berenjena."
       },
       {
         "persona": "es_h1",
-        "text": "El texto es frío. Ayer me escribiste «okey». Con punto."
+        "text": "Estaba hablando de la cena."
       },
       {
         "persona": "es_h3",
-        "text": "Era un okey normal."
+        "text": "Berenjena, gotitas y un señor en el sauna."
       },
       {
         "persona": "es_h1",
-        "text": "Con punto. Eso es una declaración de guerra."
+        "text": "Es una receta."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué hiciste?"
+        "text": "Era pa' tu muchacha y se la mandaste a la jefa."
       },
       {
         "persona": "es_h1",
-        "text": "Te mandé un audio de nueve minutos pidiendo explicaciones."
+        "text": "[excited] ¡Estaban pegaditas en la lista!"
       },
       {
         "persona": "es_h3",
-        "text": "Lo escuché completo."
+        "text": "¿Qué te contestó la señora?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Hasta la parte donde lloro? ¿Y qué opinas?"
+        "text": "Un pulgar."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Okey."
+        "text": "¿Un pulgar? Eso es que te botaron."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Eso pensé. Hasta que me citó a las seis con un melocotón."
       }
     ],
     "targets": {
@@ -200,7 +204,7 @@
     "tags": [
       "format:skit",
       "topic:tech_internet",
-      "seed:seven-minute-voice-notes/hot_take"
+      "seed:emoji-generation-gap/roast"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",
@@ -305,39 +309,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Boda sin papelones: te cubrimos contra el tío que baila o contra el primo que graba. Elegí uno."
+        "text": "¿Suena la canción que te dedicó tu ex justo cuando estás perreando con otra?"
       },
       {
         "persona": "es_h1",
-        "text": "El primo. Lo que él graba se queda en internet pa' siempre."
+        "text": "Llegó Tapón Bellaco: unos auriculares que cambian ese tema por un jingle de salchichas."
       },
       {
         "persona": "es_h2",
-        "text": "Joya, le ponemos una gorra delante del lente."
+        "text": "Los usé en Santurce. Perreé bárbaro."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el tío?"
+        "text": "Al ritmo de salchichas."
       },
       {
         "persona": "es_h2",
-        "text": "Ese queda suelto."
+        "text": "Mi ex me vio feliz y creyó que la superé."
       },
       {
         "persona": "es_h1",
-        "text": "Suelto no. ¿Cuánto cuesta cubrir los dos?"
+        "text": "Éxito total."
       },
       {
         "persona": "es_h2",
-        "text": "Imposible, loco. Son la misma persona."
+        "text": "Vino a felicitarme y le canté el jingle en la oreja."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] ¿El tío se graba solito?"
+        "text": "¿Y se fue ofendida?"
       },
       {
         "persona": "es_h2",
-        "text": "Con el brazo estirado, mientras hace el trencito."
+        "text": "[pause] Se enamoró de nuevo, che. Me escribe cada vez que ve un pancho."
       }
     ],
     "targets": {
@@ -351,8 +355,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:wedding-dance-floor-uncle/would_you_rather"
+      "topic:adult_life",
+      "seed:reggaeton-song-and-the-ex/fake_ad"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",

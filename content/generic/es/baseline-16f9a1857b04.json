@@ -313,39 +313,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Informan desde el grupo familiar: el tío del pulgar cambió de reacción."
+        "text": "Último momento: dos ex siguen compartiendo cuenta de series seis meses después de cortar."
       },
       {
         "persona": "es_h1",
-        "text": "No puede ser."
+        "text": "Ninguno quiere perder su historial."
       },
       {
         "persona": "es_h2",
-        "text": "A las nueve y cuarto le puso un corazón a una foto de sopa."
+        "text": "Ella le llenó el perfil a él con documentales de «cómo saber si sos tóxico»."
       },
       {
         "persona": "es_h1",
-        "text": "Esa familia no duerme hoy."
+        "text": "Y él le dejó su serie en pausa justo encima del spoiler."
       },
       {
         "persona": "es_h2",
-        "text": "Su esposa exige explicaciones. La sopa no era de ella."
+        "text": "Los vecinos reportan gritos a las dos."
       },
       {
         "persona": "es_h1",
-        "text": "¿De quién era la sopa?"
+        "text": "Ahora ella arrancó a ver novelas turcas de ciento veinte capítulos."
       },
       {
         "persona": "es_h2",
-        "text": "De la señora que agregaron por error en abril y manda flores todas las mañanas."
+        "text": "Eso ya es declaración de guerra."
       },
       {
         "persona": "es_h1",
-        "text": "¿El tío ha hecho declaraciones?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "Una sola, hace un minuto. Un pulgar."
+        "text": "[pause] El algoritmo la juntó con la novia nueva de él, que ve las mismas. Están saliendo las dos y la cuenta la sigue pagando el tipo."
       }
     ],
     "targets": {
@@ -359,8 +355,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:family-group-chat/mock_news"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/mock_news"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",
@@ -647,39 +643,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Yarelis, de Ciales, subió doce pisos con el vecino que le gusta y lo único que le salió fue «qué calor»."
+        "text": "Dilema de farmacia: ¿tu vecina de cajera, o tu vecino de repartidor de condones?"
       },
       {
         "persona": "es_h1",
-        "text": "Ay, bendito. ¿Y él?"
+        "text": "La cajera. Es más rápido."
       },
       {
         "persona": "es_h3",
-        "text": "Dijo «sí»."
+        "text": "La cajera grita: «¡Precio en la tres, talla extra grande!»."
       },
       {
         "persona": "es_h1",
-        "text": "Ahí hay química."
+        "text": "Eso es publicidad, mi amor."
       },
       {
         "persona": "es_h3",
-        "text": "Al otro día ella repitió «qué calor», y estaba cayendo un aguacero."
+        "text": "Y después aclara: «No, mentira, este siempre lleva los chiquitos»."
       },
       {
         "persona": "es_h1",
-        "text": "Los nervios."
+        "text": "[excited] ¡Dame el repartidor!"
       },
       {
         "persona": "es_h3",
-        "text": "Llevan un mes así. Él ya contesta «sí» antes de que ella abra la boca."
+        "text": "El repartidor es su marido. Pregunta pa' cuándo los vas a usar."
       },
       {
         "persona": "es_h1",
-        "text": "Que le tire otro tema. ¿En qué piso se baja él?"
+        "text": "Pa' ahora. Que los deje en la puerta."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Eso averiguó anoche. Vive en el primero. Sube los doce por gusto y después baja por la escalera."
+        "text": "¿Y la propina?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Dice que con la talla que pedí, la propina tiene que compensar."
       }
     ],
     "targets": {
@@ -693,8 +693,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:elevator-small-talk/call_in"
+      "topic:adult_life",
+      "seed:condoms-in-the-corner-shop/would_you_rather"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",
@@ -1263,43 +1263,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Me acuerdo del primer día de mi dieta. Justo cayó una pizza en la cabina."
+        "text": "Me acuerdo de mi primer gimnasio, a los veinte: agarré una toalla que no era la mía."
       },
       {
         "persona": "es_h1",
-        "text": "La pedí yo, pa’ celebrarte."
+        "text": "Y te secaste la cara con orgullo."
       },
       {
         "persona": "es_h2",
-        "text": "Y me la pusiste abajo de la nariz."
+        "text": "Estaba tibia, húmeda, con olor a tipo que hace piernas."
       },
       {
         "persona": "es_h1",
-        "text": "Pa’ que entrenaras el carácter."
+        "text": "Eso te marca de por vida."
       },
       {
         "persona": "es_h2",
-        "text": "Aguanté una banda. Cuarenta minutos mirando la caja."
+        "text": "Después apareció el dueño: un ropero, en pelotas, buscándola."
       },
       {
         "persona": "es_h1",
-        "text": "Y de repente te vimos con queso en una ceja."
+        "text": "¿Y tú?"
       },
       {
         "persona": "es_h2",
-        "text": "Fui a olerla y me tropecé."
+        "text": "Se la devolví dobladita, como en hotel."
       },
       {
         "persona": "es_h1",
-        "text": "¿Con las ocho porciones?"
+        "text": "¿Y te perdonó?"
       },
       {
         "persona": "es_h2",
-        "text": "Igual sigo a dieta. Esa fue la despedida."
+        "text": "Me dijo que la lave y la lleve limpia a su casa."
       },
       {
         "persona": "es_h1",
-        "text": "Eso fue en abril."
+        "text": "¿Se la llevaste?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Todos los sábados, desde hace seis años. Ya le lavo también los calzoncillos."
       }
     ],
     "targets": {
@@ -1313,8 +1317,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:diet-day-pizza/nostalgia"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/nostalgia"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",
@@ -1723,39 +1727,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Escribe Odette, de Cidra: su tía exige que en la boda suene «La Mayonesa» tres veces o no va."
+        "text": "Elegí: tu primer beso mientras suena el medio tiempo de Prince bajo la lluvia, o el de Rihanna."
       },
       {
         "persona": "es_h1",
-        "text": "Una ya es demasiado cardio."
+        "text": "Rihanna. Plataforma flotante, to' rojo, brutal."
       },
       {
         "persona": "es_h2",
-        "text": "La tía dice que es innegociable."
+        "text": "Ahí arriba Rihanna reveló que estaba embarazada, boricua."
       },
       {
         "persona": "es_h1",
-        "text": "Pues que se quede en su casa."
+        "text": "Diablo. Cambio. Prince."
       },
       {
         "persona": "es_h2",
-        "text": "Ella pone el lechón."
+        "text": "Prince con «Purple Rain» y vos empapado, sin paraguas."
       },
       {
         "persona": "es_h1",
-        "text": "Que suene siete veces."
+        "text": "Eso se llama ambiente."
       },
       {
         "persona": "es_h2",
-        "text": "Odette negoció: dos mayonesas y un merengue."
+        "text": "¿Y si el beso se alarga y empieza el solo de guitarra?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Y la tía aceptó?"
+        "text": "[pause] Paro el beso. Hay que respetar prioridades."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Con una condición: que el merengue lo batan con la mayonesa. Che, para mí que está dictando una receta."
+        "text": "Y así fue como la chica se fue con el tipo del paraguas."
       }
     ],
     "targets": {
@@ -1770,7 +1774,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/call_in"
+      "seed:super-bowl-halftime-best/would_you_rather"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",
@@ -1782,7 +1786,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Ranking de famosos que juré ver en esta isla. Tercero, Ricky Martin en la farmacia: un señor con muy buen pelo. Segundo, Ozuna en la fila del cine: eran los anteojos, colgados en un exhibidor. Y primero, Myke Towers en una zapatería. Le hablé veinte minutos de métrica y él, humildísimo, callado. Le pedí la foto y la quise subir. Era un maniquí. Igual es lo más piola que me escucharon.",
+    "text": "Ranking de patovicas que me rebotaron. Tercero, el que miró mis zapatillas y dijo «no». Segundo, el que me miró la cara y dijo «tampoco». Y primero, uno que me reconoció: esa mañana yo le había rechazado un reembolso de taxi. Me hizo llenar un formulario en la vereda, con tres copias y firma de mi jefe. Entré a las seis, cuando barrían, y encima me cobró la entrada con recargo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1795,8 +1799,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/ranking"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/ranking"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",

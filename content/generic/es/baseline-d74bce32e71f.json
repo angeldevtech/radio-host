@@ -1807,7 +1807,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Qué es peor: «Gangnam Style» de alarma o de tono de llamada? Yo escogí alarma, pa' arrancar con energía. A las seis suena, me levanto galopando, le doy a la lámpara, despierto a mami, y el vecino de abajo sube en bata a quejarse. Le abro la puerta galopando todavía. Él me mira, mira la bata… y se pone a galopar conmigo. Ahora los martes madruga to' el edificio.",
+    "text": "Me toca confesar: antes del concierto me metí dos alcapurrias, un mofongo con ajo y una cerveza caliente. En general quedé pegadito a una muchacha. En la balada ella se vira pa' besarme y mi estómago suelta el drop antes que la tarima. To'l bloque miró. Yo señalé a un señor. El señor, con una dignidad brutal, aceptó la culpa. Le debo las boletas del año que viene.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1821,7 +1821,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:one-hit-wonders/would_you_rather"
+      "seed:worst-food-before-a-concert/confession"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1837,35 +1837,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Se acuerdan del «slam», el cuaderno de preguntas de la escuela? Hoy llenamos los perfiles de cita así, con la verdad."
+        "text": "Argentino, cuéntales de la previa en el apartamento de tu ex."
       },
       {
         "persona": "es_h2",
-        "text": "Yo tengo el slam original del boricua. Me lo prestó su prima."
+        "text": "No sabía que vivía ahí. Llegué con fernet y buena onda."
       },
       {
         "persona": "es_h1",
-        "text": "Bajen eso ahora mismo."
+        "text": "Llegaste, viste la foto de ella y te sentaste en el lado del novio."
       },
       {
         "persona": "es_h2",
-        "text": "Pregunta quince: «¿Quién te gusta?». Contestó: «La muchacha de la cabina»."
+        "text": "Era el sillón más cómodo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Qué cabina? Nos conocimos el año pasado."
-      },
-      {
-        "persona": "es_h1",
-        "text": "La cabina de teléfono frente a la escuela."
+        "text": "Le preguntaste al tipo si ella todavía deja la toalla mojada en la cama."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Había una chica adentro?"
+        "text": "Dato de convivencia, che."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Una voz muy dulce que me pedía veinticinco centavos."
+        "text": "Él te preguntó si tú todavía lloras después de acabar."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¡Ay! ¿Y qué hiciste?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Lloré ahí mismo, sin haber empezado nada."
       }
     ],
     "targets": {
@@ -1879,8 +1883,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/nostalgia"
+      "topic:adult_life",
+      "seed:previa-con-el-ex/roast"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1955,23 +1959,13 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "¿Tu comida trampa no impresiona a nadie? Probá Torre Titánica, inspirada en los pancakes que The Rock se come en su día libre. Ranking de clientes. Tercero, ella: probó una orillita y subió la foto. Segundo, el boricua: se comió la torre y pidió otra pa' la foto. Y primero, yo: la armé, la fotografié y la comí cuatro días, frío, parado, con la heladera abierta.",
+    "text": "Si Cristiano tiene perfume, yo también. Llegó Resaca Pour Homme: notas de fernet, sábana ajena y pizza fría a las nueve de la mañana. Un rocío y todos saben que anoche la pasaste bárbaro. La edición limitada trae un fondo de ex furiosa. Me lo puse para una entrevista, loco. El jefe cerró los ojos, olió hondo, preguntó dónde era la fiesta y se fue conmigo antes de firmar.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "Las comidas trampa de Dwayne Johnson con torres de pancakes se hicieron conocidas en sus redes.",
-        "category": "pop-culture",
-        "volatile": false,
-        "sources": [
-          "https://www.nzherald.co.nz/entertainment/dwayne-the-rock-johnsons-most-epic-cheat-meals/AXTF4OU44I2O7VWU7BXX56YFCA/"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1979,7 +1973,7 @@
     "tags": [
       "format:fake_ad",
       "topic:pop_culture",
-      "seed:the-rock-cheat-meals/ranking"
+      "seed:celebrity-fragrance/fake_ad"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",

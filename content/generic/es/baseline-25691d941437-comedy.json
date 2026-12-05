@@ -1042,7 +1042,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Joshuan, de Lajas, pregunta: «¿Siete alarmas o un gallo?». Gallo, mi vida. Me prestaron uno. A las cuatro y media cantó, yo le pedí cinco minutitos y negociamos como adultos. Le gustó la almohada. Probó el mahón corto, la sábana fresca, el abanico. Hoy nos levantamos los dos a las once, él con antifaz, y su dueño anda por Lajas sin despertador, preguntando quién le dañó el gallo.",
+    "text": "Me escribe Joshuan, de Lajas: fue a una cita doble y la otra parejita terminó en el carro. Igual pidieron el menú degustación. Ella llora entre el pulpo y el postre, y Joshuan, tan caballero, la abraza y le seca el rímel. Su novia pidió un taxi y se fue con el otro, que ya estaba soltero. [pause] Joshuan escribe desde el plato siete: la cuenta le llegó a él.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1055,8 +1055,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:seven-alarms/would_you_rather"
+      "topic:adult_life",
+      "seed:double-date-breakup/call_in"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",
@@ -1161,31 +1161,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Confieso: en la luz roja de la sesenta y cinco de Infantería toco solos de guitarra con la sombrilla."
+        "text": "Opinión: comprar vinilos sin tener tocadiscos es el nuevo «soy interesante»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y la gente te mira?"
+        "text": "Es arte pa' la pared."
       },
       {
         "persona": "es_h3",
-        "text": "Un señor del carro de al lado aplaudió."
+        "text": "Compraste siete pa' que la de la librería crea que oyes jazz."
       },
       {
         "persona": "es_h1",
-        "text": "Qué bonito."
+        "text": "Y funcionó. Subió a mi casa."
       },
       {
         "persona": "es_h3",
-        "text": "Me tiró un peso por la ventana, pa’ otro solo."
+        "text": "¿Y cuando pidió que pusieras uno?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuánto llevas?"
+        "text": "Lo monté en el plato del microondas."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Trescientos ochenta. Ahora escojo la ruta por el tapón y el lunes estreno platillos."
+        "text": "¡No!"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Giraba precioso. Yo tarareando la trompeta con la boca."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y ella qué dijo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Se quedó a desayunar. Dice que nunca vio a un hombre tan comprometido con una mentira."
       }
     ],
     "targets": {
@@ -1200,7 +1212,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:air-guitar-in-traffic/confession"
+      "seed:vinyl-no-record-player/hot_take"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",
@@ -1216,43 +1228,35 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Escoge: un pana que to’ lo contesta con un pulgar, o uno que to’ lo contesta con audio de cuatro minutos."
+        "text": "Escoge: tu mejor amiga conoce a tu levante, o no lo conoce na'."
       },
       {
         "persona": "es_h3",
-        "text": "Pulgar. Rápido y sin daño."
+        "text": "Que lo conozca. Ya me pasó: llamó ella y sonaron los dos celulares a la vez."
       },
       {
         "persona": "es_h1",
-        "text": "Le cuentas que te mudas de país."
+        "text": "Diablo. ¿Contestaron?"
       },
       {
         "persona": "es_h3",
-        "text": "Pulgar. Chévere."
+        "text": "Los dos, en altavoz. Ella le preguntó: «¿Todavía haces lo del ombligo?»."
       },
       {
         "persona": "es_h1",
-        "text": "Que adoptaste una iguana."
+        "text": "[excited] ¿Qué es lo del ombligo?"
       },
       {
         "persona": "es_h3",
-        "text": "Pulgar. Perfecto."
+        "text": "Eso quería saber yo. A mí nunca me lo hizo."
       },
       {
         "persona": "es_h1",
-        "text": "Que lo extrañas mucho."
+        "text": "¿Y el tipo qué dijo?"
       },
       {
         "persona": "es_h3",
-        "text": "…Ahí quiero audio."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Pues te llegó uno: cuatro minutos del argentino masticando en la guagua."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Devuélvanme mi pulgar."
+        "text": "[pause] Que era algo especial. Así que yo estoy exigiendo mi ombligo y ella quiere derechos de autora."
       }
     ],
     "targets": {
@@ -1266,8 +1270,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:voice-note-length/would_you_rather"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/would_you_rather"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",
@@ -1909,7 +1913,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Boletín de la nevera: desapareció un pastelillo con etiqueta «BORICUA, NO TOCAR». En la escena, una nota: «Estaba brutal. Atentamente, el boricua de mañana». Los peritos confirman que la letra es mía, la fecha es de mañana y las faltas de ortografía también. Estoy muy molesto con ese tipo. Pero como ya sé que estaba brutal, voy a ir calentando el aceite.",
+    "text": "Boletín desde una marquesina en Guaynabo: hombre con resaca amanece en la silla donde juró que se iba temprano. A las siete, el vecino prendió la hidrolavadora. El afectado intentó negociar con la manguera y quedó empapado, en calzoncillos y con un tatuaje de calcomanía que dice «Wanda». La tal Wanda declara desde la cocina que ya hizo desayuno y que nadie se va. Fin del boletín.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1922,8 +1926,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:fridge-food-thief/mock_news"
+      "topic:adult_life",
+      "seed:resaca-en-la-marquesina/mock_news"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",

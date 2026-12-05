@@ -480,7 +480,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "[excited] Si pusiste «busco mi cómplice» en tu perfil, ya va en camino Cómplice a Domicilio. Nahomi, de Isabela, pidió el suyo. El pibe se lo tomó re en serio: llegó con guantes, linterna y un mapa de la casa. Ahora vigila la puerta mientras ella come helado a escondidas de la dieta. Cobra por turno y, si lo interrogan, asegura que estaban haciendo yoga.",
+    "text": "¿Mañana te hacés famoso y tu historial te manda en cana? Probá Historial Decente: cambia «videos porno a las tres» por «tutoriales de cerámica». «Cómo saber si le gusto» pasa a «recetas de budín». Lo usé antes de una entrevista, loco, y quedé impecable. Tanto que un canal me invitó a hacer cerámica en vivo. Dos horas con el barro girando. Lo que me salió lo tuvieron que pixelar.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -494,7 +494,7 @@
     "tags": [
       "format:fake_ad",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/call_in"
+      "seed:browser-history-fame/fake_ad"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -642,27 +642,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Amigo secreto, elegí: una vela con olor a oficina, o una con olor a tu jefe."
+        "text": "Elegí: se te raja la calza grabando una sentadilla, o bailando delante de tu ex."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y a qué huele un jefe?"
+        "text": "¿Con ropa interior o sin?"
       },
       {
         "persona": "es_h2",
-        "text": "A café recalentado y a «tenemos reunión»."
+        "text": "Sin. Era día de lavado."
       },
       {
         "persona": "es_h3",
-        "text": "La de oficina. Por lo menos esa no pide informes."
+        "text": "El gimnasio. Por lo menos ahí no hay historia previa."
       },
       {
         "persona": "es_h2",
-        "text": "Yo la del jefe. La prendés cuando querés que la visita se vaya."
+        "text": "Hay historia nueva: doce testigos y un espejo."
       },
       {
         "persona": "es_h3",
-        "text": "Pues funciona. El domingo me la prendiste y a los cinco minutos yo estaba pidiendo vacaciones."
+        "text": "Pues que miren. Una invierte en glúteos pa' algo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y el video lo borrás?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Lo subo con filtro y musiquita."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y si tu ex le da like?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Lo bloqueo. Que pague la membresía como to' el mundo."
       }
     ],
     "targets": {
@@ -672,12 +688,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-01-10T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:secret-santa-candle/would_you_rather"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/would_you_rather"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1139,61 +1155,46 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Ranking del peor inglés de la marquesina. Tercero, «Wannabe»: to' el mundo grita «zigazig-ah» como si supiera qué es."
+        "text": "Karaoke con tu suegra: ¿la ópera de «Bohemian Rhapsody» o «Despacito» completo?"
       },
       {
         "persona": "es_h1",
-        "text": "Nadie sabe. Segundo, «Umbrella», que en casa creíamos que Rihanna llamaba a una tal Ella."
+        "text": "La ópera. Yo tengo falsete."
       },
       {
         "persona": "es_h3",
-        "text": "«Ella, ella». Tu tía contestaba desde la cocina."
+        "text": "Tienes un grito de gato encerrado."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el primero?"
+        "text": "«Despacito», entonces."
       },
       {
         "persona": "es_h3",
-        "text": "Tú cantando «Hotel California» como «Hotel Cataño»."
+        "text": "Cántale delante la parte de desnudar a besos."
       },
       {
         "persona": "es_h1",
-        "text": "Así lo dice la canción. Tanto que el mes pasado llamé a reservar."
+        "text": "Bueno, mirando pa' la pared."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y existe?"
+        "text": "Ella estaba recostada en esa pared, haciéndote el coro."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Existe un señor en Cataño que ya me dio tarifa de fin de semana."
+        "text": "Ay, no. ¿Y mi novia?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Pidió que la repitieran sin mamá. Tu suegra pidió una tercera, sin hija."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "«Wannabe», de las Spice Girls, incluye en la letra la palabra «zigazig-ah».",
-        "category": "release",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Wannabe"
-        ],
-        "checked_at": "2026-12-03"
-      },
-      {
-        "claim": "«Umbrella», de Rihanna, tiene como gancho la repetición «ella, ella».",
-        "category": "recording",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Umbrella_(song)"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1201,7 +1202,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:misheard-lyrics/ranking"
+      "seed:karaoke-friendship-enders/would_you_rather"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1641,7 +1642,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Confieso: le copio los outfits al boricua. De ahí salió mi marca, Gemelo Sin Querer, que te avisa qué se puso tu pana. El viernes llegué con su misma gorra, su misma cadena y su misma cara de sorpresa. Quise cobrarle derechos de coincidencia. El tipo ya me estaba esperando con mi buzo puesto, mis auris colgando y un acento argentino que, posta, le sale mejor que a mí.",
+    "text": "Laburá en la tienda que amás con Sueldo Circular: cobrás, comprás con descuento de empleado y devolvés toda la plata antes de salir. Primer mes estrené tres camperas y debo el alquiler. Segundo mes me ascendieron a cliente. El plan premium te deja dormir en el probador. Anoche la gerente me encontró ahí en calzoncillos, con las tres camperas puestas, y me cobró la estadía. Con descuento.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1654,8 +1655,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:matching-outfits/confession"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/fake_ad"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
