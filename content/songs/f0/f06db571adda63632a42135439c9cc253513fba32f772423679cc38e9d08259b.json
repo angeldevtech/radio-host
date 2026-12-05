@@ -16,7 +16,7 @@
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Drake, «Hotline Bling». Te molesta que ella salga sola, pero cuando salías tú era networking. Ajá.",
+      "text": "Drake, «Hotline Bling». Cuando sale ella es un show. Cuando salías tú, estabas haciendo contactos. Ajá.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -279,6 +279,76 @@
           "volatile": true,
           "sources": [
             "https://www.grammy.com/songs/hotline-bling/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TWXMR90DSKM8XJZD3ZG0P",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Escuchá el organito de «Hotline Bling». Es de «Why Can't We Live Together», de Timmy Thomas. Yo fui a buscar esa y me quedé toda la canción.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Nineteen85 hizo el beat de Hotline Bling con un sample de Why Can't We Live Together de Timmy Thomas.",
+          "category": "sample",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/drake-oral-history/",
+            "https://www.spinmagazine.com/2015/10/timmy-thomas-drake-hotline-bling-why-cant-we-live-together/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TWXMR8GZT3AN7S1GXZBG8",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That organ on «Hotline Bling» is Timmy Thomas, off «Why Can't We Live Together». Go play the original. I came for the loop and stayed for his voice.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Nineteen85 hizo el beat de Hotline Bling con un sample de Why Can't We Live Together de Timmy Thomas.",
+          "category": "sample",
+          "volatile": false,
+          "sources": [
+            "https://www.grammy.com/news/drake-oral-history/",
+            "https://www.spinmagazine.com/2015/10/timmy-thomas-drake-hotline-bling-why-cant-we-live-together/"
           ],
           "checked_at": "2026-12-05"
         }
