@@ -1,0 +1,296 @@
+{
+  "track": {
+    "key": "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b",
+    "artists": [
+      "Drake"
+    ],
+    "title": "Hotline Bling",
+    "album": "Views",
+    "year": 2016,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M93TEQJR9G6V5MXWMTEHWPTJ",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Drake, «Hotline Bling». Te molesta que ella salga sola, pero cuando salías tú era networking. Ajá.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR92CBXWW77F0DTZDH",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Hotline Bling». Ponlo si quieres, Drake. Yo a esa hora pongo el teléfono boca abajo y sigo bailando.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR86EBYYAVK8AN2WZ2",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Hotline Bling». Che, qué fácil es mover el hombro cuando el que está celoso es otro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR8D8S9H10232TPJV0",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Yo me sabía «Hotline Bling» antes de «Views». Drake la sacó en julio del quince. Cuando llegó al disco en el dieciséis ya sabía en qué parte mover el hombro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Drake lanzó Hotline Bling en julio de 2015 y la incluyó en Views en 2016.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/song/1440843974",
+            "https://en.wikipedia.org/wiki/Hotline_Bling"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR8VPA9CFDN8JNGV51",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Drake se llevó dos Grammy con «Hotline Bling» en el diecisiete. Diache. Yo por ponerme celoso a medianoche lo que me gano es que me bloqueen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Hotline Bling ganó los Grammy a mejor canción de rap y mejor interpretación de rap cantado en 2017.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/songs/hotline-bling/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR86WVKN2AV2J546VF",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Drake, «Hotline Bling». I quite like the dancing. I would ignore the call.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR9TP8SSYFHC5AHGS0",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Here go Drake with «Hotline Bling». Some dudes see one photo from the club and suddenly they the night manager.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR96YVSX7Q0D2RJPV8",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Hotline Bling». Real loose beat for a man keeping that close an eye on somebody.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR99HVJR9W932WKXA2",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Hotline Bling» was out in July fifteen, before Drake put it on «Views». By the time the album came around, my shoulder already knew its part.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Drake lanzó Hotline Bling en julio de 2015 y la incluyó en Views en 2016.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/song/1440843974",
+            "https://en.wikipedia.org/wiki/Hotline_Bling"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TEQJR9909ZNVM9CV6XQMC",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Hotline Bling» won two Grammys in twenty seventeen. I usually get one very firm word from my mates for that sort of behaviour.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Hotline Bling ganó los Grammy a mejor canción de rap y mejor interpretación de rap cantado en 2017.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/songs/hotline-bling/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:21:20Z",
+      "created_by": "writer:songs-batch-13",
+      "supersedes": null
+    }
+  ]
+}
