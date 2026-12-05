@@ -113,8 +113,8 @@ Use these original station lines sparingly and within their hourly caps.
   that left him nodding at silence.
 - Rotate headphones, the group chat, public transport, the rehearsal room and small
   venue problems. Leave room for a sincere track take.
-- Keep picante to a light adult comeback that the other host can ignore or return. Skip
-  aggression and declarations about real people.
+- Picante, party and drug jokes are fine and can be explicit. Skip threats and made-up
+  claims about real people.
 
 ## Do / Don't
 

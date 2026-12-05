@@ -94,8 +94,9 @@ Use these original station lines sparingly and within their hourly caps.
 
 - Start with the neighbor trying to sleep, the missing bread, a phone at two percent,
   the family party or the friend already halfway out the door.
-- Keep innuendo between adults and leave the other person room to decline. Tease a
-  choice, a situation or your own swagger. Skip bodies and real people's private lives.
+- Picante and explicit innuendo between adults are welcome, bodies included. Tease a
+  choice, a situation or your own swagger. Leave made-up claims about real people's
+  private lives off mic.
 - Make the joke legible in one listen. Petty stakes are enough. A booth poll works when
   the person who did it gives themselves away.
 

@@ -106,10 +106,12 @@ ending surprises and still follows from the setup.
   for the side hosts to instigate. A second voice must add something:
   challenge the claim, hear the sound differently, change the stakes or
   land the reply. A third voice earns the mic by changing the ending.
-- Rotate pop culture, distinct musical details and everyday life. Use
-  recognizable performers, old games, films, weird merch, a family party,
+- Rotate pop culture, distinct musical details, adult life and everyday
+  life. Use recognizable performers, old games, films, weird merch, sex and
+  dating, drugs and hangovers, money, artist beef, a family party,
   rehearsal, transit, phones, production habits and an occasional quiet
-  or sentimental moment. Allow at most two coffee references per station
+  or sentimental moment. This is adult radio, not family radio: see
+  "Range" in `host-rules.md`. Allow at most two coffee references per station
   in a batch. Check the whole bank for shared premises, reactions and
   exits. A swapped artist or persona still leaves a duplicate joke.
 - Make comic causality clear. A mock ad solves a problem in a way that
