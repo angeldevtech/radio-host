@@ -315,6 +315,304 @@
       "created_at": "2026-12-03T21:12:39Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ941FCB89CZGVDN2NXCS",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "En el video de «Without Me», Eminem es Rap Boy y anda con Dr. Dre en una aventura de cómic."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Tú qué superhéroe serías?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Resaca Man."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Su poder es desaparecer justo cuando llega la cuenta. Y reaparecer vomitando en otro país."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW1459SWKWFNCZF6PSVV1G",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ941V4HDPVM0AX7TPTWD",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Eminem produjo «Without Me», con Jeff Bass de coproductor."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Rapea, produce y encima se queja."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú te quejas el triple."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Y sin coproductor. Esa queja es cien por ciento mía."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW14590ZYQW0ACGAGYC29B",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ941JDYMT7G62CNTCDEH",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Esta salió en el dos mil dos, y en el cinco ya estaba en «Curtain Call: The Hits»."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo en el cinco también tenía una compilación."
+        },
+        {
+          "persona": "es_h3",
+          "text": "De antecedentes, loco. Y traía bonus track."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW1459STX3700K26P7H23H",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942NMFW9FKZ8MQ50C7W",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Video for «Without Me» got Eminem as Rap Boy, with Dr. Dre, comic book style."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Grown men in spandex. I saw that on a night out in Soho."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Was they fighting crime?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Not crime, no."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW14593ZC0TNP03J75W1GG",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942P80G75QKEHD2EWYX",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Eminem produced that, with Jeff Bass as co-producer. A man on a record actually called Bass."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Name fit the job."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Mine would just say produced by Dread, co-produced by Overthinking."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW1459Q09S9255PAZFFKQ5",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942JZR88P3D2Z521TYJ",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "«Without Me» came out oh-two, then landed on «Curtain Call: The Hits» in oh-five."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Curtain call. Rappers take a bow like I quit weed."
+        },
+        {
+          "persona": "en_h2",
+          "text": "How's that?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Loudly, on a Monday, and I'm back by the encore."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f2ed747e81393c3c6606c8182aff1467a6e755a5416ef5d641f9a6d0be0ab196"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW1459XFPEGDFQWCHT6E7W",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }

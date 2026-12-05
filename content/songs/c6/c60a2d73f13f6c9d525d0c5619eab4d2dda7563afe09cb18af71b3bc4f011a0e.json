@@ -313,6 +313,304 @@
       "created_at": "2026-12-03T21:12:39Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ9416T8XQ8QQXPK4PG8C",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "En el video de «In Da Club», Fifty rapea colgado boca abajo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Si te cuelgas tú así, ¿qué se cae?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Primero las llaves, después el vapeo, después una ex que no sabíamos que traías encima."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145AVSY3PBNC9WTNGE20",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ94104H3CJEPPVCFE222",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«In Da Club» salió en el dos mil tres, en «Get Rich or Die Tryin'»."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Hacerte rico o morir en el intento. ¿Cómo venís vos?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Intentándolo, broder. Ya pagué la mitad de un reloj falso y debo la otra."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145A81X32RZBZ2QX5WD5",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ941BRHKZH8NBY05PHXN",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Dr. Dre produjo y mezcló esta, con Mike Elizondo de coproductor."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo también produzco y mezclo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Mezclar ron con leche no cuenta. Y encima lo devolviste en mi cartera."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145ANV9G8C6N09XQSQ08",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942F74Y0NCGKH6DHDKK",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Fifty rapping upside down in the «In Da Club» video."
+        },
+        {
+          "persona": "en_h1",
+          "text": "All that blood to the head. Free high."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You'd pass out."
+        },
+        {
+          "persona": "en_h1",
+          "text": "That's the premium tier."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Nah, that's your whole subscription."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145A9VZWAYWRKWJ9CZ98",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942SGXFYTE2QFFXDKCK",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "That cut's dated off a compilation called «00s Middle School Dance». The song's from oh-three."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Folks at them dances got back pain now."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I am folks. I threw mine out tying a shoe, and I had to ring work from the floor."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145AC706Q3W1KZBQWEZF",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93TQ942QPGRXE7EK2WAV7GY",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Dr. Dre produced and mixed this, with Mike Elizondo co-producing."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Doctor's orders."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Only doctor I trust."
+        },
+        {
+          "persona": "en_h3",
+          "text": "He's not the prescribing sort."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Then who been filling these?"
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:c60a2d73f13f6c9d525d0c5619eab4d2dda7563afe09cb18af71b3bc4f011a0e"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YW145A19QWG6TGM1PX1BGZ",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:misunderstanding"
+      ],
+      "created_at": "2026-12-05T19:26:00.8330094Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }
