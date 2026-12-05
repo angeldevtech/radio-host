@@ -311,6 +311,320 @@
       "created_at": "2026-12-04T02:20:52Z",
       "created_by": "writer:songs-batch-12",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3Z2GVY4V4H9970E4XN",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "En el video de «Treasure», Bruno y su banda van de rojo en un set como de tele de antes."
+        },
+        {
+          "persona": "es_h3",
+          "text": "To' el mundo combinao. Eso es amistad."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Mi corillo no combina ni las chancletas."
+        },
+        {
+          "persona": "es_h3",
+          "text": "La semana pasada combinaron: todos con el mismo ojo hinchao."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7MZHDP32W560HGR3Q",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3Z14HSWATNR7GAM2QR",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Ari Levine co-escribió «Treasure» y encima fue el ingeniero de grabación. Dos trabajos en un solo pana."
+        },
+        {
+          "persona": "es_h2",
+          "text": "El que te escribe y además te aguanta cuarenta tomas."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Sin cobrar el drama."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Posta, eso es un tesoro. A mí me aguantan tres y me cambian de estudio."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7K4TX6E961FNN0FKF",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZQTR957G0MJN86VNA",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Treasure» está en «Unorthodox Jukebox», del doce. ¿Tú qué pones cuando te sueltan una vellonera?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "La misma, nueve veces corridas."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Te van a dar una pela."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Casi. Vino un camionero grandísimo y terminamos llorando abrazaos."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7HEEC3KWMZXY94G06",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZYXBDMQD7Q2YATEF4",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Treasure» video got Bruno and the band all in red, on a set made like old TV."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Matchin'."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Me and my boys did all red once. We looked magnificent."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You looked like staff. A woman asked you where the toilets were and you took her."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM777956M94G9ZEWVHX",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZYZ6FD9Y7DFZYVAYY",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Ari Levine co-wrote «Treasure» and engineered the recording, too."
+        },
+        {
+          "persona": "en_h3",
+          "text": "So he heard every single take. If that were my voice, he'd deserve a medal."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Heard your takes."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Stayed every time. Take thirty's real pretty."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7TECTFJFQXMA81CKM",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3Z9R53YJF6SED5R4QS",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Treasure», off «Unorthodox Jukebox», twenty twelve. I found real treasure once. Hundred-dollar bill in a tux."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Whose tux?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Rental."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You keep it?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Left it in the pocket when I took it back. I think about him daily."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:12b5a14f563c048822103f4b8f58215b8d4855c57118b354239ecea6bef89da3"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7H1PAY57475SXJXNF",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
     }
   ]
 }
