@@ -348,7 +348,7 @@ complete example with a custom roster.
 | `hosts` | Three distinct IDs from `personas/`, all on this station. Their order is used for writing assignments. |
 | `pools` | Positive integer totals keyed by `station_id` (required), `bit`, `dialogue` or a generic slot such as `next_up` or `morning`. A generic slot becomes a `kind: "generic"` assignment. |
 | `formats` | For each budgeted `bit` or `dialogue` pool, a map of format keys to clip totals. Each map adds up to its pool. `fake_ad`, `call_in` and `skit` can work in either pool. Use `riff` for a single-host take and `exchange` for a host conversation. |
-| `topics` | Allow list keyed by topic category with positive integer quotas. The shared bank must cover each category's quota. The sum equals the total bit and dialogue budget. |
+| `topics` | Allow list keyed by topic category with positive integer quotas. Each key comes from the shared bank, which must provide enough eligible seed IDs for the station's quota. The sum equals the total bit and dialogue budget. |
 | `deny_topics` | Editorial exclusions. Always include `politics`, `religion`, `tragedies` (real atrocities and disasters with real victims, such as the Holocaust, genocides, terrorist attacks) and `defamation` (made-up claims about real people stated as fact). Dark humour, drugs, sex and explicit language are allowed. The routine applies these to the spoken premise. |
 | `fits` | Array of unique buckets with a positive `target` and optional `genre_family` and `tempo` (one value per axis). Omit both axes for the neutral bucket. Targets sum to all pools, with more than half neutral. |
 | `fitted_pools` | Pool keys eligible to receive fitted assignments. Their combined capacity covers all fitted targets. Keep station IDs in the neutral pool. |
@@ -362,6 +362,11 @@ including across rejected, superseded and expired content. Existing generic
 scripts without these tags still count by pool and fit, and can be classified
 when their premise matches an unused seed. Station IDs, dayparts and
 transitions need no seed.
+
+The `es` and `en` configs include `adult_life` with 200 clips apiece.
+Use `topic:adult_life` with a matching seed ID for adult relationships,
+sex between adults, nightlife, drinking, weed, money and work, bodily
+mishaps, housing and adult confessions.
 
 `station/baseline-topics.json` contains `schema_version: 1`, an `angles` map
 from stable keys to comedy formats (the engine of the joke, such as a hot

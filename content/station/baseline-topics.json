@@ -12,6 +12,101 @@
     "confession": "Host confession. A host admits an embarrassing habit or adult confession tied to the topic (nightlife, hookups, money, bad decisions, bodily mishaps). The others react. One of them turns out to do something worse, or the confession explains something the listener already noticed about that host."
   },
   "categories": {
+    "adult_life": {
+      "dating-app-radius-at-work": "Turning the dating app radius down at work and seeing the person who just said they were too busy to cover your shift",
+      "date-at-the-usual-bar": "Taking a first date to your usual bar, where the bartender remembers the last date's drink and asks if it's two of the same again",
+      "two-first-dates-one-venue": "Booking two first dates at the same place on different nights, then getting a reminder that both bookings are for tonight",
+      "mutual-friend-on-a-hookup": "Realizing a casual hookup and your best friend know each other when your best friend calls and both phones light up",
+      "date-mistakes-the-valet": "Trying to impress a date by handing your keys to the valet, who is waiting for his own date and asks where you parked",
+      "double-date-breakup": "Learning that the couple who invited you on a double date broke up in the car and still want someone to split the tasting menu",
+      "dating-app-pause-breakup": "Pausing a dating app after becoming exclusive and finding out the app still sends cheerful anniversary emails about the day you joined",
+      "breakup-streaming-profiles": "Two exes trading custody of a streaming account because neither wants to lose their watch history, and one starts a show on the other's profile out of spite",
+      "ex-emergency-contact": "Discovering your ex is still your emergency contact when the front desk at your new gym calls them about the keys you left behind",
+      "ex-at-the-dog-park": "An ex shows up at the dog park with a new partner and the dog runs over to them like the breakup was a decision it still wants to appeal",
+      "jealous-of-the-seat-memory": "The passenger seat in a partner's car has a saved position nobody will explain, and the new partner keeps testing it to estimate the competition",
+      "ex-keeps-the-spare-key": "An ex returns the spare key in a gift bag, then asks if the breakup also cancels access to the building's rooftop pool",
+      "bedroom-smart-watch": "An adult couple gets interrupted in bed by a smartwatch congratulating one of them on closing a fitness ring",
+      "bedroom-shuffle-betrayal": "A couple puts on music for sex and the playlist ends just as the app starts reading an ad for orthopedic insoles",
+      "bedroom-inflatable-mattress": "A hookup on an air mattress with a slow leak, where both adults have agreed to act like they're still level with the bedside table",
+      "condoms-in-the-corner-shop": "Trying to buy condoms discreetly when the cashier turns out to be the neighbor whose parcels you collect",
+      "sex-toy-delivery-mazes": "A sex toy arrives in discreet packaging addressed to the wrong apartment and the whole building chat goes to work identifying its owner",
+      "finish-line-cramp": "An adult pulls a calf muscle during sex and has to give directions to the exact drawer with the muscle rub",
+      "edible-movie-plot": "An edible kicks in during a thriller and the friend who left to get popcorn comes back to an elaborate theory about a coat on a chair",
+      "weed-smell-at-open-house": "At an open house, the estate agent insists the lingering weed smell is the previous tenant's incense while every guest pretends to browse alone",
+      "high-at-self-checkout": "A stoned shopper gets stuck in a loop with a self-checkout and apologizes to the machine every time it says to remove the item",
+      "gummy-at-board-game-night": "The board game has been explained three times since the edibles kicked in and the only player asking questions is now the banker",
+      "hangover-with-a-brunch-shift": "Working the brunch shift hungover and having to shout cocktail specials to a table that was at the same bar last night",
+      "drunk-tab-mystery": "Reconciling a bar tab the morning after and realizing the biggest charge is for a round you bought for a stranger who congratulated you on someone else's birthday",
+      "walk-of-shame-dog-disguise": "Borrowing a date's dog for the walk of shame so the neighbors assume you've been out for an early walk in sequins",
+      "washed-hand-stamp": "Leaving the club for air, then discovering the hand stamp has transferred to your forehead and the bouncer asks to see the original",
+      "coat-check-wrong-pocket": "Getting the wrong coat at closing time and learning more about its owner from the pockets than you learned about your date all night",
+      "afterparty-host-goes-to-bed": "The person who insisted everyone come to their afterparty goes to bed first and leaves the guests to work out who knows where the water glasses are",
+      "bouncer-recognizes-work-badge": "A club bouncer turns away a guest for wearing office shoes, then recognizes them as the person who approved his expense report that morning",
+      "birthday-table-deposit": "A birthday table deposit is due and the group chat splits into people who suddenly can't read, people paying for three friends, and the one person asking about the cake fee",
+      "debt-reminder-with-emoji": "The friend who owes you money keeps reacting to the payment request with a heart, like you've sent them a nice photograph",
+      "chargeback-for-bottle-service": "The hungover group member who put bottle service on their card tries to remember who authorized the second bottle and gets sent a video of their own speech",
+      "fake-rental-viewing": "A suspiciously cheap rental listing asks for a viewing fee, and the supposed agent's photos include the watermark from a furniture catalogue",
+      "work-trial-unpaid-shift": "An unpaid trial shift turns into closing the restaurant and training the next person on their unpaid trial shift",
+      "employee-discount-paycheck": "An employee works at a shop for the discount and realizes their biggest expense is the merchandise they now technically got a good deal on",
+      "gym-spotter-misread": "A gym regular mistakes a spotter's shout for a compliment and adds a plate while the spotter is still trying to get them to stop",
+      "gym-shorts-rip-on-camera": "An adult films a squat for a form check and hears their shorts rip before the trainer gets to the first critique",
+      "pre-workout-bathroom-queue": "The pre-workout hits halfway through leg day and the only person with bathroom access is the trainer making everyone finish the set",
+      "locker-room-towel-mixup": "Reaching for your towel in a gym changing room, grabbing a stranger's sweat-soaked shirt and realizing after you've dried your face",
+      "roommate-airbnb-overlap": "A roommate rents out the spare room for a weekend without mentioning that the other tenant's family is staying on the sofa",
+      "landlord-showing-during-breakup": "A landlord brings prospective tenants through during a breakup and the couple keeps pausing their argument to compliment the storage",
+      "roommate-sounds-on-record": "Holding down the button for a voice note about how thin the walls are and catching the roommate doing a spot-on impression of you",
+      "confession-fake-alarm": "Scheduling a friend to call with a fake emergency during a first date and having to invent a crisis when the date offers to come help",
+      "confession-bought-own-drink": "Admitting you sent yourself a drink at the bar to look desirable and had to tip twice to get the bartender to play along",
+      "confession-secret-storage-unit": "A couple arguing about storage learns one of them has been paying for a locker that contains three boxes and a single chair they refuse to throw away",
+      "street-food-after-la-placita": {
+        "prompt": "After a night at La Placita in Santurce, the person who refused to share the pinchos suddenly has six friends when the last pincho comes out",
+        "stations": ["es"]
+      },
+      "resaca-en-la-marquesina": {
+        "prompt": "Una resaca en la marquesina: el vecino prende la hidrolavadora y el único asiento a la sombra es la silla donde juraste que te ibas temprano",
+        "stations": ["es"]
+      },
+      "previa-con-el-ex": {
+        "prompt": "Llegar a la previa antes del boliche y descubrir que tu ex vive en ese mismo departamento con el nuevo novio",
+        "stations": ["es"]
+      },
+      "chinchorreo-reparto-de-gasolina": {
+        "prompt": "El amigo que no puso para la gasolina del chinchorreo se ofrece a cobrarle a todo el mundo desde el asiento de alante",
+        "stations": ["es"]
+      },
+      "reggaeton-song-and-the-ex": {
+        "prompt": "En el perreo, tu ex pide la canción que te dedicaba y ahora te toca decidir si de verdad vas a dejar de bailar por culpa de un coro",
+        "stations": ["es"]
+      },
+      "pisco-sour-birthday-karaoke": {
+        "prompt": "Un cumpleaños con piscos en Barranco: te inscribes al karaoke con el nombre de tu ex para pasar desapercibido y el animador resulta ser su primo",
+        "stations": ["es"]
+      },
+      "pub-lock-in-group-chat": {
+        "prompt": "Promising the London group chat you're leaving the pub at closing and then getting tagged in a picture of the lock-in by the very person you used as your excuse",
+        "stations": ["en"]
+      },
+      "houston-afterhours-parking": {
+        "prompt": "Leaving a Houston after-hours spot and walking straight to a car that looks like yours, only to find a valet, three strangers and your own car still running across the lot",
+        "stations": ["en"]
+      },
+      "las-vegas-resort-fee-morning": {
+        "prompt": "Waking up in Vegas with a resort fee, a club receipt and a person who thought the room was comped because the lobby smelled expensive",
+        "stations": ["en"]
+      },
+      "night-bus-sequin-commute": {
+        "prompt": "Taking a London night bus home in a borrowed jacket that sheds sequins all over the seat and seeing the same driver on the morning commute",
+        "stations": ["en"]
+      },
+      "dispensary-loyalty-birthday": {
+        "prompt": "The California dispensary's birthday text turns up before the messages from your friends, and it's also the only one to get your name right",
+        "stations": ["en"]
+      },
+      "new-york-broker-fee-date": {
+        "prompt": "Going on a second date for the chance to see an affordable New York apartment and finding out your date wants a broker fee for the introduction",
+        "stations": ["en"]
+      }
+    },
     "anime_games": {
       "dragon-ball-transformations-for-daily-problems": "Dragon Ball powers as fixes for everyday problems: Super Saiyan for a traffic jam, the Fusion Dance for a two-person chore, Instant Transmission to skip a long line",
       "kamehameha-in-public": "Everyone who grew up with Dragon Ball tried a Kamehameha somewhere public: the pool, the bathroom mirror, the elevator",

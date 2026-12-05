@@ -505,16 +505,23 @@ mod tests {
 
     #[test]
     fn both_stations_fill_every_quota_over_successive_chunks() {
-        let bank = serde_json::from_str(include_str!(
-            "../../../content/station/baseline-topics.json"
-        ))
-        .unwrap();
         let now = datetime!(2026-12-02 18:00 UTC);
-        for raw in [
-            include_str!("../../../content/station/es/baseline.json"),
-            include_str!("../../../content/station/en/baseline.json"),
+        for (baseline, station) in [
+            (
+                include_str!("../../../content/station/es/baseline.json"),
+                include_str!("../../../content/station/es/station.json"),
+            ),
+            (
+                include_str!("../../../content/station/en/baseline.json"),
+                include_str!("../../../content/station/en/station.json"),
+            ),
         ] {
-            let config: BaselineConfig = serde_json::from_str(raw).unwrap();
+            let bank = serde_json::from_str(include_str!(
+                "../../../content/station/baseline-topics.json"
+            ))
+            .unwrap();
+            let config: BaselineConfig = serde_json::from_str(baseline).unwrap();
+            assert!(config.topics.contains_key("adult_life"));
             let mut content = Content::default();
             let mut used = BTreeSet::new();
             let mut written = 0;
@@ -561,6 +568,19 @@ mod tests {
             assert!(!report.approval_complete);
             assert_eq!(written, 1_710);
             assert_eq!(used.len(), 1_250);
+
+            content.stations.push(Source::new(
+                "station.json".to_owned(),
+                serde_json::from_str(station).unwrap(),
+            ));
+            content
+                .baselines
+                .push(Source::new("baseline.json".to_owned(), config));
+            content
+                .baseline_topics
+                .push(Source::new("baseline-topics.json".to_owned(), bank));
+            let diagnostics = validate(&content);
+            assert!(diagnostics.is_empty(), "{diagnostics:#?}");
         }
     }
 }
