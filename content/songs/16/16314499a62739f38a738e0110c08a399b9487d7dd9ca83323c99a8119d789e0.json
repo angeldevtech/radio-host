@@ -313,6 +313,324 @@
       "created_at": "2026-12-04T02:04:04Z",
       "created_by": "writer:songs-batch-09",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93T6PWJWWBCFVZW8SPSA4PP",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«I Kissed a Girl»: siete semanas número uno en el Hot cien, en el dos mil ocho."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ese verano to' el mundo estaba experimentando."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Tú experimentaste?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Con ron."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Y al ron lo besaste hasta el fondo, con lengua y todo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZCPQ6RB4MWA4VT4HM9H761",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-05T19:16:57.8741029Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93T6PWJRW2XEWXTWPW5WPN2",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Ahí firman Katy, Cathy Dennis, Max Martin y Lukasz Gottwald. Cuatro firmas pa' un beso."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Mis besos tienen una sola autora."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Y quién cobra las regalías?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "Yo. En efectivo, en tragos y en gente llorando."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBYH2DS6NYASHE3593JWYV",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-05T19:16:57.8741029Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93T6PWJ3MBP9CH49ZWVXJEP",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Ese single de Katy salió en el dos mil ocho, en un disco que se llama «One of the Boys»."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo soy uno de los muchachos y a mí nadie me ha escrito un tema por un beso."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Porque tú besas como quien sopla la sopa."
+        },
+        {
+          "persona": "es_h1",
+          "text": "[pause] Es que estaba caliente."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBYH2D14M56G5RWW62N3G3",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-05T19:16:57.8741029Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93T6PWJQKFR52YKSH3XE61X",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Katy co-wrote this with Cathy Dennis, Max Martin and Lukasz Gottwald. I wanna see that meeting."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Someone's doing a slideshow."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I'd be taking real careful notes."
+        },
+        {
+          "persona": "en_h3",
+          "text": "By slide two you'd be waiting in the car park with a security man called Derek."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBYH2DK6DJ5KNPPXZB1NPT",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-05T19:16:57.8741029Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93T6PWJ316H40YG2J1EN12D",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Seven weeks at number one on the Hot One Hundred in oh-eight. That kiss outlasted my last two relationships."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Combined?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "With change."
+        },
+        {
+          "persona": "en_h2",
+          "text": "What happened to the second one?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "I kept playing him this and watching his face. [pause] I was researching something."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZCPQ6RM2RMWJ7MB00G1ZZ9",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-05T19:16:57.8741029Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93T6PWJJTCDY7GDJKQEQZE2",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Oh-eight single, off «One of the Boys». Every dude in the club got real supportive that year."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Supportive."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Of two women expressing themselves."
+        },
+        {
+          "persona": "en_h3",
+          "text": "From what distance?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Close. Security got involved."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:16314499a62739f38a738e0110c08a399b9487d7dd9ca83323c99a8119d789e0"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBYH2D6ZFQD9JV9P995AWW",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-05T19:16:57.8741029Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
     }
   ]
 }
