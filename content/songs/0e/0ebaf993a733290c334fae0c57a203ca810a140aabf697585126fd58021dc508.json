@@ -1,0 +1,320 @@
+{
+  "track": {
+    "key": "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508",
+    "artists": [
+      "Girls' Generation"
+    ],
+    "title": "Gee",
+    "album": "Gee - The First Mini Album",
+    "year": 2009,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M90GJAEVT2FMZ4D9RF49Z7P8",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Girls' Generation, «Gee». Pon los audífonos. Así tú sonríes solita y nadie tiene que saber qué pasó.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV7BW5KJFAMZN38BQ3",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eso fue «Gee». Con lo que se me pegó, yo voy a llegar a la casa cantándola y me van a pedir que por lo menos afine.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV0Y51WM3CWC5SRSDJ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si volvés al primer EP coreano de Girls' Generation, el de enero del nueve, arrancás con «Gee». Vos elegí si querés quedarte en el primer tema. A mí me cuesta salir.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Gee salió en enero de 2009 en el primer EP coreano de Girls' Generation.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/gee-ep/854911623",
+            "https://musicbrainz.org/release/e6bdb1da-09bd-45f1-a4cb-ad428e841cb8"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVKFNJQV0Y4ME4YV9F",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Gee» se quedó nueve semanas corridas en el uno de Music Bank en Corea. Ya en la novena yo ni pregunto quién ganó. Pregunto cuándo la ponen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Gee estuvo nueve semanas consecutivas en el número uno de Music Bank de KBS en 2009.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://koreascience.or.kr/article/JAKO201208040008493.pdf#page=3",
+            "https://en.wikipedia.org/wiki/Gee_%28Girls%27_Generation_song%29"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV3A4F3W506DYP18WG",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "El equipo de productores E-Tribe escribió «Gee». Yo quiero saber si pudieron dormir esa noche. A mí me basta oír el coro una vez pa' que se me quede dando vueltas.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El equipo E-Tribe escribió Gee para Girls' Generation.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.korean-culture.org/ebook/access/ecatalogt.jsp?Dir=104&callmode=normal&catimage=&eclang=ko&start=30&um=s",
+            "https://musicbrainz.org/release/a82ab6d3-ebad-49eb-8be4-a9d92e6f54bb"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVVXW6P8ZZ3BK58Z1F",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Girls' Generation, «Gee». Try to look busy when this comes on. I can't do both.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVZC620TBGEA23VQSK",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Gee». Now I gotta answer the phone without singing at whoever's on it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVVKTYH6NKGCYN68FF",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Gee» opens Girls' Generation's first Korean EP, from January twenty oh nine. I do start at the beginning. Getting to track two is where I have trouble.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Gee salió en enero de 2009 en el primer EP coreano de Girls' Generation.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/gee-ep/854911623",
+            "https://musicbrainz.org/release/e6bdb1da-09bd-45f1-a4cb-ad428e841cb8"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVJ1RNYXYDJ98G5C7K",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Gee» spent nine weeks straight at number one on Korea's «Music Bank». By week nine I'd have just sung the result.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Gee estuvo nueve semanas consecutivas en el número uno de Music Bank de KBS en 2009.",
+          "category": "chart",
+          "volatile": true,
+          "sources": [
+            "https://koreascience.or.kr/article/JAKO201208040008493.pdf#page=3",
+            "https://en.wikipedia.org/wiki/Gee_%28Girls%27_Generation_song%29"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV6G65RJ2W9X8BAR5Z",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "E-Tribe wrote «Gee» for Girls' Generation. That hook got through on the first listen. I'd call that a good day's work.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El equipo E-Tribe escribió Gee para Girls' Generation.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.korean-culture.org/ebook/access/ecatalogt.jsp?Dir=104&callmode=normal&catimage=&eclang=ko&start=30&um=s",
+            "https://musicbrainz.org/release/a82ab6d3-ebad-49eb-8be4-a9d92e6f54bb"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    }
+  ]
+}

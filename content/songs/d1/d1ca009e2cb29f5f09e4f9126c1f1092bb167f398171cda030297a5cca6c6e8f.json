@@ -1,0 +1,316 @@
+{
+  "track": {
+    "key": "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f",
+    "artists": [
+      "Bruno Mars"
+    ],
+    "title": "Locked out of Heaven",
+    "album": "Unorthodox Jukebox",
+    "year": 2012,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M90GJAEVG9M0GCT36F484ZEC",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Locked Out of Heaven», Bruno Mars. Con esa guitarrita tú le perdonas hasta que se le hayan quedado las llaves.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVF16QFZYT5JM8SGPH",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Bruno Mars, «Locked Out of Heaven». A mí me gana cómo se corta la guitarra. Se mueve un chin y ya yo voy detrás.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVK38RACDRD9TY9S8Z",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «Unorthodox Jukebox», del doce. Bruno adelantó el disco con «Locked Out of Heaven». Vos escuchás ese arranque y querés saber qué más tiene guardado.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Locked Out of Heaven fue el primer sencillo de Unorthodox Jukebox, el álbum de Bruno Mars de 2012.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=rusm_9Wiwbo",
+            "https://www.wmg.com/news/bruno-mars-continues-reign-over-billboard-s-hot-100-locked-out-heaven-no-1-second-straight-week"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVCDMF1PHTB0Q73P2D",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "A Bruno le dijeron que «Locked Out of Heaven» sonaba a The Police. Le gustó, que él los oía de chamaquito. Yo me pasaría el día tratando de que me lo repitan.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Bruno Mars dijo que le halagaba que compararan Locked Out of Heaven con The Police, una banda que escuchaba de niño.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.capitalfm.com/artists/bruno-mars/news/the-police-comparisons/"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV1FNFQQBE4VX339RZ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Oye ese rasgueo. Bruno está en la guitarra y en la voz de «Locked Out of Heaven». Qué lindo cuando alguien sabe cuándo dejar un huequito pa' respirar.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Bruno Mars figura en guitarra y voz principal en los créditos de Locked Out of Heaven.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=zuaBRqUBhyw"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVZ0M7SK03PDGMC47Y",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Bruno Mars. «Locked Out of Heaven». Hear how the guitar leaves a gap? That's where your foot goes.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVKBN5KZ96BPTXRPSK",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Locked Out of Heaven». I keep going back for the little gaps in the guitar. The chorus can wait its turn.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV6CMA5NS0C2DD4J85",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Bruno led off «Unorthodox Jukebox» with «Locked Out of Heaven» in twenty twelve. That's a strong first impression from a man singing about waiting outside.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Locked Out of Heaven fue el primer sencillo de Unorthodox Jukebox, el álbum de Bruno Mars de 2012.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=rusm_9Wiwbo",
+            "https://www.wmg.com/news/bruno-mars-continues-reign-over-billboard-s-hot-100-locked-out-heaven-no-1-second-straight-week"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEVRGJK89DW41NSD6CR",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "People heard «Locked Out of Heaven» and brought up The Police. Bruno said he was flattered. He listened to them growing up. I'd have been unbearable about it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Bruno Mars dijo que le halagaba que compararan Locked Out of Heaven con The Police, una banda que escuchaba de niño.",
+          "category": "anecdote",
+          "volatile": false,
+          "sources": [
+            "https://www.capitalfm.com/artists/bruno-mars/news/the-police-comparisons/"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M90GJAEV7VMK1YZEA5B9AC9W",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "That's Bruno on guitar and lead vocal on «Locked Out of Heaven». Listen to him leave a little gap for his own voice. Clean.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Bruno Mars figura en guitarra y voz principal en los créditos de Locked Out of Heaven.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=zuaBRqUBhyw"
+          ],
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-04T12:30:49Z",
+      "created_by": "writer:songs-batch-12",
+      "supersedes": null
+    }
+  ]
+}
