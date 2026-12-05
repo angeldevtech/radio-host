@@ -1,0 +1,252 @@
+{
+  "track": {
+    "key": "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad",
+    "artists": [
+      "Duki",
+      "Ronny J",
+      "Pablo Chill-E",
+      "Capo Plaza",
+      "C.R.O"
+    ],
+    "title": "Goteo",
+    "album": "Goteo (Remix)",
+    "year": 2020,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M93VMTK8HW64TGXKPAYKEFHW",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Guardá la ropa blanca. Viene el remix de «Goteo» y te van a salpicar hasta los que llegaron con invitación.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK8529QK7BWZMRAEV00",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Cinco tipos fronteando en «Goteo». Tú tratas de competir y la única cadena que sacas es la de la bicicleta.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK8CVY64YJ1XQN3CS9Z",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Duki te guardó el remix de «Goteo» pa' enero del veinte. Yo digo que si un tema te queda así de caro, lo sacas solito pa' que se vea bien.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El remix de Goteo salió como sencillo en enero de 2020.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/goteo-remix-feat-capo-plaza-c-r-o-single/1495223604"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK80BDSNGTCBEZ0CFHZ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si te cambia hasta el idioma en «Goteo», escuchá a Capo Plaza. En el remix cayó desde Italia. Vos llevás la cuenta de las cadenas, yo de los pasaportes.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En el remix de Goteo se suman Ronny J, Pablo Chill-E, Capo Plaza y C.R.O al tema original de Duki.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=Svw5i6eB-Z8",
+            "https://www.cmtv.com.ar/noticias/noticia_completa.php?artista=Duki&bnid=2506&nid=24350&titulo=Goteo_%28Remix%29"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK88XX6A6NA9N7R0QXM",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Duki, «Goteo», the remix. Everybody got drip tonight. I'm taking my watch off before somebody asks.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK89AZFFWHWF0J5TG7M",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Goteo». Five on the record. Beat stayed low like it knew how much jewelry it had to carry.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK8T8H4EQG9V1468788",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Duki dropped the «Goteo» remix as its own single in January twenty twenty. Put the whole crew on one sleeve. That's enough.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El remix de Goteo salió como sencillo en enero de 2020.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/goteo-remix-feat-capo-plaza-c-r-o-single/1495223604"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93VMTK8JQP64K4APFRA9V1R",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Capo Plaza comes in from Italy on the «Goteo» remix. You hear the accent switch, let him cook. Flexing travels pretty well.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "En el remix de Goteo se suman Ronny J, Pablo Chill-E, Capo Plaza y C.R.O al tema original de Duki.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=Svw5i6eB-Z8",
+            "https://www.cmtv.com.ar/noticias/noticia_completa.php?artista=Duki&bnid=2506&nid=24350&titulo=Goteo_%28Remix%29"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    }
+  ]
+}
