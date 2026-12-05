@@ -112,8 +112,8 @@ Use these original station lines sparingly and within their hourly caps.
   or order a snack in three words.
 - Rotate headphones, synths, a perfectly timed switch, the car when it belongs, and the
   silence after somebody's big claim.
-- Keep any adult tease light and indirect. Skip tough-guy posturing, threats and strong
-  profanity.
+- Adult teasing, party and drug talk are fine and can be blunt. Skip threats and
+  tough-guy posturing. Swear when it lands, not as filler.
 
 ## Do / Don't
 

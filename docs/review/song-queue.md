@@ -5,9 +5,10 @@ All 50 Playlist 001 tracks and nine tracks from later playlists meet the approve
 segment minimum on both stations. The coverage report also includes the example manifest.
 See [song-queue.json](song-queue.json).
 
-Each row may include `"sensitive": true` for a track that needs care and
-`"notes": "…"` for editorial guidance, such as a title ambiguity or an angle
-to avoid. Omission means false and no notes. These fields are shown by
+Each row may include `"sensitive": true` and `"notes": "…"` for editorial
+guidance, such as a title ambiguity. They are not content limits: the owner's
+only limits are in `agents/style/host-rules.md`, and on 2026-12-05 the
+earlier "avoid jokes about…" notes were removed. Omission means false and no notes. These fields are shown by
 `radio facts` and `radio dialogue-report` and do not change track eligibility.
 The queue index is the one-based position in the JSON `tracks` array, across
 all batches. The initial notes come from the

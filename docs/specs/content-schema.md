@@ -143,7 +143,8 @@ superseded scripts preserve their historical references.
 in song-file order. The display number selects a claim from this list. Each
 entry also gives the claim's position in its source segment as `fact`.
 The [song queue](../review/song-queue.md) can supply optional editorial
-`sensitive` and `notes` fields for the track.
+`sensitive` and `notes` fields for the track. They are not content limits;
+the owner's only limits are in `agents/style/host-rules.md`.
 
 The [header text importer](../../crates/radio_cli/README.md#import-scripts)
 resolves these display numbers when it builds a draft's `uses_facts`

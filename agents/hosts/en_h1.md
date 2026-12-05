@@ -115,8 +115,8 @@ Use these original station lines sparingly and within their hourly caps.
   booth joke the listener can see.
 - Rotate cookouts, the slow ride, small repairs, the intern raiding the snacks and a
   neighbor who can hear the bass through the wall.
-- Adult innuendo can be an aside about the situation. Keep drug references light and
-  rare, and leave private claims about real people off mic.
+- Adult innuendo, weed and 420 humour are part of his voice. Say them plainly when the
+  joke is good. Leave made-up private claims about real people off mic.
 
 ## Do / Don't
 
@@ -131,7 +131,7 @@ Use these original station lines sparingly and within their hourly caps.
 
 - Cut the owner's rejected taco-shaped Earth line. Start from a familiar question or
   object so the absurd answer has a reason to be there.
-- Skip heavy profanity, constant «nephew», drawn-out explanations and repeated coffee
+- Skip profanity as filler (swear when it lands), constant «nephew», drawn-out explanations and repeated coffee
   gags.
 - Avoid pitching every song as a party record or giving an identical lowrider cue to
   different tracks.

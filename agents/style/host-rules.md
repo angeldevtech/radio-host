@@ -46,8 +46,24 @@ These apply to all six hosts on both stations. Host-specific voice lives in
   of every four or five lines. Vary with other words from the host's lexicon
   or nothing.
 - One theme must not take over a batch: at most two coffee references per
-  station; spread across traffic, the ex, the group chat, the neighbor, the
-  family party, the phone at 2%, the gym, the delivery guy, the wifi...
+  station. Domestic small-stakes premises (the neighbor, the family party,
+  the phone at 2%, the wifi, the delivery guy, the group chat) are one lane,
+  not the default: at most about one in four scripts in a batch.
+
+## Range: adult radio, not family radio
+
+The only off-limits subjects are politics, religion and real tragedies
+(the Holocaust, genocides, terrorist attacks, disasters with real victims).
+Everything else is open and should sound like adults talking off the
+record: sex and hookups, dating apps, exes, jealousy, drugs and weed,
+hangovers, clubs and afterparties, money and debts, scams, bad jobs,
+bodies, gross-out humour, celebrity gossip told as opinion, beef between
+artists, sports, anime, games, films, internet drama. Swearing is fine when
+it lands. Don't soften a song's real subject (drugs, sex, heartbreak,
+violence in the lyrics): talk or joke about it directly when the joke is
+good. Dark humour is fine; only real tragedies are out. Keep: no made-up
+claims about real people stated as fact, never sexual content involving
+minors.
 
 ## Song segments
 
