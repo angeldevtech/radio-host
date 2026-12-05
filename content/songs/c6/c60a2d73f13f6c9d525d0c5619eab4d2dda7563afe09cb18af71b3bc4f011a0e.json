@@ -418,15 +418,19 @@
       "turns": [
         {
           "persona": "es_h3",
-          "text": "Dr. Dre produjo y mezcló esta, con Mike Elizondo de coproductor."
+          "text": "Dr. Dre la produjo y la mezcló, con Mike Elizondo de coproductor."
         },
         {
           "persona": "es_h1",
-          "text": "Yo también produzco y mezclo."
+          "text": "Coproductor es como un codeudor: si sale mal, pagan los dos."
         },
         {
           "persona": "es_h3",
-          "text": "Mezclar ron con leche no cuenta. Y encima lo devolviste en mi cartera."
+          "text": "Tú no consigues codeudor ni pa' una nevera."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Conseguí uno. Está preso, pero firmó bien bonito."
         }
       ],
       "targets": {
@@ -449,7 +453,7 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "payoff:caught"
+        "payoff:deadpan"
       ],
       "created_at": "2026-12-05T19:26:00.8330094Z",
       "created_by": "writer:song-dialogues-b08",
