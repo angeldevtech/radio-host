@@ -313,6 +313,324 @@
       "created_at": "2026-12-04T01:43:05Z",
       "created_by": "writer:songs-batch-08",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5JJ6872GPAMXP8EEWG",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "En el video de esta, Tyler y Josh andan en triciclos tamaño adulto."
+        },
+        {
+          "persona": "es_h1",
+          "text": "No te rías. Yo tengo uno desde la multa por guiar borracho."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y funciona?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Funciona. Ahora me multan por triciclar borracho."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBG97ZC09QQDEXZTDCFZZH",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5J1RESDW248WVRXKDC",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Stressed Out» está en «Blurryface», del dos mil quince. En esa época yo salía hasta las seis."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Y al mediodía seguías en pie."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Ahora una resaca me dura hasta el jueves."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Posta, eso extraño. No la fiesta. El hígado de antes."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR3WN9MRDHT5BB7X7W3",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:sincere"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5JMQ24QFJPQH552EJG",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Mike Elizondo tocó contrabajo en esta."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ese instrumento es más grande que mi cuarto."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Y tiene mejor acústica pa' tus gemidos."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo me mudo adentro, loco. Tiene curvas y no pide depósito."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR3SH1JWSYYTCAGFV4D",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5KMQ7Q3RKXS4DGY0H4",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "«Blurryface», twenty fifteen. This one on it."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I'm still paying off twenty fifteen."
+        },
+        {
+          "persona": "en_h2",
+          "text": "School?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "A festival wristband I put on a credit card."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Still wearing it?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "It's technically mine in March."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR3SGBRB4D2KCR3JWJK",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:misunderstanding"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5KXB814H3D6T6G9BV8",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "That video got Tyler and Josh riding grown-man tricycles."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Would you get on one?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Girl, it's the only vehicle I'm still allowed to operate after four twenty."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And you've still hit the same bin twice."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZBG97ZPWT1M0EHTJDRDSGA",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93THG5K78E29R1YG39B6SWG",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Mike Elizondo played upright bass on this."
+        },
+        {
+          "persona": "en_h2",
+          "text": "The big one."
+        },
+        {
+          "persona": "en_h3",
+          "text": "The one you have to hug the whole time."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Four minutes of holding something that big and that quiet."
+        },
+        {
+          "persona": "en_h2",
+          "text": "That's the longest relationship I seen."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:95b836d0b5cf605af767ba62dd938344b2642cfe2d651c1db3675c364096b702"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8YVPDR3P3EX390QBYPCC1AP",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-05T19:22:51.4422351Z",
+      "created_by": "writer:song-dialogues-b08",
+      "supersedes": null
     }
   ]
 }
