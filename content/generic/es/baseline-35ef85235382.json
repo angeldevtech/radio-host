@@ -200,39 +200,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Llamada de la pizzería, che. El muchacho quiere confirmar qué pedimos."
+        "text": "Último momento: alguien puso la app de citas a cien metros en pleno horario de radio."
       },
       {
         "persona": "es_h1",
-        "text": "Dile que lo que sea."
+        "text": "Qué falta de respeto. ¿Qué le salió?"
       },
       {
         "persona": "es_h2",
-        "text": "Ya le dijiste eso ayer."
+        "text": "El guardia, el muchacho de la cafetería y un perfil con gorra negra."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y qué trajo?"
+        "text": "¿Cómo que gorra negra?"
       },
       {
         "persona": "es_h2",
-        "text": "Una caja vacía con una notita: «Ahí está lo que sea»."
+        "text": "Foto en la cabina y biografía: «Yo soy el alma de esta emisora»."
       },
       {
         "persona": "es_h1",
-        "text": "Pues hoy dile que nos sorprenda."
+        "text": "Un hombre brutal."
       },
       {
         "persona": "es_h2",
-        "text": "Dice que la sorpresa es que hoy tiene hambre él."
+        "text": "Boricua, te diste like a vos mismo."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y pidió algo?"
+        "text": "No había nada mejor a cien metros."
       },
       {
         "persona": "es_h2",
-        "text": "Lo que sea. Está esperando que se lo mandemos nosotros."
+        "text": "[pause] Pues hay match. La aplicación ofreció ayuda psicológica."
       }
     ],
     "targets": {
@@ -246,8 +246,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/call_in"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/mock_news"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -344,39 +344,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Llama un muchacho que paga una plataforma hace dos años por una sola serie. La serie se acabó."
+        "text": "Escoge truco viral: pasta de dientes pa' el chupón, o hielo en la cara pa' la juma."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y por qué sigue, loco?"
+        "text": "Pasta en el chupón. Ya la probé en Palermo."
       },
       {
         "persona": "es_h1",
-        "text": "Le da pena darse de baja. Dice que se tenían cariño."
+        "text": "¿Y se borró?"
       },
       {
         "persona": "es_h2",
-        "text": "Re sano. ¿La plataforma le dice algo?"
+        "text": "Quedó blanco, mentolado y más grande."
       },
       {
         "persona": "es_h1",
-        "text": "Le mandó mensaje: «No hay temporada nueva, pero aquí estamos»."
+        "text": "¿Y tu pareja?"
       },
       {
         "persona": "es_h2",
-        "text": "Uh. ¿Y él?"
+        "text": "Preguntó por qué mi cuello huele a dentista."
       },
       {
         "persona": "es_h1",
-        "text": "Contestó «yo también» y pagó el año por adelantado."
+        "text": "Yo probé el hielo: metí la cara en la neverita del after."
       },
       {
         "persona": "es_h2",
-        "text": "¿Se están casando?"
+        "text": "¿Y se te fue la resaca?"
       },
       {
         "persona": "es_h1",
-        "text": "Todavía no. Ella pidió la contraseña de su otra plataforma."
+        "text": "[pause] Se me pegó la lengua a una cerveza. Entré a sala de emergencia con la lata puesta."
       }
     ],
     "targets": {
@@ -391,7 +391,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:too-many-subscriptions/call_in"
+      "seed:life-hacks-that-fail/would_you_rather"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -904,35 +904,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Llevas doscientas vueltas al mismo temón y el vecino sospecha? Llegó Disfraz de Canción."
+        "text": "Este hombre fue a un festival y a la primera hora ya había perdido al grupo."
       },
       {
         "persona": "es_h1",
-        "text": "Cada cincuenta repeticiones le cambiamos un instrumentito."
+        "text": "Ellos se perdieron."
       },
       {
         "persona": "es_h3",
-        "text": "El vecino cree que es música nueva y tú sigues en lo tuyo."
+        "text": "Terminaste en la carpa de unos alemanes, embarrado hasta las cejas."
       },
       {
         "persona": "es_h1",
-        "text": "Yo lo contraté. En la vuelta cien ya tenía flauta."
+        "text": "Gente muy amable."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y en la doscientas?"
+        "text": "Te pintaron un unicornio en la nalga."
       },
       {
         "persona": "es_h1",
-        "text": "Dos gallos, un acordeón y un señor hablando de colchones."
+        "text": "Arte de festival."
       },
       {
         "persona": "es_h3",
-        "text": "¿Se quejó el vecino?"
+        "text": "Le tiraste foto y se la mandaste al jefe."
       },
       {
         "persona": "es_h1",
-        "text": "Está vendiendo boletos en su balcón. Vienen guaguas desde Ponce y yo no puedo apagarlo."
+        "text": "Pa' pedirle el lunes."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Te lo dio."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Tú ves? Gestión."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] El lunes y to's los demás, mi amor."
       }
     ],
     "targets": {
@@ -947,7 +959,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:song-on-repeat-neighbors/fake_ad"
+      "seed:festival-survival/roast"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -989,31 +1001,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Hay tres clases de gente en «Mario Kart». Tercera: la que le echa la culpa al control."
+        "text": "Veredicto: alguien en esta cabina es el impostor de los condones."
       },
       {
         "persona": "es_h3",
-        "text": "Segunda: el que escoge la pista del arcoíris y se cae él primero."
+        "text": "¿Cuáles condones?"
       },
       {
         "persona": "es_h1",
-        "text": "Y la peor: la que juega mirando la pantalla del otro."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Esa soy yo, y lo hago con respeto."
-      },
-      {
-        "persona": "es_h1",
-        "text": "¡Con razón nos caemos por el mismo barranco!"
-      },
-      {
-        "persona": "es_h3",
-        "text": "Si te tiras tú, ¿qué quieres que haga?"
+        "text": "Había una caja de doce. Quedan tres."
       },
       {
         "persona": "es_h2",
-        "text": "Yo miro las pantallas de los dos y sigo en la salida, loco. Es una novela buenísima."
+        "text": "Yo voto por la boricua. Llegó caminando raro."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Hice piernas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Con quién tú hiciste piernas?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Con el entrenador."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Reunión de emergencia, loco."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Yo acuso al argentino: huele a lubricante de fresa."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Expulsado!"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Fue un malentendido. Me lo puse de crema para las manos toda la tarde."
       }
     ],
     "targets": {
@@ -1028,7 +1056,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:mario-kart-blue-shell/ranking"
+      "seed:among-us-in-the-booth/hot_take"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -1332,39 +1360,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Tu karaoke es una falta de respeto. No lees la pantalla."
+        "text": "Este hombre vio a Bad Bunny en el medio tiempo y salió convencido de que el próximo es él."
       },
       {
         "persona": "es_h1",
-        "text": "Yo interpreto. La pantalla es una sugerencia."
+        "text": "Presencia tengo."
       },
       {
         "persona": "es_h3",
-        "text": "En «Bohemian Rhapsody» metiste una estrofa sobre alcapurrias."
+        "text": "Tienes un parlante metido en un carrito de supermercado."
       },
       {
         "persona": "es_h1",
-        "text": "Estaba haciendo falta. Esa parte era muy larga."
+        "text": "Es escenografía."
       },
       {
         "persona": "es_h3",
-        "text": "Y la máquina te dio noventa y ocho."
+        "text": "Te trepaste en el techo de la panadería sin camisa."
       },
       {
         "persona": "es_h1",
-        "text": "[excited] ¡Wepa! Ahí tienes al jurado."
+        "text": "Había una multitud."
       },
       {
         "persona": "es_h3",
-        "text": "Esa máquina no mide afinación."
+        "text": "La fila del pan."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y qué mide?"
+        "text": "Y me gritaban cosas."
       },
       {
         "persona": "es_h3",
-        "text": "Cuántos vecinos llamaron. Los dos que faltan estaban de vacaciones."
+        "text": "«¡Bájate, borracho!»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "En inglés suena más internacional."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Te lo gritaron en inglés, mi amor. Eran turistas."
       }
     ],
     "targets": {
@@ -1379,7 +1415,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:karaoke-friendship-enders/roast"
+      "seed:super-bowl-halftime-best/roast"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -1476,39 +1512,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Los peores malentendidos de mi parlante. Tercero: pedí la hora y me leyó una receta."
+        "text": "El GPS del boricua ya lo conoce. Dice «recalculando» cada vez que pasa frente al motel."
       },
       {
         "persona": "es_h1",
-        "text": "Segundo."
+        "text": "Hay construcción."
       },
       {
         "persona": "es_h2",
-        "text": "Dije «llamá a Lalo» y puso un documental de lava."
+        "text": "Ayer dijo «recalculando» y después «¿otra vez, mi rey?»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el primero?"
+        "text": "Se tomó confianza."
       },
       {
         "persona": "es_h2",
-        "text": "Le grité «te odio» y entendió «tengo hambre»."
+        "text": "Guardaste la dirección como «Dentista»."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo. ¿Y qué hizo?"
+        "text": "Tengo muchas caries."
       },
       {
         "persona": "es_h2",
-        "text": "Pidió empanadas y las cargó a mi tarjeta, calientes, re ricas."
+        "text": "Tres visitas por semana, a las dos de la mañana."
       },
       {
         "persona": "es_h1",
-        "text": "¿Le reclamaste?"
+        "text": "Un dentista nocturno."
       },
       {
         "persona": "es_h2",
-        "text": "No puedo. Lo vengo odiando tres veces por día."
+        "text": "Ayer se subió tu novia y apretó «Dentista»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Diablo. ¿Y el aparato qué hizo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] «Bienvenida. Habitación doce, la de siempre»."
       }
     ],
     "targets": {
@@ -1523,7 +1567,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:smart-speaker-misheard/ranking"
+      "seed:gps-recalculating/roast"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -1750,31 +1794,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Escoge, DJ: el que pide cumpleaños a las dos o el que pide «la que hace na-na-na»."
+        "text": "Bizarrap te sienta en la silla: ¿le tiras a tu ex, o le tiras al banco?"
       },
       {
         "persona": "es_h1",
-        "text": "La del na-na. Hay miles, le pongo cualquiera."
+        "text": "A los dos. Rimo «ex» con «interés»."
       },
       {
         "persona": "es_h3",
-        "text": "Ella va a decir «esa no, la otra na»."
+        "text": "Eso no rima."
       },
       {
         "persona": "es_h1",
-        "text": "Le pongo la otra."
+        "text": "En mi cabeza tiene música."
       },
       {
         "persona": "es_h3",
-        "text": "«Esa es na-na, yo digo na-na-na»."
+        "text": "Tu ex es abogada."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo, broder, son detallitos. ¿Cuánto dura esto?"
+        "text": "Entonces al banco."
       },
       {
         "persona": "es_h3",
-        "text": "Hasta que cierren. Y cuando prendan las luces te pide una que hace tuqui."
+        "text": "Al banco le debes cuatro mil."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Le tiro a la ex y que el banco haga coros!"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ella ya oyó el ensayo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y qué dijo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Te grabó respuesta de tres minutos sobre tu tamaño. Ya tiene más vistas que la tuya."
       }
     ],
     "targets": {
@@ -1789,7 +1849,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:dj-request-hell/would_you_rather"
+      "seed:bizarrap-session-request/would_you_rather"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -1951,31 +2011,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "En un concurso de dobles gana el que va más seguro, aunque no se parezca en na'."
+        "text": "Opinión: quien ignora el tema de una gala y llega en ropa normal merece que lo boten."
       },
       {
         "persona": "es_h2",
-        "text": "Banco. Yo me anoto de Messi con barba y listo."
+        "text": "Ir normal es lo más valiente."
       },
       {
         "persona": "es_h3",
-        "text": "Ayer ganó un muchacho que se parecía al señor que organizaba."
+        "text": "Fuiste a la fiesta temática de «jardín» en jogging."
       },
       {
         "persona": "es_h2",
-        "text": "Pará, ¿ese no es un famoso?"
+        "text": "Un jardín informal."
       },
       {
         "persona": "es_h3",
-        "text": "Pa' ese jurado sí. Se vio y se enamoró."
+        "text": "Y yo llegué de mata."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el que de verdad se parecía a alguien?"
+        "text": "Llegaste con dos hojas y cinta de embalar."
       },
       {
         "persona": "es_h3",
-        "text": "Quedó cuarto. Le dijeron que le faltaba actitud."
+        "text": "Me llevé las miradas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "A la una se te despegó una hoja."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y tú corriste a taparme con el jogging."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Re caballero."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Re caballero en calzoncillos de aguacates, mi vida. El premio de la noche fue pa' ti."
       }
     ],
     "targets": {
@@ -1990,7 +2066,7 @@
     "tags": [
       "format:exchange",
       "topic:pop_culture",
-      "seed:lookalike-contest/hot_take"
+      "seed:met-gala-themes/hot_take"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",

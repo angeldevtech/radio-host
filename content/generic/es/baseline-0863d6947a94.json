@@ -687,35 +687,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Tú cantas la letra a tu manera? Llegó Subtítulo Honesto: proyecta en la pared lo que de verdad te sale."
+        "text": "Yo a los veinte me tragaba completos los discos de reguetón con el skit del teléfono antes del perreo."
       },
       {
         "persona": "es_h1",
-        "text": "No la letra oficial. La tuya, sin piedad."
+        "text": "Un tipo diciendo «oye, ¿dónde tú estás, qué tienes puesto?»."
       },
       {
         "persona": "es_h3",
-        "text": "Lo montamos en tu karaoke de «Gasolina»."
+        "text": "Y la muchacha contestando bajito, súper bellaca."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo. ¿Qué salió en la pared?"
+        "text": "En casa había que bajarle el volumen o te botaban."
       },
       {
         "persona": "es_h3",
-        "text": "«Dame más mandarina», en letras gigantes."
+        "text": "Yo lo ponía con audífonos, a oscuras."
       },
       {
         "persona": "es_h1",
-        "text": "Pues la gente la coreó."
+        "text": "¿Pa' llegar al coro?"
       },
       {
         "persona": "es_h3",
-        "text": "La coreó to'l bar. Hoy la cantan en Ponce, en Aguadilla y en el aeropuerto."
+        "text": "Pa' estudiar el skit, mi amor. Ese era mi curso."
       },
       {
         "persona": "es_h1",
-        "text": "Y el señor de las frutas de la esquina ya me mandó un contrato de regalías."
+        "text": "¿Y aprendiste algo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] A contestar el teléfono así. Mi jefa todavía no se recupera."
       }
     ],
     "targets": {
@@ -730,7 +734,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:misheard-lyrics/fake_ad"
+      "seed:skipping-album-skits/nostalgia"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -746,35 +750,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Las canciones que me tienen prohibidas en karaoke. Tercera: «My Heart Will Go On», por treparme a la mesa."
+        "text": "Ranking de canciones peligrosas con la ex en la pista. Tercera: la que bailaron la primera noche."
       },
       {
         "persona": "es_h3",
-        "text": "La segunda me la sé. Fue una salsa y duraste el doble que el sonido."
+        "text": "Segunda: la que ella pide justo cuando te ve pegado a otra."
       },
       {
         "persona": "es_h1",
-        "text": "Los dos sopranos se rindieron antes que yo."
+        "text": "Y la primera, la que te dedicó y tú no te sabes completa."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y la primera?"
+        "text": "Esa la cantaste mal y ella vino a corregirte."
       },
       {
         "persona": "es_h1",
-        "text": "«Cumpleaños feliz»."
+        "text": "Vino cerquita."
       },
       {
         "persona": "es_h3",
-        "text": "¿Eso es de karaoke?"
+        "text": "Tan cerquita que tu cita pidió un carro."
       },
       {
         "persona": "es_h1",
-        "text": "Desde que la canté en versión larga. Cuando acabé, la nena del bizcocho ya había cumplido otro."
+        "text": "[excited] Fue un momento brutal."
       },
       {
         "persona": "es_h3",
-        "text": "Y tú pidiendo que prendieran las velitas nuevas."
+        "text": "Ella terminó el coro, te besó el cuello y pidió que le devuelvas el cargador."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Nunca me habían cobrado algo tan caliente."
       }
     ],
     "targets": {
@@ -788,8 +796,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:karaoke-ban/ranking"
+      "topic:adult_life",
+      "seed:reggaeton-song-and-the-ex/ranking"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -1461,39 +1469,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: «All I Want for Christmas Is You» en repetición hasta enero, o silencio total en la cabina."
+        "text": "Festival en el desierto: ¿perdés al grupo, o perdés los pantalones?"
       },
       {
         "persona": "es_h3",
-        "text": "La de Mariah, con lucecitas y gorrito."
+        "text": "Los pantalones. Una siempre lleva traje de baño."
       },
       {
         "persona": "es_h1",
-        "text": "Silencio. Mil veces silencio."
+        "text": "El grupo. Los panas pesan mucho."
       },
       {
         "persona": "es_h2",
-        "text": "El silencio te incluye a vos, boricua. Sin cantar, sin comentar."
+        "text": "Boricua, ya perdiste las dos cosas en marzo."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Pues Mariah."
+        "text": "Fue el calor."
       },
       {
         "persona": "es_h3",
-        "text": "¿Qué pasó con tus principios?"
+        "text": "Te encontramos en la carpa de primeros auxilios cantándole a un cactus."
       },
       {
         "persona": "es_h1",
-        "text": "Que encima de ella yo hago la voz, le subo el agudo y nadie nota el cambio."
+        "text": "El cactus tenía buen feeling."
       },
       {
         "persona": "es_h2",
-        "text": "Lo notaron los vecinos, el perro y la señora del quinto."
+        "text": "¿Y vos con quién amaneciste?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Con el que reparte agua. Hidratadísima."
       },
       {
         "persona": "es_h1",
-        "text": "Porque la mía es mejor, y alguien tenía que pedir mi autógrafo."
+        "text": "¿Y mis pantalones?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Los tiene puestos el cactus y no los quiere devolver."
       }
     ],
     "targets": {
@@ -1503,12 +1519,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2026-12-27T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:mariah-defrosting/would_you_rather"
+      "seed:festival-survival/would_you_rather"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -1520,7 +1536,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Presentamos Aux Democrático: cada canción de la cabina se decide por voto, con tres botones. Nadie impone na'. Lo estrenamos el lunes. El boricua pidió perreo, el argentino, trap, y yo, una balada con bajo. Empate. Repetimos. Empate. Nombramos comisión, se aprobó un reglamento y hubo receso pa' merendar. Llevamos cuatro días y la cabina nunca ha sonado tan respetuosa. No suena na'.",
+    "text": "Ranking de traiciones del shuffle en pleno romance. Tercera: un audio del entrenador gritando «una más, tú puedes». Segunda: el jingle de una compañía de préstamos, completo. Primera: un pódcast de estafadores describiendo a un tipo con el mismo lunar del que tengo encima. Mi gente, frené en seco, le miré el lunar y le pedí dos referencias. Siguió, pero con mi cartera debajo de la almohada.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1533,8 +1549,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:aux-cord-control/fake_ad"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/ranking"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",

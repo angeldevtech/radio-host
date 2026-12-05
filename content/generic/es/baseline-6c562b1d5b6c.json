@@ -94,35 +94,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Entra una llamada: dice que correr como Naruto es pura aerodinámica y exige respeto."
+        "text": "Llama alguien furioso: la cita se metió al departamento y le rompió todas las macetas buscando plata."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y quién lo certifica? Porque yo veo a un adulto con los brazos atrás."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Yo consulté a un experto: el chofer de la guagua de la ruta de Bayamón."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Habla claro. ¿Qué dijo el profesional?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Que al que corre así lo espera un minuto completo."
+        "text": "Como Link. ¿Y qué explicación dio?"
       },
       {
         "persona": "es_h2",
-        "text": "¡Ahí está! Respeto a la técnica, loco."
+        "text": "Ninguna. Link no habla."
       },
       {
         "persona": "es_h1",
-        "text": "Dijo que es pa' ver cómo termina."
+        "text": "Respetando la tradición."
       },
       {
         "persona": "es_h3",
-        "text": "O sea que no es transporte público. Es función."
+        "text": "¿Y encontró algo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Cinco pesos y una gomita escondida."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Se la llevó?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Se la comió ahí mismo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ay, no. ¿Dónde está ahora?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Tirado en la cocina, hace dos horas, intentando abrir la heladera como si fuera un cofre."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Que alguien le haga la musiquita cuando la abra."
       }
     ],
     "targets": {
@@ -137,7 +149,7 @@
     "tags": [
       "format:call_in",
       "topic:anime_games",
-      "seed:naruto-run-when-late/hot_take"
+      "seed:zelda-breaking-pots/call_in"
     ],
     "created_at": "2026-12-04T02:02:54.6622532Z",
     "created_by": "routine:station-baseline",
@@ -1348,35 +1360,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: despertar de la siesta a las ocho sin saber qué día es, o dormir de corrido hasta el lunes."
+        "text": "Elegí tu brunch con resaca: atender a tu ex, o a tu futura suegra."
       },
       {
         "persona": "es_h3",
-        "text": "Hasta el lunes. Así me salto la tristeza del domingo."
+        "text": "A la suegra. Esa no me ha visto borracha."
       },
       {
         "persona": "es_h2",
-        "text": "Te suena la alarma de las siete y seguís en ropa de fiesta."
+        "text": "Anoche te vio. Estaba en la misma disco, perreando con el plomero."
       },
       {
         "persona": "es_h3",
-        "text": "Pues llego en ropa de fiesta."
+        "text": "[excited] ¿La mamá de él?"
       },
       {
         "persona": "es_h2",
-        "text": "Con la marca de la almohada en la cara."
+        "text": "Y hoy pide mimosas en tu mesa."
       },
       {
         "persona": "es_h3",
-        "text": "Maquillaje de autor."
+        "text": "Se las sirvo con sonrisa y un «qué rico el plomero»."
       },
       {
         "persona": "es_h2",
-        "text": "Y roncando en la reunión."
+        "text": "Te va a extorsionar."
       },
       {
         "persona": "es_h3",
-        "text": "Un sonido envolvente. Me van a dar aumento, argentino, ya lo estoy sintiendo."
+        "text": "Empate de secretos, argentino."
+      },
+      {
+        "persona": "es_h2",
+        "text": "No, porque ya le contó a tu novio que vos bailaste con la jarra."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Pues la mimosa le sale a veinte, y sin champán."
       }
     ],
     "targets": {
@@ -1390,8 +1410,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:sunday-nap-confusion/would_you_rather"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/would_you_rather"
     ],
     "created_at": "2026-12-04T02:02:54.6622532Z",
     "created_by": "routine:station-baseline",
@@ -1610,7 +1630,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿El asador se pone furioso porque tocaste su parrilla? Llegó Aplauso Automático: cuando termina el asado, suena una ovación de estadio que lo calma. Lo estrené en casa del argentino. Se me trabó en el carbón. Ahora hay ovación cuando prende, cuando vira el chorizo y cuando respira. El hombre saluda, lanza besos y ya pidió bis. La carne lleva tres horas esperando que termine de agradecer.",
+    "text": "¿El colchón inflable te deja en la losa a mitad del asunto? Llegó Inflador Compañero: un pana que bombea desde el pie de la cama sin mirar. Yo lo usé el sábado. Cumplió: no miró nada. Pero opinaba. «Ese ritmo está flojo», «sube un chin», «¿tú cierras los ojos?». Terminé inflándole yo el ego, broder, y quedó tan contento que me pidió la próxima fecha.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1623,8 +1643,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:asado-rules/ranking"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/fake_ad"
     ],
     "created_at": "2026-12-04T02:02:54.6622532Z",
     "created_by": "routine:station-baseline",
@@ -1813,7 +1833,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Defiendo al que cambia de carril cada cinco segundos, y traigo pruebas. En el tapón del puente cambié setenta y dos veces, con la señal puesta, re prolijo. Quemé media hora y tres canciones. Hice la cuenta al llegar: avancé exactamente medio auto. Y ese medio auto, loco, resulta que era la mitad de adelante del mío, que quedó mal estacionado desde la mañana.",
+    "text": "Me hago cargo: el que me asiste en el banco me gusta, así que entiendo todo al revés a propósito. Él grita «¡dejá la barra!» y yo meto una repetición más, para que me agarre. Y me agarró. De las axilas, de la cintura, con noventa kilos en el pecho, y me dijo al oído «sos un pelotudo». Che, hacía meses que nadie me hablaba tan cerquita. Mañana pongo cien.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1826,8 +1846,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:lane-changer-in-traffic/hot_take"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/confession"
     ],
     "created_at": "2026-12-04T02:02:54.6622532Z",
     "created_by": "routine:station-baseline",

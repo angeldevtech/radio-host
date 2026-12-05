@@ -379,52 +379,62 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Noticia de la cabina: una boricua lleva tres días sin recibir un mate. Tenemos aquí a la víctima."
+        "text": "Llama Yamil, de Corozal: la ex le devolvió la llave en una bolsita de regalo."
       },
       {
         "persona": "es_h3",
-        "text": "Yo na' más di las gracias. Soy una persona educada."
+        "text": "Qué madurez de mujer."
       },
       {
         "persona": "es_h1",
-        "text": "Según el argentino, cuando devuelves el mate y dices «gracias», significa que no quieres más."
+        "text": "Y preguntó si cortar también le cancela la piscina del edificio."
       },
       {
         "persona": "es_h3",
-        "text": "O sea que llevo tres días despidiéndome."
+        "text": "Ah, venía por la piscina."
       },
       {
         "persona": "es_h1",
-        "text": "Con sonrisita y to'. El hombre pensó que te mudabas."
+        "text": "Él dijo que la piscina es solo pa' residentes."
       },
       {
         "persona": "es_h3",
-        "text": "Pero yo aprendo rápido. Hace un rato le pasé su termo, me dijo «gracias»… y me lo llevé. Si no lo quiere, no lo quiere."
+        "text": "¿Y ella?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Se mudó al apartamento de arriba."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[excited] ¡Por una piscina!"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con el mejor pana de él."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y Yamil?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] En la ventana, viéndolos nadar encueros, abrazado a la bolsita."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "When drinking mate in a round, saying «gracias» as you return it signals that you do not want any more.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://www.lonelyplanet.com/articles/how-to-drink-mate-in-argentina"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:mate-etiquette/mock_news"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/call_in"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -615,27 +625,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Confesión: si me pego en la Loto, lo primero que compro es una máquina de mantecado como la de la heladería. Pa' mí solo."
+        "text": "Confesión: fui a la caja automática con dos gomitas en el sistema."
       },
       {
         "persona": "es_h3",
-        "text": "Flojo. Yo contrato un trío de boleros que me siga a to' lados. Al que me ignore, le cantan en la cara."
+        "text": "Ya sé por dónde viene."
       },
       {
         "persona": "es_h1",
-        "text": "Esos señores no van a descansar nunca."
+        "text": "Pasé un aguacate, me pidió pesarlo y le dije mi peso."
       },
       {
         "persona": "es_h3",
-        "text": "Y tú vas a ser el primero. Te mandé un audio esta mañana."
+        "text": "¿El tuyo?"
       },
       {
         "persona": "es_h1",
-        "text": "Es que dura seis minutos."
+        "text": "Me trepé en la balanza. Me cobró ciento setenta libras de aguacate."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Pues lo bueno estaba en el minuto cinco."
+        "text": "¿Y pagaste?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con orgullo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues yo confieso: la caja me dio ternura y le conté de mi ex."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Qué te aconsejó?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] «Retire el artículo». Y lo retiré, mi amor. Lo bloqueé ahí mismo."
       }
     ],
     "targets": {
@@ -649,8 +675,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:lottery-first-purchase/confession"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/confession"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -924,56 +950,54 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Desde chamaquito yo creo en la lógica de Rápidos y Furiosos: to' se resuelve con familia y un carro."
+        "text": "Cita larga: ¿primero «Barbie» y después «Oppenheimer», o al revés?"
       },
       {
         "persona": "es_h2",
-        "text": "Y desde que mandaron un carro al espacio, ya no hay límite."
+        "text": "Primero la larga. Si aguantan tres horas, aguantan cualquier cosa."
       },
       {
         "persona": "es_h1",
-        "text": "Por eso cuando se murió la nevera de casa, yo dije la palabra: «familia»."
+        "text": "Yo con tres horas ya estoy metiendo mano."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y funcionó?"
+        "text": "En el cine hay cámaras."
       },
       {
         "persona": "es_h1",
-        "text": "Siete primos en un solo Corolla. En doce minutos."
+        "text": "Fui de rosado completo. Camisa, correa y tenis."
       },
       {
         "persona": "es_h2",
-        "text": "Re rápidos. ¿Y arreglaron la nevera?"
+        "text": "¿Y la chica?"
       },
       {
         "persona": "es_h1",
-        "text": "No. Se comieron to' lo que había, antes que se dañara."
+        "text": "De negro. Muy seria."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y tu vieja?"
+        "text": "Re combinados."
       },
       {
         "persona": "es_h1",
-        "text": "Llegó cuando quedaba un pote de aceitunas. [pause] Ahí conocimos la parte furiosa."
+        "text": "Saliendo me dijo: «Eres demasiado Ken»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Eso es bueno?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Se fue con uno de sombrero. A mí me quedaron las dos entradas y el bronceado falso."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "In the film F9 (2021) two characters take a modified Pontiac Fiero into space.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://screenrant.com/fast-furious-9-rocket-car-explained/"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -981,7 +1005,7 @@
     "tags": [
       "format:exchange",
       "topic:cinema_tv",
-      "seed:fast-and-furious-family/nostalgia"
+      "seed:barbenheimer-double-feature/would_you_rather"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -1242,35 +1266,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Anoche este señor le gritó «abusador» a un caparazón azul de Mario Kart."
+        "text": "Opinión: el que construye una cama pa' dos en «Minecraft» el primer día está desesperado."
       },
       {
         "persona": "es_h1",
-        "text": "Yo iba primero hasta la última vuelta, limpiecito, y llega esa cosa."
+        "text": "Es visión de futuro."
       },
       {
         "persona": "es_h3",
-        "text": "Ibas primero contra tus primitas. La mayor tiene siete."
+        "text": "La pegaste a la pared de mi casa."
       },
       {
         "persona": "es_h1",
-        "text": "Hay que enseñarles a perder."
+        "text": "Pa' cuidarte de los creepers."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y quién pidió la revancha en Rainbow Road pa' vengarse?"
+        "text": "El creeper eres tú: te acercas y explota algo."
       },
       {
         "persona": "es_h1",
-        "text": "Yo."
+        "text": "Eso es química."
       },
       {
         "persona": "es_h3",
-        "text": "Y te caíste tantas veces que la de cinco te preguntó si querías que ella guiara."
+        "text": "Es dinamita, mi amor."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Le di el control. Quedamos segundos."
+        "text": "Pues construye tú."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Te construí una cárcel con tu nombre."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Con cama?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Una de madera. Visita conyugal los viernes, si te portas bien."
       }
     ],
     "targets": {
@@ -1285,7 +1321,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:mario-kart-blue-shell/roast"
+      "seed:minecraft-first-build/hot_take"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -1301,39 +1337,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "En el dos mil dieciséis había un muchacho en un carrito rojo, en el tapón de Hato Rey, cambiando de carril cada cinco segundos."
+        "text": "A los veintidós, en mi primera cena fina, le tiré las llaves a un muchacho de chaqueta con botones dorados."
       },
       {
         "persona": "es_h2",
-        "text": "Ese existe en todos lados. En Buenos Aires maneja un taxi."
+        "text": "El del valet."
       },
       {
         "persona": "es_h3",
-        "text": "Cuarenta minutos así. Cortando gente, sin señal, metiéndose a la brava."
+        "text": "Era un mariachi."
       },
       {
         "persona": "es_h2",
-        "text": "Decime que por lo menos llegó antes que alguien."
+        "text": "Pará."
       },
       {
         "persona": "es_h3",
-        "text": "Al mismo semáforo que yo. A mí me dio tiempo de pintarme los labios."
+        "text": "Se montó con el trompetista y el guitarrón y arrancó mi carro."
       },
       {
         "persona": "es_h2",
-        "text": "Le habrás dicho algo."
+        "text": "¿Y tu cita?"
       },
       {
         "persona": "es_h3",
-        "text": "Bajé el cristal y le dije: «Mira quién llegó». Salimos tres meses."
+        "text": "Se fue detrás porque le gustó la voz."
       },
       {
         "persona": "es_h2",
-        "text": "¡Pará! ¿Y por qué cortaron?"
+        "text": "¿Recuperaste el auto?"
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Tampoco ahí se sabía quedar en un solo carril."
+        "text": "A las cinco, con pétalos y olor a tequila."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y la cita?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Adentro, con sombrerote, haciendo la segunda voz y sin pantalones."
       }
     ],
     "targets": {
@@ -1347,8 +1391,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:lane-changer-in-traffic/nostalgia"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/nostalgia"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -1415,23 +1459,13 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Esas dos notitas de «Tiburón» no son música de cine, son música de mamá. Tan, tan… y en la película viene un tiburón. En mi casa venía la chancleta. Y el tiburón por lo menos se queda en el agua; la chancleta doblaba por el pasillo. El otro día llevé a mami al cine, sonó el tan, tan… [pause] y se quitó un zapato. Reflejo.",
+    "text": "[whispers] Cámara de confesiones: ranking de quién besa peor en esta cabina, según testigos. Tercera, yo: a veces se me queda el chicle. Segundo, el boricua, que cierra los ojos y sigue narrando la jugada. Y primero, el argentino, que a mitad del beso suelta «pará, escuchá ese bajo». Los testigos son una sola persona, la misma pa' los tres, y pidió no salir más en televisión.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "The theme of Jaws, composed by John Williams, is built on a two-note motif.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Jaws_%28soundtrack%29"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1439,7 +1473,7 @@
     "tags": [
       "format:riff",
       "topic:cinema_tv",
-      "seed:jaws-two-notes/hot_take"
+      "seed:reality-confessional/ranking"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
