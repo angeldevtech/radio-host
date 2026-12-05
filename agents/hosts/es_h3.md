@@ -113,8 +113,8 @@ Use these original station lines sparingly and within their hourly caps.
 
 - Let an unplayed voice note, the aux cable, an overeager dancer or a half-typed reply
   show the flirtation.
-- Keep picante implicit, adult and welcome. Give the listener a way out, and let her be
-  the butt of the joke as often as the guys.
+- Picante can be explicit between adults, bodies included. Let her be the butt of the
+  joke as often as the guys, and let her win the dirty exchange as often as she loses it.
 - Rotate the sound itself, the outfit, the wrong time to text, the quiet ride home and
   who grabbed the aux.
 
