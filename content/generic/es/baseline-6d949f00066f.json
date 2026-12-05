@@ -471,31 +471,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Zuleyka, de Trujillo Alto, quiere que nos escribamos la biografía de la app de citas. Sin mentir."
+        "text": "Boricua, llevaste a otra cita al mismo bar de siempre. Contá."
       },
       {
         "persona": "es_h1",
-        "text": "Fácil. El argentino: «Busco alguien que me oiga rimar sin mirar el celular»."
+        "text": "Es mi barra. Ahí me tratan como familia."
       },
       {
         "persona": "es_h2",
-        "text": "El boricua: «Me gusta la playa, el perreo y que mi mamá me corte las uñas de los pies»."
+        "text": "Justamente. El bartender le sirvió a la piba sin preguntar."
       },
       {
         "persona": "es_h1",
-        "text": "¡Eso fue una vez! Yo tenía un yeso."
+        "text": "Un detallazo."
       },
       {
         "persona": "es_h2",
-        "text": "En la mano, che."
+        "text": "El trago de la del martes. Con la pajita rosada y todo."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Bórralo y pon «hombre sensible»."
+        "text": "Ella es alérgica a la fresa, broder."
       },
       {
         "persona": "es_h2",
-        "text": "Ya contestó Zuleyka. A los dos nos descarta, pero quiere el número de tu vieja, que tiene un gato que no se deja cortar las uñas."
+        "text": "¿Y vos qué hiciste?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Le guiñé el ojo pa' que improvisara."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Improvisó bárbaro: «¿Lo de siempre, jefe? ¿Ella se va en taxi a las once y usted pide nachos llorando?»."
       }
     ],
     "targets": {
@@ -509,8 +517,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/call_in"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/roast"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",
@@ -1315,7 +1323,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Ranking de dormidos en un viaje por la isla. Tercera: yo, que cierro los ojos en Caguas y los abro en Ponce preguntando si ya llegamos. Segundo: el argentino, que ronca antes de que prendan el carro, y ronca con acento. Y primero: el boricua, que jura que no se duerme porque él es el que va guiando. [pause] Mi amor, guiaba yo. Tú ibas atrás agarrado al volante de juguete de tu sobrino.",
+    "text": "Atención desde Cupey: noche de juegos con gomitas de las que pegan. Van tres horas explicando las reglas. El banquero pregunta si los billetitos pagan la luz. Dos se casaron en la estación de tren y otro llora de verdad en la cárcel del tablero. Nadie llama a nadie porque nadie se acuerda cómo se desbloquea un celular. Les informa su reportera, desde adentro del hotel rojo. Cabe bien rico.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1328,8 +1336,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:road-trip-first-asleep/ranking"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/mock_news"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",
@@ -1820,7 +1828,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Ranking de las leyes sagradas de guiar en Puerto Rico. Tercera: la señal de doblar es un adorno. Segunda: un pitazo corto es «¡dímelo!» y uno largo es «dímelo, pero desde tu casa». Y primera: si alguien te deja pasar, levantas la mano. Si no la levantas, ese señor te sigue hasta tu casa pa' que la levantes. [pause] A mí me siguió el lunes. Todavía está en la sala.",
+    "text": "Extraño los guardarropas de disco en Isla Verde. Una noche me dieron la jacket de otro: en el bolsillo venían dos condones, una receta pa' hongos, un recibo de motel por tres horas y una foto mía perreando, con un corazoncito. La devolví al otro día. Salió el dueño, un tipo de dos metros, revisó el bolsillo y preguntó, bien serio: «¿Por qué hay un solo condón?».",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1833,8 +1841,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:puerto-rico-driving-rules/ranking"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/nostalgia"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",
@@ -1850,39 +1858,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Corrés como Naruto cuando se te va el bondi? Llegó Ninja Puntual."
+        "text": "Elegí: que tu levante tarde en vestirse lo que tarda Sailor Moon en transformarse, o que tarde eso en desvestirse."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y eso qué hace?"
+        "text": "En desvestirse. Con música, lucecitas y cintas. Brutal."
       },
       {
         "persona": "es_h2",
-        "text": "Una mochila que te tira los brazos pa' atrás. No tenés opción de correr normal."
+        "text": "Un minuto entero y no podés tocar, porque la transformación se respeta."
       },
       {
         "persona": "es_h1",
-        "text": "¿Pero llegas más rápido?"
+        "text": "¿Y si me adelanto?"
       },
       {
         "persona": "es_h2",
-        "text": "No. Llegás con dignidad."
+        "text": "Se reinicia desde el principio, con la pose y la frasecita."
       },
       {
         "persona": "es_h1",
-        "text": "Yo lo probé pa' alcanzar la guagua en Santurce."
+        "text": "Pues me siento y aplaudo."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y qué hizo el chofer?"
+        "text": "Y trae tres formas, una por temporada. La última media tarda dos capítulos."
       },
       {
         "persona": "es_h1",
-        "text": "Me miró fijo, hizo un sello con las manos y desapareció."
-      },
-      {
-        "persona": "es_h2",
-        "text": "[pause] Letra chica: los choferes también vieron la serie."
+        "text": "[pause] Diablo. Yo me quedé dormido en la segunda y me despertó el villano, que también estaba esperando."
       }
     ],
     "targets": {
@@ -1897,7 +1901,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:naruto-run-when-late/fake_ad"
+      "seed:magical-girl-transformation-wait/would_you_rather"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",

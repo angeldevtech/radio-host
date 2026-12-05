@@ -222,7 +222,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Yo defiendo el «lo que sea». No es indecisión, es confianza en el otro. Ahora, la confianza tiene límites. Sushi no, que está frío. Pizza no, que ayer. Empanadas, sí, pero las de la esquina de mi casa en Lanús. China sí, pero sin arroz, sin salsa y que no sea china. Y el postre, que sea sorpresa, siempre que sea flan. Mirá, vos pedí lo que sea. Posta. Sos libre.",
+    "text": "Confieso: en el boliche me mando un trago a mí mismo para parecer deseado. Le doy propina doble al barman para que señale a una piba misteriosa al fondo. El sábado el tipo señaló a una de verdad. La mina miró el trago, me miró, vino y dijo: «Yo no te mandé nada, pero si estás pagando...». Tres tragos, dos tacos y un taxi después, ni me preguntó el nombre. La fantasía sale carísima, loco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -235,8 +235,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/hot_take"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/confession"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -319,52 +319,42 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Ranking de openings del doblaje latino. Tercero, «Pokémon». Segundo, «Caballeros del Zodiaco»."
+        "text": "El mejor truco de «GTA» para la vida adulta es el de la plata. No se discute."
       },
       {
         "persona": "es_h1",
-        "text": "Y primero, «Cha-La Head-Cha-La», sin discusión."
+        "text": "Mentira. El de bajar las estrellas de búsqueda."
       },
       {
         "persona": "es_h2",
-        "text": "La canto entera, como la grabó Ricardo Silva."
+        "text": "¿Para qué querés ese?"
       },
       {
         "persona": "es_h1",
-        "text": "Dale, sin mirar."
+        "text": "Pa' cuando salgo del motel y me ve la prima de mi novia."
       },
       {
         "persona": "es_h2",
-        "text": "«El cielo resplandece…», y después viene… chala, chala, chalita."
+        "text": "Seis estrellas, helicóptero y todo."
       },
       {
         "persona": "es_h1",
-        "text": "Esa parte no existe."
+        "text": "Tecleo el código y ella me saluda como si na'."
       },
       {
         "persona": "es_h2",
-        "text": "En mi casa existía."
+        "text": "¿Y si te olvidás la combinación?"
       },
       {
         "persona": "es_h1",
-        "text": "Con razón en tu grupo familiar te tienen guardado como «Chalita»."
+        "text": "La hice anoche, nervioso, broder. Me salió el tanque. [pause] Salí del motel en tanque y ahora me vio to'l barrio."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "Ricardo Silva cantó la versión latinoamericana de «Cha-La Head-Cha-La», el opening de Dragon Ball Z.",
-        "category": "anime",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Ricardo_Silva_Elizondo"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -372,7 +362,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:latin-dub-openings/ranking"
+      "seed:gta-cheat-codes/hot_take"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -469,7 +459,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Veredicto de cabina: el peor pedido a un DJ no es reguetón en boda de salsa. Es «pon algo que no sea eso». ¿Eso qué? Pongo salsa: «eso no». Bolero: «eso no». Se me cae la señal y no suena na': «ay, ahí sí está bonito». Pues el sábado les di cuarenta minutos de silencio, mirando fijo a la pista. El dueño me pagó doble y ya me quiere pa' la boda de la hija.",
+    "text": "[excited] ¡Noventa mil personas delante pa' las boletas y subiendo el precio! Empecé a vender cosas: la tele, el aire, un riñón de un primo. Cuando me tocó, costaba el doble. Así que le escribí «te extraño» a mi ex, que tiene VIP. Me contestó con el código QR y una condición: vamos los tres, ella, yo y su marido nuevo. Broder, voy. En gafas, en el medio, y cantando con él.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -483,7 +473,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:dj-request-hell/hot_take"
+      "seed:ticket-queue/hot_take"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1033,39 +1023,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Ella manda audios de ocho minutos que empiezan con «es rapidito»."
+        "text": "Confieso: dejo los mensajes en visto a las tres y doce a propósito, para parecer ocupado."
       },
       {
         "persona": "es_h3",
-        "text": "Es un formato."
+        "text": "Y a las tres y trece estás mirando si sufrió."
       },
       {
         "persona": "es_h2",
-        "text": "Tienen intro, desarrollo y un cameo de la gata."
+        "text": "Un minuto de dignidad, nomás."
       },
       {
         "persona": "es_h3",
-        "text": "La gata pide su crédito."
+        "text": "Yo tengo una peor: dos celulares. Uno pa' espiar sin que salga el azulito."
       },
       {
         "persona": "es_h2",
-        "text": "En el último pidió comida a la mitad y me dejó escuchando cómo regateaba la salsa."
+        "text": "Zarpada."
       },
       {
         "persona": "es_h3",
-        "text": "Estaba aprovechando el tiempo."
+        "text": "El sábado me confundí de aparato y contesté."
       },
       {
         "persona": "es_h2",
-        "text": "Minuto siete: «bueno, mejor te lo cuento en persona»."
+        "text": "¿Qué le pusiste?"
       },
       {
         "persona": "es_h3",
-        "text": "Y te lo conté en persona. Cumplí."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Dos horas, con cameo de la gata incluido."
+        "text": "[pause] «Qué rico lo que me mandaste». Y el muchacho todavía no me había mandado na'."
       }
     ],
     "targets": {
@@ -1080,7 +1066,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:seven-minute-voice-notes/roast"
+      "seed:read-receipts/confession"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1213,56 +1199,46 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Llama Liz, de Añasco: lleva años peleando con el marido sobre si Jack cabía en la puerta del «Titanic»."
+        "text": "Llama Liz, de Añasco: le puso trampas de «Mi pobre angelito» a quien le roba los condones de la gaveta."
       },
       {
         "persona": "es_h3",
-        "text": "Cabía. James Cameron hasta mandó a hacer pruebas años después."
+        "text": "¿Qué trampas?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Harina en la gaveta, bolitas en el piso y un cubo de pintura sobre la puerta."
       },
       {
         "persona": "es_h2",
-        "text": "Y dijo que capaz sí, si los dos se acomodaban muy bien."
+        "text": "Re metódica."
       },
       {
         "persona": "es_h1",
-        "text": "Liz dice que en su cama pasa lo mismo: ella arriba de la puerta y él en el agua."
+        "text": "Anoche cayó el ladrón, en medias, blanco de pies a cabeza y azul de la cintura pa' arriba."
       },
       {
         "persona": "es_h3",
-        "text": "¿En el agua?"
+        "text": "¿Su compañero de apartamento?"
       },
       {
         "persona": "es_h1",
-        "text": "En el borde, sin sábana, con un pie en el piso."
+        "text": "Su cita. Iba a la gaveta a sorprenderla."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y nunca pidió subir?"
+        "text": "Uh. ¿Y cómo terminó?"
       },
       {
         "persona": "es_h1",
-        "text": "Anoche. Y ella le dijo «no cabemos, mi amor»."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Cabían. En la otra mitad estaba el perro, acostado con almohada."
+        "text": "[pause] Tuvieron que bañarse juntos. Liz pregunta dónde se compra más harina."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "En el especial «Titanic: 25 Years Later», James Cameron probó la escena de la puerta y admitió que Jack podría haber sobrevivido en ciertas condiciones.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://www.rollingstone.com/tv-movies/tv-movie-features/james-cameron-finally-admits-jack-might-have-lived-titanic-raft-theory-leonardo-dicaprio-1234672596/"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1270,7 +1246,7 @@
     "tags": [
       "format:call_in",
       "topic:cinema_tv",
-      "seed:titanic-door/call_in"
+      "seed:home-alone-traps/call_in"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",

@@ -448,7 +448,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Todavía me acuerdo del día que vi a Bad Bunny en la gasolinera de la carretera tres, con gafas y capucha. Me temblaban las rodillas. Le pedí la foto, me firmó el recibo y me saludó con esa voz ronca. Dos años presumiendo la foto. El sábado me lo encontré otra vez, vendiendo bacalaítos en Loíza. Se llama Eduardo. Tiene la voz así desde un catarro del dos mil diecinueve.",
+    "text": "Antes el walk of shame se hacía sin escudo. A los veintidós yo salía de Santurce a las siete, en lentejuelas y con el eyeliner en la oreja. Ahora le pido prestado el perro al muchacho, pa' que parezca paseo mañanero. El sábado salí con su pitbull y nadie sospechó. Hasta que el perro me arrastró derechito a otra casa, abrió la verja con el hocico y se tiró panza arriba. Conocía a la dueña, mi vida.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -461,8 +461,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/nostalgia"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/nostalgia"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1243,39 +1243,35 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "El argentino paga gimnasio desde enero y ha ido dos veces."
+        "text": "El argentino entiende «¡pará, pará!» como «¡poné más, poné más!»."
       },
       {
         "persona": "es_h2",
-        "text": "Tres."
+        "text": "El chabón gritaba con una pasión que motivaba."
       },
       {
         "persona": "es_h1",
-        "text": "La tercera fue a buscar una chancleta."
+        "text": "Tenías la cara color berenjena."
       },
       {
         "persona": "es_h2",
-        "text": "Igual transpiré. El casillero estaba re lejos."
+        "text": "Le puse dos discos más para agradecerle."
       },
       {
         "persona": "es_h1",
-        "text": "Te llamaron pa' ofrecerte un descuento si sigues sin ir."
+        "text": "Y él rogando: «¡Que te vas a cagar!»."
       },
       {
         "persona": "es_h2",
-        "text": "Soy un cliente premium."
+        "text": "Yo entendí «que te vas a ganar»."
       },
       {
         "persona": "es_h1",
-        "text": "Eres el que paga la luz. Hay una foto tuya en la entrada."
+        "text": "Te ganaste el pantalón nuevo."
       },
       {
         "persona": "es_h2",
-        "text": "¿En serio? ¿Como socio del mes?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Como socio ideal. Paga puntual y no suda las máquinas."
+        "text": "[pause] Y una toalla del gimnasio. Me dijeron que no la querían de vuelta."
       }
     ],
     "targets": {
@@ -1289,8 +1285,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:gym-membership-twice/roast"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/roast"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1460,7 +1456,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Tu perfil de citas no pega? Aquí está Pez Prestado: te alquilamos un chillo congelado pa' la foto, el espejo del gimnasio y la frase «busco mi cómplice». Última hora: dos solteros de Arecibo hicieron match y se vieron en persona. Ella reconoció el pescado. Era el mismo, con la misma mordidita en la cola. Se están conociendo, pero el chillo ya pidió regresar al congelador.",
+    "text": "Interrumpimos: a las tres y veinte alguien de esta cabina le dio like a una foto en bikini del dos mil quince. De la ex de su primo. El sospechoso quitó el like, lo volvió a poner por los nervios y después comentó «sin querer». La víctima contestó «¿Y los otros cuarenta y tres?». Expertos explican que el dedo estaba solo en la casa. El acusado se declara en modo avión y no piensa aterrizar.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1474,7 +1470,7 @@
     "tags": [
       "format:fake_ad",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/mock_news"
+      "seed:liked-an-old-photo/mock_news"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",

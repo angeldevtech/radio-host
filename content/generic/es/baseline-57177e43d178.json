@@ -317,43 +317,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Problema de pareja en Naranjito: Lizmarie dice que en el auto del novio nadie puede tocar el cable de la música."
+        "text": "Llama Lizmarie, de Naranjito: estaba botando al novio y justo llegó el casero a mostrar el departamento."
       },
       {
         "persona": "es_h1",
-        "text": "Respeto pa'l caballero."
+        "text": "Ay, no. ¿Y pararon la pelea?"
       },
       {
         "persona": "es_h2",
-        "text": "Pone el mismo disco desde la escuela superior."
+        "text": "Qué va. Le gritaba «¡infiel!» y a la parejita de visita le decía «el clóset es amplísimo, miren»."
       },
       {
         "persona": "es_h1",
-        "text": "Un hombre fiel."
+        "text": "Eso es una profesional."
       },
       {
         "persona": "es_h2",
-        "text": "Y cuando ella agarra el cable, él frena en la orilla de la carretera hasta que lo suelte."
+        "text": "La señora abrió el clóset para comprobarlo y salió la vecina del segundo, en toalla."
       },
       {
         "persona": "es_h1",
-        "text": "Seguridad vial."
+        "text": "[excited] ¡Amplísimo de verdad!"
       },
       {
         "persona": "es_h2",
-        "text": "¿Vos lo estás defendiendo?"
+        "text": "Preguntaron si la vecina venía incluida en la renta."
       },
       {
         "persona": "es_h1",
-        "text": "Pa' mí es ley: el que paga la gasolina pone la música."
+        "text": "¿Y Lizmarie?"
       },
       {
         "persona": "es_h2",
-        "text": "Lizmarie aclara que la gasolina la paga ella."
-      },
-      {
-        "persona": "es_h1",
-        "text": "[pause] Ah, pues que lo deje a él en la orilla."
+        "text": "Que sí, por trescientos más. Y que al novio se lo llevan gratis."
       }
     ],
     "targets": {
@@ -367,8 +363,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:aux-cord-control/call_in"
+      "topic:adult_life",
+      "seed:landlord-showing-during-breakup/call_in"
     ],
     "created_at": "2026-12-03T04:33:43Z",
     "created_by": "routine:station-baseline",
@@ -945,7 +941,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Mi compañero boricua dice que él no es el tío que se adueña de la pista. Que él es joven y tiene estilo. El sábado, en la boda, se amarró la corbata en la frente, armó el trencito, le quitó el micrófono al DJ y cerró bailando salsa con la novia, la suegra y una mata. [pause] El primo que grabó subió el video y le puso de título «Tío». Ya va por diez mil vistas.",
+    "text": "Confieso: en el turno pongo la app de citas a un kilómetro. El jueves me salió el compañero que no podía cubrirme porque estaba «malísimo»: foto sin camisa, un piso más abajo, hace dos minutos. Le escribí: «O me cubres el viernes o el jefe ve ese abdomen de enfermo». Me cubrió. Y el abdomen entró en la negociación. Ahora le da fiebre to' los jueves en mi casa.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -958,8 +954,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:wedding-dance-floor-uncle/roast"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/confession"
     ],
     "created_at": "2026-12-03T04:33:43Z",
     "created_by": "routine:station-baseline",

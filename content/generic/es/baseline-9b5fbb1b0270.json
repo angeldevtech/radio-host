@@ -256,35 +256,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Qué prefieres? ¿Inventarte otra contraseña con mayúscula, símbolo y número, o que alguien se acuerde por ti?"
+        "text": "¿Tu pana te debe chavos y a cada cobro le pone un corazoncito?"
       },
       {
         "persona": "es_h1",
-        "text": "Que se acuerden. Ya voy por «martes dos»."
+        "text": "Llegó Cobrador Cariñoso: un tipo enorme que va a su casa y lo abraza hasta que pague."
       },
       {
         "persona": "es_h3",
-        "text": "Entonces llegó Llavero Humano: un señor que te sigue a to' lados y se sabe tus claves."
+        "text": "¿Abrazando se cobra?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Y sale caro?"
+        "text": "Abrazando, oliéndole el cuello y preguntando dónde están sus ciento cincuenta pesos de amor."
       },
       {
         "persona": "es_h3",
-        "text": "Baratísimo. Pero cada vez que le preguntas, la grita."
+        "text": "¿Y si sigue mandando corazones?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Delante de la gente?"
+        "text": "Plan premium: se muda con él, le hace desayuno y le dice «mi vida» delante de la novia."
       },
       {
         "persona": "es_h3",
-        "text": "Ayer en el banco gritó la tuya: «Bomboncito, arroba, noventa y cinco»."
+        "text": "Eso es terrorismo romántico con factura."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Es noventa y seis. Que la diga bien."
+        "text": "[pause] Terrorismo no. Anoche cobramos dos deudas y uno nos pidió que no nos fuéramos."
       }
     ],
     "targets": {
@@ -298,8 +298,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:new-password-rules/would_you_rather"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/fake_ad"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
@@ -459,31 +459,21 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Las señales de que llegó la temporada, de menor a mayor. Tercera: el vecino que no bajó las luces en todo el año por fin queda a la moda. Segunda: Mariah Carey sale con su «It's time». Primera: mi compañero boricua probando la nota alta de «All I Want for Christmas Is You» en el baño de la cabina. [pause] Mariah no ha respondido. El perro del guardia, sí, y en el mismo tono.",
+    "text": "Última hora: se filtró el camerino que exige esta cabina pa' ir de gira. El boricua pide una cama redonda, tres botellas de ron y un señor que le diga «tú eres brutal» cada diez minutos. El argentino exige faso orgánico y una toalla que huela a su ex. Fuentes aseguran que la productora aceptó todo menos lo mío: un masajista lindo. Así que me voy de gira con la toalla.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "Mariah Carey anuncia cada año el inicio de la temporada navideña con su frase «It's time».",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://www.billboard.com/music/pop/mariah-carey-christmas-season-its-time-1235460616"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2026-12-27T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:mariah-defrosting/ranking"
+      "seed:tour-rider-demands/mock_news"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
@@ -1364,35 +1354,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Tenés un pana que «escucha de todo menos reggaetón»? Llegó Detector de Perreo."
+        "text": "Veredicto: una boy band le gana a cualquier grupo de chicas porque trae cinco opciones."
       },
       {
         "persona": "es_h1",
-        "text": "Se lo pones cerquita, y si mueve el pie, pita."
+        "text": "Las Spice Girls traen carácter. Cada una te deja distinto."
       },
       {
         "persona": "es_h2",
-        "text": "Lo probamos con tu tío, el rockero."
+        "text": "Vos querés que te deje la Spice que sea."
       },
       {
         "persona": "es_h1",
-        "text": "Mi tío Papo jura que solo oye rock en inglés."
+        "text": "Con la Picante me caso mañana."
       },
       {
         "persona": "es_h2",
-        "text": "Pitó a los cuatro segundos. Estaba perreando con la escoba."
+        "text": "Y con los Backstreet Boys, ¿cuál?"
       },
       {
         "persona": "es_h1",
-        "text": "Él dice que barría."
+        "text": "Ninguno. [pause] Bueno, el rubio, pero na' más por el pelo."
       },
       {
         "persona": "es_h2",
-        "text": "¿En cuclillas y mordiéndose el labio?"
+        "text": "Te vi cantando «I Want It That Way» arriba de la cama, en toalla, señalando el póster."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Esa casa quedó limpísima, broder."
+        "text": "Ensayaba, broder. Uno tiene que saber qué hacer si Nick toca la puerta."
       }
     ],
     "targets": {
@@ -1407,7 +1397,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:everything-except/fake_ad"
+      "seed:boy-bands-vs-girl-groups/hot_take"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
@@ -1423,39 +1413,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Última hora: la cabina le prohíbe oficialmente al argentino cantar baladas en karaoke."
+        "text": "Pa' mí, el que se mete a la cama con el reloj inteligente puesto no quiere amor, quiere estadísticas."
       },
       {
         "persona": "es_h2",
-        "text": "Es censura artística."
+        "text": "Exagerás. Es para cuidar el corazón."
       },
       {
         "persona": "es_h3",
-        "text": "Testigos aseguran que en la nota alta se activaron las alarmas de dos carros en el estacionamiento."
+        "text": "El tuyo, en plena faena, te felicitó por cerrar el anillo de ejercicio."
       },
       {
         "persona": "es_h2",
-        "text": "Eso se llama potencia."
+        "text": "Venía atrasado en la semana. Me puse re contento."
       },
       {
         "persona": "es_h3",
-        "text": "El bar emitió un comunicado: «Puede volver cuando guste, sin micrófono»."
+        "text": "Luego preguntó: «Parece que estás en la elíptica. ¿Registro la sesión?»."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y vos no tenés ninguna prohibida?"
+        "text": "Le puse que sí, para sumar."
       },
       {
         "persona": "es_h3",
-        "text": "Ninguna. Yo canto to' perfecto."
+        "text": "¿Y cuánto duró ese entrenamiento?"
       },
       {
         "persona": "es_h2",
-        "text": "Tengo entendido que en ese mismo bar no te dejan hacer «Libre soy» con tacos arriba de la mesa."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Eso fue una función benéfica."
+        "text": "[sighs] Cuatro minutos. Lo anotó como estiramiento."
       }
     ],
     "targets": {
@@ -1469,8 +1455,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:karaoke-ban/mock_news"
+      "topic:adult_life",
+      "seed:bedroom-smart-watch/hot_take"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
@@ -1660,35 +1646,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Reporte desde la fila del medio del avión: la guerra del apoyabrazos entra en su segunda hora."
+        "text": "Última hora desde un súper de Carolina: hombre arrebatao lleva cuarenta minutos pidiéndole perdón a la caja automática."
       },
       {
         "persona": "es_h1",
-        "text": "Es mío. Yo llegué primero."
+        "text": "Ella me pidió que retirara el artículo. Se lo tomó personal."
       },
       {
         "persona": "es_h3",
-        "text": "Tú vas en la ventana. El del medio no tiene na' más en la vida."
+        "text": "Testigos dicen que le ofreció una bolsa de papitas como disculpa."
       },
       {
         "persona": "es_h1",
-        "text": "Que luche."
+        "text": "De barbacoa, que se nota que le gustan."
       },
       {
         "persona": "es_h3",
-        "text": "Está luchando. Puso el codo, tú pusiste el codo, y ahora van con los brazos entrelazados."
+        "text": "La caja contestó: «Objeto inesperado en el área de empaque»."
       },
       {
         "persona": "es_h1",
-        "text": "Ninguno va a soltar primero."
+        "text": "[excited] ¡Esas son sus lágrimas!"
       },
       {
         "persona": "es_h3",
-        "text": "La azafata pasó a ofrecerles una sola mantita pa' los dos."
+        "text": "Fuentes confirman que usted intentó besarle el lector de precios."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] La cogimos. Estaba haciendo frío."
+        "text": "Fue un momento."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Salió en el recibo: un beso, orgánico, al peso, cuatro dólares."
       }
     ],
     "targets": {
@@ -1702,8 +1692,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:middle-seat-armrest/mock_news"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/mock_news"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
@@ -1719,43 +1709,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Tengo en línea a una Brenda desesperada, en Hatillo. Dos horas en casa de la abuela tratando de conectarse al wifi."
+        "text": "Llama Brenda, de Hatillo: le dejaron un paquete discretísimo que no es suyo y vibra desde el lunes."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y la abuela qué dice?"
+        "text": "Ay, Brenda. ¿Tú lo abriste?"
       },
       {
         "persona": "es_h1",
-        "text": "Que la clave está debajo del aparato."
+        "text": "Y puso la foto en el chat del condominio pa' encontrar a la dueña."
       },
       {
         "persona": "es_h2",
-        "text": "Fácil. Que la copie."
+        "text": "Re detective."
       },
       {
         "persona": "es_h1",
-        "text": "Cuarenta caracteres, con la letra borrada. No se sabe si es una O o un cero."
+        "text": "El presidente de la junta pidió medidas, por si era de su casa."
       },
       {
         "persona": "es_h3",
-        "text": "Brenda, mi vida, pídele ayuda."
+        "text": "¿Y era?"
       },
       {
         "persona": "es_h1",
-        "text": "La abuela se la dictó dos veces y las dos fueron distintas."
+        "text": "De él y de tres señoras más. Llevan dos horas peleando por el color."
       },
       {
         "persona": "es_h2",
-        "text": "Posta, yo me rindo y gasto mis datos."
+        "text": "¿Y mientras tanto quién lo guarda?"
       },
       {
         "persona": "es_h1",
-        "text": "Brenda dice que la abuela cambió la clave anoche. [pause] La nueva es «ven más seguido»."
+        "text": "Brenda, hasta que aparezcan las pruebas."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, no. Brenda, quédate a comer."
+        "text": "¿Y cómo lo guarda, mi vida?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Dice que ya le cambió las pilas dos veces."
       }
     ],
     "targets": {
@@ -1769,8 +1763,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:relatives-wifi-password/call_in"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/call_in"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
