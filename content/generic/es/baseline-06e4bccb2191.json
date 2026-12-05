@@ -495,43 +495,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Siete alarmas y seguís planchado? Llega Despertador Chusma."
+        "text": "Opinión: programar una llamada de rescate en la primera cita es de cobardes. Yo me voy de frente."
       },
       {
         "persona": "es_h3",
-        "text": "La primera vez que la pospones, lee en voz alta lo último que buscaste."
+        "text": "Tú te fuiste por la ventana del baño la semana pasada."
       },
       {
         "persona": "es_h2",
-        "text": "La segunda, lee el mensaje que escribiste anoche y no mandaste."
+        "text": "Era planta baja."
       },
       {
         "persona": "es_h3",
-        "text": "Con esa se levanta cualquiera de un brinco."
+        "text": "Y dejaste la billetera en la mesa."
       },
       {
         "persona": "es_h2",
-        "text": "¿Lo probaste?"
+        "text": "Estrategia, para tener excusa de volver."
       },
       {
         "persona": "es_h3",
-        "text": "Lo probé. Le puse voz de locutor romántico y dormí como nunca."
+        "text": "¿Y volviste?"
       },
       {
         "persona": "es_h2",
-        "text": "Pará, la idea era que te diera vergüenza."
+        "text": "Volví. Ya la había usado."
       },
       {
         "persona": "es_h3",
-        "text": "Sonaba tan bonito que me convencí, estiré el dedo dormida y mandé el borrador."
+        "text": "¿Cuánto?"
       },
       {
         "persona": "es_h2",
-        "text": "Uh. ¿Y el pibe?"
-      },
-      {
-        "persona": "es_h3",
-        "text": "Contestó. Estamos desvelados los tres: él, yo y el despertador opinando."
+        "text": "[pause] La cena, un taxi y una cita con el siguiente. Me dejó el recibo y la propina anotada."
       }
     ],
     "targets": {
@@ -545,8 +541,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:seven-alarms/fake_ad"
+      "topic:adult_life",
+      "seed:confession-fake-alarm/hot_take"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -659,39 +655,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Móvil desde la línea: una oyente propone que cada delegación olímpica entre saludando como en fiesta de familia."
+        "text": "En la línea, un oyente que se comió una gomita y lleva tres horas viendo una película buenísima."
       },
       {
         "persona": "es_h3",
-        "text": "¿Con beso y to'?"
+        "text": "¿De qué trata?"
       },
       {
         "persona": "es_h1",
-        "text": "A cada persona del estadio, una por una, sin saltarse a nadie."
+        "text": "De un pollo que da vueltas solo en la oscuridad."
       },
       {
         "persona": "es_h3",
-        "text": "Hay ochenta mil."
+        "text": "Mi amor, ¿tiene sonido?"
       },
       {
         "persona": "es_h1",
-        "text": "Ella sacó la cuenta: el primer país termina de saludar pa'l verano que viene."
+        "text": "Un zumbidito."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y los otros doscientos?"
+        "text": "¿Y subtítulos?"
       },
       {
         "persona": "es_h1",
-        "text": "Esperan afuera con la neverita."
+        "text": "Un relojito en la esquina que va bajando."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y las competencias cuándo?"
+        "text": "Ay, no. ¿Está mirando el microondas?"
       },
       {
         "persona": "es_h1",
-        "text": "Después de la despedida, que en su casa dura el doble."
+        "text": "Y acaba de aplaudir. Dice que el pollo tuvo un final brutal."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Que no lo apague, que ahora quiero ver la secuela."
       }
     ],
     "targets": {
@@ -705,8 +705,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:directing-the-olympic-opening/mock_news"
+      "topic:adult_life",
+      "seed:edible-movie-plot/call_in"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -785,7 +785,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "«¡Es un servicio público!», me gritan desde la línea. La teoría: la batería en el guía, con platillos de boca, entretiene a to' los que sufren atrás en el tapón. Lleva cinco años ensayando. La del carro de al lado le hace barra, el de la grúa le pide temas y nadie ha pitado jamás. Yo se lo estaba comprando. Hasta que contó que guía la guagua del aeropuerto, llena, y van tres vuelos perdidos.",
+    "text": "Llama Idalis desde la bañera: quiso grabarse un video como los del dos mil, con traje blanco, lluvia y ojo de pez. El novio manejaba la manguera, la tía alumbraba con el celular y el ojo de pez era el culo de un vaso. Iba brutal, hasta que el traje mojado se volvió transparente delante de to' el mundo. El video no sale. El novio de la tía ya lo pidió tres veces.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -799,7 +799,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:air-guitar-in-traffic/hot_take"
+      "seed:two-thousands-music-videos/call_in"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -815,39 +815,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Una oficinista deja notitas en su almuerzo, y el ladrón se las está contestando."
+        "text": "El argentino cogió un trabajo en una tienda de tenis na' más por el descuento."
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo que le contesta?"
+        "text": "Cuarenta por ciento. Una locura."
       },
       {
         "persona": "es_h3",
-        "text": "Con reseña. «Arroz, tres estrellas. Faltó sal»."
+        "text": "Llegó tu primer cheque y saliste debiendo."
       },
       {
         "persona": "es_h2",
-        "text": "Re atrevido. ¿Y ella qué hizo?"
+        "text": "Es inversión."
       },
       {
         "persona": "es_h3",
-        "text": "Se lo tomó personal. Cambió la receta."
+        "text": "Compraste el mismo par en tres colores y uno talla de mujer."
       },
       {
         "persona": "es_h2",
-        "text": "¿Funcionó?"
+        "text": "Para regalar."
       },
       {
         "persona": "es_h3",
-        "text": "«Mucho mejor. Cuatro estrellas. Extrañé un postre»."
+        "text": "Pa' la gerente, que te tiene babeando."
       },
       {
         "persona": "es_h2",
-        "text": "Decime que no le está haciendo postre."
+        "text": "¿Y se lo di o no?"
       },
       {
         "persona": "es_h3",
-        "text": "Flan casero, con caramelo extra. Dice que de esta semana no pasan las cinco estrellas."
+        "text": "[pause] Se lo diste con recibo de cambio. Lo cambió y con los chavos invitó al muchacho del almacén."
       }
     ],
     "targets": {
@@ -861,8 +861,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:fridge-food-thief/call_in"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/roast"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -1358,43 +1358,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Yo me crie con un abanico pa' toda la casa. Giraba y había que esperar turno."
+        "text": "Mi primera resaca de marquesina no se me olvida: silla plástica, sol en la cara y el vecino con la hidrolavadora."
       },
       {
         "persona": "es_h2",
-        "text": "Y cuando te tocaba, le hablabas pegadito para que saliera voz de robot."
+        "text": "Y alguien friendo huevos en aceite viejo."
       },
       {
         "persona": "es_h1",
-        "text": "[excited] «Yooo sooy tu paaadre»."
+        "text": "Ese olor me tumbaba."
       },
       {
         "persona": "es_h2",
-        "text": "Un clásico universal."
+        "text": "En Buenos Aires era el vecino con el taladro y la tía preguntando «¿comés algo?»."
       },
       {
         "persona": "es_h1",
-        "text": "Por eso ahora pongo el aire en dieciséis. Son años de calor acumulado."
+        "text": "Yo juré que no bebía más."
       },
       {
         "persona": "es_h2",
-        "text": "Y yo con campera, guantes y dos pares de medias en tu cabina."
+        "text": "¿Cuánto duró el juramento?"
       },
       {
         "persona": "es_h1",
-        "text": "Lo único malo es que el aire no hace la voz."
+        "text": "Hasta las seis, cuando llegó un primo con la neverita."
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo sabés?"
+        "text": "¿Y hoy, boricua?"
       },
       {
         "persona": "es_h1",
-        "text": "Hay que pegarse bastante."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Con razón ayer estabas trepado en una silla, con escarcha en el bigote, diciendo que sos el padre de alguien."
+        "text": "[pause] Hoy la hidrolavadora es mía. Los domingos a las siete, pa' que sufra la próxima generación de borrachos."
       }
     ],
     "targets": {
@@ -1408,8 +1404,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:air-conditioning-war/nostalgia"
+      "topic:adult_life",
+      "seed:resaca-en-la-marquesina/nostalgia"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -1425,39 +1421,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "«¡Era sofrito!». Si gritaste eso con la cuchara en la mano, llegaron las Gafas Rayos Pote."
+        "text": "¿Tu pedidito íntimo terminó en la puerta del vecino?"
       },
       {
         "persona": "es_h3",
-        "text": "Miras el envase cerrado y ves lo que tiene de verdad."
+        "text": "Llegó Caja Aburrida: se envía como «repuesto de batidora industrial». Nadie la va a abrir."
       },
       {
         "persona": "es_h2",
-        "text": "Hay un cliente en línea."
+        "text": "La pedí. Cero curiosos."
       },
       {
         "persona": "es_h3",
-        "text": "Cuéntanos tu experiencia, mi vida."
+        "text": "Nadie sueña con batidoras."
       },
       {
         "persona": "es_h2",
-        "text": "Dice que vio habichuelas, vio recao, vio el pollo del domingo... y al fondo del congelador, mantecado."
+        "text": "El vecino sí. Es repostero."
       },
       {
         "persona": "es_h3",
-        "text": "¡Final feliz!"
+        "text": "Ay, no, no me digas."
       },
       {
         "persona": "es_h2",
-        "text": "Escondido en la caja de la espinaca."
+        "text": "La abrió, le puso pilas y la estrenó con la crema chantilly."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, bendito. ¿Quién haría una cosa así?"
+        "text": "¿Y qué reseña le dio?"
       },
       {
         "persona": "es_h2",
-        "text": "El abuelo. Lleva puestas las mismas gafas y ya lo está mudando a la caja del hígado."
+        "text": "[pause] Cinco estrellas. Vino a pedirme otras dos para la pastelería."
       }
     ],
     "targets": {
@@ -1471,8 +1467,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:ice-cream-tub-surprise/call_in"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/fake_ad"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -1749,56 +1745,46 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Nota de voz con suspiro: alguien extraña ver «Titanic» en dos casetes."
+        "text": "Manda audio Keishla: cada vez que el vecino pone reguetón, le tiembla el vaso como en «Jurassic Park»."
       },
       {
         "persona": "es_h2",
-        "text": "Los dos casetes. El segundo era el del drama."
+        "text": "Re cinematográfico."
       },
       {
         "persona": "es_h3",
-        "text": "En su casa veían el primero a cada rato. El segundo, nunca."
+        "text": "Anoche le tembló también la cama, la lámpara y el espejo."
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo que nunca?"
+        "text": "Pará, ¿eso es el parlante?"
       },
       {
         "persona": "es_h3",
-        "text": "Estaba prestado. Desde chiquita cree que la película termina en pleno romance."
+        "text": "Eso creyó. Fue a reclamar en bata."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. No le contés nada."
+        "text": "¿Y?"
       },
       {
         "persona": "es_h3",
-        "text": "Le pregunté por la puerta, pa' que opinara."
+        "text": "El parlante estaba apagado."
       },
       {
         "persona": "es_h2",
-        "text": "Uh. ¿Y qué dijo?"
+        "text": "Uh. ¿Entonces qué temblaba?"
       },
       {
         "persona": "es_h3",
-        "text": "«¿Qué puerta? Si yo los dejé bailando»."
+        "text": "[pause] El vecino con una visita. Dice que llevan el compás en cuatro tiempos y que quiere clases."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "«Titanic» salió en VHS en 1998 dividida en dos casetes.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1806,7 +1792,7 @@
     "tags": [
       "format:call_in",
       "topic:cinema_tv",
-      "seed:titanic-door/nostalgia"
+      "seed:jurassic-park-water-cup/call_in"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -1848,43 +1834,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿No entiendes los perfiles de citas? Llegó Traductor Sin Filtro."
+        "text": "Escoge tu dedazo: like a una foto de tu ex de hace diez años, o a la de su mamá en la playa."
       },
       {
         "persona": "es_h2",
-        "text": "«Amo viajar»: fue una vez a Colonia y sacó trescientas fotos."
+        "text": "A la mamá. Es más respetuoso."
       },
       {
         "persona": "es_h1",
-        "text": "«Me encanta reírme»: no trae chistes, los esperas tú."
+        "text": "El sábado diste las dos."
       },
       {
         "persona": "es_h2",
-        "text": "«Fanático del gimnasio»: fue en enero."
+        "text": "Estaba a oscuras."
       },
       {
         "persona": "es_h1",
-        "text": "Yo le pasé mi perfil, pa' demostrar que hay gente honesta."
+        "text": "Y una del papá en un traje de baño chiquitito."
       },
       {
         "persona": "es_h2",
-        "text": "A ver. Pusiste: «Soy un tipo sencillo»."
+        "text": "Fue una racha."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y qué tradujo la máquina?"
+        "text": "El señor te escribió."
       },
       {
         "persona": "es_h2",
-        "text": "«Necesita que le corten la carne»."
+        "text": "¿Y qué puso?"
       },
       {
         "persona": "es_h1",
-        "text": "Eso es difamación."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Segunda lectura: «Y va a pedir hablar con el gerente del traductor»."
+        "text": "[pause] Que a las ocho en el sauna. Y que lleves toalla, que él no piensa llevar."
       }
     ],
     "targets": {
@@ -1899,7 +1881,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/fake_ad"
+      "seed:liked-an-old-photo/would_you_rather"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
