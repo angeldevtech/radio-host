@@ -584,47 +584,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Hablo claro: cuando un pana se muda, yo llego temprano y me escondo en el carro hasta que suba el sofá."
+        "text": "Confieso: hice un after en casa y a las dos me fui a dormir."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Un carrito gris, a la vuelta de la esquina?"
-      },
-      {
-        "persona": "es_h3",
-        "text": "¿Cómo tú sabes?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "Estaba estacionado atrás, con el asiento reclinado."
+        "text": "Te fuiste a dormir con la llave del baño en el bolsillo."
       },
       {
         "persona": "es_h1",
-        "text": "O sea que el sábado yo me mudé solo y ustedes estaban ahí."
+        "text": "Veintitrés personas sin baño."
       },
       {
         "persona": "es_h3",
-        "text": "Apoyándote con la mirada."
+        "text": "Había matas en el balcón."
       },
       {
         "persona": "es_h2",
-        "text": "Yo casi me bajo en el tercer viaje."
+        "text": "Las matas quedaron irreconocibles."
       },
       {
         "persona": "es_h1",
-        "text": "¿Casi?"
+        "text": "Yo me quedé a limpiar."
       },
       {
         "persona": "es_h2",
-        "text": "Tocaba recibir las papitas del delivery."
+        "text": "Te quedaste en la bañera con una desconocida."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y dónde se las comieron, si se puede saber?"
+        "text": "Era la vecina buscando hielo."
       },
       {
         "persona": "es_h3",
-        "text": "En tu sofá nuevo, mientras bajabas a buscar la nevera. Está comodísimo."
+        "text": "¿Y encontró?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Hielo, un boricua y excusa para volver el sábado."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Pues el sábado el after es en casa de ella y yo me acuesto en su cama."
       }
     ],
     "targets": {
@@ -638,8 +638,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:moving-day-friend/confession"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/confession"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",
@@ -1408,39 +1408,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Tres panas llaman bajito: el cuarto se quedó dormido antes de que arrancara el carro."
+        "text": "Llama Renzo desde Barranco, en Lima: se anotó al karaoke con el nombre de su ex, pa' pasar de incógnito."
       },
       {
         "persona": "es_h3",
-        "text": "¿Lo despiertan o le pintan un bigote?"
+        "text": "¿Y le funcionó?"
       },
       {
         "persona": "es_h1",
-        "text": "Peor. Nunca arrancaron. Siguen en la marquesina haciendo ruidos de carretera."
+        "text": "El animador es primo de ella."
       },
       {
         "persona": "es_h3",
-        "text": "¿Cómo que ruidos?"
+        "text": "Ay, qué horror. ¿Qué hizo el primo?"
       },
       {
         "persona": "es_h1",
-        "text": "Uno sopla como viento, otro mece el carro y la otra grita «¡peaje!» cada media hora."
+        "text": "Lo anunció así: «Con ustedes, la ex, versión barba»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y el dormido se lo cree?"
+        "text": "¿Cuántos piscos llevaba ese hombre?"
       },
       {
         "persona": "es_h1",
-        "text": "Abrió un ojo, preguntó por dónde iban y le contestaron «por Salinas»."
+        "text": "Siete. Cantó una de despecho de rodillas."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, bendito. ¿Y volvió a dormirse?"
+        "text": "¿Y el primo?"
       },
       {
         "persona": "es_h1",
-        "text": "Ya quisieran. Ahora exige parar a comer mariscos, y están buscando quién se los lleve a la marquesina."
+        "text": "Transmitiendo en vivo pa' la tía."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que corte la transmisión."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Tarde. Ella entró al bar y exigió que se la cante de nuevo, afinado."
       }
     ],
     "targets": {
@@ -1454,8 +1462,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:road-trip-first-asleep/would_you_rather"
+      "topic:adult_life",
+      "seed:pisco-sour-birthday-karaoke/call_in"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",

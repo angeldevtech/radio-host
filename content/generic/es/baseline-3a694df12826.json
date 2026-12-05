@@ -777,39 +777,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "En línea, Kenia, de Aibonito. Dice que posponer la alarma es entrenamiento mental."
+        "text": "Llama Kenia, de Aibonito: atiende el brunch con una resaca atroz y la mesa cuatro la reconoció."
       },
       {
         "persona": "es_h1",
-        "text": "¿Entrenamiento de qué?"
+        "text": "¿De dónde?"
       },
       {
         "persona": "es_h2",
-        "text": "De decisiones. Toma siete antes de levantarse."
+        "text": "Anoche les sirvió tequila de rodillas, arriba de la barra."
       },
       {
         "persona": "es_h1",
-        "text": "La apoyo. Yo tomo catorce."
+        "text": "¿Y qué le piden hoy?"
       },
       {
         "persona": "es_h2",
-        "text": "Y asegura que con esa disciplina puede dirigir cualquier empresa."
+        "text": "Que repita el especial. Con las rodillas."
       },
       {
         "persona": "es_h1",
-        "text": "¿La contrataron?"
+        "text": "Diablo. ¿Y le dejan propina?"
       },
       {
         "persona": "es_h2",
-        "text": "La echaron enseguida, por llegar tarde."
+        "text": "Pusieron veinte pesos arriba de la servilleta."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo. ¿Y qué dijo ella?"
+        "text": "¿Y ella qué hizo?"
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Que le den cinco minutitos para procesarlo."
+        "text": "[pause] Pidió cincuenta. El gerente la ascendió a espectáculo y la mesa cuatro ya reservó el domingo."
       }
     ],
     "targets": {
@@ -823,8 +823,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:seven-alarms/hot_take"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/call_in"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",
@@ -913,7 +913,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Escalafón de instrumentos invisibles en la luz roja. Tercer puesto, la guitarra: clásico, nadie se asusta. Segundo, la batería en el guía, con platillo de boca. Y primero, el acordeón de la boricua. Lo abre tanto que saca el codo por la ventana. Ayer el señor de al lado le contestó con un acordeón de verdad, y llevan tres cambios de luz sin avanzar.",
+    "text": "Confieso: en público defiendo el trap nuevo, pero en el telo pongo a Tego Calderón. Anoche, en el mejor momento, entró «Pa' que retozen» y me puse a rapear la parte de Tego con voz ronca. Ella frenó y preguntó quién era ese señor. Le expliqué la era del dos mil, con discos y fechas. Se fue vistiendo mientras escuchaba. Se llevó el disco, loco, y a mí me dejó en medias.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -927,7 +927,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:air-guitar-in-traffic/ranking"
+      "seed:perreo-eras/confession"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",
@@ -1928,7 +1928,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Audio de Xiomy, de Toa Alta: por error la hicieron administradora del chat de la familia. Primera medida: prohibió las flores de buenos días. A las ocho había tres titis ofendidas, un primo traficando rosas por privado y la abuela fundando otro grupo, «Flores Libres», con cuatrocientos miembros. Xiomy lleva desde el martes pidiendo entrar. La tienen en lista de espera.",
+    "text": "Última hora desde Condado: reportan a una mujer en lentejuelas paseando un chihuahua a las siete. El chihuahua no es suyo. Testigos aseguran que lo cogió en casa de un muchacho pa' disimular la noche. El perro, indignado, se plantó frente a la panadería y no camina sin su quesito. Ella lleva cuarenta minutos negociando. Y la titi del muchacho acaba de pasar y saludó al perro por su nombre.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1941,8 +1941,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:family-group-chat/call_in"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/mock_news"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",

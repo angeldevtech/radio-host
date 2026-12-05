@@ -74,7 +74,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Mi postura: el tío que se adueña de la pista es el único profesional en una boda. El DJ cobra por horas, el fotógrafo se cansa, los novios se van. Él sigue. En la última, prendieron las luces, subieron las sillas y quedó solo, haciendo el pasito con la escoba. El primo, filmando. Y el de seguridad, que ha visto mil fiestas, se sacó la gorra y le preguntó si daba clases los lunes.",
+    "text": "Me hago cargo: puse el servicio de botella en mi tarjeta y al otro día quise desconocerlo. Llamé al banco indignado: «Me clonaron». La señora me mandó el video: yo, parado en el sillón, gritando «¡invito yo, la vida es una, traé la que tiene bengalas!». Y mi firma, en el brazo del mozo. Le pedí perdón al banco, loco. Me dio un descubierto y el número del mozo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -87,8 +87,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:wedding-dance-floor-uncle/hot_take"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/confession"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -179,43 +179,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Hoy la queja viene del otro lado del timbre: llama un repartidor, picao."
+        "text": "Llama un muchacho en turno de prueba sin paga en un bar de Santurce. Va por la tercera semana."
       },
       {
         "persona": "es_h3",
-        "text": "Cuente, caballero, que aquí se le escucha."
+        "text": "¿Tres semanas gratis, mi amor?"
       },
       {
         "persona": "es_h1",
-        "text": "Jura que las papitas salen de la freidora gritando de calientes."
+        "text": "Cierra el local, cuenta el inventario y entrena al nuevo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y dónde se enfrían?"
+        "text": "¿Y el nuevo cobra?"
       },
       {
         "persona": "es_h1",
-        "text": "En la puerta, mientras el cliente busca el pantalón."
+        "text": "El nuevo está en prueba también."
       },
       {
         "persona": "es_h3",
-        "text": "Eso es una exageración."
+        "text": "Eso es una pirámide de gente pelá."
       },
       {
         "persona": "es_h1",
-        "text": "Menciona a una que grita «¡bajo ya!» y baja a los quince minutos, maquillada."
+        "text": "Y él ya es el gerente."
       },
       {
         "persona": "es_h3",
-        "text": "Qué falta de respeto. Eran diez."
+        "text": "¿Gerente sin sueldo?"
       },
       {
         "persona": "es_h1",
-        "text": "Con pestañas postizas."
+        "text": "Con llave y to'."
       },
       {
         "persona": "es_h3",
-        "text": "Una sola. La otra se me cayó en el ketchup."
+        "text": "Pues que se cobre en botellas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Ya lo hizo. Llama acostado debajo de la barra, con la llave en el calzoncillo."
       }
     ],
     "targets": {
@@ -229,8 +233,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:cold-delivery-fries/call_in"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/call_in"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",

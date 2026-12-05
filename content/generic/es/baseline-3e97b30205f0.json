@@ -769,31 +769,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Confieso algo: con dos por ciento me pongo a ver videos largos, por la adrenalina."
+        "text": "Confieso: me enredé con alguien en un colchón inflable con un hoyito."
       },
       {
         "persona": "es_h3",
-        "text": "Eso es un deporte extremo."
+        "text": "¿Y no lo parcharon?"
       },
       {
         "persona": "es_h1",
-        "text": "El martes vi medio documental de ballenas y se me apagó."
+        "text": "Nadie quiso parar. Los dos fingimos que estar bajito era moda."
       },
       {
         "persona": "es_h3",
-        "text": "Yo te confieso una peor: llevo un cargador en la cartera y nunca te lo ofrezco."
+        "text": "¿Cuánto bajó?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Desde cuándo?"
+        "text": "A la media hora estábamos en la losa, envueltos en plástico."
       },
       {
         "persona": "es_h3",
-        "text": "Desde el verano. Me encanta verte sudar."
+        "text": "Pues yo confieso: ese hoyito se lo hice yo."
       },
       {
         "persona": "es_h1",
-        "text": "Pues confieso la última. Ese cargador es mío. Te lo presté «por una horita»."
+        "text": "¿Cómo que tú?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ese colchón es mío. Se lo presté pa' las visitas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y el hoyo cuándo fue?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Un sábado anterior. Ese colchón tiene más historial que tú, mi amor."
       }
     ],
     "targets": {
@@ -807,8 +819,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:phone-at-two-percent/confession"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/confession"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -824,35 +836,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: una semana escuchando literalmente de todo, o una semana sin tu parlante."
+        "text": "Elegí un capricho de camerino: una bañera de champán, o alguien que te seque con la toalla."
       },
       {
         "persona": "es_h1",
-        "text": "De todo. Yo soy un hombre abierto."
+        "text": "El secador humano. Pa' no resbalarme."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Arrancamos con polka, seguimos con gaita escocesa y cerramos con serrucho."
+        "text": "Van Halen pedía los M&M's sin los marrones."
       },
       {
         "persona": "es_h1",
-        "text": "Un momento. Yo escucho de to', menos eso."
+        "text": "Eso es de principiante. Yo pido los marrones na' más, y que me los den en la boca."
       },
       {
         "persona": "es_h2",
-        "text": "Entonces, sin parlante."
+        "text": "¿Y si el promotor dice que no?"
       },
       {
         "persona": "es_h1",
-        "text": "Perfecto, porque tengo el de repuesto."
+        "text": "Le hago rebaja: que me los dé él."
       },
       {
         "persona": "es_h2",
-        "text": "Sin parlante es sin sonido, boricua."
+        "text": "Zarpado. ¿Aceptó?"
       },
       {
         "persona": "es_h1",
-        "text": "Ah. [pause] Pues súbele al serrucho."
+        "text": "[pause] Con anillo. Llevamos tres fechas y ya no sé si es gira o luna de miel."
       }
     ],
     "targets": {
@@ -867,7 +879,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:everything-except/would_you_rather"
+      "seed:tour-rider-demands/would_you_rather"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1424,48 +1436,42 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Confieso: con el guante de Thanos, yo borraría los audios de más de un minuto."
+        "text": "Dilema de motel: la pastilla roja te muestra el chat completo de tu pareja. La azul te deja feliz."
       },
       {
         "persona": "es_h2",
-        "text": "Boricua, el que mandaste ayer duraba seis."
+        "text": "En el motel la azul hace otra cosa, loco."
       },
       {
         "persona": "es_h1",
-        "text": "El mío es contenido."
+        "text": "Mejor. Dame la azul."
       },
       {
         "persona": "es_h2",
-        "text": "Igual el chasquido borra la mitad nomás."
+        "text": "Pero no vas a leer el chat."
       },
       {
         "persona": "es_h1",
-        "text": "Perfecto, que borre la mitad de los míos."
+        "text": "Leo con una mano."
       },
       {
         "persona": "es_h2",
-        "text": "Te quedan tres minutos."
+        "text": "¿Y si dice que le gusta tu mejor pana?"
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Los mejores. La parte donde me saludo a mí mismo."
+        "text": "Con la azul puesta tengo cuatro horas pa' pensarlo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Pará. La cajita dice que si pasa de las cuatro horas se llama a un médico. Al pana, no."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "En «Avengers: Infinity War», Thanos busca eliminar a la mitad de la vida del universo.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1473,7 +1479,7 @@
     "tags": [
       "format:exchange",
       "topic:cinema_tv",
-      "seed:thanos-snap-list/confession"
+      "seed:matrix-pills/would_you_rather"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1515,35 +1521,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "En su cumple, cantaron los mozos y ella puso cara de «ay, no me lo esperaba»."
+        "text": "Depósito de la mesa de cumpleaños: trescientos pesos. El grupo se partió en tres."
       },
       {
         "persona": "es_h3",
-        "text": "No me lo esperaba."
+        "text": "Yo puse lo mío."
       },
       {
         "persona": "es_h1",
-        "text": "Hiciste tú la reserva. Escribiste: «Cumpleañera, con sombrero grande»."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Pa' que saliera bonito."
+        "text": "Tú pusiste un corazón y una foto de tus uñas."
       },
       {
         "persona": "es_h2",
-        "text": "Y pediste que repitieran el coro, porque no te salió la lágrima."
-      },
-      {
-        "persona": "es_h3",
-        "text": "La primera toma quedó seca."
+        "text": "Y vos, boricua, de golpe no sabés leer."
       },
       {
         "persona": "es_h1",
-        "text": "La segunda también."
+        "text": "Es que el mensaje era largo."
       },
       {
         "persona": "es_h3",
-        "text": "En la tercera lloré real. Fue cuando llegó la cuenta y vi que me tocaba."
+        "text": "Eran cinco palabras: «Paguen o no entran, cabrones»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Pues yo pagué por tres panas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Cuáles panas?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los que me juraron que me invitan al after."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Habla claro, ¿y dónde están?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] En la mesa de al lado, brindando con mi depósito."
       }
     ],
     "targets": {
@@ -1557,8 +1575,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/roast"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/roast"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",

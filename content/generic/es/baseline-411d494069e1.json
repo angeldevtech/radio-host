@@ -222,31 +222,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Anuncio pa' DJs desesperados: la Pulsera «Pon Algo Bueno». Detecta al que viene a pedir."
+        "text": "El argentino armó la lista de una boda y metió puro trap, con la abuela de la novia en primera fila."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y qué le hace? ¿Le tira agua?"
+        "text": "La señora pidió uno de Duki."
       },
       {
         "persona": "es_h1",
-        "text": "Peor. Le ofrece trabajo cargando parlantes."
+        "text": "Pidió que te sacaran."
       },
       {
         "persona": "es_h2",
-        "text": "Zarpado. No vuelve más."
+        "text": "Después bailó. Me pidió repetir."
       },
       {
         "persona": "es_h1",
-        "text": "Noventa y nueve de cada cien. El otro aceptó."
+        "text": "Te pidió el número."
       },
       {
         "persona": "es_h2",
-        "text": "Joya, te conseguiste ayudante."
+        "text": "Una admiradora con experiencia."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora es DJ en la tarima de al lado, se compró la pulsera y no me deja pedirle na'."
+        "text": "Tiene setenta y ocho y te escribió «ven a mi cuarto con el parlante»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y fui. Quería que le explique la métrica."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Toda la noche?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Tres horas. La señora tiene más aguante que vos."
       }
     ],
     "targets": {
@@ -261,7 +273,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:dj-request-hell/fake_ad"
+      "seed:wedding-playlist-politics/roast"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -1178,7 +1190,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Le escribí al argentino la biografía honesta pa' la app de citas, en tres puntos. Uno: habla en voseo hasta dormido. Dos: si le dan el aux, no lo suelta. Tres: borré to' lo anterior y puse «cocina brutal». Mentira completa, pero le explotaron los mensajes. Ahora hay una muchacha en la puerta de la cabina con un envase vacío y él está atrás de la consola, tratando de hervir agua.",
+    "text": "Interrumpimos: en una terraza de Isla Verde un hombre citó a dos primeras citas la misma noche. Las dos llegaron con el mismo vestido. El sospechoso fue de mesa en mesa diciendo «voy al baño» doce veces. El mozo, por veinte pesos, juró que era cirujano de guardia. A las once las dos pidieron que operara a alguien. El acusado huyó por la cocina, con el flan y sin un zapato.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1191,8 +1203,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/ranking"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/mock_news"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
