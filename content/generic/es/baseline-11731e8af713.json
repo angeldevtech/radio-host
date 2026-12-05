@@ -167,36 +167,28 @@
     "text": null,
     "turns": [
       {
-        "persona": "es_h1",
-        "text": "No hay engaño más grande que abrir el envase de mantecado en casa de abuela y encontrar habichuelas."
-      },
-      {
         "persona": "es_h3",
-        "text": "Pa' eso llegó Pote Honesto: una tapa que anuncia lo que hay adentro."
+        "text": "¿Te toca bajar en el ascensor con la persona que dejaste durmiendo sin despedirte? Llegó Piso Mudo."
       },
       {
         "persona": "es_h1",
-        "text": "No, eso mata la emoción."
+        "text": "¿Y qué hace?"
       },
       {
         "persona": "es_h3",
-        "text": "«¡Sofrito!» «¡Arroz del martes!» «¡Hilo y agujas!»"
+        "text": "Aprietas un botón y te entra una llamada falsa de tu mamá, llorando, con to' y sollozos."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuando de verdad hay mantecado?"
+        "text": "¿Y si vive en el piso doce y la llamada no alcanza?"
       },
       {
         "persona": "es_h3",
-        "text": "Se queda calladito, pa' que tú no te enteres."
+        "text": "La versión prémium suelta un peo tan feo que la otra persona se baja en el tres."
       },
       {
         "persona": "es_h1",
-        "text": "Abuela es una bandida."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Ella compró seis. Y les grabó que, si el que abre eres tú, digan «habichuelas»."
+        "text": "[pause] Ese modelo yo lo traigo de fábrica."
       }
     ],
     "targets": {
@@ -211,7 +203,7 @@
     "tags": [
       "format:fake_ad",
       "topic:everyday",
-      "seed:ice-cream-tub-surprise/hot_take"
+      "seed:elevator-small-talk/fake_ad"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -541,35 +533,27 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿El chat de tu familia manda flores de «buenos días» a las cinco? Llegó Sobrino Automático: contesta por ti."
+        "text": "El que llega a la mudanza cuando el sofá ya está adentro debe las cervezas. Eso es ley."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y qué contesta?"
+        "text": "Falso. Yo llegué a supervisar."
       },
       {
         "persona": "es_h3",
-        "text": "«¡Qué lindas!», un pulgar arriba y un corazón, rotando."
+        "text": "Llegaste, te acostaste en el sofá y te comiste la pizza."
       },
       {
         "persona": "es_h1",
-        "text": "Lo instalé ayer."
+        "text": "Alguien tenía que probar que aguantaba."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y cómo te fue?"
+        "text": "Lo probaste con compañía. Dejaste un arete y una media."
       },
       {
         "persona": "es_h1",
-        "text": "Titi escribió que se le perdió el gato y yo contesté «¡qué lindas!»."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Ay, no. ¿Y qué hizo?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Sacó a to' los sobrinos. Quedamos en el grupo yo y el tío del pulgar, mirándonos."
+        "text": "[pause] Pues ya está certificado pa' dos. Me debes tú la consultoría."
       }
     ],
     "targets": {
@@ -584,7 +568,7 @@
     "tags": [
       "format:exchange",
       "topic:everyday",
-      "seed:family-group-chat/fake_ad"
+      "seed:moving-day-friend/hot_take"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -1085,35 +1069,27 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Pronóstico de la cabina: frente polar sobre la consola, con ráfagas de reclamos."
+        "text": "Cuatro punto dos estrellas en la app de viajes. Argentino, eso no es una nota, es una orden de alejamiento."
       },
       {
         "persona": "es_h2",
-        "text": "Un testigo informa que está hablando con guantes puestos."
+        "text": "Los choferes están muy sensibles."
       },
       {
         "persona": "es_h3",
-        "text": "La responsable alega que el frío conserva la voz."
+        "text": "Saliendo del club le vomitaste la guantera a un señor."
       },
       {
         "persona": "es_h2",
-        "text": "El testigo alega que ya no se siente los dedos."
+        "text": "Una sola vez, y le ofrecí pagar."
       },
       {
         "persona": "es_h3",
-        "text": "Fuentes aseguran que el argentino metió una estufa."
+        "text": "Le ofreciste un freestyle como pago."
       },
       {
         "persona": "es_h2",
-        "text": "Falso. Metí la parrilla portátil."
-      },
-      {
-        "persona": "es_h3",
-        "text": "¿Aquí adentro?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "[pause] Hay calorcito y hay choripán. El boricua ya bajó más el aire pa' que no pare."
+        "text": "[pause] Y me puso una estrella. Yo a él le puse dos, porque no seguía la base."
       }
     ],
     "targets": {
@@ -1128,7 +1104,7 @@
     "tags": [
       "format:exchange",
       "topic:booth_banter",
-      "seed:air-conditioning-war/mock_news"
+      "seed:passenger-rating/roast"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -1555,31 +1531,27 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Se casa tu prima y hay que elegir: ¿manda la lista de las tías, o la tuya?"
+        "text": "Me debés una entrada, loca. Elegí: me la pagás hoy, o me hacés la fila online con noventa mil adelante."
       },
       {
         "persona": "es_h3",
-        "text": "La mía. Yo no negocio con señoras de lentejuelas."
+        "text": "Esa entrada yo te la pagué en favores."
       },
       {
         "persona": "es_h2",
-        "text": "La tía mayor exige «Los pajaritos»."
+        "text": "¿Qué favores?"
       },
       {
         "persona": "es_h3",
-        "text": "Esa la pongo a las cuatro de la mañana, cuando ya no quede nadie pa' aletear."
+        "text": "Te presenté a mi amiga."
       },
       {
         "persona": "es_h2",
-        "text": "Yo en el vals meto un trap lento."
+        "text": "Tu amiga se fue al concierto con mi entrada. Y con otro."
       },
       {
         "persona": "es_h3",
-        "text": "Y la tía te desenchufa en el segundo uno."
-      },
-      {
-        "persona": "es_h2",
-        "text": "[pause] Ya me pasó en la boda de mi primo. Terminé aleteando solo, delante de todos, de castigo."
+        "text": "[pause] Opción tres: hago la fila, compro dos y me llevo yo al otro."
       }
     ],
     "targets": {
@@ -1594,7 +1566,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/would_you_rather"
+      "seed:ticket-queue/would_you_rather"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",

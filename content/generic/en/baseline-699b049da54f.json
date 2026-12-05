@@ -429,27 +429,27 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Breaking news, y'all. A man was seen playing air drums at a red light."
+        "text": "Hot take. Ain't no dressing room rider complete without the «In the Air Tonight» clause."
       },
       {
         "persona": "en_h3",
-        "text": "Tuesday. I was in the next lane, deeply embarrassed for him."
+        "text": "Meaning?"
       },
       {
         "persona": "en_h1",
-        "text": "That was the fill from «In the Air Tonight». You gotta finish it."
+        "text": "When that drum fill comes on, nobody asks me about money till it's done."
       },
       {
         "persona": "en_h3",
-        "text": "The light went green. Six cars hooted."
+        "text": "That's not a rider. That's you hiding from the man you owe for the weed."
       },
       {
         "persona": "en_h1",
-        "text": "They was keeping time. And witnesses say a woman came in on air bass."
+        "text": "Rider also says an ounce and a heated robe."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] The witness would like it known she only played on the chorus."
+        "text": "[sighs] I asked for a heated robe. They gave you mine, didn't they?"
       }
     ],
     "targets": {
@@ -474,7 +474,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:air-guitar-in-traffic/mock_news"
+      "seed:tour-rider-demands/hot_take"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -486,7 +486,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Voice note from Danny in Reno. His rule is, first one asleep on a road trip loses an eyebrow. He's very firm. Then he whispers that he's got the clippers ready and he's been watching his mate for three hundred miles. Danny, that's not a rule, that's a stakeout. [pause] Update. His mate's been awake the whole time. They're both lying there, eyes shut, holding clippers.",
+    "text": "Voice note from Priya in Leicester. She had one very good night with a bloke called Owen, and now he says she owes him a date to his nan's eightieth, because he paid for the cab. She's going. [pause] Update. Nan drives that cab. Nan remembers the whole journey. Priya, love, you owe Nan so much more than a card.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -500,7 +500,7 @@
     "tags": [
       "format:call_in",
       "topic:booth_banter",
-      "seed:road-trip-first-asleep/hot_take"
+      "seed:fan-mail-and-dms/call_in"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -644,7 +644,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Here's your choice. Hot fries, but the driver took a bite. Or every single fry, cold and sad. I'm taking the bite. That's quality control, cuz. That man cares. [pause] So last night my driver walked up with one fry in a big paper bag. Steaming. Crispy. Perfect. I gave him five stars and a hug. Man's an artist.",
+    "text": "Confession time. I split a hotel room with my man Terrell, fifty-fifty. Middle of the night the munchies hit and I cleaned out the minibar. Cashews, chocolate, a fourteen dollar gummy bear. Morning come, he's paying half, 'cause we agreed. I let him. [pause] Then I ate his half of breakfast. A deal is a deal, cuz.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -658,7 +658,7 @@
     "tags": [
       "format:riff",
       "topic:food_travel",
-      "seed:cold-delivery-fries/would_you_rather"
+      "seed:hotel-minibar/confession"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -891,31 +891,27 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Pick one. Your uncle flossing behind you at your wedding, or the default dance every time you walk in a room."
+        "text": "Pick one. Your roommate blue-shells you every time you about to get laid, or you do the «Taken» phone call every time he's late on rent."
       },
       {
         "persona": "en_h3",
-        "text": "Wedding. One day, done."
+        "text": "The call. I've practised. «I will look for you, I will find you, and you will pay the council tax.»"
       },
       {
         "persona": "en_h1",
-        "text": "It's on the video forever. Right behind the kiss."
+        "text": "Cold. I'd pay that man today."
       },
       {
         "persona": "en_h3",
-        "text": "Fine, every room. I'll just live in the corridor."
+        "text": "And yours?"
       },
       {
         "persona": "en_h1",
-        "text": "That man been practicing since twenty eighteen. He gonna find a corridor."
+        "text": "Blue shell. Can't blow up what ain't been happening since spring."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] Could he teach me? I've been trying under the desk since the first song."
-      },
-      {
-        "persona": "en_h1",
-        "text": "We know. You unplugged my mic with your hip."
+        "text": "[sighs] Grim. Also, I've found you. April's rent. You've got till the chorus."
       }
     ],
     "targets": {
@@ -930,7 +926,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:fortnite-emotes-at-parties/would_you_rather"
+      "seed:mario-kart-blue-shell/would_you_rather"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
