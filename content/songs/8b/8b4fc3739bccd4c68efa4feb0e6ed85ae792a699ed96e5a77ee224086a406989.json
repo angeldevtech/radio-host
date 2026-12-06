@@ -1,5 +1,6 @@
 {
   "track": {
+    "key": "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989",
     "artists": [
       "The Weeknd",
       "Daft Punk"
@@ -7,7 +8,7 @@
     "title": "Starboy",
     "album": "Starboy",
     "year": 2016,
-    "key": "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+    "recording_mbid": null
   },
   "segments": [
     {
@@ -312,6 +313,324 @@
       "tags": [],
       "created_at": "2026-12-06T00:16:33Z",
       "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CHY2VTN7SCZYE7TB4SMKH",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "En el video, The Weeknd se va en un auto con una pantera. Mirá qué compañía."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Eso es una cita seria."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Y quién pone la música?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "La pantera. Le pones algo flojo y te quedas sin brazo, sin pon y sin segunda cita."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BB91GH1VGXR60FN96RZ7F",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T00:37:40.0584366Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CHY2V64D09QAGH53MHW4R",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Daft Punk abre el disco con «Starboy» y vuelve al final con «I Feel It Coming». Entran, desaparecen y cierran."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Eso haces tú en los asados."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Un capo administra su presencia."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Tú vuelves al final con un envase vacío, broder."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BB91GS7KWEQ4MH0Q4SBYG",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:37:40.0584366Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CHY2VRWGEWVQS7J1ZN2SD",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Starboy» le dio nombre al disco entero en noviembre del dieciséis. ¿Cómo se llamaría el de ustedes?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "«El Titular»."
+        },
+        {
+          "persona": "es_h2",
+          "text": "El mío, «Estrellado»."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Ese sí te queda. Yo vi cómo dejaste el bumper."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BB91GZS2H74617N78GEFS",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T00:37:40.0584366Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CHY2V9DBH891WM648ZF5Z",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Daft Punk open the «Starboy» album on this and come back to close it, on «I Feel It Coming»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "First through the door, last one out. And they robots."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Helmets stay on."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Count your spoons. A guest with no face who stays that late is shoppin'."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BB91GEPXA2NKW33F964B6",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-06T00:37:40.0584366Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CHY2VMJABZW9D4JZGTKFJ",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "In that video The Weeknd drives off with a panther. Not even a chat about seatbelts."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Panther don't do seatbelts."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I'd have to sit in the back."
+        },
+        {
+          "persona": "en_h2",
+          "text": "With what's left of the last passenger."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Is there legroom?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Now there is."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BB91GSW3J69HC3NNHE17B",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T00:37:40.0584366Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CHY2VAWRS7W1J4N4S4A1N",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Starboy» named the whole album, November twenty sixteen. I'd name mine the same."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You wore a velour bathrobe to a petrol station."
+        },
+        {
+          "persona": "en_h1",
+          "text": "It was a starry night."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Robe was open."
+        },
+        {
+          "persona": "en_h1",
+          "text": "And them stars had waited long enough."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:8b4fc3739bccd4c68efa4feb0e6ed85ae792a699ed96e5a77ee224086a406989"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BB91GH31PYKM0X8DVXZ9C",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T00:37:40.0584366Z",
+      "created_by": "writer:song-dialogues-b17",
       "supersedes": null
     }
   ]
