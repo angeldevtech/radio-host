@@ -1508,35 +1508,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¡Feliz cumpleaños! Te traje torta con velita."
+        "text": "Cumpleaños en Barranco: ¿cantás sobrio, o con seis piscos y de a dos con tu ex?"
       },
       {
         "persona": "es_h3",
-        "text": "Ay, qué lindo. [pause] No se apaga."
+        "text": "Sobria. Una tiene reputación."
       },
       {
         "persona": "es_h2",
-        "text": "Soplá más fuerte, que yo canto."
+        "text": "Sobria se te oye todo."
       },
       {
         "persona": "es_h3",
-        "text": "Llevo seis soplidos y tú llevas tres «cumpleaños feliz», cada uno en un tono distinto."
+        "text": "Pues los seis piscos."
       },
       {
         "persona": "es_h2",
-        "text": "Estoy buscando el tuyo. ¿Pediste el deseo?"
+        "text": "Te toca «Antología», ella te mira fijo y vos llorando en la segunda estrofa."
       },
       {
         "persona": "es_h3",
-        "text": "Lo pido en cada soplido."
+        "text": "Esa es de Shakira, se llora por respeto."
       },
       {
         "persona": "es_h2",
-        "text": "Mirá, se apagó justo cuando paré pa' tomar aire."
+        "text": "En la tercera ya la tenés sentada encima."
       },
       {
         "persona": "es_h3",
-        "text": "Exacto. La velita y yo pedimos lo mismo."
+        "text": "¿Y el animador qué dice?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Que los micrófonos son para cantar."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Que se ocupe de su vida. Tráeme el séptimo y apaga la luz."
       }
     ],
     "targets": {
@@ -1550,8 +1558,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/roast"
+      "topic:adult_life",
+      "seed:pisco-sour-birthday-karaoke/would_you_rather"
     ],
     "created_at": "2026-12-03T04:33:43Z",
     "created_by": "routine:station-baseline",

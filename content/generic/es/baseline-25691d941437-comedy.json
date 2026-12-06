@@ -774,35 +774,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¡Sorpresa! Te traemos la Vela Infinita: no se apaga y tú no dejas de cumplir."
+        "text": "Escoge: te llevas una jacket ajena con quinientos pesos, o la tuya con tu licencia y tu dignidad."
       },
       {
         "persona": "es_h3",
-        "text": "Yo no pedí eso."
+        "text": "La de los quinientos. Obvio."
       },
       {
         "persona": "es_h2",
-        "text": "Viene con coro: cada vez que soplás, arrancamos de nuevo."
+        "text": "Pará, adentro hay una nota: «Te estoy mirando»."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues que mire cómo gasto."
       },
       {
         "persona": "es_h1",
-        "text": "Desafinando a propósito."
+        "text": "La nota sigue: «Son falsos»."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ay, no. Dame la mía."
       },
       {
         "persona": "es_h2",
-        "text": "Lo mío no es a propósito."
+        "text": "La tuya se la llevó el que dejó los falsos."
       },
       {
         "persona": "es_h3",
-        "text": "Basta. ¿Cómo se apaga esta cosa?"
+        "text": "¿Y qué hace con mi licencia?"
       },
       {
         "persona": "es_h1",
-        "text": "Aquí dice: se apaga cuando la cumpleañera confiese su edad de verdad."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Que cante el coro otra vez."
+        "text": "[pause] Está en la puerta de la disco, diciendo que es tú, y lo están dejando entrar."
       }
     ],
     "targets": {
@@ -816,8 +820,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/fake_ad"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/would_you_rather"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",
@@ -1131,7 +1135,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Última hora desde Rincón: una familia alquiló casa de playa por un finde y el reglamento tiene noventa y dos páginas. Regla seis: la toalla blanca se mira, no se toca. Regla cuarenta: si el coquí canta, usted contesta. Llevan desde el viernes leyendo en el balcón. Hoy les toca entregar. Dicen que la casa se ve preciosa por la ventana y que adentro debe estar brutal.",
+    "text": "Flash desde Río Piedras: roommate alquila el apartamento completo, incluyendo a la persona que estaba durmiendo. El anuncio decía «ambiente auténtico con boricua incluido». Los huéspedes, tres alemanes, le toman fotos y le piden que diga «wepa». El afectado alega que no le consultaron. Alega, además, que le dejaron propina. [pause] Al cierre estaba en pantaloncillos, cobrando el selfi a cinco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1144,8 +1148,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:rental-house-rules/mock_news"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/mock_news"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",

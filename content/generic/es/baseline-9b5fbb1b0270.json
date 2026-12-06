@@ -1188,7 +1188,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Las casas de alquiler en la playa tienen más reglas que el colegio. Sacá la basura, lavá las sábanas, regá la mata, saludá a la iguana. Y arriba te cobran limpieza. Este finde barrí, trapeé y le pinté una pared al dueño pa' que no me cobrara nada. [pause] Me cobró la pintura. Y agregó una regla nueva: «El huésped argentino termina la segunda mano».",
+    "text": "Opinión firme: el que cobra por mostrarte un departamento que no existe es un artista. Te vende vista al mar, balcón y portero, desde la vereda de una panadería. Yo pagué treinta mil pesos por uno así, y mientras el tipo me describía la cocina, la vi. Entendés, la vi. Pedí mármol. Me cobró extra por el mármol imaginario. [pause] Y lo pagué, porque ya le había puesto cortinas.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1201,8 +1201,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:rental-house-rules/hot_take"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/hot_take"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",

@@ -200,7 +200,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Boletín de la cabina: la nueva mascota es un capibara. Ganó por unanimidad porque no opina. Los fines de semana le toca cuidarlo al argentino. Testigos aseguran que el domingo lo vieron en su bañera, con dos rodajas de pepino en los ojos, y que el argentino estaba afuera, tocando la puerta, pidiendo turno pa' bañarse. [pause] El capibara no quiso declarar. Tenía cita pa' las uñas.",
+    "text": "Confieso: me comí media gomita, no sentí na', me comí la otra media y dos más, y puse una de terror. A los veinte minutos estaba convencido de que el villano era mi mai. Le marqué llorando pa' pedirle perdón por el jarrón que rompí a los nueve. Ella no sabía que fui yo. [pause] La gomita se me bajó de un golpe. La mujer viene de camino y trae la factura con intereses.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -213,8 +213,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:booth-mascot/mock_news"
+      "topic:adult_life",
+      "seed:edible-movie-plot/confession"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",

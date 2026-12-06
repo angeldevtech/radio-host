@@ -246,39 +246,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Pregunta de Taína, de Orocovis: en tu cumple, ¿vela que no se apaga o corillo que no se calla?"
+        "text": "Llama Zuleyka, de Loíza: se llevó un abrigo equivocado y en el bolsillo había un anillo."
       },
       {
         "persona": "es_h3",
-        "text": "La vela. Por lo menos esa no desafina."
+        "text": "Ay, Dios. Una propuesta."
       },
       {
         "persona": "es_h2",
-        "text": "El corillo. Yo me banco el quilombo."
+        "text": "¿Y lo devolvió?"
       },
       {
         "persona": "es_h1",
-        "text": "Pues Taína dice que te trae las dos cosas, por tu cumple."
+        "text": "Llamó al número de la etiqueta. Contestó el novio, desesperado."
       },
       {
-        "persona": "es_h3",
-        "text": "¿Hoy?"
+        "persona": "es_h2",
+        "text": "Qué bajón."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora. La vela prendida y doce primos afinando."
-      },
-      {
-        "persona": "es_h2",
-        "text": "[excited] ¡Que los cumplaaas feliiiz!"
+        "text": "Se encontraron. Él se arrodilló pa' agradecerle y en eso llegó la novia."
       },
       {
         "persona": "es_h3",
-        "text": "Argentino, tú ni la conoces."
+        "text": "[excited] ¡No!"
+      },
+      {
+        "persona": "es_h1",
+        "text": "La novia dijo que sí, a gritos, y se lo puso."
       },
       {
         "persona": "es_h2",
-        "text": "Me ofrecieron bizcocho. Ya soy el primo número trece."
+        "text": "Era el de Zuleyka puesto."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Zuleyka es la madrina, nadie sabe cómo salirse, y la despedida es el sábado."
       }
     ],
     "targets": {
@@ -292,8 +296,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/would_you_rather"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/call_in"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",
@@ -1699,7 +1703,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "En el aeropuerto me tocó escoger: agua de siete pesos o la fuente de chorrito triste. La fuente, obvio. Aprieto y el chorrito sube medio centímetro. Pa' beber hay que besarla. Veinte minutos besando metal, con fila detrás. Una señora me tomó foto. Un nene preguntó si era mi novia. Perdí el vuelo y ahora la fuente y yo tenemos que hablar.",
+    "text": "Hablo claro: saliendo de La Placita me enamoré de una señora que vendía alcapurrias. Le dije cosas lindísimas, le canté de Tito El Bambino y le propuse vivir juntos entre el aceite. Ella me miró, me puso la servilleta en el pecho y me cobró la alcapurria. Dos veces. Pagué dos veces, broder. [pause] Volví al otro día sobrio, a aclarar las cosas. Estaba todavía más linda y me cobró tres.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1712,8 +1716,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:airport-food-prices/would_you_rather"
+      "topic:adult_life",
+      "seed:street-food-after-la-placita/confession"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",

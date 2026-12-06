@@ -486,35 +486,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Noticia en vivo: dos desconocidos atrapados en un ascensor ya agotaron el tema del calor."
+        "text": "Boletín desde una arrocera en Piñones: una cita doble se rompió antes de los aperitivos."
       },
       {
         "persona": "es_h1",
-        "text": "Y van por «parece que va a llover»."
+        "text": "La pareja anfitriona terminó mientras leía el menú."
       },
       {
         "persona": "es_h3",
-        "text": "Piso cuatro. Un minuto de silencio. Uno de ellos miró los numeritos con una pasión enorme."
+        "text": "Ella pidió la cuenta y él pidió camarones."
       },
       {
         "persona": "es_h1",
-        "text": "Ese era yo. Estaban emocionantes."
+        "text": "Un hombre con prioridades."
       },
       {
         "persona": "es_h3",
-        "text": "El otro rompió el hielo: «Qué ascensor, ¿no?»."
+        "text": "Los invitados no saben a quién consolar y quién paga el vino."
       },
       {
         "persona": "es_h1",
-        "text": "Y yo: «Sí. Sube»."
+        "text": "Fuentes confirman que ya se repartieron: ella se lleva a la amiga, él se lleva el pan."
       },
       {
         "persona": "es_h3",
-        "text": "A la hora llegaron los bomberos y abrieron la puerta."
+        "text": "La invitada declaró que su novio se fue con el bando de los camarones."
       },
       {
         "persona": "es_h1",
-        "text": "Se la cerramos. Don Efraín iba por la mejor parte de su operación de la rodilla."
+        "text": "[pause] Al cierre quedaban cuatro solteros y un mofongo que nadie quiere soltar."
       }
     ],
     "targets": {
@@ -528,8 +528,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:elevator-small-talk/mock_news"
+      "topic:adult_life",
+      "seed:double-date-breakup/mock_news"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -940,39 +940,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Primer día de gimnasio del boricua. Ranking de máquinas que no entendió."
+        "text": "Tengo el video del boricua haciendo sentadillas con el pantaloncito blanco."
       },
       {
         "persona": "es_h1",
-        "text": "«No entendí» es una palabra muy fuerte."
+        "text": "Ese video no existe."
       },
       {
         "persona": "es_h3",
-        "text": "Tercera: la elíptica. La usaste de percha."
+        "text": "Existe, en cámara lenta y con música de Rauw."
       },
       {
         "persona": "es_h1",
-        "text": "Buen sitio pa' la toalla."
+        "text": "Fue la tela."
       },
       {
         "persona": "es_h3",
-        "text": "Segunda: la de las piernas. Te sentaste al revés y preguntaste dónde iba el vaso."
+        "text": "Fue la tela, y abajo no había na' más."
       },
       {
         "persona": "es_h1",
-        "text": "Estaba cómoda."
+        "text": "Es que respira mejor."
       },
       {
         "persona": "es_h3",
-        "text": "Y primera: estiraste veinte minutos al lado de una máquina que no sabías pa' qué era."
+        "text": "Respiró en la cara de la instructora."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y pa' qué era?"
+        "text": "Ella dijo que mi técnica era buena."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Pa' vender agua. Le hiciste tres series."
+        "text": "Dijo «veo todo muy bien», que no es lo mismo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y tú por qué lo has visto tantas veces?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Estoy estudiando la técnica. Cállate."
       }
     ],
     "targets": {
@@ -986,8 +994,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/ranking"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/roast"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1650,39 +1658,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Llama Nicole, de Guaynabo. Compró el Árbitro de Desayuno, un aparatito que decide si va primero el cereal o la leche."
+        "text": "Llama Alondra, de Gurabo: noche de dominó y gomitas. Su abuelo se comió la bolsa creyendo que eran para la tos."
       },
       {
         "persona": "es_h2",
-        "text": "El cereal. No hace falta aparato."
+        "text": "No. ¿Cómo está?"
       },
       {
         "persona": "es_h3",
-        "text": "El aparato dijo leche."
+        "text": "Ganando."
       },
       {
         "persona": "es_h2",
-        "text": "Está roto."
+        "text": "¿Ganando?"
       },
       {
         "persona": "es_h3",
-        "text": "Eso gritó el marido. El aparato le sacó tarjeta amarilla."
+        "text": "Lleva once partidas, dice que ve las fichas por detrás."
       },
       {
         "persona": "es_h2",
-        "text": "Re parcial. ¿Hay forma de convencerlo?"
+        "text": "Re peligroso ese señor."
       },
       {
         "persona": "es_h3",
-        "text": "Letra pequeña: el árbitro le da la razón al que haga los pancakes."
+        "text": "Ya les quitó la renta, el carro y los tenis a dos nietos."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y los hizo el marido?"
+        "text": "¿Y qué quiere Alondra?"
       },
       {
         "persona": "es_h3",
-        "text": "Los está haciendo ahora, descalzo, a las nueve de la noche, pa' que le quiten la tarjeta."
+        "text": "Saber cuánto dura el efecto."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Unas horas."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Dice el abuelo que mandes la dirección de la tienda, que mañana hay torneo."
       }
     ],
     "targets": {
@@ -1696,8 +1712,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:breakfast-debates/fake_ad"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/call_in"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1857,31 +1873,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Llevas cuarenta minutos dando vueltas en el centro comercial pa' parquearte en la puerta? Te presento a Doña Parqueo: se planta en el espacio con la cartera y no deja pasar a nadie."
+        "text": "Primera cita en tu barra. ¿Que el bartender te llame «campeón», o que le cuente a ella tu récord?"
       },
       {
         "persona": "es_h1",
-        "text": "Eso ya existe. Se llama mi titi."
+        "text": "Depende. ¿Récord de qué?"
       },
       {
         "persona": "es_h3",
-        "text": "La nuestra es profesional. Mira feo en tres niveles."
+        "text": "De citas en un mes."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuánto cobra?"
+        "text": "Campeón."
       },
       {
         "persona": "es_h3",
-        "text": "Ni un peso. Cuando llegas, te pide que la acompañes a buscar unos zapatos."
+        "text": "Te lo dice y te choca el puño: «¡La novena!»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Adentro?"
+        "text": "Ahí le doy propina pa' que se calle."
       },
       {
         "persona": "es_h3",
-        "text": "Adentro, en toditas las tiendas. Terminas caminando más que si te parqueabas en el pueblo de al lado."
+        "text": "Él acepta y suelta: «Con esta no llores como con la octava»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "La octava tenía unos ojos bien lindos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "La octava era yo practicando contigo cómo no llorar."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Y mira lo bien que me salió. Apenas llevo dos servilletas."
       }
     ],
     "targets": {
@@ -1895,8 +1923,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:mall-parking-spot/fake_ad"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/would_you_rather"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",

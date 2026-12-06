@@ -1097,35 +1097,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Pronóstico de la cabina: frente polar sobre la consola, con ráfagas de reclamos."
+        "text": "Reporte desde una marquesina en Humacao: asiento de pasajero declara tras meses de silencio."
       },
       {
         "persona": "es_h2",
-        "text": "Un testigo informa que está hablando con guantes puestos."
+        "text": "El tapizado asegura que ha visto cosas."
       },
       {
         "persona": "es_h3",
-        "text": "La responsable alega que el frío conserva la voz."
+        "text": "La pareja actual exige nombres y posiciones."
       },
       {
         "persona": "es_h2",
-        "text": "El testigo alega que ya no se siente los dedos."
+        "text": "El asiento confirma tres posiciones: sentada, dormida y una que requiere gimnasia."
       },
       {
         "persona": "es_h3",
-        "text": "Fuentes aseguran que el argentino metió una estufa."
+        "text": "El dueño alega que esa era para buscar el celular."
       },
       {
         "persona": "es_h2",
-        "text": "Falso. Metí la parrilla portátil."
+        "text": "¿Con los pies en el techo?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Aquí adentro?"
+        "text": "Fuentes aseguran que había huellas."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Hay calorcito y hay choripán. El boricua ya bajó más el aire pa' que no pare."
+        "text": "Talla cuarenta y cuatro."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Mi gente, la novia calza treinta y seis. Seguimos con el dueño, que ya está llorando."
       }
     ],
     "targets": {
@@ -1139,8 +1143,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:air-conditioning-war/mock_news"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/mock_news"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",

@@ -1264,35 +1264,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Boricua, un lunes sos Leo, el martes Sagitario, hoy Capricornio."
+        "text": "Opinión: el que revisa la cuenta del bar al otro día no sabe vivir."
       },
       {
         "persona": "es_h1",
-        "text": "Soy flexible. El universo es amplio."
+        "text": "Yo la reviso pa' reconstruir los hechos."
       },
       {
         "persona": "es_h2",
-        "text": "Leés el que dice cosas lindas y listo."
+        "text": "Es un archivo policial."
       },
       {
         "persona": "es_h1",
-        "text": "Hoy Capricornio dice «recibirá dinero inesperado», y me quedo ahí."
+        "text": "Ayer decía: dos cubetas, un karaoke y «depilación»."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y cayó algo?"
+        "text": "¿Depilación?"
       },
       {
         "persona": "es_h1",
-        "text": "[excited] ¡Veinte pesos en el piso de la cabina, broder! Confirmado."
+        "text": "Cuarenta pesos. En una barra."
       },
       {
         "persona": "es_h2",
-        "text": "Los saqué del bolsillo hace un rato. Y mirá, el mío dice «hoy perderá veinte pesos»."
+        "text": "Boricua, subí la remera."
       },
       {
         "persona": "es_h1",
-        "text": "Pues qué bien nos va a los dos con la lectura."
+        "text": "Ni loco."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Te faltan los pelos del pecho en forma de inicial."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Diablo! ¿Qué inicial?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] La del bartender. Por eso el último trago salió gratis."
       }
     ],
     "targets": {
@@ -1306,8 +1318,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:booth-horoscopes/roast"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/hot_take"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",

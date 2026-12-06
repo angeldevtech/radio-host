@@ -991,43 +991,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Para el que más chances tiene de llorar con un dibujito: Basurita en el Ojo, en aerosol."
+        "text": "El boricua se puso celoso del asiento del auto de su novia."
       },
       {
         "persona": "es_h1",
-        "text": "Eso no es pa' mí. Yo no lloro con muñequitos."
+        "text": "Estaba reclinado de manera sospechosa."
       },
       {
         "persona": "es_h2",
-        "text": "Te vi ayer con el anuncio del cereal."
+        "text": "Midió el ángulo con el celular."
       },
       {
         "persona": "es_h1",
-        "text": "El tigre llegó tarde al juego del nene."
+        "text": "Ciencia."
       },
       {
         "persona": "es_h2",
-        "text": "Es un tigre, loco."
+        "text": "Después se sentó, cerró los ojos y quiso sentir quién estuvo."
       },
       {
         "persona": "es_h1",
-        "text": "Un tigre con dos trabajos."
+        "text": "Hay energías."
       },
       {
         "persona": "es_h2",
-        "text": "Te dejo un frasco para disimular."
+        "text": "Declaró: «Un tipo alto, seguro de sí mismo, que huele rico»."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Ponme dos."
+        "text": "Me preocupé muchísimo."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el otro para quién?"
+        "text": "Era él, la noche anterior."
       },
       {
         "persona": "es_h1",
-        "text": "Pa'l tigre. Ese hombre también está pasando por algo."
+        "text": "¿Yo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Llegaste tan en pedo que no te reconocés. Y te tenés ganas, che."
       }
     ],
     "targets": {
@@ -1041,8 +1045,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:most-likely-to/fake_ad"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/roast"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",

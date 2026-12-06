@@ -878,35 +878,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Domingo, siete de la mañana, taladro. Mando al argentino, que es el valiente."
+        "text": "Denuncia en un pasillo de Hato Rey: roommate presenta grabación de ruidos nocturnos."
       },
       {
         "persona": "es_h2",
-        "text": "Dejámelo a mí. Toco la puerta: «Señor, esto es una falta de respeto»."
+        "text": "El audio dura cuarenta segundos y tiene gemidos, un golpe y «¡dale, que vos podés!»."
       },
       {
         "persona": "es_h1",
-        "text": "Así, firme."
+        "text": "El acusado asegura que estaba armando un mueble."
       },
       {
         "persona": "es_h2",
-        "text": "Abre un tipo con casco, el taladro prendido y unos brazos como dos troncos."
+        "text": "Peritos escucharon el audio doce veces."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y mantuviste la frase?"
+        "text": "¿Pa' la investigación?"
       },
       {
         "persona": "es_h2",
-        "text": "Le dije: «Señor, es una falta de respeto... que nadie le sostenga la escalera»."
+        "text": "Las primeras dos."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] ¿Cuántas horas llevas sosteniendo?"
+        "text": "¿Y el mueble?"
       },
       {
         "persona": "es_h2",
-        "text": "Cinco, loco. Y me pidió que el domingo que viene venga con zapatos cerrados."
+        "text": "No apareció. Apareció una prima del denunciante con una media puesta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] El denunciante retiró la queja y pidió el número del carpintero."
       }
     ],
     "targets": {
@@ -920,8 +924,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:neighbor-renovation-sunday/roast"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/mock_news"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -1353,7 +1357,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Anoche me picaba la oreja, a las tres, y busqué. Tercer diagnóstico: los auriculares. Segundo: algo rarísimo que solo le pasa a un médico de serie en la temporada seis. Y primero, según un foro con dibujitos: están hablando de vos. Me copó ese. Lo confirmé: abrí el grupo de la cabina y llevaban una hora votando quién me avisa que ronco en las pausas.",
+    "text": "Ranking de pedidos que te matan sirviendo brunch con resaca. Tres: huevos poché, que te miran como un ojo mío esta mañana. Dos: la mesa que quiere cantar el cumpleaños con vos, a los gritos. Y uno: «traeme un ceviche bien fuerte de olor». Lo llevé conteniendo el alma, loco. Llegué, lo apoyé, y le devolví el fernet de anoche arriba del plato. El tipo preguntó si eso era la leche de tigre.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1366,8 +1370,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:googling-symptoms/ranking"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/ranking"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",

@@ -374,7 +374,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "La caja automática es un ex celoso. Te acusa de cosas que no hiciste, te pide que pruebes tu edad y, cuando más la necesitas, llama a otra persona. Ayer le juré que no había puesto na' raro en la bolsa y me soltó «objeto inesperado», con un tonito. Era mi cartera. Me fui sin coger el recibo, a propósito. Que sufra. Que me escriba si quiere saber de mí.",
+    "text": "Pa' mí, quitar a tu ex de contacto de emergencia es más serio que borrar las fotos. Las fotos se recuperan. Pero cuando el dentista la llame porque estás anestesiado diciendo cosas, ¿quién quieres que oiga? Yo dejé a la mía. Salí de la muela del juicio cantándole una de Karol G con toa la gasa en la boca. [pause] Volvimos dos semanas, hasta que se me pasó la anestesia.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -387,8 +387,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:self-checkout/hot_take"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/hot_take"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -871,39 +871,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Te preguntan tu mayor debilidad en la entrevista y te quedas en blanco? Llegó Defecto de Lujo, frases listas que suenan a virtud."
+        "text": "Ranking de pruebas sin paga que he aguantado. Tercera: heladería, probando sabores."
       },
       {
         "persona": "es_h2",
-        "text": "Dale, probame."
+        "text": "Eso es un regalo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Su mayor debilidad?"
+        "text": "Eran sesenta. Salí con el cerebro congelado."
       },
       {
         "persona": "es_h2",
-        "text": "«Me entrego demasiado»."
+        "text": "¿Segunda?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Dónde se ve en cinco años?"
+        "text": "Disfraz de condón gigante en una feria de salud."
       },
       {
         "persona": "es_h2",
-        "text": "«Creciendo junto a la empresa»."
+        "text": "Posta, qué dignidad."
       },
       {
         "persona": "es_h3",
-        "text": "Perfecto. ¿Y por qué salió de su último trabajo?"
+        "text": "Y primera: probar colchones en una tienda."
       },
       {
         "persona": "es_h2",
-        "text": "[sighs] Posta, porque nunca llegaba antes de las once."
+        "text": "¿Dormiste gratis?"
       },
       {
         "persona": "es_h3",
-        "text": "Esa no viene en el paquete. La sinceridad es el modelo gratis, y mira cómo te fue."
+        "text": "Había que demostrar resistencia con un cliente."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y quedaste contratada?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] No, mi amor. Pero el cliente se llevó el colchón y a mí en el combo."
       }
     ],
     "targets": {
@@ -917,8 +925,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:job-interview-classics/fake_ad"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/ranking"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",

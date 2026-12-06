@@ -1122,39 +1122,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Reglas de casa alquilada que me han hecho temblar. Tercera: «Prohibido freír pescado»."
+        "text": "Escoge: tu roommate alquila tu cama a una pareja en luna de miel, o a un grupo de despedida de soltero."
       },
       {
         "persona": "es_h2",
-        "text": "Cruel, pero se entiende."
+        "text": "La pareja. Son dos."
       },
       {
         "persona": "es_h1",
-        "text": "Segunda: «No mover el cuadro del delfín»."
+        "text": "Dos que no paran."
       },
       {
         "persona": "es_h2",
-        "text": "El delfín manda. ¿Y la primera?"
+        "text": "¿Y la despedida?"
       },
       {
         "persona": "es_h1",
-        "text": "«Al salir, deje la casa más feliz de como la encontró»."
+        "text": "Doce, un muñeco inflable y una máquina de espuma."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y qué hiciste, boricua?"
+        "text": "La despedida, loco. Por lo menos me invitan."
       },
       {
         "persona": "es_h1",
-        "text": "Le dejé un chiste buenísimo pegado en la nevera."
+        "text": "Te invitan a limpiar."
       },
       {
         "persona": "es_h2",
-        "text": "¿Te puso cinco estrellas?"
+        "text": "¿El muñeco lo limpio también?"
       },
       {
         "persona": "es_h1",
-        "text": "Me cobró limpieza profunda por el chiste."
+        "text": "Ese se queda a vivir. Ya firmó."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] ¿Paga la renta? Porque el otro roommate sos vos y debés tres meses."
       }
     ],
     "targets": {
@@ -1168,8 +1172,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:rental-house-rules/ranking"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/would_you_rather"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
