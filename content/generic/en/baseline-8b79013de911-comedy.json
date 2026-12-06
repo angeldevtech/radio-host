@@ -68,7 +68,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Saying no to Nan's leftovers is terribly rude. But if you must, hire Tub Bouncer, a very large man who stands at her door going, «No thank you, she's had enough.» I booked him for Sunday. He went in and came out with a shepherd's pie, two crumbles and a cardigan. He's moved into her spare room. When I knocked, he said, «No thank you. She's had enough.»",
+    "text": "Mood playlist keeps betraying you? Try Hush Hour. Ninety minutes of slow jams. No adverts for orthopaedic insoles. No true crime. No autoplay into a man explaining mortgages. Premium senses when things end early and plays a long, supportive saxophone, so the neighbours think you're still going. [pause] We've had to hire a second saxophonist for one customer. Not for the reason he says.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -81,8 +81,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:grandma-leftovers/hot_take"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/fake_ad"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -175,43 +175,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "I done ranked the booth group chat. Number three, Houston. Thumbs up."
+        "text": "Smartwatch interruptions, ranked. Third, «time to stand.»"
       },
       {
         "persona": "en_h3",
-        "text": "He thumbs-upped the news that we were locked out."
+        "text": "Bit presumptuous."
       },
       {
         "persona": "en_h1",
-        "text": "Number two, me. Four minutes, with a intro."
+        "text": "Second, «your heart rate's high, are you working out?»"
       },
       {
         "persona": "en_h3",
-        "text": "With a beat under it."
+        "text": "Flattering, actually."
       },
       {
         "persona": "en_h1",
-        "text": "And number one is you, 'cause you send voice notes so quiet they need subtitles."
+        "text": "Number one, closing your fitness ring right in the middle. Confetti on the wrist."
       },
       {
         "persona": "en_h3",
-        "text": "I'm on the bus. People can hear."
+        "text": "Did you finish?"
       },
       {
         "persona": "en_h1",
-        "text": "Not no more. I played the last one at the barbershop, all the way up. Whole shop leaning in."
+        "text": "Closed the whole ring."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] Which one was that?"
+        "text": "Why were you wearing it?"
       },
       {
         "persona": "en_h1",
-        "text": "The one about the new bass player's arms."
+        "text": "So it counts. Shared it to my workout group."
       },
       {
         "persona": "en_h3",
-        "text": "[pause] Burn the barbershop."
+        "text": "[sighs] I'm in your workout group. [pause] I gave it kudos."
       }
     ],
     "targets": {
@@ -225,8 +225,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:voice-note-length/ranking"
+      "topic:adult_life",
+      "seed:bedroom-smart-watch/ranking"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -339,43 +339,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Tonya from Fresno's rung. She opened the butter tub for her toast and it was last Tuesday's green beans."
+        "text": "Text from Mo in Leyton. Came home to a family of five eating crisps on her sofa."
       },
       {
         "persona": "en_h2",
-        "text": "Classic."
+        "text": "Whose family."
       },
       {
         "persona": "en_h3",
-        "text": "She needs Lid Peek. A tiny man who lives in the freezer and tells you what's in each tub before you look."
+        "text": "Her flatmate let the spare room for the weekend."
       },
       {
         "persona": "en_h2",
-        "text": "Got one."
+        "text": "Family got a room."
       },
       {
         "persona": "en_h3",
-        "text": "Lovely. Is he accurate?"
+        "text": "No. The room went to a stag do. Family's on the sofa."
       },
       {
         "persona": "en_h2",
-        "text": "Peas. Gravy. Soup. Perfect."
+        "text": "Where's Mo sleep."
       },
       {
         "persona": "en_h3",
-        "text": "So what's she ringing about?"
+        "text": "In her bed."
       },
       {
         "persona": "en_h2",
-        "text": "The ice cream."
+        "text": "Good."
       },
       {
         "persona": "en_h3",
-        "text": "Don't tell me it's fish."
+        "text": "With the groom's inflatable mate."
       },
       {
         "persona": "en_h2",
-        "text": "Empty. Him. Spoon."
+        "text": "Flatmate say anything?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] Asked Mo for the cleaning fee. Technically she's a guest now."
       }
     ],
     "targets": {
@@ -389,8 +393,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:ice-cream-tub-surprise/fake_ad"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/call_in"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -740,47 +744,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "News. Booth fridge. Burrito missing."
+        "text": "News. Birthday chat. Table deposit due."
       },
       {
         "persona": "en_h1",
-        "text": "Investigators looking at a new theory. The burrito left."
+        "text": "How many folks suddenly can't read?"
       },
       {
         "persona": "en_h2",
-        "text": "Walked."
+        "text": "Nine."
       },
       {
         "persona": "en_h1",
-        "text": "It been in there since August, nephew. Plenty of time to grow legs."
+        "text": "Who's paying for three people?"
       },
       {
         "persona": "en_h2",
-        "text": "Footprints."
+        "text": "Same dude. Every year."
       },
       {
         "persona": "en_h1",
-        "text": "Guacamole. Size four. Heading toward the freezer."
+        "text": "And somebody asking about the cake fee."
       },
       {
         "persona": "en_h2",
-        "text": "Found him."
+        "text": "Seventeen times. Says he ain't having cake."
       },
       {
         "persona": "en_h1",
-        "text": "He cooperating?"
+        "text": "He having cake?"
       },
       {
         "persona": "en_h2",
-        "text": "Got a lawyer."
+        "text": "Two slices."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, nah. Who representing a burrito?"
+        "text": "Deposit?"
       },
       {
         "persona": "en_h2",
-        "text": "Hot Pocket."
+        "text": "He sent a picture of money."
       }
     ],
     "targets": {
@@ -794,8 +798,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:fridge-food-thief/mock_news"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/mock_news"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -971,7 +975,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Midnight search. Would you rather it says it's nothing, or something thrilling off «Grey's Anatomy»? Mine said my sore wrist might be a rare Victorian complaint. So I put on a long nightie, draped myself over the sofa and wrote farewell letters. Turns out I'd been holding my phone up for six hours. Too late. The letters are posted, and my landlord's in bits.",
+    "text": "Choose. The chemist asks your condom size over the tannoy, or your mum's behind you in the queue? I'd take the tannoy. I've had the mum. She leaned over, had a look at the box, and said «ambitious». [pause] Then she paid for it on her points card. I've never felt less sexy, and she's still got the receipt for the tax year.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -984,8 +988,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:googling-symptoms/would_you_rather"
+      "topic:adult_life",
+      "seed:condoms-in-the-corner-shop/would_you_rather"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -1234,43 +1238,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Robot did your shift."
+        "text": "You owe me. You send hearts."
       },
       {
         "persona": "en_h1",
-        "text": "Hot take, he ain't gonna last. Machine can't chill."
+        "text": "Appreciation."
       },
       {
         "persona": "en_h2",
-        "text": "Napping."
+        "text": "Fire emoji on Tuesday."
       },
       {
         "persona": "en_h1",
-        "text": "On my couch?"
+        "text": "That request was hot."
       },
       {
         "persona": "en_h2",
-        "text": "Said «cuz»."
+        "text": "Kiss face."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, nah. He got the pace?"
+        "text": "Man, you looked good asking."
       },
       {
         "persona": "en_h2",
-        "text": "Slower."
+        "text": "Then a eggplant."
       },
       {
         "persona": "en_h1",
-        "text": "Can't nobody be slower than me."
+        "text": "Slip of the thumb."
       },
       {
         "persona": "en_h2",
-        "text": "Still finishing Tuesday."
+        "text": "On a payment request."
       },
       {
         "persona": "en_h1",
-        "text": "That's a gifted young man. I gotta learn from him."
+        "text": "..."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Eighty dollars. What's the eggplant?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Collateral, nephew."
       }
     ],
     "targets": {
@@ -1284,8 +1296,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:robot-replaces-a-host/hot_take"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/roast"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -1297,7 +1309,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Taco night. My little brother. Hates cilantro. So Mom hid it. In the rice. In the beans. In the birthday cake. Found it every time. Like a airport dog. Years go by. Brother's grown. Needs work. [pause] Airport hired him. Cute little vest.",
+    "text": "Confession. Broke up in the shower. Landlord brought a showing in. We stayed behind the curtain. Fighting quiet. Man opened it to show the water pressure. Turned it on. [pause] Couple said great pressure. Landlord said great couple. We got a lease renewal and a towel.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1310,8 +1322,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:cilantro-wars/nostalgia"
+      "topic:adult_life",
+      "seed:landlord-showing-during-breakup/confession"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -1660,35 +1672,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "As a kid I had one superpower. I could find the remote, but only after the show ended."
+        "text": "Used to get in any club with a fake name and a nice shirt."
       },
       {
         "persona": "en_h3",
-        "text": "I've got one. I think of the perfect comeback exactly nine years late."
+        "text": "Did you? What name?"
       },
       {
         "persona": "en_h1",
-        "text": "Still working?"
+        "text": "Doctor Smooth."
       },
       {
         "persona": "en_h3",
-        "text": "Beautifully. One arrived yesterday, for a girl called Shannon."
+        "text": "Oh, dear. Did it ever fail?"
       },
       {
         "persona": "en_h1",
-        "text": "What she say back then?"
+        "text": "Bouncer was my old math teacher."
       },
       {
         "persona": "en_h3",
-        "text": "That my backpack was enormous."
+        "text": "Stop."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. Nine years in the oven. What you got?"
+        "text": "Said show your work."
       },
       {
         "persona": "en_h3",
-        "text": "[pause] «So's your face.» I've already sent it."
+        "text": "And did you?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Did long division on the sidewalk in a silk shirt. Line watched."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Did he let you in?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Said remainder gotta wait outside. The remainder was my date."
       }
     ],
     "targets": {
@@ -1702,8 +1726,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:useless-superpower/nostalgia"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/nostalgia"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -1715,7 +1739,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Confession. Passport photo came out looking wanted. So I made Photo Crew. One dude holds your eyebrows up. One dude tilts your chin. Looked amazing. Calm. Rested. Passport office loved it. Airport. Man checks the picture. Checks me. [pause] Asks where's the other two. Can't fly without 'em. Had to book a row.",
+    "text": "Hot take. A smelly house is a bonus. So. Contact High Realty. Every showing, free. Walk in. Love the carpet. Love the sink. Love the agent. Sign in nine minutes. Warning. Buyers come to around Wednesday. [pause] One bought the same house twice. He thinks it's got a twin.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1728,8 +1752,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:passport-photo/confession"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/hot_take"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -1867,7 +1891,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Lauren in Boise asks, would you rather match the bride, or match the DJ? The DJ. Lauren, I've done it. Same pineapple shirt. Nobody could tell us apart, so when he nipped out, I did his set. Played one song four times. Got a tip. He never came back. He's seen the gap in the booth rota, put on a posh accent and started doing my links.",
+    "text": "Voice note from Nate in Walthamstow. He told the group chat he was leaving the pub at closing. Early night. Lock-in. At three he gets tagged: Nate, topless, doing the Macarena on the bar. Who posted it? The girl he'd cancelled on to get that early night. [pause] She's been behind the bar the whole time. She's keeping his shirt as a deposit.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1880,8 +1904,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:matching-outfits/would_you_rather"
+      "topic:adult_life",
+      "seed:pub-lock-in-group-chat/call_in"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",
@@ -1897,43 +1921,39 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Remember when a hour on the 405 felt like a long time? I'm bringing that back. Freeway Classics."
+        "text": "Tired of broker fees just to meet your own date? Try Broke Cupid. We set you up with somebody who got rent control."
       },
       {
         "persona": "en_h2",
-        "text": "What's in it."
+        "text": "Love."
       },
       {
         "persona": "en_h1",
-        "text": "We rent you a lane like it's nineteen ninety-four. Tape deck, and a map big as a tablecloth."
+        "text": "Love optional. Window required."
       },
       {
         "persona": "en_h2",
-        "text": "Moving?"
+        "text": "Premium."
       },
       {
         "persona": "en_h1",
-        "text": "Not a inch. That's authentic."
+        "text": "Premium got a dishwasher, and she tolerate you."
       },
       {
         "persona": "en_h2",
-        "text": "Booked Tuesday."
+        "text": "Fine print."
       },
       {
         "persona": "en_h1",
-        "text": "How far you get, nephew?"
+        "text": "She got a cat, a lease, and a man in the closet who pay half."
       },
       {
         "persona": "en_h2",
-        "text": "Same exit. Met the lady behind."
+        "text": "Roommate."
       },
       {
         "persona": "en_h1",
-        "text": "And?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "We built a porch."
+        "text": "He says he's the broker. He's charging us to leave."
       }
     ],
     "targets": {
@@ -1947,8 +1967,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:la-freeway-traffic/nostalgia"
+      "topic:adult_life",
+      "seed:new-york-broker-fee-date/fake_ad"
     ],
     "created_at": "2026-12-03T15:50:01Z",
     "created_by": "routine:station-baseline",

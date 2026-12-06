@@ -169,64 +169,54 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Ranking problems Dom Toretto solve with a car. Number three, a leaky faucet."
+        "text": "Nia in Compton's on the line. Says she made her man an offer he can't refuse."
       },
       {
         "persona": "en_h2",
-        "text": "Drift it."
+        "text": "For what."
       },
       {
         "persona": "en_h1",
-        "text": "Number two, his taxes."
+        "text": "The last tostón."
       },
       {
         "persona": "en_h2",
-        "text": "Nitrous."
+        "text": "Mm."
       },
       {
         "persona": "en_h1",
-        "text": "And number one, outer space. They already drove up there in part nine."
+        "text": "Take it and sleep on the couch. Leave it and sleep upstairs."
       },
       {
         "persona": "en_h2",
-        "text": "Rocket car."
+        "text": "Strong offer."
       },
       {
         "persona": "en_h1",
-        "text": "So what's left he can't do with a car, nephew?"
+        "text": "He ate it. Slow. Looking right at her."
       },
       {
         "persona": "en_h2",
-        "text": "Parallel park."
+        "text": "Couch."
       },
       {
         "persona": "en_h1",
-        "text": "Man been to space."
+        "text": "Couch got the big TV and the heating pad."
       },
       {
         "persona": "en_h2",
-        "text": "Never filmed one."
+        "text": "Bad offer."
       },
       {
         "persona": "en_h1",
-        "text": "Hold up. All them movies. We ain't never seen it."
+        "text": "Now it's one in the morning and Nia's down there asking him to scoot over."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "In F9, a Fast & Furious film, Tej and Roman reach orbit in a rocket car and destroy a satellite.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/F9_(film)"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -234,7 +224,7 @@
     "tags": [
       "format:exchange",
       "topic:cinema_tv",
-      "seed:fast-and-furious-family/ranking"
+      "seed:godfather-offer/call_in"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -276,72 +266,54 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Caller. Devon, Sacramento. Friend picked «Bohemian Rhapsody»."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Ambitious. And what was Devon's job?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Gong."
-      },
-      {
-        "persona": "en_h3",
-        "text": "The one hit at the very end?"
+        "text": "Rather. Rich one hit wonder. Or broke and underground."
       },
       {
         "persona": "en_h1",
-        "text": "So the man just standing there?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Six minutes. Holding the stick."
+        "text": "Rich. Macarena rich."
       },
       {
         "persona": "en_h3",
-        "text": "Please tell me he got it right."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Early."
+        "text": "You'd do the arms at your own funeral."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. That's the end of the friendship."
+        "text": "Catered funeral."
+      },
+      {
+        "persona": "en_h2",
+        "text": "I'd do «Mambo Number Five»."
       },
       {
         "persona": "en_h3",
-        "text": "Devon, are you two even speaking?"
+        "text": "A song that's a list of women."
       },
       {
         "persona": "en_h2",
-        "text": "Rematch Friday."
+        "text": "Updated yearly."
       },
       {
         "persona": "en_h1",
-        "text": "What you doing different, Devon?"
+        "text": "Man gonna need a longer song."
       },
       {
-        "persona": "en_h2",
-        "text": "[pause] Own gong."
+        "persona": "en_h3",
+        "text": "I'd stay underground. Dignity."
+      },
+      {
+        "persona": "en_h1",
+        "text": "You got four flatmates and a mould problem."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] Fine. Rich. [pause] I've been rehearsing the Macarena naked since June, just in case."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "Queen's Bohemian Rhapsody ends on the quiet sound of a large tam-tam gong, which Roger Taylor strikes in the video.",
-        "category": "recording",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -349,7 +321,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:karaoke-friendship-enders/call_in"
+      "seed:one-hit-wonders/would_you_rather"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -612,7 +584,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Jan's rung from Dallas with a theory. Lane-changers aren't rushing, they're just meeting people. She'd know. Today she swapped lanes forty times and met a lorry driver called Phil, a wedding party and a man eating cereal straight from the box. Jan, lovely theory. Only Phil's on line two, and he says you've taken his wing mirror and his heart.",
+    "text": "Voice note from Carly in Reading. She and her ex share the streaming account on a custody schedule, weekends and bank holidays. Then she noticed he'd started a dating show on her profile. Eight series. He's rated every woman on it. [pause] Carly says she's not even upset. She just wants to know why the blonde with her old haircut got a nine, and she's under «skip intro».",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -625,8 +597,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:lane-changer-in-traffic/hot_take"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/call_in"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -1166,47 +1138,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "You swore you saw Adele buying screen wash. I've investigated. It was a man called Colin with a lovely fringe."
+        "text": "Breaking. A woman in Peckham has opened her banking app."
       },
       {
         "persona": "en_h2",
-        "text": "Sang."
+        "text": "Don't."
       },
       {
         "persona": "en_h3",
-        "text": "He did. Brilliantly, annoyingly."
+        "text": "Fifty-eight quid on shots. Forty quid on a cab down her own street."
       },
       {
         "persona": "en_h2",
-        "text": "Rather."
+        "text": "She lives there."
       },
       {
         "persona": "en_h3",
-        "text": "Rather what?"
+        "text": "Then a hundred and twelve pounds, labelled «round for the birthday boy.»"
       },
       {
         "persona": "en_h2",
-        "text": "Real Adele, silent. Or Colin, singing."
+        "text": "Whose birthday?"
       },
       {
         "persona": "en_h3",
-        "text": "Well, Colin. Obviously."
+        "text": "A stranger's. He congratulated her on it and she got emotional."
       },
       {
         "persona": "en_h2",
-        "text": "Good."
+        "text": "Nice of her."
       },
       {
         "persona": "en_h3",
-        "text": "Why good?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Behind you."
-      },
-      {
-        "persona": "en_h3",
-        "text": "[whispers] Hello, Colin. Do you know «Someone Like You»?"
+        "text": "He's posted a thank you. He's wearing her shoe on his head, and the caption says «wifey»."
       }
     ],
     "targets": {
@@ -1220,8 +1184,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/would_you_rather"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/mock_news"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -1233,7 +1197,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Would you rather walk home, or only teleport to the last place you ate? Don't walk. Get Pocket Cracker. Eat one on your own couch before you leave, and you got a free ride home all night. Worked beautiful till Friday, when a lady at the front desk handed me a mint. [pause] So I live at the dentist now. They real nice. They floss me at bedtime.",
+    "text": "Hot take, y'all. Taking a new date to your regular spot is like bringing her to meet your parents. Bartender your daddy. Waitress your mama. And the dude asleep at the end is your uncle, who been there. Last one, the staff asked her intentions. [pause] She got approved. They kept her. I'm barred on weekends.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1246,8 +1210,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:teleport-to-last-meal/would_you_rather"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/hot_take"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -1407,23 +1371,13 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Hot take. Lookalike contests need security. Twenty twenty-four, New York, real Timothée Chalamet walked up to his own. So I held a Houston one. Me lookalikes. Four hundred black hoodies. Couldn't find a winner. Couldn't find me. Everybody went home. [pause] Went home with the wrong family. Three weeks. Nobody's noticed.",
+    "text": "Booth fragrances. Ranked. Three, London. «Mild Panic.» Smells like a night bus. Two, me. «Eight Oh Eight.» Cologne and a hot car seat. One, West Coast. «Dispensary.» One spray, police dog sits down and asks for snacks. [pause] Dog's got a loyalty card now.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "Timothée Chalamet briefly attended a lookalike contest of himself in Washington Square Park, New York, in late 2024.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1431,7 +1385,7 @@
     "tags": [
       "format:riff",
       "topic:pop_culture",
-      "seed:lookalike-contest/hot_take"
+      "seed:celebrity-fragrance/ranking"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -1599,51 +1553,39 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Rather. Hear her first. Or last."
+        "text": "Hot take. Prince in the rain won on the wet shirt."
       },
       {
         "persona": "en_h1",
-        "text": "We talking Mariah and the thaw?"
+        "text": "Man shredded in a storm. Don't make it about the shirt."
       },
       {
         "persona": "en_h2",
-        "text": "Yeah."
+        "text": "Shirt helped."
       },
       {
         "persona": "en_h1",
-        "text": "First. Get it over with, start healing."
+        "text": "What you gonna do out there?"
       },
       {
         "persona": "en_h2",
-        "text": "Last."
+        "text": "Rain machine. Me. Fireworks."
       },
       {
         "persona": "en_h1",
-        "text": "Last gonna be Christmas Eve, nephew. How you dodging that long?"
+        "text": "You shower with the bathroom window open."
       },
       {
         "persona": "en_h2",
-        "text": "Cave."
+        "text": "Neighbor."
       },
       {
         "persona": "en_h1",
-        "text": "Peaceful?"
+        "text": "Neighbor got a lawn chair set up."
       },
       {
         "persona": "en_h2",
-        "text": "Was."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Uh oh. What happened?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "High note. Echo."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Man, you got it nine hundred times."
+        "text": "[pause] Selling tickets. Halftime's at seven."
       }
     ],
     "targets": {
@@ -1658,7 +1600,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:mariah-defrosting/would_you_rather"
+      "seed:super-bowl-halftime-best/hot_take"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -1838,43 +1780,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Caller. Liv from London. Ordered nachos. In Houston."
+        "text": "Caller. Priya. Visiting LA. Joined a dispensary."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, no. Has she finished?"
+        "text": "Oh, love, is she all right?"
       },
       {
         "persona": "en_h2",
-        "text": "Day two."
+        "text": "Birthday text came."
       },
       {
         "persona": "en_h3",
-        "text": "Right, she needs a Portion Porter. A kind man who helps you carry it home."
+        "text": "That's sweet. When's her birthday?"
       },
       {
         "persona": "en_h2",
-        "text": "Got one."
+        "text": "Not today."
       },
       {
         "persona": "en_h3",
-        "text": "And how's he coping?"
+        "text": "Then whose is it?"
       },
       {
         "persona": "en_h2",
-        "text": "Called backup."
+        "text": "She told 'em. Edibles. Twice."
       },
       {
         "persona": "en_h3",
-        "text": "Where's the backup?"
+        "text": "How many birthdays has she had this week?"
       },
       {
         "persona": "en_h2",
-        "text": "Living in it. Has a pool."
+        "text": "Five."
       },
       {
         "persona": "en_h3",
-        "text": "That's bigger than my flat. Is there a spare corner chip?"
+        "text": "And how old is she now?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Thirty-one. Feels every one."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] Can she lend me the third one? I want the cake."
       }
     ],
     "targets": {
@@ -1888,8 +1838,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:american-portions-uk-eyes/fake_ad"
+      "topic:adult_life",
+      "seed:dispensary-loyalty-birthday/call_in"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",
@@ -2158,7 +2108,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Lemme own up. I do a full air guitar solo at red lights, with a air pedal. Light turn green, I'm still on the wah. Dude behind me ain't even honk. He walked up to my window, held a lighter in the air and requested «Free Bird». I ain't know the ending. We been sitting there since spring.",
+    "text": "Confession. I don't skip album skits. I act 'em out. Last night I'm doing the answering machine skit in bed, deep voice, «Yo, call me back, it's about the money.» My girl thought I had another woman. Then the phone rang. It's the weed man. «Call me back. It's about the money.» [pause] I ain't ever been that proud of my delivery, or that single.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2172,7 +2122,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:air-guitar-in-traffic/confession"
+      "seed:skipping-album-skits/confession"
     ],
     "created_at": "2026-12-03T16:02:27Z",
     "created_by": "routine:station-baseline",

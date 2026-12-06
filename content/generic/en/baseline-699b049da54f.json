@@ -223,7 +223,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "If I could read minds for one hour at the family cookout, here go my top three. Number three, my auntie, thinking about who ain't bring ice. Number two, my cousin, rehearsing how to ask me for twenty dollars. Number one, grandma. Looking me dead in the eye, thinking, «This boy can read minds.» [pause] Then she thought, «Good. Go get the ice.»",
+    "text": "Back when I had a roommate, you had to turn the TV all the way up. We had a whole system. Sock on the knob, wrestling on loud. One night he came home to the sock and the wrestling, waited four hours on the stairs. I was just really into the match, nephew. [pause] He still won't believe me. He thinks I got a thing for The Rock.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -236,8 +236,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:mind-reading-at-a-party/ranking"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/nostalgia"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -399,7 +399,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Developing story. Power's out. Local man opens the fridge. Fortieth time. Brought to you by Fridge Peek. Little window in the door. Check your snacks, keep the cold. Can't see? Fridge Peek comes with a candle. Goes inside. Melts the ice cream. Warms the chicken. Dinner. Fridge Peek.",
+    "text": "Roommate renting your room again? Try Squatter Stan. He gets in your bed first. Snores. Eats the guest's snacks. Premium Stan wears nothing. Deluxe Stan asks to spoon. Reviews drop to one star in a night. Warning. Stan don't leave. [pause] He's on the lease now. He's renting your room on Fridays.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -412,8 +412,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:power-goes-out/mock_news"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/fake_ad"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -674,43 +674,39 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Way I see it, the DMV line ain't slow. Whoever's at the window just ain't ready."
+        "text": "Spending your whole check where you work? Try Paycheck Rehab."
       },
       {
         "persona": "en_h2",
-        "text": "Never."
+        "text": "Program."
       },
       {
         "persona": "en_h1",
-        "text": "That's why you need Folder Pat. Pat checks your papers before you hit the glass."
+        "text": "Twelve steps. Step one, take off the uniform you bought at forty percent off."
       },
       {
         "persona": "en_h2",
-        "text": "Birth certificate?"
+        "text": "Step two."
       },
       {
         "persona": "en_h1",
-        "text": "Pat got it."
+        "text": "Stop asking for your own discount in bed."
       },
       {
         "persona": "en_h2",
-        "text": "Proof of address?"
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "Pat got it."
+        "text": "Premium sponsor answer the phone when you near the sneaker wall."
       },
       {
         "persona": "en_h2",
-        "text": "Pen?"
+        "text": "Fine print."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. Pat ain't got a pen."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Back of line."
+        "text": "Sponsor work there too. We split the commission on your relapse."
       }
     ],
     "targets": {
@@ -724,8 +720,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:line-that-never-moves/hot_take"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/fake_ad"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -968,35 +964,35 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Caller. Walt, Duluth. Wears gloves at work."
+        "text": "Hookups should come with a mutual friends list. Like a food label."
       },
       {
         "persona": "en_h1",
-        "text": "See, Walt one of mine. This booth been cold enough to hang meat."
+        "text": "Oh, nah. Mystery is the whole flavor."
       },
       {
         "persona": "en_h2",
-        "text": "Eight-oh-eights sound better cold."
+        "text": "Mid-kiss. Your phone lights up. Her phone lights up. Same name. Terrell."
       },
       {
         "persona": "en_h1",
-        "text": "Walt say that's word for word what his boss say."
+        "text": "Terrell is a people person."
       },
       {
         "persona": "en_h2",
-        "text": "Smart boss."
+        "text": "Terrell wants to know where y'all at."
       },
       {
         "persona": "en_h1",
-        "text": "Then the boss locked the thermostat in a box and flew to Cancún with the key."
+        "text": "So you drop him one pin from both phones. Saves the man some data."
       },
       {
         "persona": "en_h2",
-        "text": "Writing that down."
+        "text": "He texted back."
       },
       {
         "persona": "en_h1",
-        "text": "Gimme that pen. Gimme my gloves, too."
+        "text": "Yeah. Said don't lean on the left side of the headboard. [pause] Good looking out, Terrell."
       }
     ],
     "targets": {
@@ -1010,8 +1006,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:air-conditioning-war/call_in"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/hot_take"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -1023,7 +1019,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Want a world record without leaving your chair? Record Starter Kit. Pick your fighter. Forty hats, or the world's longest high-five. I took the high-five. We on day three. Me and the pizza man. He got other deliveries. He crying. I done told him history don't care about pepperoni. Record Starter Kit. Hand lotion sold separately.",
+    "text": "Two choices, and neither one cute. The hospital calls your ex 'cause she still your emergency contact, or it calls your current girl and she brings your ex. I'ma take the first one. Tried the second. They compared notes in the waiting room, cuz. By the time I woke up they'd voted. [pause] I'm not allowed to go home with either one, so the nurse got me.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1036,8 +1032,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:world-record-attempt/would_you_rather"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/would_you_rather"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -1122,39 +1118,39 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Rhonda in Fresno on the line. Her landlord been fixing her sink «tomorrow» for a month."
+        "text": "Monique in Long Beach is calling. Mid-breakup, and the landlord just walked in with a young couple."
       },
       {
         "persona": "en_h2",
-        "text": "Classic."
+        "text": "Mm. Timing."
       },
       {
         "persona": "en_h1",
-        "text": "So she made a product. The Tomorrow Calendar. Every page say the same day."
+        "text": "She paused on «you slept with your trainer» to say the water pressure is excellent."
       },
       {
         "persona": "en_h2",
-        "text": "Cold."
+        "text": "Professional."
       },
       {
         "persona": "en_h1",
-        "text": "Comes with a tiny plastic plumber who never leaves the box."
+        "text": "Her man paused on «it was twice» to hold the pantry door for 'em."
       },
       {
         "persona": "en_h2",
-        "text": "Sink fixed yet?"
+        "text": "Y'all should sell houses."
       },
       {
         "persona": "en_h1",
-        "text": "Nah. But she real chill about it. Rent was due on the first."
+        "text": "Hold on, she's whispering. The couple want the place."
       },
       {
         "persona": "en_h2",
-        "text": "And?"
+        "text": "Deposit?"
       },
       {
         "persona": "en_h1",
-        "text": "She told that man tomorrow."
+        "text": "They asking if the trainer comes with it. [pause] Monique says he's month to month."
       }
     ],
     "targets": {
@@ -1168,8 +1164,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/fake_ad"
+      "topic:adult_life",
+      "seed:landlord-showing-during-breakup/call_in"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -1503,35 +1499,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Message from Beth in Tucson. First day at the gym, no idea what the machine did, so she stretched next to it."
+        "text": "I watched you ask a fit woman at the gym to spot you."
       },
       {
         "persona": "en_h2",
-        "text": "Smart."
+        "text": "Safety."
       },
       {
         "persona": "en_h3",
-        "text": "A man asked if she was using it. She panicked and said yes."
+        "text": "On a bicep curl. With the five-pound ones."
       },
       {
         "persona": "en_h2",
-        "text": "Whoa."
+        "text": "Heavy day."
       },
       {
         "persona": "en_h3",
-        "text": "So he started stretching too. By Friday there were nine of them. Nobody's touched it."
+        "text": "You grunted so hard a man called an ambulance."
       },
       {
         "persona": "en_h2",
-        "text": "That's a class."
+        "text": "Commitment."
       },
       {
         "persona": "en_h3",
-        "text": "She agrees. She's started charging."
+        "text": "Then she said «come on, push»."
       },
       {
         "persona": "en_h2",
-        "text": "What time Monday?"
+        "text": "Encouragement."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She was on the phone to her sister in labour, love."
+      },
+      {
+        "persona": "en_h2",
+        "text": "..."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And you named the baby. She said no. You've sent a pram."
       }
     ],
     "targets": {
@@ -1545,8 +1553,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/call_in"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/roast"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -1621,7 +1629,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Overpacker? Get Suitcase Coach. He ranks your junk. Number three, the second pair of boots. Gone. Number two, the iron. Gone. Number one, six hoodies. Coach says wear 'em. All six. Houston. July. Made it to the gate. Airline charged me for two seats. Suitcase Coach.",
+    "text": "Noises through the wall. We'll rank yours. Call Wall Critic. Number three, the headboard. Basic. Number two, the one yelling his own name. Number one, silence, then «sorry». Premium sends a judge with a score card. Fine print. Judge is your roommate. [pause] He gave you a four. For effort.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1634,8 +1642,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:overpacker-vs-backpack/ranking"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/ranking"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",
@@ -1724,39 +1732,31 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Streaming recaps are out, and his top artist is a children's choir."
+        "text": "Confession. I take every first date to the same pub."
       },
       {
         "persona": "en_h1",
-        "text": "Hold on. We doing mine? Let's do yours. Her top artist is a man who makes rain noises."
+        "text": "Smart. Home court."
       },
       {
         "persona": "en_h3",
-        "text": "That's for sleeping."
+        "text": "Last night the barman slid over two margaritas and went, «Same as Tuesday, babe?»"
       },
       {
         "persona": "en_h1",
-        "text": "Nine hundred hours. Witnesses say you in the top one percent."
+        "text": "Uh oh. What'd you tell your man?"
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] He sent a thank-you video."
+        "text": "I said Tuesday was my cousin."
       },
       {
         "persona": "en_h1",
-        "text": "The rain man?"
+        "text": "He buy that?"
       },
       {
         "persona": "en_h3",
-        "text": "He said my name, and then he did me a little drizzle."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Uh oh. Y'all go together."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Honestly, he's the most reliable man I've ever had."
+        "text": "Until the barman asked if my cousin wanted her knickers back. [pause] They're in lost property. Next to Saturday's."
       }
     ],
     "targets": {
@@ -1770,8 +1770,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:music-wrapped-embarrassment/mock_news"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/confession"
     ],
     "created_at": "2026-12-03T04:28:49Z",
     "created_by": "routine:station-baseline",

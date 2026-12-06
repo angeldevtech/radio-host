@@ -173,39 +173,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Breaking from the booth group chat. A voice note done been heard all the way to the end."
+        "text": "Hot take. If you locked in a pub after closing, you ain't lying about going home. You just early for tomorrow."
       },
       {
         "persona": "en_h3",
-        "text": "Impossible. Whose?"
+        "text": "Try that on my mum."
       },
       {
         "persona": "en_h1",
-        "text": "Mine. Four minutes. Ain't nobody ever made it past the kettle."
+        "text": "What she say?"
       },
       {
         "persona": "en_h3",
-        "text": "We've tracked down the listener, who was stuck in a lift at the time."
+        "text": "She said, «Turn round.» She was at the next table."
       },
       {
         "persona": "en_h1",
-        "text": "Witness say by minute three he started caring where I parked."
+        "text": "Your mama at the lock-in?"
       },
       {
         "persona": "en_h3",
-        "text": "He had follow-up questions."
+        "text": "On the landlord's lap."
       },
       {
         "persona": "en_h1",
-        "text": "Sent 'em right back. Nine minutes."
+        "text": "Uh oh. So who snitched on who?"
       },
       {
         "persona": "en_h3",
-        "text": "And have you listened to it?"
+        "text": "Neither. We've a pact."
       },
       {
         "persona": "en_h1",
-        "text": "Girl, who got that kinda time? Thumbs up."
+        "text": "Terms?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "She never saw me, and I've got to call him Daddy Keith by Christmas."
       }
     ],
     "targets": {
@@ -219,8 +223,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:voice-note-length/mock_news"
+      "topic:adult_life",
+      "seed:pub-lock-in-group-chat/hot_take"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -236,55 +240,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Party questions. Good, actually."
+        "text": "Reactions to «you owe me», ranked. Third, thumbs up."
       },
       {
         "persona": "en_h1",
-        "text": "Good? Auntie asked when I'm getting married before my shoes came off."
+        "text": "Cold."
       },
       {
         "persona": "en_h2",
-        "text": "Interview practice."
+        "text": "Second, laughing face."
       },
       {
         "persona": "en_h1",
-        "text": "She asked why I look tired, nephew."
+        "text": "Oh, that's war."
       },
       {
         "persona": "en_h2",
-        "text": "Honest feedback."
+        "text": "First, the peach."
       },
       {
         "persona": "en_h1",
-        "text": "Then she asked what I make."
+        "text": "Hold up. What's a peach paying?"
       },
       {
         "persona": "en_h2",
-        "text": "Negotiation."
+        "text": "Depends."
       },
       {
         "persona": "en_h1",
-        "text": "So what you tell yours when she ask about a girlfriend?"
+        "text": "On what, nephew?"
       },
       {
         "persona": "en_h2",
-        "text": "Hand her my phone."
+        "text": "Interest."
       },
       {
         "persona": "en_h1",
-        "text": "To meet somebody?"
+        "text": "Who sent you a peach?"
       },
       {
         "persona": "en_h2",
-        "text": "To find one. Had it since August."
+        "text": "[pause] You did. Tuesday."
       },
       {
         "persona": "en_h1",
-        "text": "She found anybody?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Turned down forty. Very picky."
+        "text": "I was behind on that fifty."
       }
     ],
     "targets": {
@@ -298,8 +298,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:family-party-interrogation/hot_take"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/ranking"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -341,51 +341,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Confession. Since those «Fast & Furious» films, I grip the wheel and whisper «one last job»."
+        "text": "Confession. I put «Up» on during a hookup to look like I've got depth."
       },
       {
         "persona": "en_h2",
-        "text": "What job."
+        "text": "Bold."
       },
       {
         "persona": "en_h3",
-        "text": "Collecting my mum's parcel."
+        "text": "Thought we'd be busy by minute three."
       },
       {
         "persona": "en_h2",
-        "text": "Intense."
+        "text": "First ten minutes."
       },
       {
         "persona": "en_h3",
-        "text": "I've got driving gloves. I stare at the depot for a full minute first."
+        "text": "He was holding me, sobbing, trousers round one ankle."
       },
       {
         "persona": "en_h2",
-        "text": "Worse here."
+        "text": "Mood."
       },
       {
         "persona": "en_h3",
-        "text": "It can't be."
+        "text": "Gone. Then he rang his nan."
       },
       {
         "persona": "en_h2",
-        "text": "Drive-through. Made a toast. «Family.»"
+        "text": "Like that?"
       },
       {
         "persona": "en_h3",
-        "text": "To the lad on the speaker?"
+        "text": "Video call."
       },
       {
         "persona": "en_h2",
-        "text": "Whole queue."
+        "text": "Whoa."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] And did they laugh at you?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Car three's coming Thanksgiving."
+        "text": "[pause] She said pull your trousers up, then asked me what happens to the old man."
       }
     ],
     "targets": {
@@ -400,7 +396,7 @@
     "tags": [
       "format:skit",
       "topic:cinema_tv",
-      "seed:fast-and-furious-family/confession"
+      "seed:pixar-made-me-cry/confession"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -1522,43 +1518,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "«There was a samosa on that shelf!»"
+        "text": "«Oh yes, oh yes, oh, is that the bins?» Sound familiar through your wall? Try Moan Cover."
       },
       {
         "persona": "en_h1",
-        "text": "Aight, calm down. What you need is a Fridge Witness."
+        "text": "How it work?"
       },
       {
         "persona": "en_h3",
-        "text": "A what, sorry?"
+        "text": "It's a speaker that plays a hoover every time your flatmate gets going."
       },
       {
         "persona": "en_h1",
-        "text": "Lil' dude who live behind the mustard. He see everything, and for a small fee he say who."
+        "text": "That's a loud night."
       },
       {
         "persona": "en_h3",
-        "text": "Like a courtroom show."
+        "text": "Premium does a polite cough at the finish."
       },
       {
         "persona": "en_h1",
-        "text": "Only chillier. He wear a scarf."
+        "text": "What if they thank it?"
       },
       {
         "persona": "en_h3",
-        "text": "And what if the person he saw is you?"
+        "text": "Deluxe replies. With your voice."
       },
       {
         "persona": "en_h1",
-        "text": "Then it's a slightly bigger fee, so he remember it different."
+        "text": "Hold up. Replies how?"
       },
       {
         "persona": "en_h3",
-        "text": "How much bigger?"
+        "text": "Very supportive. «Lovely work, both.»"
       },
       {
         "persona": "en_h1",
-        "text": "I'm on a monthly plan."
+        "text": "Side effect."
+      },
+      {
+        "persona": "en_h3",
+        "text": "They've invited it in. It's been in there since Saturday and it won't tell me anything."
       }
     ],
     "targets": {
@@ -1572,8 +1572,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:fridge-food-thief/would_you_rather"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/fake_ad"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -1589,39 +1589,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "The blue shell is the fairest thing ever built."
+        "text": "Hot take. Tom Nook is the best sugar daddy in gaming."
       },
       {
         "persona": "en_h3",
-        "text": "It hit me on the last bend of the last lap."
+        "text": "He's a raccoon with a mortgage book."
       },
       {
         "persona": "en_h1",
-        "text": "'Cause you was winning."
+        "text": "Man buy you a house, no interest, never hit you up at night."
       },
       {
         "persona": "en_h3",
-        "text": "I was winning politely."
+        "text": "He also never lets you finish paying."
       },
       {
         "persona": "en_h1",
-        "text": "Shell ain't got manners."
+        "text": "That's commitment."
       },
       {
         "persona": "en_h3",
-        "text": "Back home we'd at least make it queue behind second place."
+        "text": "Eurgh. You'd move in with him."
       },
       {
         "persona": "en_h1",
-        "text": "Then second place get it."
+        "text": "Already did. Upstairs, basement, side room."
       },
       {
         "persona": "en_h3",
-        "text": "Yes. That's you."
+        "text": "And what's he asking for in return?"
       },
       {
         "persona": "en_h1",
-        "text": "Hot take withdrawn."
+        "text": "Just a few peaches."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Is that what we're calling them? In front of the nephews?"
       }
     ],
     "targets": {
@@ -1636,7 +1640,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:mario-kart-blue-shell/hot_take"
+      "seed:animal-crossing-loans/hot_take"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -1648,7 +1652,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "«One tub or two?» That's my nan at the door, and there isn't a third answer. One, she's offended. Two, she thinks you're starving and fetches a third. Once I said none. She nodded, ever so calm, handed me the whole pot with the lid taped on, and now she rings every Sunday to ask how the pot's getting on.",
+    "text": "Voice note from Dee in Manchester. She took the wrong coat home from a club. Pockets: one false eyelash, a loyalty card for a chicken shop, nine stamps, and a pregnancy test, unopened, with a receipt from that evening. So she's tracked the owner down. They've swapped coats in a car park. [pause] The woman asked if Dee fancied waiting while she did it. Dee's now godmother, apparently.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1661,8 +1665,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:grandma-leftovers/would_you_rather"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/call_in"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -1824,43 +1828,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "«Day nine. The cheat day done took the whole calendar.» Call Diet Bail Bonds."
+        "text": "Hot take. Pre-workout is just a laxative with a skull on the tub."
       },
       {
         "persona": "en_h2",
-        "text": "Bail."
+        "text": "Energy."
       },
       {
         "persona": "en_h1",
-        "text": "We get your Monday back for a small fee and one salad as collateral."
+        "text": "Energy to get where, nephew?"
       },
       {
         "persona": "en_h2",
-        "text": "Skip town."
+        "text": "Stall."
       },
       {
         "persona": "en_h1",
-        "text": "Then we send the bounty hunter."
+        "text": "Dude was squatting two plates, then he was sprinting."
       },
       {
         "persona": "en_h2",
-        "text": "Who."
+        "text": "Cardio."
       },
       {
         "persona": "en_h1",
-        "text": "Big dude with a whistle and a treadmill in the truck."
+        "text": "Through the hot yoga class. Whole room in downward dog."
       },
       {
         "persona": "en_h2",
-        "text": "Seen him."
+        "text": "Respectful."
       },
       {
         "persona": "en_h1",
-        "text": "Where at?"
+        "text": "Stall locked. He started praising the lady inside to hurry her up."
       },
       {
         "persona": "en_h2",
-        "text": "Drive-through. Ahead of me."
+        "text": "Did it work."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She stayed in there to hear more."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] He ran out of nice things. Used the mop bucket. She still clapped."
       }
     ],
     "targets": {
@@ -1874,8 +1886,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cheat-day-to-cheat-week/fake_ad"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/hot_take"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -1887,7 +1899,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Drops take forever 'cause the DJ lost it. So we trained Bass Hound, a lil' dog who sniff that drop out. Turn him loose on the snare roll, he find it in three seconds. Fine print, cuz. He like to bury it out back. Right now it's a whole club in the yard with shovels.",
+    "text": "Tired of album skits killing the mood? Try Skit Skip, a lil' dude who live in your headphones and cut off anybody leaving a voicemail. Premium, he skip your ex mid sentence in real life too. Deluxe, he skip your whole hangover. Fine print, cuz. He got confused last night and skipped from the first kiss straight to the part where she was putting her shoes on.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1901,7 +1913,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:waiting-for-the-drop/fake_ad"
+      "seed:skipping-album-skits/fake_ad"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -1917,51 +1929,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Oh-eight. First ban."
+        "text": "Oh-twelve. My afterparty. Went to bed."
       },
       {
         "persona": "en_h3",
-        "text": "For which song?"
+        "text": "At what time?"
       },
       {
         "persona": "en_h2",
-        "text": "«Low». Flo Rida."
+        "text": "Before they got there."
       },
       {
         "persona": "en_h3",
-        "text": "Everyone did that one. What went wrong?"
+        "text": "You invited forty people and put your bonnet on?"
       },
       {
         "persona": "en_h2",
-        "text": "Got low."
+        "text": "Door open."
       },
       {
         "persona": "en_h3",
-        "text": "That's the instruction."
+        "text": "Who let them in?"
       },
       {
         "persona": "en_h2",
-        "text": "Stayed there."
+        "text": "Pizza man."
       },
       {
         "persona": "en_h3",
-        "text": "Till when?"
+        "text": "And when you woke up?"
       },
       {
         "persona": "en_h2",
-        "text": "Mop guy."
+        "text": "Strangers. Waffles."
       },
       {
         "persona": "en_h3",
-        "text": "Mine was «Wannabe». Banned for life."
+        "text": "Anyone you knew?"
       },
       {
         "persona": "en_h2",
-        "text": "For."
+        "text": "One. My dad. Shirtless."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] Doing all five of them. With the kicks."
+        "text": "Your dad stayed? Is he single, or have I got to ask quietly?"
       }
     ],
     "targets": {
@@ -1975,8 +1987,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:karaoke-ban/nostalgia"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/nostalgia"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -2162,51 +2174,55 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Confession. I swap labels."
+        "text": "Confession. Sent myself a bottle."
       },
       {
         "persona": "en_h1",
-        "text": "Say what now?"
+        "text": "At the club?"
       },
       {
         "persona": "en_h2",
-        "text": "Grandma's freezer. Ice cream. Now says «liver»."
+        "text": "Sparkler. Sign. My name."
       },
       {
         "persona": "en_h1",
-        "text": "So you hiding it from the cousins."
+        "text": "Nephew. Who was it from?"
       },
       {
         "persona": "en_h2",
-        "text": "Worked."
+        "text": "«A secret admirer.»"
       },
       {
         "persona": "en_h1",
-        "text": "Til when?"
+        "text": "How much you admire yourself?"
       },
       {
         "persona": "en_h2",
-        "text": "She swapped back."
+        "text": "Three hundred."
       },
       {
         "persona": "en_h1",
-        "text": "Back to what?"
+        "text": "It work?"
       },
       {
         "persona": "en_h2",
-        "text": "New labels. Everything. Eight years."
+        "text": "Girl came over. Asked who sent it."
       },
       {
         "persona": "en_h1",
-        "text": "So where that ice cream at today?"
+        "text": "What you say?"
       },
       {
         "persona": "en_h2",
-        "text": "Nobody knows. Could be any tub."
+        "text": "Pointed at a stranger."
       },
       {
         "persona": "en_h1",
-        "text": "Nephew, that ain't a freezer no more. That's a casino."
+        "text": "Uh oh."
+      },
+      {
+        "persona": "en_h2",
+        "text": "She left with him. He kept my sign."
       }
     ],
     "targets": {
@@ -2220,8 +2236,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:ice-cream-tub-surprise/confession"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/confession"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -2760,7 +2776,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "«Who wore it better, me or the sofa?» A listener's bought a jumper in exactly the same print as her settee, and she'd like a ranking. In third, I'm afraid, her. In second, the sofa. And first, the cat, who's been fast asleep on the pair of them since Sunday and can't tell where she ends.",
+    "text": "Voice note from Kemi in Peckham. She's got a first date with Sam at eight, and another first date, also with a Sam, at eight. Same wine bar. She decided to run both. Halfway through the starters she clocks them chatting at the bar. They're exes. [pause] They've got back together, split her bill with her, and asked if she's free Friday, as a sort of thank you. Kemi's shaving her legs.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2773,8 +2789,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:matching-outfits/ranking"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/call_in"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -3021,47 +3037,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "At our school disco the DJ had a request box. A shoebox with a slot."
+        "text": "Confession. Last Christmas, three wines in, I wrote a very explicit letter to a reunited boy band."
       },
       {
         "persona": "en_h2",
-        "text": "Used it."
+        "text": "Which one."
       },
       {
         "persona": "en_h3",
-        "text": "Same song, every week, in different handwriting."
+        "text": "All five. One envelope."
       },
       {
         "persona": "en_h2",
-        "text": "Forger."
+        "text": "Efficient."
       },
       {
         "persona": "en_h3",
-        "text": "Left hand, right hand, and once with my foot."
+        "text": "Mum found the draft. She had notes."
       },
       {
         "persona": "en_h2",
-        "text": "He bought it."
+        "text": "On what."
       },
       {
         "persona": "en_h3",
-        "text": "He thought the whole year was begging. Played it eleven times in one night."
+        "text": "She said it favoured the blond one and the others would be hurt."
       },
       {
         "persona": "en_h2",
-        "text": "Crowd."
+        "text": "Fair."
       },
       {
         "persona": "en_h3",
-        "text": "Livid. They set up a committee to find out who'd started it."
+        "text": "So we rewrote it together, at the kitchen table, in total silence."
       },
       {
         "persona": "en_h2",
-        "text": "Caught you."
+        "text": "Whoa."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] I chaired it. We blamed a boy called Gareth."
+        "text": "[pause] Then she signed it. I've never had a reply. She has."
       }
     ],
     "targets": {
@@ -3076,7 +3092,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:dj-request-hell/nostalgia"
+      "seed:boy-bands-vs-girl-groups/confession"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",
@@ -3092,51 +3108,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Remember printing directions off the computer? Nine pages, somebody riding shotgun reading 'em."
+        "text": "First time I took pre-workout, I felt like a superhero."
       },
       {
         "persona": "en_h2",
-        "text": "Wrong page."
+        "text": "Which part."
       },
       {
         "persona": "en_h1",
-        "text": "Every time. So I want Samuel L. Jackson on my GPS, reading a printout."
+        "text": "The part where he flies to the toilet."
       },
       {
         "persona": "en_h2",
-        "text": "Hype."
+        "text": "How far."
       },
       {
         "persona": "en_h1",
-        "text": "«Where is page FOUR?»"
+        "text": "Six miles. I ran home."
       },
       {
         "persona": "en_h2",
-        "text": "Window."
+        "text": "Gym got a stall."
       },
       {
         "persona": "en_h1",
-        "text": "Flew out the window. Now he want you to pull over and ask somebody."
+        "text": "Couple in it."
       },
       {
         "persona": "en_h2",
-        "text": "Gas station."
+        "text": "Doing what."
       },
       {
         "persona": "en_h1",
-        "text": "Dude say turn left at the video store."
+        "text": "Not cardio, nephew. Well. Some cardio."
       },
       {
         "persona": "en_h2",
-        "text": "Closed."
+        "text": "Waited."
       },
       {
         "persona": "en_h1",
-        "text": "Since oh-nine. Sam say we gon' wait."
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Rewinding."
+        "text": "Knocked. They asked did I want to join. I said y'all gon' have to move."
       }
     ],
     "targets": {
@@ -3150,8 +3162,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:celebrity-gps-voice/nostalgia"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/nostalgia"
     ],
     "created_at": "2026-12-04T01:56:30Z",
     "created_by": "routine:station-baseline",

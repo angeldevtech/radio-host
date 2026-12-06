@@ -937,43 +937,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Seven waiters came out clapping, and this man joined in. On the one and the three."
+        "text": "Breaking from a taco spot. One man, two first dates, same night."
       },
       {
         "persona": "en_h2",
-        "text": "Seemed fun."
+        "text": "Same hour?"
       },
       {
         "persona": "en_h1",
-        "text": "It was your birthday, nephew."
+        "text": "Both reminders went off at six. Dimitri's got table four and table eleven."
       },
       {
         "persona": "en_h2",
-        "text": "Forgot."
+        "text": "Ambitious."
       },
       {
         "persona": "en_h1",
-        "text": "You looked around the restaurant to see who the lucky dude was."
+        "text": "He been running to the restroom between 'em for an hour."
       },
       {
         "persona": "en_h2",
-        "text": "Shouted him out."
+        "text": "Stomach story."
       },
       {
         "persona": "en_h1",
-        "text": "Waiter had to point at you. Twice."
+        "text": "Both ladies think he got a condition."
       },
       {
         "persona": "en_h2",
-        "text": "You sang at yours."
+        "text": "Update. They met in the restroom line."
       },
       {
         "persona": "en_h1",
-        "text": "Somebody had to add them harmonies."
+        "text": "Uh oh."
       },
       {
         "persona": "en_h2",
-        "text": "Solo. Four minutes. Waiters sat down and ordered."
+        "text": "They left together. He got both checks and the condition."
       }
     ],
     "targets": {
@@ -987,8 +987,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/roast"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/mock_news"
     ],
     "created_at": "2026-12-03T05:00:13Z",
     "created_by": "routine:station-baseline",
@@ -1004,43 +1004,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Caller. Joanna, Spokane. Rather. Wake up with your accent. Or mine."
+        "text": "Caller. Joanna, Spokane. Her toy went to the wrong flat. Rather. Claim it. Or let it go."
       },
       {
         "persona": "en_h3",
-        "text": "Mine, obviously. It's lovely at the bank."
+        "text": "Let it go. Obviously. How much was it?"
       },
       {
         "persona": "en_h2",
-        "text": "Mine's good at drive-thrus."
+        "text": "Two hundred."
       },
       {
         "persona": "en_h3",
-        "text": "Right, you say «water» like me."
+        "text": "Right, claim it."
       },
       {
         "persona": "en_h2",
-        "text": "Wo-uh."
+        "text": "Neighbor's seventy-eight."
       },
       {
         "persona": "en_h3",
-        "text": "Horrifyingly good. Now I'll do you. «Yeah.»"
+        "text": "Oh, no. Let it go."
       },
       {
         "persona": "en_h2",
-        "text": "Too many sounds."
+        "text": "She's opened it."
       },
       {
         "persona": "en_h3",
-        "text": "Joanna's decided. She's taking yours."
+        "text": "Does she know what it is?"
       },
       {
         "persona": "en_h2",
-        "text": "Reason?"
+        "text": "She left a review at the door."
       },
       {
         "persona": "en_h3",
-        "text": "Her boss asked her to work Saturday, she said «yeah» exactly like you, and he still doesn't know."
+        "text": "Which says?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] «Needs batteries. Brought my own.»"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] That woman's my hero, and Joanna owes her flowers."
       }
     ],
     "targets": {
@@ -1054,8 +1062,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:accent-swap/would_you_rather"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/would_you_rather"
     ],
     "created_at": "2026-12-03T05:00:13Z",
     "created_by": "routine:station-baseline",
@@ -1201,51 +1209,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Age seven. Told my mom «whatever» for dinner."
+        "text": "Confession. Took the wrong coat at closing."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. What she bring?"
+        "text": "Give it back."
       },
       {
         "persona": "en_h2",
-        "text": "Liver."
+        "text": "Pockets first. A vape. Two lip glosses. Receipt for one oyster."
       },
       {
         "persona": "en_h1",
-        "text": "Every kid learn that one time."
+        "text": "One oyster is a decision."
       },
       {
         "persona": "en_h2",
-        "text": "Twice."
+        "text": "Then a note. «Things to tell Marcus.»"
       },
       {
         "persona": "en_h1",
-        "text": "Twice?"
+        "text": "Oh, you gotta read it."
       },
       {
         "persona": "en_h2",
-        "text": "Thought she forgot."
+        "text": "One. The cat ain't yours. Two. Neither's the rent money."
       },
       {
         "persona": "en_h1",
-        "text": "So that's why you turn down everything now. Wings, no. Pho, no. You been shook by a organ."
+        "text": "Man, who is Marcus?"
       },
       {
         "persona": "en_h2",
-        "text": "Yeah."
+        "text": "Your middle name."
       },
       {
         "persona": "en_h1",
-        "text": "All right, I'm calling it in. Say what you want, or I'm ordering for you."
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Whatever."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Lord. The man done relapsed."
+        "text": "[pause] Hand me that coat. Whose cat is it?"
       }
     ],
     "targets": {
@@ -1259,8 +1259,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/nostalgia"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/confession"
     ],
     "created_at": "2026-12-03T05:00:13Z",
     "created_by": "routine:station-baseline",
@@ -1402,35 +1402,35 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Ranking folks you build furniture with. Number three, the dude who toss the instructions."
+        "text": "Night bus passengers, ranked. Third, the dude eating a whole chicken."
       },
       {
         "persona": "en_h3",
-        "text": "Second, whoever reads them aloud in a disappointed voice."
+        "text": "Fragrant."
       },
       {
         "persona": "en_h1",
-        "text": "And number one, the one who keep saying «it don't look like that in the picture»."
+        "text": "Second, the couple who think the top deck is a hotel."
       },
       {
         "persona": "en_h3",
-        "text": "Hang on. That's very specific."
+        "text": "And number one?"
       },
       {
         "persona": "en_h1",
-        "text": "You said it forty times about one bookshelf."
+        "text": "A London woman in sequins, crying, with one shoe and a kebab, FaceTiming her ex."
       },
       {
         "persona": "en_h3",
-        "text": "It was leaning."
+        "text": "I was FaceTiming my mum."
       },
       {
         "persona": "en_h1",
-        "text": "It's still leaning, girl. What you do with it?"
+        "text": "Your mama's name is Declan?"
       },
       {
         "persona": "en_h3",
-        "text": "Told my guests it's Swedish, and they've been terribly respectful."
+        "text": "She's going through a lot. She's grown a beard and she wants me back."
       }
     ],
     "targets": {
@@ -1444,8 +1444,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:flat-pack-furniture/ranking"
+      "topic:adult_life",
+      "seed:night-bus-sequin-commute/ranking"
     ],
     "created_at": "2026-12-03T05:00:13Z",
     "created_by": "routine:station-baseline",
@@ -1460,48 +1460,44 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h1",
+        "text": "You work at that sneaker store and you're in debt to it."
+      },
+      {
         "persona": "en_h2",
-        "text": "Booth mascot should be a goose."
+        "text": "Discount."
       },
       {
         "persona": "en_h1",
-        "text": "A goose bite."
+        "text": "Nephew, they took your check straight back."
       },
       {
         "persona": "en_h2",
-        "text": "Security."
+        "text": "Efficient."
       },
       {
         "persona": "en_h1",
-        "text": "A goose gonna hiss at the sponsor."
+        "text": "Your manager call you by your shoe size."
       },
       {
         "persona": "en_h2",
-        "text": "Honest."
+        "text": "Nickname."
       },
       {
         "persona": "en_h1",
-        "text": "And who watching him on the weekend?"
+        "text": "Your girl left, and you got her a pair at thirty off."
       },
       {
         "persona": "en_h2",
-        "text": "Intern."
+        "text": "Closure."
       },
       {
         "persona": "en_h1",
-        "text": "Intern scared of ducks, man. Why you pushing this goose so hard?"
+        "text": "She returned 'em."
       },
       {
         "persona": "en_h2",
-        "text": "Don't sit down."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Why not?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Egg."
+        "text": "Without the receipt. I had to buy 'em back."
       }
     ],
     "targets": {
@@ -1515,8 +1511,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:booth-mascot/hot_take"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/roast"
     ],
     "created_at": "2026-12-03T05:00:13Z",
     "created_by": "routine:station-baseline",
@@ -1925,7 +1921,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Wedding. Two choices. Skip the bride's song. Or skip auntie's. Bride. Easy. Bride gets one day. Auntie gets every holiday till I'm gone. Bride cried a little. Auntie sent me home with a plate. [pause] Correct choice.",
+    "text": "News. Ticket queue. Ninety thousand ahead. Houston man waited six hours. Price tripled twice. Sold his speakers. Sold his grill. Got a quote on a kidney. Made the front. One seat. Behind a pole. Restroom side. Bought it. [pause] Show got moved to his wedding night. He's now listing the wedding.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1939,7 +1935,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/would_you_rather"
+      "seed:ticket-queue/mock_news"
     ],
     "created_at": "2026-12-03T05:00:13Z",
     "created_by": "routine:station-baseline",

@@ -965,7 +965,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Controversial, but bring the speaker. Headphones at the beach are selfish. I want to hear what everyone's going through. The man next to us played break-up songs for three solid hours, and by sunset nine strangers had their arms round him. Somebody was doing his sun cream. [pause] It was me. He's coming to mine for Easter.",
+    "text": "Late news from a gig in Brixton. A woman who only knows the chorus invented verse two, quite a filthy one. Her row picked it up. By the bridge, five thousand people were singing about her ex's stamina in three-part harmony, and the singer stopped to write it down. [pause] If it charts, she wants half, and her ex wants a word. A short one. Like him.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -979,7 +979,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:speaker-at-the-beach/hot_take"
+      "seed:crowd-sings-louder/mock_news"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",
@@ -1252,43 +1252,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Got a call from Dee in Akron. Third Secret Santa in a row, she get a candle."
+        "text": "My boy walked into that self-checkout so high."
       },
       {
         "persona": "en_h2",
-        "text": "Rough."
+        "text": "Allegedly."
       },
       {
         "persona": "en_h1",
-        "text": "So she brought all three to the office party and lit 'em at once."
+        "text": "Machine said «please remove the item.» This man took off his hat."
       },
       {
         "persona": "en_h2",
-        "text": "Warm."
+        "text": "Felt right."
       },
       {
         "persona": "en_h1",
-        "text": "Fire marshal showed up. Say it's the best smelling building he ever had to clear."
+        "text": "Then it said «unexpected item in the bagging area.»"
       },
       {
         "persona": "en_h2",
-        "text": "What'd she give?"
+        "text": "Was me."
       },
       {
         "persona": "en_h1",
-        "text": "That's why she calling. She had a name to buy for, too."
+        "text": "He climbed down off the bagging area and apologized to it."
       },
       {
         "persona": "en_h2",
-        "text": "Don't."
+        "text": "Long talk."
       },
       {
         "persona": "en_h1",
-        "text": "Candle."
+        "text": "He tipped it."
       },
       {
         "persona": "en_h2",
-        "text": "Dee."
+        "text": "Twenty percent."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Nephew, it's a scale."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] A scale that listens."
       }
     ],
     "targets": {
@@ -1302,8 +1310,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:secret-santa-candle/call_in"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/roast"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",
@@ -1382,23 +1390,13 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Keisha in Sacramento sent this. Back at college she and her best friend split «Bohemian Rhapsody» between them. Keisha was given «Galileo». Only «Galileo». Her friend took the ballad, the rock bit, everything. That's fourteen years ago. Keisha still won't say the word. [pause] Her little boy's doing a school project on astronomers, and she's told him to pick another one.",
+    "text": "Voice note from Dev in Croydon. He says the aunties at his cousin's wedding demanded the same slow jam five times, and by the fifth, Auntie Reena had the DJ pinned to the cake table. Dev tried to cut in. She said it's her night. He said it's the bride's night. [pause] She said the bride had her go on Friday. Dev, I'm so sorry. And could you send the DJ's number? For research.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "The opera section of Queen's \"Bohemian Rhapsody\" repeats the name Galileo.",
-        "category": "recording",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bohemian_Rhapsody"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1406,7 +1404,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:karaoke-friendship-enders/nostalgia"
+      "seed:wedding-playlist-politics/call_in"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",
@@ -1586,51 +1584,55 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Need a sidekick? Rent-A-Raccoon."
+        "text": "You paused your app for her."
       },
       {
         "persona": "en_h1",
-        "text": "What he do?"
+        "text": "Commitment."
       },
       {
         "persona": "en_h2",
-        "text": "Finds your snacks."
+        "text": "Paused. Not deleted."
       },
       {
         "persona": "en_h1",
-        "text": "And bring 'em back?"
+        "text": "Resting."
       },
       {
         "persona": "en_h2",
-        "text": "No."
+        "text": "You check who likes you while it's resting."
       },
       {
         "persona": "en_h1",
-        "text": "What about the parrot package?"
+        "text": "Man check on his plants."
       },
       {
         "persona": "en_h2",
-        "text": "Repeats your mistakes."
+        "text": "You updated your photos."
       },
       {
         "persona": "en_h1",
-        "text": "In front of company? Oh, nah. The capybara?"
+        "text": "For the plants."
       },
       {
         "persona": "en_h2",
-        "text": "Sits."
+        "text": "Added «open to something real»."
       },
       {
         "persona": "en_h1",
-        "text": "That's it?"
+        "text": "..."
       },
       {
         "persona": "en_h2",
-        "text": "Everybody comes to him."
+        "text": "She's real."
       },
       {
         "persona": "en_h1",
-        "text": "So how much to be the capybara?"
+        "text": "Aight, her name on the list too."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Yeah. She liked you back. From the next pillow."
       }
     ],
     "targets": {
@@ -1644,8 +1646,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:animal-sidekick/fake_ad"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/roast"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",
@@ -1720,7 +1722,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Rather. Wake up at eight, think it's morning. Or wake up at eight, think it's last year. Morning. Last year's too much work. Gotta get back with people. [pause] Happened Sunday. Called my old barber. Told him see you Friday. He moved to Ohio. He's driving back.",
+    "text": "Excuses to the bank for bottle service. Ranked. Three, «I was hacked». Two, «my twin». One, «that was my representative». Used one. Bank man played the video. Me. Holding the bottle. Saying «I am my own representative.» [pause] He approved nothing. Then asked where the club was.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1733,8 +1735,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:sunday-nap-confusion/would_you_rather"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/ranking"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",
@@ -1750,77 +1752,50 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Bad news sneaking up on you? Get the Dun-Dun Detector."
+        "text": "Breaking. A man rigged the whole apartment Home Alone style to catch whoever's eating his edibles."
       },
       {
         "persona": "en_h2",
-        "text": "Dun. Dun."
+        "text": "Paint can."
       },
       {
         "persona": "en_h1",
-        "text": "Two notes whenever trouble swimming your way."
+        "text": "On the door. Marbles on the stairs. Blowtorch on the knob."
       },
       {
         "persona": "en_h2",
-        "text": "Waiter with the check."
+        "text": "Too much?"
       },
       {
         "persona": "en_h1",
-        "text": "Dun dun."
+        "text": "Roommate ain't even come home. Who walked in at four a.m.?"
       },
       {
         "persona": "en_h2",
-        "text": "Boss."
+        "text": "[pause] Me."
       },
       {
         "persona": "en_h1",
-        "text": "Dun dun dun dun."
+        "text": "Witness took his own paint can to the face."
       },
       {
         "persona": "en_h2",
-        "text": "My mom with her slipper off."
+        "text": "Was high."
       },
       {
         "persona": "en_h1",
-        "text": "That's the whole orchestra, nephew."
+        "text": "On what, nephew?"
       },
       {
         "persona": "en_h2",
-        "text": "Premium?"
-      },
-      {
-        "persona": "en_h1",
-        "text": "Premium come with a bigger boat."
-      },
-      {
-        "persona": "en_h2",
-        "text": "She's got a bigger slipper."
+        "text": "Evidence."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "The main shark theme of Jaws is an alternating two-note pattern that became shorthand for approaching danger.",
-        "category": "recording",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Jaws_%28soundtrack%29"
-        ],
-        "checked_at": "2026-12-03"
-      },
-      {
-        "claim": "\"You're gonna need a bigger boat\" is a line from Jaws, spoken by Roy Scheider's character.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Jaws_%28film%29"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1828,7 +1803,7 @@
     "tags": [
       "format:skit",
       "topic:cinema_tv",
-      "seed:jaws-two-notes/fake_ad"
+      "seed:home-alone-traps/mock_news"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",
@@ -1955,43 +1930,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Want to be spotted at a petrol station? Hire a Nearly Famous."
+        "text": "Ex still got your spare key? Meet Lock Fairy. She pops round and changes everything."
       },
       {
         "persona": "en_h1",
-        "text": "Who you got?"
+        "text": "Even the vibes?"
       },
       {
         "persona": "en_h3",
-        "text": "A man who looks exactly like Usher from the left."
+        "text": "Locks, wifi, passwords. The good pillow, which he'd already nicked."
       },
       {
         "persona": "en_h1",
-        "text": "And from the right?"
+        "text": "What if he's down at the rooftop pool?"
       },
       {
         "persona": "en_h3",
-        "text": "Geography teacher."
+        "text": "Premium. Lock Fairy gets in beside him, looks unbelievable, and asks who he is."
       },
       {
         "persona": "en_h1",
-        "text": "What's on the premium?"
+        "text": "That's cold, cuz."
       },
       {
         "persona": "en_h3",
-        "text": "He winks and drives off before anyone can check."
+        "text": "Fine print. Lock Fairy now also has a key."
       },
       {
         "persona": "en_h1",
-        "text": "Hold up. I met him Tuesday. Talked to that man twenty minutes about lawn fertilizer."
+        "text": "She give it back?"
       },
       {
         "persona": "en_h3",
-        "text": "We haven't had him out since Saturday."
-      },
-      {
-        "persona": "en_h1",
-        "text": "So Usher real passionate about grass."
+        "text": "No. She's on my sofa in my dressing gown asking what's for tea."
       }
     ],
     "targets": {
@@ -2005,8 +1976,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/fake_ad"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/fake_ad"
     ],
     "created_at": "2026-12-03T04:49:36Z",
     "created_by": "routine:station-baseline",

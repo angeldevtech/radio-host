@@ -160,36 +160,48 @@
     "text": null,
     "turns": [
       {
-        "persona": "en_h2",
-        "text": "Born again. Seventies disco or eighties arcade."
-      },
-      {
         "persona": "en_h3",
-        "text": "Disco, but only if there's somewhere to sit."
+        "text": "Jobs you shouldn't take for the discount, ranked. Third, a pub."
       },
       {
         "persona": "en_h2",
-        "text": "Arcade."
+        "text": "Obvious."
       },
       {
         "persona": "en_h3",
-        "text": "You'd line forty coins up on one machine and call it a queue."
+        "text": "Second, a vape shop."
       },
       {
         "persona": "en_h2",
-        "text": "Reserved."
+        "text": "Cloudy."
       },
       {
         "persona": "en_h3",
-        "text": "That's a landlord."
+        "text": "First, a lingerie place. I did a summer."
       },
       {
         "persona": "en_h2",
-        "text": "Disco. White suit."
+        "text": "Spend."
       },
       {
         "persona": "en_h3",
-        "text": "Fine. I'll take the disco, and I'll be the girl on the coat check, trying on all of yours."
+        "text": "Whole wage, and my overdraft, on things with straps."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Wear 'em."
+      },
+      {
+        "persona": "en_h3",
+        "text": "To the stockroom. Mainly."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Alone."
+      },
+      {
+        "persona": "en_h3",
+        "text": "The stockroom had a manager. He had the discount too."
       }
     ],
     "targets": {
@@ -203,8 +215,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:born-in-another-decade/would_you_rather"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/ranking"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -220,39 +232,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "My theory is your gran's cooking isn't any better. She just stands very close."
+        "text": "Caller, Ray in Long Beach. First date at his local, and the barman says, «Two paloma, same as last night?»"
       },
       {
         "persona": "en_h1",
-        "text": "Girl, that's slander on a smothered chicken."
+        "text": "Aw, man. Snitch with a shaker."
       },
       {
         "persona": "en_h3",
-        "text": "So I found a restaurant where the chef stands by your table."
+        "text": "Ray swears he's never seen him in his life."
       },
       {
         "persona": "en_h1",
-        "text": "And how was it?"
+        "text": "And the date?"
       },
       {
         "persona": "en_h3",
-        "text": "Annoyingly delicious."
+        "text": "Asks the barman how many this month."
       },
       {
         "persona": "en_h1",
-        "text": "Then you full."
+        "text": "Man gotta keep the code."
       },
       {
         "persona": "en_h3",
-        "text": "He asked, «Is that all you're having?» in a small, wounded voice."
+        "text": "He didn't. He spun round the specials board. Seven names."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. How many plates?"
+        "text": "Uh oh. She mad?"
       },
       {
         "persona": "en_h3",
-        "text": "Five. I rang work from the table. I'm still telling him it's lovely."
+        "text": "Asked which one tipped best."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And what he say?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Her flatmate. So now Ray's buying the drinks and she's ringing home."
       }
     ],
     "targets": {
@@ -266,8 +286,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:nobody-cooks-like-grandma/hot_take"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/call_in"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -614,43 +634,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Heard your wedding set. Six ballads. Straight."
+        "text": "You did a halftime show. Her birthday."
       },
       {
         "persona": "en_h3",
-        "text": "It was romantic."
+        "text": "It was a tribute."
       },
       {
         "persona": "en_h2",
-        "text": "Groom cried. Caterers cried."
+        "text": "Rode in on a mobility scooter."
       },
       {
         "persona": "en_h3",
-        "text": "Moved, all of them."
+        "text": "It was the platform."
       },
       {
         "persona": "en_h2",
-        "text": "Floor empty. Auntie walks up. Wants «Cupid Shuffle»."
+        "text": "Dancers."
       },
       {
         "persona": "en_h3",
-        "text": "And I played it."
+        "text": "Two of my cousins in bin bags."
       },
       {
         "persona": "en_h2",
-        "text": "Slow. Acoustic."
+        "text": "Wardrobe issue."
       },
       {
         "persona": "en_h3",
-        "text": "Well, yes."
+        "text": "One nipple. Mine. Briefly."
       },
       {
         "persona": "en_h2",
-        "text": "They did it anyway."
+        "text": "Nine seconds. Her nan counted."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] All forty aunties, every step, at a quarter speed, looking straight at me. It lasted till Tuesday."
+        "text": "Nan was supportive."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nan filmed."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] And sold it to the family chat for a tenner. I've asked for a cut."
       }
     ],
     "targets": {
@@ -665,7 +693,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/roast"
+      "seed:super-bowl-halftime-best/roast"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -1007,51 +1035,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Houston owe me fifteen dollars since April. Every day it's tomorrow."
+        "text": "Houston broke up with a girl while the landlord was doing a showing."
       },
       {
         "persona": "en_h2",
-        "text": "Tomorrow."
+        "text": "Timing."
       },
       {
         "persona": "en_h1",
-        "text": "See? You got that whole landlord style down."
+        "text": "You told two strangers the closet got great storage."
       },
       {
         "persona": "en_h2",
-        "text": "Good teacher."
+        "text": "It does."
       },
       {
         "persona": "en_h1",
-        "text": "You wearing a ring of keys."
+        "text": "While she was emptying it onto your head."
       },
       {
         "persona": "en_h2",
-        "text": "Mine."
+        "text": "Showed capacity."
       },
       {
         "persona": "en_h1",
-        "text": "And a clipboard?"
+        "text": "Landlord asked y'all to hold the fight for the next group."
       },
       {
         "persona": "en_h2",
-        "text": "Inspection tomorrow."
+        "text": "Two o'clock."
       },
       {
         "persona": "en_h1",
-        "text": "Of what, man?"
+        "text": "You did it again? Same lines?"
       },
       {
         "persona": "en_h2",
-        "text": "Your couch. Looks damp."
+        "text": "Better. Added a lamp."
       },
       {
         "persona": "en_h1",
-        "text": "Hold up. And the fifteen?"
+        "text": "Nephew, she threw the lamp."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Comes outta your deposit."
+        "text": "Got three applications. Landlord took fifty off."
       }
     ],
     "targets": {
@@ -1065,8 +1093,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/roast"
+      "topic:adult_life",
+      "seed:landlord-showing-during-breakup/roast"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -1376,7 +1404,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "News. Man sweats at mild. Doctors stumped. Report brought to you by Salsa Zero. It's water. In a salsa jar. Angry pepper on the label. Eat it in public. Look fearless. Our man tried it. Cried anyway. Read the label.",
+    "text": "Caller. Marcy. Mid-act. Both calves. At once. Can't move. Partner called nine one one. Dispatcher asked position. He described it. Twice. Dispatcher put him on speaker for the whole room. [pause] Paramedics showed up with a diagram. They'd drawn it to be sure.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1389,8 +1417,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:hot-sauce-challenge/mock_news"
+      "topic:adult_life",
+      "seed:finish-line-cramp/call_in"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -1406,39 +1434,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "My first day at a gym, I got on the running machine and couldn't find stop."
+        "text": "My first spotter was a gorgeous liar. «Last one,» he said. Seventeen times."
       },
       {
         "persona": "en_h2",
-        "text": "Hop."
+        "text": "Believed him."
       },
       {
         "persona": "en_h3",
-        "text": "I was too embarrassed to hop. I just kept strolling and looking busy."
+        "text": "Every single one. I'd have believed anything in that vest."
       },
       {
         "persona": "en_h2",
-        "text": "How long."
+        "text": "Legs."
       },
       {
         "persona": "en_h3",
-        "text": "Till closing. A man brought me water on his way home."
+        "text": "Gone. He carried me to my car."
       },
       {
         "persona": "en_h2",
-        "text": "Button."
+        "text": "Number."
       },
       {
         "persona": "en_h3",
-        "text": "Under my own towel. The whole time."
+        "text": "«Last time I'll ask,» I said. He made me ask seventeen times."
       },
       {
         "persona": "en_h2",
-        "text": "Now."
+        "text": "Payback."
       },
       {
         "persona": "en_h3",
-        "text": "Now I only run outside, where the floor stays where I put it."
+        "text": "We went out. In bed I got my own back."
+      },
+      {
+        "persona": "en_h2",
+        "text": "How."
+      },
+      {
+        "persona": "en_h3",
+        "text": "«Last one.» He's on a protein drip, babes, and he still believes me."
       }
     ],
     "targets": {
@@ -1452,8 +1488,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/nostalgia"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/nostalgia"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -1868,15 +1904,15 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Caller's ranked every sock her washer ever ate. Third, a gym sock. No tears."
+        "text": "Caller's ranked what her ex does on her streaming account. Third, watches ahead and rates it."
       },
       {
         "persona": "en_h2",
-        "text": "Two."
+        "text": "Petty."
       },
       {
         "persona": "en_h3",
-        "text": "A festive one with a bell. She hears it at night."
+        "text": "Second, renamed her profile «Moved On»."
       },
       {
         "persona": "en_h2",
@@ -1884,23 +1920,31 @@
       },
       {
         "persona": "en_h3",
-        "text": "Her boyfriend's lucky sock."
+        "text": "He's watching a series on how to satisfy your partner."
       },
       {
         "persona": "en_h2",
-        "text": "He know."
+        "text": "Late."
       },
       {
         "persona": "en_h3",
-        "text": "He thinks she's hiding it. He's taken the machine to bits and moved into the laundrette to prove it."
+        "text": "Eight episodes. Taking breaks. Rewinding."
       },
       {
         "persona": "en_h2",
-        "text": "Whoa."
+        "text": "For who."
       },
       {
         "persona": "en_h3",
-        "text": "She says it's the loveliest week she's had in years."
+        "text": "That's what she can't bear. She's changed nothing, she just sits there waiting for episode nine."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Call him."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] She did. Strictly to see if he's learnt anything. She'll report back after the weekend."
       }
     ],
     "targets": {
@@ -1914,8 +1958,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:washing-machine-socks/ranking"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/ranking"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",
@@ -1994,7 +2038,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Twenty twelve. One delivery fry slid under the couch. Cold. Soft. Moved last week. Lifted the couch. Still there. Same shape. Same bend. Everybody else changed. Not him. Put him in the car. Buckled him in.",
+    "text": "Oh-sixteen. Filmed my first squat. Shorts split on rep one. Didn't know. Posted it. «Form check.» Eight thousand comments. Nobody checked form. One trainer slid in. «Depth is good.» Another lady slid in. Different reasons. We dated a year. [pause] Anniversary, she bought me the same shorts. Pre-ripped.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2007,8 +2051,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:cold-delivery-fries/nostalgia"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/nostalgia"
     ],
     "created_at": "2026-12-03T21:29:46Z",
     "created_by": "routine:station-baseline",

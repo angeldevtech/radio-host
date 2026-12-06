@@ -104,39 +104,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Happy birthday to you. Sorry, that's as loud as I go."
+        "text": "Voice note. Callum's got a confession. He collected nine deposits for his own birthday table."
       },
       {
         "persona": "en_h1",
-        "text": "This candle won't die, girl. I done blew it out eleven times."
+        "text": "Good man. Where the table at?"
       },
       {
         "persona": "en_h3",
-        "text": "It's probably one of those relighting ones."
+        "text": "There isn't one."
       },
       {
         "persona": "en_h1",
-        "text": "Ms. Dee on the line from Compton. She say wet your fingers and pinch it."
+        "text": "Uh oh. Where the money go?"
       },
       {
         "persona": "en_h3",
-        "text": "Is that safe?"
+        "text": "A tattoo of a table."
       },
       {
         "persona": "en_h1",
-        "text": "She want a picture first. Okay. She say, «Baby, that's a battery candle.»"
+        "text": "He did not."
       },
       {
         "persona": "en_h3",
-        "text": "Oh."
+        "text": "On his thigh. With nine little chairs."
       },
       {
         "persona": "en_h1",
-        "text": "I been blowing on a flashlight for ten minutes."
+        "text": "So where everybody sitting Saturday?"
       },
       {
         "persona": "en_h3",
-        "text": "And doing brilliantly."
+        "text": "He says one at a time."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Sign me up for chair four, cuz. I paid."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] Chair four's mine, and it's very close to the middle."
       }
     ],
     "targets": {
@@ -150,8 +158,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/call_in"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/confession"
     ],
     "created_at": "2026-12-03T04:40:53Z",
     "created_by": "routine:station-baseline",
@@ -451,39 +459,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Ben in Newark ranked his flight. Three, window guy snoring. Two, aisle guy with tuna."
+        "text": "Caller. Shan, South London."
       },
       {
         "persona": "en_h3",
-        "text": "And number one?"
+        "text": "Go on, love."
       },
       {
         "persona": "en_h2",
-        "text": "Dude who takes both armrests."
+        "text": "Night bus home. Borrowed jacket. Bloke from the club's. Sheds sequins."
       },
       {
         "persona": "en_h3",
-        "text": "Hang on. The middle seat gets both. It's the only thing the middle gets."
+        "text": "Oh, no."
       },
       {
         "persona": "en_h2",
-        "text": "Ben says thanks."
+        "text": "Next morning. Same bus. Same driver."
       },
       {
         "persona": "en_h3",
-        "text": "So who took them?"
+        "text": "Please say she sat somewhere else."
       },
       {
         "persona": "en_h2",
-        "text": "Aisle dude. Reaching across Ben to get the window dude's."
+        "text": "He picks a sequin off her seat. Says, «Rough one?»"
       },
       {
         "persona": "en_h3",
-        "text": "So Ben was just being hugged."
+        "text": "I'd have got off and walked to Scotland."
       },
       {
         "persona": "en_h2",
-        "text": "Five hours."
+        "text": "She asked what he's staring at. He said, «My jacket.»"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] Shan. Babe. You pulled the night bus."
       }
     ],
     "targets": {
@@ -497,8 +509,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:middle-seat-armrest/ranking"
+      "topic:adult_life",
+      "seed:night-bus-sequin-commute/call_in"
     ],
     "created_at": "2026-12-03T04:40:53Z",
     "created_by": "routine:station-baseline",
@@ -536,7 +548,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Aliens land. Want one song that explains humans. Dre in Roswell played «Happy Birthday». Nobody likes singing it. Everybody does it. Whoa. Aliens asked who it's for. Dre said him. It ain't his birthday. They got him a cake. Dre's moved in.",
+    "text": "Hooking up with a stranger? Run Mutual Check. We text everybody y'all both know. Premium rates the strokes. Deluxe, your cousin reviews. Warning. Cousin replied all. [pause] Whole barbecue knows your technique. Auntie says use your hips.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -549,8 +561,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:alien-asks-for-one-song/call_in"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/fake_ad"
     ],
     "created_at": "2026-12-03T04:40:53Z",
     "created_by": "routine:station-baseline",
@@ -777,35 +789,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Cartoon law say you don't fall till you look down. So I'm selling the Chin-Up Collar."
+        "text": "Line two, Brent. Say his new girl's passenger seat got a saved spot for somebody real tall."
       },
       {
         "persona": "en_h3",
-        "text": "Isn't that a neck brace?"
+        "text": "How tall?"
       },
       {
         "persona": "en_h1",
-        "text": "A fashion neck brace. Walk off any cliff you like."
+        "text": "Seat all the way back. Sunroof open."
       },
       {
         "persona": "en_h3",
-        "text": "And if someone tells you about the cliff?"
+        "text": "Has he asked her?"
       },
       {
         "persona": "en_h1",
-        "text": "Your friends sign a form."
+        "text": "She said it's for her harp."
       },
       {
         "persona": "en_h3",
-        "text": "Does it work on bank accounts?"
+        "text": "Does she play?"
       },
       {
         "persona": "en_h1",
-        "text": "Girl, that's the bestseller."
+        "text": "No harp in sight, girl."
       },
       {
         "persona": "en_h3",
-        "text": "I'll have two. Please don't tell me the price."
+        "text": "So what's he done?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Sat in it. Waiting. Turned on the seat heater."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Update. Dude seven foot just got in the driver side. Said, «That's my spot, but you look comfy.»"
       }
     ],
     "targets": {
@@ -819,8 +843,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:cartoon-physics/fake_ad"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/call_in"
     ],
     "created_at": "2026-12-03T04:40:53Z",
     "created_by": "routine:station-baseline",
@@ -1343,7 +1367,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Lottery money. First buys, ranked. Three, second fridge. Two, dude to open my chips. One. Tiny man who follows me around saying «yeah». So I can rest. Held auditions. Twelve guys. Too much energy. Then my mama tried out. [pause] Said it with attitude. She got the job.",
+    "text": "Worst unpaid trials. Ranked. Three, car wash. Two, haunted house. Got punched by a grandma. One, strip club. Trial shift. No pay. Tips go to training. [pause] Trained nine hours. Owe them forty dollars and one pair of boots.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1356,8 +1380,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:lottery-first-purchase/ranking"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/ranking"
     ],
     "created_at": "2026-12-03T04:40:53Z",
     "created_by": "routine:station-baseline",
@@ -1561,39 +1585,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Controversial. There's no secret menu, you're just bothering a teenager."
+        "text": "Worst things to find in the wrong coat, ranked. Third, a single sock."
       },
       {
         "persona": "en_h2",
-        "text": "Ordered a «Houston Eclipse»."
+        "text": "Whose."
       },
       {
         "persona": "en_h3",
-        "text": "That's not a thing."
+        "text": "Second, a wedding ring and a hotel key card."
       },
       {
         "persona": "en_h2",
-        "text": "Kid said «of course»."
+        "text": "Messy."
       },
       {
         "persona": "en_h3",
-        "text": "He panicked."
+        "text": "First, a photo of me."
       },
       {
         "persona": "en_h2",
-        "text": "Brought two buns. Onion in the middle. Lights off."
+        "text": "..."
       },
       {
         "persona": "en_h3",
-        "text": "Was it any good?"
+        "text": "A recent one. Asleep. In my own bed."
       },
       {
         "persona": "en_h2",
-        "text": "Yeah."
+        "text": "Call police."
       },
       {
         "persona": "en_h3",
-        "text": "Right. Could you order me one? Very quietly."
+        "text": "I did. Then I found a note, «Your mum asked me to check you're eating.»"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Mum."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She's seeing him. Fit coat, though. I'm keeping it as child support."
       }
     ],
     "targets": {
@@ -1607,8 +1639,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:secret-menu-orders/hot_take"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/ranking"
     ],
     "created_at": "2026-12-03T04:40:53Z",
     "created_by": "routine:station-baseline",

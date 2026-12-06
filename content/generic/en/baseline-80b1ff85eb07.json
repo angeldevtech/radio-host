@@ -180,7 +180,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "My family chat sends a rose that says «good morning» every single day. I muted it two years ago. At lunch my auntie asked what I thought of Tuesday's. I said, «Stunning. Best one yet.» [pause] Tuesday wasn't a rose. Tuesday was a close-up of my uncle's toe, asking if it looked infected. Anyway. I'm on toe duty now.",
+    "text": "Right, confession. My flatmate went to Lisbon, so I let her room to a silent meditation weekend. She came home early with a bloke and went straight at it. Eight strangers on mats next door, under vow, unable to complain. [pause] One broke at minute forty to say «surely not». Another left us a one star review, and a third's asked if there's an evening session.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -193,8 +193,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:family-group-chat/confession"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/confession"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -401,7 +401,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "My delivery driver circled the block for twenty minutes. So I went out to help. Dressing gown, one slipper, waving a tea towel like a lighthouse. Finally he rings me. I said, «Are you lost?» He said, «No, I found you ages ago.» [pause] «I've been going round till whoever that is goes back inside.»",
+    "text": "Here is how our West Coast man impresses a date. He tossed his keys to a bloke in a red jacket. Very smooth. Bit of a wink. The bloke was her dad, dressed for his lodge dinner. [pause] Her dad kept the car. Says he'll return it when our man returns his daughter, and nobody's heard from either of them since Friday. Honestly? Dad's having the better weekend.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -414,8 +414,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:delivery-driver-circles/roast"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/roast"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -431,27 +431,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Ship going down? Big Door. It floats. Seats two. Cupholders."
+        "text": "Ex nearby? Get Shark Buzz. Underwear. Plays the two notes."
       },
       {
         "persona": "en_h1",
-        "text": "Finally. Jack coulda made it. That's all I ever asked for."
+        "text": "When?"
       },
       {
         "persona": "en_h2",
-        "text": "Customer review. Brianna, Tampa. «Plenty of room. My man got right on.»"
+        "text": "He gets within fifty feet. Dun dun."
       },
       {
         "persona": "en_h1",
-        "text": "See, that's love."
+        "text": "From the drawers?"
       },
       {
         "persona": "en_h2",
-        "text": "«Then he called his boys. Four dudes, a cooler and a speaker. I'm in the water.»"
+        "text": "Premium speeds up."
       },
       {
         "persona": "en_h1",
-        "text": "[pause] Man. Now I see why Rose didn't scoot over."
+        "text": "What if you like it when he get close?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Deluxe."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What deluxe do?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Just goes fast. No warning. Whole bar knows."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Fine print."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Battery dies, you're back together. Dun."
       }
     ],
     "targets": {
@@ -466,7 +486,7 @@
     "tags": [
       "format:fake_ad",
       "topic:cinema_tv",
-      "seed:titanic-door/call_in"
+      "seed:jaws-two-notes/fake_ad"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -727,35 +747,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Tres leches. Number one. Automatic. Got one in the fridge for my birthday."
+        "text": "Caller. Luis. Says whoever's birthday should pay the deposit."
       },
       {
         "persona": "en_h1",
-        "text": "Ain't no automatic. A cake that need three kinds of milk got problems."
+        "text": "On their own party? That's cruel, man."
       },
       {
         "persona": "en_h2",
-        "text": "Good problems."
+        "text": "He paid nine times."
       },
       {
         "persona": "en_h1",
-        "text": "Red velvet don't need nobody."
+        "text": "Nine birthdays?"
       },
       {
         "persona": "en_h2",
-        "text": "Red velvet's just red."
+        "text": "Nine friends. Same table."
       },
       {
         "persona": "en_h1",
-        "text": "[pause] Well. I gave yours a fair hearing."
+        "text": "Who got a birthday every month?"
       },
       {
         "persona": "en_h2",
-        "text": "Where's my cake."
+        "text": "All of 'em. Different ID."
       },
       {
         "persona": "en_h1",
-        "text": "Verdict's in, nephew. Automatic."
+        "text": "Hold up. Luis the only one real."
+      },
+      {
+        "persona": "en_h2",
+        "text": "And the bouncer wants his."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] What it say?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nothing. He been using mine."
       }
     ],
     "targets": {
@@ -769,8 +801,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:birthday-cake-flavors/hot_take"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/hot_take"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -881,27 +913,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Interview coming up? Interview Buddy. Little earpiece. Feeds you answers."
+        "text": "Unpaid trial shift? Hire Shift Stunt."
       },
       {
         "persona": "en_h3",
-        "text": "Shall we rank the features? Third: they ask your biggest weakness, it says «perfectionism.»"
+        "text": "Who's that?"
       },
       {
         "persona": "en_h2",
-        "text": "Second. Five years from now? «In your chair.»"
+        "text": "Man who does it for you. Wears your name tag."
       },
       {
         "persona": "en_h3",
-        "text": "And first: when you start to panic, a calm voice says, «You're doing great, love.»"
+        "text": "Is he any good?"
       },
       {
         "persona": "en_h2",
-        "text": "Whose voice is that?"
+        "text": "Too good."
       },
       {
         "persona": "en_h3",
-        "text": "It's my mum. We had a very small budget. [pause] She's now asking them if there's a canteen."
+        "text": "Oh. How good?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Got your job."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Right. Premium?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Gets your boss."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Gets him how?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Dinner. Saturday. He's your manager now. He says smile more."
       }
     ],
     "targets": {
@@ -915,8 +967,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:job-interview-classics/ranking"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/fake_ad"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",
@@ -1145,7 +1197,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "I'm calling it. The robots already won. Computer asked me to prove I'm human by finding traffic lights. Is the pole part of the light? That little yellow corner? Failed six times. Seventh time I let my smart fridge do it. First try, man. [pause] Now the fridge done changed my password and we ain't speaking.",
+    "text": "I'm calling it. Hookups need terms and conditions. Who's staying, who's cooking, what happens to the hoodie. Handed mine over Friday, thirty pages. She scrolled to the bottom in one second and hit accept. So I read her clause twenty-eight out loud. [pause] Man gets the left side of the bed and helps her mama move. I wrote it drunk. Mama got a piano.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1159,7 +1211,7 @@
     "tags": [
       "format:riff",
       "topic:tech_internet",
-      "seed:captcha-traffic-lights/hot_take"
+      "seed:terms-and-conditions/hot_take"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",

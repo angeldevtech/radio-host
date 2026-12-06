@@ -143,39 +143,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Streaming recap about to ruin you? Try Alibi Wrapped. It builds you a lovely fake one. Obscure jazz, an Icelandic trio, a poet."
+        "text": "Still sharing an account with your ex? Try Profile Poison."
       },
       {
         "persona": "en_h2",
-        "text": "Need that."
+        "text": "Mm."
       },
       {
         "persona": "en_h3",
-        "text": "Why, what's yours?"
+        "text": "It sneaks onto his profile at night and watches forty hours of Danish baking."
       },
       {
         "persona": "en_h2",
-        "text": "Can't."
+        "text": "Algorithm cooked."
       },
       {
         "persona": "en_h3",
-        "text": "Is it worse than the children's choir?"
+        "text": "Premium plays a documentary on foot fungus right before his date comes round."
       },
       {
         "persona": "en_h2",
-        "text": "Top song. Not music."
+        "text": "Deluxe."
       },
       {
         "persona": "en_h3",
-        "text": "Then what is it?"
+        "text": "Leaves a series finale on the last three minutes."
       },
       {
         "persona": "en_h2",
-        "text": "Your voice note. \"Sorry, can't make it.\" Eight hundred plays."
+        "text": "Evil."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] Right. Put me down for two of those alibis."
+        "text": "Side effect. He's got really into the baking."
+      },
+      {
+        "persona": "en_h2",
+        "text": "..."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] He's made me a lemon tart. Cancel it. I think we're back on."
       }
     ],
     "targets": {
@@ -189,8 +197,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:music-wrapped-embarrassment/fake_ad"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/fake_ad"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -281,47 +289,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Remember chain messages? Forward to ten."
+        "text": "Got stuff your new girl can't see? Vault Pal. Storage with a story."
       },
       {
         "persona": "en_h3",
-        "text": "My auntie still believes them. So we've built Auntie Buffer."
+        "text": "What kind of story?"
       },
       {
         "persona": "en_h2",
-        "text": "What's in it?"
+        "text": "We swear it's your nan's."
       },
       {
         "persona": "en_h3",
-        "text": "Ten pretend relatives. You forward to them, and they're all terribly grateful."
+        "text": "And the furry handcuffs?"
       },
       {
         "persona": "en_h2",
-        "text": "Names?"
+        "text": "Nan's."
       },
       {
         "persona": "en_h3",
-        "text": "Uncle Colin. Cousin Bev. A spare twin, for emergencies."
+        "text": "The life-size cardboard cutout of his ex?"
       },
       {
         "persona": "en_h2",
-        "text": "Bev reply?"
+        "text": "Nan loved her."
       },
       {
         "persona": "en_h3",
-        "text": "Bev's started sending them back."
+        "text": "Charming. Premium?"
       },
       {
         "persona": "en_h2",
-        "text": "Whoa."
+        "text": "A actual nan. Sits on the box. Cries if opened."
       },
       {
         "persona": "en_h3",
-        "text": "With a glittery rose. And it says if I don't forward Bev to ten people, I'll have bad luck till Easter."
+        "text": "And what's the small print?"
       },
       {
         "persona": "en_h2",
-        "text": "Subscribe again."
+        "text": "Nan's started bringing dates."
       }
     ],
     "targets": {
@@ -335,8 +343,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:family-group-chat/nostalgia"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/fake_ad"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -352,47 +360,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "\"Whatever\" is a perfectly good food order. It's an act of trust."
+        "text": "Breaking from a pub in Clapton. Last orders was eleven. It's four."
       },
       {
         "persona": "en_h1",
-        "text": "Then why you send the burrito back?"
+        "text": "Doors locked?"
       },
       {
         "persona": "en_h3",
-        "text": "I trusted you to guess better."
+        "text": "Bolted. Landlord's in a blanket."
       },
       {
         "persona": "en_h1",
-        "text": "Noodles."
+        "text": "Anybody get photographed?"
       },
       {
         "persona": "en_h3",
-        "text": "Noodles are a bit Tuesday."
+        "text": "A visiting West Coast gentleman, asleep under the dartboard."
       },
       {
         "persona": "en_h1",
-        "text": "It is Tuesday."
+        "text": "That's a serious allegation."
       },
       {
         "persona": "en_h3",
-        "text": "Exactly. Too much."
+        "text": "Posted by the man he used as his excuse."
       },
       {
         "persona": "en_h1",
-        "text": "Pizza."
+        "text": "I said I was helping Terry move."
       },
       {
         "persona": "en_h3",
-        "text": "Shouty."
+        "text": "Terry's behind the bar."
       },
       {
         "persona": "en_h1",
-        "text": "Girl, then I just won't get nothing. I'll sit here hungry with you."
+        "text": "See? Terry moved."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, lovely. That. Hungry together. That's what I fancied."
+        "text": "Terry's drawn a bullseye on your forehead and taken bets."
       }
     ],
     "targets": {
@@ -406,8 +414,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/hot_take"
+      "topic:adult_life",
+      "seed:pub-lock-in-group-chat/mock_news"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -423,47 +431,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Driver circling your house? Lap Tracker ranks every pass."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Lap three, he's reading door numbers."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Lap nine, he waving at your neighbor."
+        "text": "Selling a house that smells like my van? Meet Incense Alibi."
       },
       {
         "persona": "en_h2",
-        "text": "Neighbor waving back."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Lap twenty, there's a small parade."
+        "text": "Spray."
       },
       {
         "persona": "en_h1",
-        "text": "Lap thirty, they gave him a nickname on the block."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Fries?"
+        "text": "One can. Smells like a nice hippie lady just left."
       },
       {
         "persona": "en_h3",
-        "text": "Your fries have moved in with the family at number six."
+        "text": "And the premium?"
       },
       {
         "persona": "en_h1",
-        "text": "Premium let you go outside and join."
+        "text": "We send the hippie lady. She stands in the hall saying, «Oh, that's me, sorry.»"
       },
       {
         "persona": "en_h2",
-        "text": "Lap forty."
+        "text": "Deluxe."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She says it in every room, holding a lighter."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] You're in the passenger seat. Neither of you can find your house."
+        "text": "Side effects?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Buyers get real relaxed. Offers way over asking."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Way over."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] There's a couple on the carpet bidding against each other since Thursday."
       }
     ],
     "targets": {
@@ -477,8 +485,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:delivery-driver-circles/ranking"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/fake_ad"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -494,51 +502,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Line one. Still talking."
+        "text": "Late news. Stoned man at self-checkout. Weighing one banana."
       },
       {
         "persona": "en_h1",
-        "text": "Who is it?"
+        "text": "Honest citizen."
       },
       {
         "persona": "en_h2",
-        "text": "Don't know. Minute nine."
+        "text": "Machine asks is it organic."
       },
       {
         "persona": "en_h1",
-        "text": "Tell him we gotta get to the point."
+        "text": "Uh oh."
       },
       {
         "persona": "en_h2",
-        "text": "He said \"anyway.\""
+        "text": "He asks the banana."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. \"Anyway\" is a whole new chapter."
+        "text": "Banana got a right to privacy."
       },
       {
         "persona": "en_h2",
-        "text": "Got a cousin now."
+        "text": "Silence. He takes it personal."
       },
       {
         "persona": "en_h1",
-        "text": "Hang up, nephew."
+        "text": "What the attendant do?"
       },
       {
         "persona": "en_h2",
-        "text": "Can't. Fridge just opened."
+        "text": "Comes over. Age check."
       },
       {
         "persona": "en_h1",
-        "text": "Whose fridge?"
+        "text": "On a banana?"
       },
       {
         "persona": "en_h2",
-        "text": "Not his."
-      },
-      {
-        "persona": "en_h1",
-        "text": "[pause] Turn him all the way up."
+        "text": "Pressed approve. Banana's twenty-one."
       }
     ],
     "targets": {
@@ -552,8 +556,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:voice-note-length/call_in"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/mock_news"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -861,35 +865,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "This just in. Man's birthday cake still lit since March."
+        "text": "Breaking from a velvet rope. A bouncer done turned away his own dentist for sneakers."
       },
       {
         "persona": "en_h3",
-        "text": "Brought to you by Forever Flame, the candle that won't commit to a date."
+        "text": "Bold. Hasn't he got a filling due?"
       },
       {
         "persona": "en_h1",
-        "text": "Firefighters showed up."
+        "text": "Due Monday."
       },
       {
         "persona": "en_h3",
-        "text": "They sang."
+        "text": "So what happened Monday?"
       },
       {
         "persona": "en_h1",
-        "text": "Folks on his street moving their birthdays to it."
+        "text": "Dentist made him wear loafers to get in the chair."
       },
       {
         "persona": "en_h3",
-        "text": "He's turned forty-one twice off one wish."
+        "text": "No."
       },
       {
         "persona": "en_h1",
-        "text": "What he wish for, though?"
+        "text": "And a collared shirt. Said it's a upscale cleaning."
       },
       {
         "persona": "en_h3",
-        "text": "A candle that goes out. [pause] And Forever Flame doesn't do refunds."
+        "text": "Did he get numbed?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Dentist said you ain't on the list."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He drilled him raw over a pair of trainers? I've never wanted a man so badly."
       }
     ],
     "targets": {
@@ -903,8 +915,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/mock_news"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/mock_news"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -920,55 +932,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Cheat days. Ranked."
+        "text": "You did two scoops of pre-workout."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. This week had seven."
+        "text": "Gotta show up for leg day."
       },
       {
         "persona": "en_h2",
-        "text": "Sunday. Cake."
+        "text": "Then it showed up."
       },
       {
         "persona": "en_h1",
-        "text": "That's legal."
+        "text": "Nature called collect."
       },
       {
         "persona": "en_h2",
-        "text": "Monday. Leftover cake."
+        "text": "Trainer got the only key."
       },
       {
         "persona": "en_h1",
-        "text": "Allowed under cookout law."
+        "text": "Said finish the set first."
       },
       {
         "persona": "en_h2",
-        "text": "Wednesday. Lettuce."
+        "text": "You finished."
       },
       {
         "persona": "en_h1",
-        "text": "That ain't cheating."
+        "text": "Fastest ten reps of my life."
       },
       {
         "persona": "en_h2",
-        "text": "Dipped in cake."
+        "text": "Then you penguin walked to the door."
       },
       {
         "persona": "en_h1",
-        "text": "Now we getting somewhere. What's number one?"
+        "text": "That was a technique."
       },
       {
         "persona": "en_h2",
-        "text": "Friday. Had a salad."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Man, you cheated on the cheat day? Do the cake know?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] She saw."
+        "text": "[pause] Trainer filmed it. He sells it as a Monday class now."
       }
     ],
     "targets": {
@@ -982,8 +986,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cheat-day-to-cheat-week/ranking"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/roast"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1137,55 +1141,55 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Beto got a new satnav. Telenovela narrator."
+        "text": "Caller. Beto. Host went to bed. Locked the front door. Took the key."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, go on."
+        "text": "With him?"
       },
       {
         "persona": "en_h2",
-        "text": "\"Turn left. If you dare.\""
+        "text": "Under the pillow."
       },
       {
         "persona": "en_h3",
-        "text": "That's gorgeous."
+        "text": "How many are stuck?"
       },
       {
         "persona": "en_h2",
-        "text": "\"Your exit was never truly yours.\""
+        "text": "Fourteen. Since Saturday."
       },
       {
         "persona": "en_h3",
-        "text": "Did he cry?"
+        "text": "Haven't they tried a window?"
       },
       {
         "persona": "en_h2",
-        "text": "Pulled over."
+        "text": "Fourth floor."
       },
       {
         "persona": "en_h3",
-        "text": "I'd rank it above the sports commentator. Anything else?"
+        "text": "Right. What are they eating?"
       },
       {
         "persona": "en_h2",
-        "text": "\"The car behind you is your long-lost twin.\""
+        "text": "His meal prep."
       },
       {
         "persona": "en_h3",
-        "text": "Is it?"
+        "text": "He'll notice."
       },
       {
         "persona": "en_h2",
-        "text": "Beto braked."
+        "text": "He did. Came out. Ate. Went back."
       },
       {
         "persona": "en_h3",
-        "text": "And?"
+        "text": "[pause] And nobody's grabbed the key because?"
       },
       {
         "persona": "en_h2",
-        "text": "Now they share a deductible."
+        "text": "He sleeps naked."
       }
     ],
     "targets": {
@@ -1199,8 +1203,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:celebrity-gps-voice/ranking"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/call_in"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1563,43 +1567,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Middle seat? Armrest Attorney."
+        "text": "Hot take. Leaving a Houston after-hours, let the valet find your car."
       },
       {
         "persona": "en_h1",
-        "text": "He sit on your lap and file the paperwork."
+        "text": "I know my own whip."
       },
       {
         "persona": "en_h2",
-        "text": "Objection."
+        "text": "You hit the key. Four cars chirped."
       },
       {
         "persona": "en_h1",
-        "text": "Window man lean in, objection. Aisle man sneeze, objection."
+        "text": "I'm popular."
       },
       {
         "persona": "en_h2",
-        "text": "Premium."
+        "text": "Climbed in a minivan."
       },
       {
         "persona": "en_h1",
-        "text": "Premium he settle the case. You get the front half of both armrests."
+        "text": "Smelled nice."
       },
       {
         "persona": "en_h2",
-        "text": "Back half?"
+        "text": "Dentist asleep in it."
       },
       {
         "persona": "en_h1",
-        "text": "Back half go to the lawyer."
+        "text": "Gave me a free consult."
       },
       {
         "persona": "en_h2",
-        "text": "Fee?"
+        "text": "At six a.m."
       },
       {
         "persona": "en_h1",
-        "text": "Your pretzels, nephew. All of 'em, and the little cookie."
+        "text": "Said I been grinding my teeth. In Houston? Everybody out here grinding."
       }
     ],
     "targets": {
@@ -1613,8 +1617,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:middle-seat-armrest/fake_ad"
+      "topic:adult_life",
+      "seed:houston-afterhours-parking/hot_take"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1760,7 +1764,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Nina from Flagstaff, your boyfriend nods off on every road trip? Meet Passenger Pal, a lifelike doll who stays wide awake and says \"ooh, cows.\" Nina's been driving with him a week. Lovely company. Only now the boyfriend's sat in the back, bolt upright, red-eyed, shouting \"cows\" first every time. He's not slept since Tuesday. He's determined to be her favourite.",
+    "text": "Dreadful date? Book Exit Auntie. Fifteen minutes in, she rings in full hysterics: the boiler's exploded and the cat's eloped. If he offers to help, Premium Auntie turns up in her dressing gown and takes him home herself. Deluxe, she keeps him. [pause] We've lost nine dates this month and she's booked a couples' spa with number six.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1773,8 +1777,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:road-trip-first-asleep/call_in"
+      "topic:adult_life",
+      "seed:confession-fake-alarm/fake_ad"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1786,7 +1790,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Houston say he listen to everything except country. So we brought in the Genre Hound, a little dog that sniff your headphones. He sniffed Houston's. He howled. We pulled the history. Four hundred plays of one banjo song. Houston say it's research. Dog say it's a lifestyle. [pause] Houston ain't denied nothing. He just tipped his hat.",
+    "text": "Lost your whole crew at the festival and that thing you took just kicked in? Rent Tent Mama. She sit by the medic flag with water, wet wipes and no judgment. Premium, she holds your phone so you don't text your ex from the porta potty. Fine print, cuz. She already texted him. They got a weekend planned.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1800,7 +1804,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:everything-except/roast"
+      "seed:festival-survival/fake_ad"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1812,7 +1816,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Breaking. One song. Whole building. Mailman humming. Dog harmonizing. Elevator got the chorus. Man responsible finally pressed skip. Silence. Neighbors broke down his door. Demanded it back. He now playing it in shifts. Mrs. Ortiz does nights.",
+    "text": "Breaking. Man found in a white suit. Hotel fountain. Four a.m. Says he's shooting a video. No camera. No song. One shoe. Security asked who the girl is. He said the video girl. She said she's the night manager. Update. She's in the fountain too. [pause] Leaf blower's on.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1826,7 +1830,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:song-on-repeat-neighbors/mock_news"
+      "seed:two-thousands-music-videos/mock_news"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1838,7 +1842,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Right, small admission with a product attached. I sneaked my own song into a wedding queue and an auntie caught me. So I've made the Lanyard. It says \"DJ's assistant\", and nobody questions you. Except the auntie, who now thinks I work there. I've done nine weddings. I've got a golden anniversary in June. I still can't mix. I just nod very seriously at the laptop.",
+    "text": "Having a sob in the car after seeing his new girlfriend? Try Weep Tint. Windows go black the moment your lip wobbles. Premium plays loud drill, so passers-by assume you're hard. Deluxe wipes your nose, which nobody should have to. [pause] Fine print. From outside, black windows and a rocking car look like something else. People have started applauding.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1852,7 +1856,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/confession"
+      "seed:crying-in-the-car/fake_ad"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -1890,7 +1894,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Tomorrow Insurance. Two plans. Plan one. Landlord shows today. Costs your deposit. Plan two. Landlord never shows. Free snacks. I took two. Great plan. Snacks arrive tomorrow.",
+    "text": "Rental Rather. Plan one, studio, eight hundred, don't exist. Plan two, real room, real landlord, he sleep in it Sundays. Premium picks for you. I took the fake one. Paid the viewing fee. Viewed nothing. Best landlord I ever had. Never came over.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1903,8 +1907,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/would_you_rather"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/would_you_rather"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -2046,7 +2050,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "London's cat. Runs the flat. Knocks her tea. Knocks her phone. Looks at her. She apologizes. Went over Saturday. Cat looked at me. Looked at my drink. Long stare. Whoa. Respect. [pause] Knocked it over myself. Cat nodded.",
+    "text": "Hot take. Roommates who hear you should rate you. Honest feedback. Mine slid a note under the door. Seven out of ten. Strong open. Weak middle. So I asked him about the middle. Man pulled out a spreadsheet. [pause] Six months of data. Fridays are my best. He's been inviting people Fridays.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2059,8 +2063,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:pets-run-the-house/roast"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/hot_take"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -2072,7 +2076,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Terrence in Tacoma say he been singing \"hold me closer, Tony Danza\" since high school. Brother, we selling Lyric Lock-In. We teach your version to the whole family till it's official. Terrence bought deluxe. Every cousin sing it his way. And now I'm at the cookout saying \"tiny dancer,\" and they all looking at me like I need help.",
+    "text": "Newsflash. Man in Fontana found out the beat he been making love to for a whole year samples a song off a mattress store commercial. His girl knew. Never said nothing. Now every time it drop, she whisper «zero percent financing». Man can't perform without a coupon. [pause] Mattress store sent him a loyalty card.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2086,7 +2090,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:misheard-lyrics/call_in"
+      "seed:sample-surprise/mock_news"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",
@@ -2098,7 +2102,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Rental rules. Rather. Mow the lawn. Or fold towel swans. Swans. Folded one. Looked lonely. Folded nine. Family. Gave 'em names. Checkout day. Host says leave no trace. Can't. Denise just had a baby.",
+    "text": "London took the night bus home in a borrowed feather boa. Shedding. Whole top deck sneezing. Man proposed to her through a mouthful of pink. She said yes till Zone three. Got off at Zone four. Left him the boa. [pause] He wears it to work. He's in HR. People are asking.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2111,8 +2115,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:rental-house-rules/would_you_rather"
+      "topic:adult_life",
+      "seed:night-bus-sequin-commute/roast"
     ],
     "created_at": "2026-12-03T16:31:15Z",
     "created_by": "routine:station-baseline",

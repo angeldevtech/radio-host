@@ -60,7 +60,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "They gave me a choice. Banned for life from «Total Eclipse of the Heart», or I'm allowed the «turn around» bits only. I took the bits. So I sit in the corner telling strangers to turn around, very softly, and by the second chorus the whole pub's facing the wall. I've never been so obeyed.",
+    "text": "Confession from my waitressing days. I turned up so hungover I read the specials to table six with my eyes shut. «Today we've got a smashed avocado, a smashed me, and a bellini I can't look at.» Table six clapped. Gave me twenty quid and asked where I'd been. [pause] I'd been with them. That was the table I'd lost my bra to.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -73,8 +73,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:karaoke-ban/would_you_rather"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/confession"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -232,39 +232,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "«Excuse me, that's my jumper.» Never again, with Receipt Knit, a cardigan with the date you bought it stitched across the back."
+        "text": "«Morning! Just walking the dog!» Say it with confidence, with Alibi Hound, a borrowed spaniel for the morning after."
       },
       {
         "persona": "en_h1",
-        "text": "Hot take. Don't matter who bought it first. Matter who look better."
+        "text": "He come with a leash?"
       },
       {
         "persona": "en_h3",
-        "text": "And who looked better yesterday?"
+        "text": "And a tracksuit, so nobody clocks the sequins."
       },
       {
         "persona": "en_h1",
-        "text": "Me."
+        "text": "What if the dog don't know you?"
       },
       {
         "persona": "en_h3",
-        "text": "You had it on back to front."
+        "text": "Premium dog pretends. Looks at you like you've had him since school."
       },
       {
         "persona": "en_h1",
-        "text": "That's the remix."
+        "text": "Side effects."
       },
       {
         "persona": "en_h3",
-        "text": "Our deluxe model flashes when somebody copies you."
+        "text": "He takes you back to the last place he walked someone."
       },
       {
         "persona": "en_h1",
-        "text": "Mine been flashing all morning."
+        "text": "Oh, nah."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] Yes. Back to front really is better. I've turned mine round under the desk."
+        "text": "He's pulled me to your door. How many women have you been renting him to?"
       }
     ],
     "targets": {
@@ -278,8 +278,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:matching-outfits/hot_take"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/fake_ad"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -388,47 +388,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Grandma's freezer. Rather. Tub's soup. Or cookie tin's thread."
+        "text": "Game night. Two gummies. Monopoly."
       },
       {
         "persona": "en_h1",
-        "text": "Soup. I can wait on a soup."
+        "text": "Classic mistake."
       },
       {
         "persona": "en_h2",
-        "text": "Frozen solid."
+        "text": "Bought Park Place. Paid with a real fifty."
       },
       {
         "persona": "en_h1",
-        "text": "I got a spoon and a afternoon."
+        "text": "Who took it?"
       },
       {
         "persona": "en_h2",
-        "text": "Tin had a twenty."
+        "text": "Your cousin. Quick."
       },
       {
         "persona": "en_h1",
-        "text": "Hold up, you changing the deal."
+        "text": "What you get for it?"
       },
       {
         "persona": "en_h2",
-        "text": "Took it."
+        "text": "Hotel. Plastic. I slept on it."
       },
       {
         "persona": "en_h1",
-        "text": "From Grandma?"
+        "text": "Nephew, it's a inch long."
       },
       {
         "persona": "en_h2",
-        "text": "Bought real cookies. Filled the tin."
+        "text": "Felt roomy."
       },
       {
         "persona": "en_h1",
-        "text": "Aw. That's sweet, nephew."
+        "text": "And the next morning?"
       },
       {
         "persona": "en_h2",
-        "text": "She threw 'em out. Needed the tin."
+        "text": "[pause] Rent was due. He still sending me the invoices."
       }
     ],
     "targets": {
@@ -442,8 +442,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:ice-cream-tub-surprise/would_you_rather"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/nostalgia"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -459,47 +459,51 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Confession. I do my chores during build-ups."
+        "text": "Caller. Her new boyfriend's sent her a tour rider. For sleeping over."
       },
       {
         "persona": "en_h2",
-        "text": "Which."
+        "text": "Read it."
       },
       {
         "persona": "en_h3",
-        "text": "All the washing up, between the snare roll and the drop."
+        "text": "Blackout curtains. Two pillows, cold side. No questions before coffee."
       },
       {
         "persona": "en_h1",
-        "text": "Girl, how long are these builds?"
+        "text": "That's reasonable, girl."
       },
       {
         "persona": "en_h3",
-        "text": "There's a track on my phone that gives me eleven minutes."
+        "text": "Page two. A foot rub, minimum eight minutes."
       },
       {
         "persona": "en_h2",
-        "text": "Respect."
+        "text": "Signed it?"
       },
       {
         "persona": "en_h3",
-        "text": "Only I got ambitious. Started changing a lightbulb."
+        "text": "With amendments. Hers goes on for six pages."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. Where was you when it hit?"
+        "text": "What's the headline item?"
       },
       {
         "persona": "en_h3",
-        "text": "Top of the stepladder, bulb in hand."
+        "text": "He goes first. Her go. Nobody sleeps till she's had the encore."
       },
       {
         "persona": "en_h2",
-        "text": "Jumped."
+        "text": "Encore."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Man got it in him?"
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] Obviously. It's the drop. I'm not an animal."
+        "text": "She's just texted. He's brought in a lawyer. And a banana."
       }
     ],
     "targets": {
@@ -514,7 +518,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:waiting-for-the-drop/confession"
+      "seed:tour-rider-demands/call_in"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -745,7 +749,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "I've been asked to write our West Coast man's dating bio, honestly. «Enjoys long walks to the sofa. Will describe a barbecue for forty minutes. Seeking someone who hasn't heard it.» He read it, went very quiet, and added a photo. Not of himself. Just the grill. Annoyingly, it's the best picture he's got.",
+    "text": "I've found our West Coast man's secret storage unit, honestly. He told everyone it was old studio gear. I opened it. One velvet round bed, a mirror, a mini fridge and a framed photo of himself, signed, to himself. He says it's for reflection. [pause] There's a guest book. Every single entry's in his handwriting, and every one says he was fantastic.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -758,8 +762,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/roast"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/roast"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -837,40 +841,48 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h1",
+        "text": "Hot take, nephew. Locker room nudity is for dudes over sixty."
+      },
+      {
         "persona": "en_h2",
-        "text": "Rain hats. Ranked. Three, pizza box."
+        "text": "They earned it."
       },
       {
         "persona": "en_h1",
-        "text": "Soggy by the corner, nephew."
+        "text": "Mr. Henry blow-drying everything but his head."
       },
       {
         "persona": "en_h2",
-        "text": "Two. Grocery bag."
+        "text": "Thorough."
       },
       {
         "persona": "en_h1",
-        "text": "Handles round your ears. Classic."
+        "text": "He used my towel."
       },
       {
         "persona": "en_h2",
-        "text": "One. Tall dude."
+        "text": "Which part."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, nah. A tall dude ain't a hat."
+        "text": "Don't ask which part."
       },
       {
         "persona": "en_h2",
-        "text": "Stand close."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "And what the tall dude think about this?"
+        "text": "He folded it and handed it back warm."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Charging by the inch."
+        "text": "Courtesy."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Then I used it on my face. I been seeing things different since."
       }
     ],
     "targets": {
@@ -884,8 +896,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:sudden-downpour/ranking"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/hot_take"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1130,7 +1142,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Hot take. «Play something good» is a great request. Tested it. DJ looked hurt. Played his own track. Four minutes. Staring at me. So I nod. He restarts it. I nod harder. Hour three. Can't leave. He's got a remix.",
+    "text": "Oh-nine. Everybody tuned. Me too. Broke up on voicemail. Full tune. «It's not you-ou-ou.» She played it at a party. Slapped. People asked for the file. Now it's her ringtone. New man dances to it. [pause] I want royalties.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1144,7 +1156,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:dj-request-hell/hot_take"
+      "seed:auto-tune-debate/nostalgia"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1278,47 +1290,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "«Oh. Again. Okay.»"
+        "text": "Brunch shifts. Twenty nineteen. Came in still drunk."
       },
       {
         "persona": "en_h1",
-        "text": "That's Soft Sigh, the alarm that don't ring. It just get disappointed."
+        "text": "Wearing what?"
       },
       {
         "persona": "en_h2",
-        "text": "Alarm two."
+        "text": "Last night's chain. One shoe from somebody."
       },
       {
         "persona": "en_h1",
-        "text": "He say, «No, it's fine. I'll wait.»"
+        "text": "You serve anybody?"
       },
       {
         "persona": "en_h2",
-        "text": "Seven."
+        "text": "Eggs. To the girl from the shoe."
       },
       {
         "persona": "en_h1",
-        "text": "Packing a tiny suitcase."
+        "text": "Uh oh. She recognize it?"
       },
       {
         "persona": "en_h2",
-        "text": "Fine print."
+        "text": "Wearing the other one."
       },
       {
         "persona": "en_h1",
-        "text": "You gon' start apologizing to your clock in your sleep."
+        "text": "What she order?"
       },
       {
         "persona": "en_h2",
-        "text": "Did."
+        "text": "Her shoe. Side of dignity."
       },
       {
         "persona": "en_h1",
-        "text": "What he say, nephew?"
+        "text": "You comp it?"
       },
       {
         "persona": "en_h2",
-        "text": "[pause] «We'll talk later.»"
+        "text": "[pause] Manager did. Then asked for his hat back."
       }
     ],
     "targets": {
@@ -1332,8 +1344,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:seven-alarms/fake_ad"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/nostalgia"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1434,39 +1446,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Caller say her neighbor been drilling every Sunday since January."
+        "text": "This dude got platinum at the dispensary."
       },
       {
         "persona": "en_h2",
-        "text": "Building."
+        "text": "Earned."
       },
       {
         "persona": "en_h1",
-        "text": "She went over to look."
+        "text": "They named a strain after you."
       },
       {
         "persona": "en_h2",
-        "text": "And."
+        "text": "Legacy."
       },
       {
         "persona": "en_h1",
-        "text": "One picture frame. Fifty-one holes."
+        "text": "It's called Couch. Effects, you don't call your mama back."
       },
       {
         "persona": "en_h2",
-        "text": "Help him."
+        "text": "Accurate."
       },
       {
         "persona": "en_h1",
-        "text": "She did. Brought a level. Hung it first try."
+        "text": "Your girl bought a gram, and the budtender asked how you doing."
       },
       {
         "persona": "en_h2",
-        "text": "Quiet now."
+        "text": "Family."
       },
       {
         "persona": "en_h1",
-        "text": "Nah. He was so happy he bought two more frames. Now she over there every Sunday at seven with the drill, and her whole building calling us."
+        "text": "Then he asked about your rash."
+      },
+      {
+        "persona": "en_h2",
+        "text": "..."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Man, what are you telling them people at the counter?"
       }
     ],
     "targets": {
@@ -1480,8 +1500,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:neighbor-renovation-sunday/call_in"
+      "topic:adult_life",
+      "seed:dispensary-loyalty-birthday/roast"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1560,7 +1580,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Lyrics I had wrong, ranked. Three, «Lorraine is gone». I felt bad for Lorraine for years. Two, «there's a bathroom on the right», off Creedence. Useful. And number one, Pat Benatar, «hit me with your pet shark». I got so fond of it, cuz, I bought one. Little bitty dude. Ain't hit me once. I'm starting to take it personal.",
+    "text": "I'ma come clean. I been a one hit wonder in the bedroom since twenty sixteen. One move. Went platinum that summer. Every lady since, same move, same order, and I hum the intro. Last one said, «Is that the Macarena?» I said it's got hand motions. [pause] She did 'em with me, nephew. All four. That's wife behavior.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1574,7 +1594,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:misheard-lyrics/ranking"
+      "seed:one-hit-wonders/confession"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1590,39 +1610,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Would you rather have the aux for life but only one song, or never touch it again and own the volume knob?"
+        "text": "Would you rather the sex playlist jumps to a funeral home advert, or to your own voice note?"
       },
       {
         "persona": "en_h1",
-        "text": "Knob, girl. All day."
+        "text": "What the note say?"
       },
       {
         "persona": "en_h3",
-        "text": "Really? No songs at all?"
+        "text": "You, rehearsing. «Hey girl. Hey, girl. Heeey.»"
       },
       {
         "persona": "en_h1",
-        "text": "You pick whatever you like. I decide did it happen."
+        "text": "Ad. Gimme the ad."
       },
       {
         "persona": "en_h3",
-        "text": "That's properly sinister."
+        "text": "«Pre-plan your final resting place.»"
       },
       {
         "persona": "en_h1",
-        "text": "Your favorite part coming up."
+        "text": "At the worst possible time."
       },
       {
         "persona": "en_h3",
-        "text": "Don't you dare."
+        "text": "At the best. She pulls the duvet up and starts asking about prices."
       },
       {
         "persona": "en_h1",
-        "text": "[whispers] Volume two."
+        "text": "Aight, the note, then."
       },
       {
         "persona": "en_h3",
-        "text": "Right, I'll take my one song. It's «Happy Birthday», and every time you touch that knob, forty strangers turn round and look at you."
+        "text": "Take three's you asking yourself if she's out your league."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And what I say back?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "«Absolutely, nephew.» She heard it and agreed."
       }
     ],
     "targets": {
@@ -1636,8 +1664,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:aux-cord-control/would_you_rather"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/would_you_rather"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1653,43 +1681,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Caller wanna know. One password forever, but it's printed on your shirt, or a new one every morning?"
+        "text": "Caller wanna know. Ex still got a key and let herself in. Do she get breakfast?"
       },
       {
         "persona": "en_h3",
-        "text": "New one. I'm not wearing my secrets to the shops."
+        "text": "Did she ask nicely?"
       },
       {
         "persona": "en_h2",
-        "text": "Shirt."
+        "text": "Eggs."
       },
       {
         "persona": "en_h1",
-        "text": "And what's on it, nephew?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "«Password one.»"
+        "text": "Hold on. The new girl's there too."
       },
       {
         "persona": "en_h3",
-        "text": "Is that it?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Capital P."
+        "text": "Oh, dear. Where?"
       },
       {
         "persona": "en_h1",
-        "text": "Anybody tried it?"
-      },
-      {
-        "persona": "en_h3",
-        "text": "Surely someone's had your whole bank by now."
+        "text": "In the kitchen. Wearing the ex's old robe."
       },
       {
         "persona": "en_h2",
-        "text": "One guy. Read it. Said too obvious. Walked off."
+        "text": "Eggs for two."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And what's the caller doing?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Hiding in the shower."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Smart."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Update. Them two getting along. They just changed the locks."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] With him in the shower, and neither of them gave him a key?"
       }
     ],
     "targets": {
@@ -1703,8 +1739,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:new-password-rules/would_you_rather"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/call_in"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -1884,43 +1920,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Confession. When elevator talk get good, I hit every button."
+        "text": "Confession. Got out the gym shower and grabbed a robe off the hook."
       },
       {
         "persona": "en_h2",
-        "text": "Whoa."
+        "text": "Yours."
       },
       {
         "persona": "en_h1",
-        "text": "Dude was mid-story, man. A raccoon had got in his hot tub."
+        "text": "It had a monogram. I thought, they upgraded the membership."
       },
       {
         "persona": "en_h2",
-        "text": "Floors."
+        "text": "Whose."
       },
       {
         "persona": "en_h1",
-        "text": "Thirty-one. He got off at twenty-nine."
+        "text": "Big dude named Francois. Standing right there. Wearing nothing and a opinion."
       },
       {
         "persona": "en_h2",
-        "text": "Ending."
+        "text": "Gave it back."
       },
       {
         "persona": "en_h1",
-        "text": "Never heard it. Been riding that elevator since Monday looking for him."
+        "text": "Tried. He said keep it, it's touched too much now."
       },
       {
         "persona": "en_h2",
-        "text": "Saw him. Lobby."
+        "text": "Cold."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. He finish it for you?"
+        "text": "He took mine."
       },
       {
         "persona": "en_h2",
-        "text": "Only tells it going up."
+        "text": "Yours say what."
+      },
+      {
+        "persona": "en_h1",
+        "text": "«World's Okayest Lover». Man wore it out to the parking lot with pride."
       }
     ],
     "targets": {
@@ -1934,8 +1974,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:elevator-small-talk/confession"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/confession"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -2362,39 +2402,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Remember sitting on that wooden board across the barber chair?"
+        "text": "This man left his office lanyard on at the strip club."
       },
       {
         "persona": "en_h2",
-        "text": "Booster."
+        "text": "Habit."
       },
       {
         "persona": "en_h1",
-        "text": "My daddy told the man just a little off the top. Man took everything but my ears."
+        "text": "Dancer read it out loud. «Senior Compliance Officer.»"
       },
       {
         "persona": "en_h2",
-        "text": "Pictures."
+        "text": "Proud."
       },
       {
         "persona": "en_h1",
-        "text": "School picture day. I looked like a thumb with a collar."
+        "text": "Then she asked about her pension."
       },
       {
         "persona": "en_h2",
-        "text": "Now."
+        "text": "Helped."
       },
       {
         "persona": "en_h1",
-        "text": "Now I hold two fingers real close and watch that barber the whole haircut."
+        "text": "For three songs. You was drawing a chart on a napkin."
       },
       {
         "persona": "en_h2",
-        "text": "Board."
+        "text": "Compound interest."
       },
       {
         "persona": "en_h1",
-        "text": "[pause] I bring it. Gives me the height to argue."
+        "text": "And your tip was a spreadsheet."
+      },
+      {
+        "persona": "en_h2",
+        "text": "She opened an account. I get one percent."
       }
     ],
     "targets": {
@@ -2408,8 +2452,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:just-a-little-off-the-top/nostalgia"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/roast"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",
@@ -2518,39 +2562,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Ranking people in the security queue. Third, the man who starts undressing in the car park."
+        "text": "Gym dilemma. Your leggings split in squat class, or your top stays on and your bra goes flying?"
       },
       {
         "persona": "en_h1",
-        "text": "He prepared."
+        "text": "Leggings. I'll back into a wall."
       },
       {
         "persona": "en_h3",
-        "text": "Second, whoever packed the laptop right at the bottom, under a ski boot."
+        "text": "The wall's a mirror."
       },
       {
         "persona": "en_h1",
-        "text": "Who got number one?"
+        "text": "Aight, the bra."
       },
       {
         "persona": "en_h3",
-        "text": "The woman who's done, shoes on, smiling, and then her bag goes back through."
+        "text": "It lands on the instructor's microphone."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, nah. Why it go back?"
+        "text": "Wait, you got a bra in mind real specific."
       },
       {
         "persona": "en_h3",
-        "text": "A solid block of cheese, as long as my arm."
+        "text": "Black. Thirty-four C. He still wears the headset with it on."
       },
       {
         "persona": "en_h1",
-        "text": "They take it off her?"
+        "text": "Girl, did you get it back?"
       },
       {
         "persona": "en_h3",
-        "text": "Most of it came back. The officer turned up with crackers."
+        "text": "[pause] I've had two classes of custody. He's fighting me for weekends."
       }
     ],
     "targets": {
@@ -2564,8 +2608,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:airport-security/ranking"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/would_you_rather"
     ],
     "created_at": "2026-12-03T21:24:26Z",
     "created_by": "routine:station-baseline",

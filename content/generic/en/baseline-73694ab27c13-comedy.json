@@ -9,47 +9,55 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Gail. Modesto. Lending us a mascot."
+        "text": "Caller. Gail. Air mattress. Second night with him."
       },
       {
         "persona": "en_h1",
-        "text": "What kinda mascot?"
+        "text": "How it hold up?"
       },
       {
         "persona": "en_h2",
-        "text": "Tortoise."
+        "text": "Burst. Mid."
       },
       {
         "persona": "en_h1",
-        "text": "He on the way?"
+        "text": "Mid what?"
       },
       {
         "persona": "en_h2",
-        "text": "Left Tuesday."
+        "text": "Mid."
       },
       {
         "persona": "en_h1",
-        "text": "How far Gail stay?"
+        "text": "Uh oh. Where he land?"
       },
       {
         "persona": "en_h2",
-        "text": "Ten minutes. Driving."
+        "text": "Floor. Tailbone."
       },
       {
         "persona": "en_h1",
-        "text": "Tell her we sending a car, nephew."
+        "text": "Aw, man. She drive him to emergency?"
       },
       {
         "persona": "en_h2",
-        "text": "Sent one."
+        "text": "Nurse asked how."
       },
       {
         "persona": "en_h1",
-        "text": "So where that car at?"
+        "text": "What he say?"
       },
       {
         "persona": "en_h2",
-        "text": "[pause] He passed it."
+        "text": "Camping."
+      },
+      {
+        "persona": "en_h1",
+        "text": "In a studio apartment?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nurse wrote «enthusiastic camping». Gail asked for a copy. It's framed."
       }
     ],
     "targets": {
@@ -63,8 +71,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:booth-mascot/call_in"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/call_in"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -285,43 +293,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Hot take. Extra screw's a gift."
+        "text": "Hot take. Subletting your roomie's bed is hustle."
       },
       {
         "persona": "en_h3",
-        "text": "It's a warning. Somewhere there's a hole."
+        "text": "With him in it?"
       },
       {
         "persona": "en_h2",
-        "text": "Gift."
+        "text": "Premium listing."
       },
       {
         "persona": "en_h3",
-        "text": "Then why does my chair lean when I breathe?"
+        "text": "A couple from Dublin climbed in at one in the morning."
       },
       {
         "persona": "en_h2",
-        "text": "Personality."
+        "text": "Five stars."
       },
       {
         "persona": "en_h3",
-        "text": "Right, I'm posting mine back to the factory."
+        "text": "Did he get a say?"
       },
       {
         "persona": "en_h2",
-        "text": "Did that."
+        "text": "Got a cut."
       },
       {
         "persona": "en_h3",
-        "text": "And what happened?"
+        "text": "How much?"
       },
       {
         "persona": "en_h2",
-        "text": "Sent two."
+        "text": "Ten dollars."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] Oh, they're escalating."
+        "text": "[pause] You sold a man's sleep for a tenner, and he's just asked if they're coming back."
       }
     ],
     "targets": {
@@ -335,8 +343,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:flat-pack-furniture/hot_take"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/hot_take"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -951,39 +959,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "We're on day two hundred of Sunil's cheat day, live from Leeds."
+        "text": "Walk of shame disguises, ranked. Third, a takeaway coffee, so it looks like you popped out."
       },
       {
         "persona": "en_h1",
-        "text": "That ain't a day. That's a lease."
+        "text": "In stilettos."
       },
       {
         "persona": "en_h3",
-        "text": "Last night he felt guilty and went looking for his diet plan."
+        "text": "Second, running kit out of his drawer."
       },
       {
         "persona": "en_h1",
-        "text": "He find it?"
+        "text": "That man don't run."
       },
       {
         "persona": "en_h3",
-        "text": "On the fridge, under a takeaway menu."
+        "text": "Tags still on. First, a hi vis vest and a clipboard."
       },
       {
         "persona": "en_h1",
-        "text": "Is it mad?"
+        "text": "Nobody questions a clipboard."
       },
       {
         "persona": "en_h3",
-        "text": "He says it's gone a bit yellow and won't look at him."
+        "text": "Three neighbours stopped me to sign."
       },
       {
         "persona": "en_h1",
-        "text": "Tell him get it some flowers."
+        "text": "Sign what?"
       },
       {
         "persona": "en_h3",
-        "text": "He did. Cauliflower. It's a start."
+        "text": "No idea. I've got forty-two signatures and one monthly direct debit."
       }
     ],
     "targets": {
@@ -997,8 +1005,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cheat-day-to-cheat-week/call_in"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/ranking"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -1014,39 +1022,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "«Made by Pearl.» Pop that on your potato salad, in lovely wobbly handwriting. That's Auntie Sticker."
+        "text": "Your ex gave back your spare key in a gift bag."
       },
       {
         "persona": "en_h1",
-        "text": "That's criminal."
+        "text": "Tissue paper. Classy woman."
       },
       {
         "persona": "en_h3",
-        "text": "I tried it on mine. Peas, raisins, mint sauce."
+        "text": "Then asked if the breakup cancels the rooftop pool."
       },
       {
         "persona": "en_h1",
-        "text": "Girl, they gonna chase you out the yard."
+        "text": "Pool's a separate department."
       },
       {
         "persona": "en_h3",
-        "text": "They had seconds. It said Pearl."
+        "text": "She's up there every Sunday. You make her a sandwich."
       },
       {
         "persona": "en_h1",
-        "text": "Who Pearl?"
+        "text": "Man gotta eat. Woman too."
       },
       {
         "persona": "en_h3",
-        "text": "There's no Pearl."
+        "text": "You warm her towel. You bought a second inflatable swan."
       },
       {
         "persona": "en_h1",
-        "text": "Then who that over there taking bows?"
+        "text": "She's a guest."
       },
       {
         "persona": "en_h3",
-        "text": "Some woman. She's got my serving spoon."
+        "text": "She brought her new man, and you cut him a key."
       }
     ],
     "targets": {
@@ -1060,8 +1068,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cookout-potato-salad/fake_ad"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/roast"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -1643,60 +1651,46 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "I used to carry my PlayStation memory card to Jamie's house in a clean sock, like an heirloom."
+        "text": "Hot take. The best cheat code is one that gets you out of a booty call."
       },
       {
         "persona": "en_h1",
-        "text": "Eight megabytes. That was your whole childhood."
+        "text": "Ain't no code for that."
       },
       {
         "persona": "en_h3",
-        "text": "He saved over it."
+        "text": "Up, up, left, helicopter on his balcony."
       },
       {
         "persona": "en_h1",
-        "text": "Ooh."
+        "text": "You'd take a chopper off some man's flat at six?"
       },
       {
         "persona": "en_h3",
-        "text": "I haven't brought it up."
+        "text": "In my knickers, happily."
       },
       {
         "persona": "en_h1",
-        "text": "That's grown of you."
+        "text": "I only ever used the tank code. On repo men."
       },
       {
         "persona": "en_h3",
-        "text": "He got married in June and asked me to say a few words."
+        "text": "And your code for actual money?"
       },
       {
         "persona": "en_h1",
-        "text": "What you say?"
+        "text": "Up, down, left, right, call cousin Ray."
       },
       {
         "persona": "en_h3",
-        "text": "«Jamie's a man who really knows how to start over.»"
-      },
-      {
-        "persona": "en_h1",
-        "text": "Girl, that ain't a toast. That's a lawsuit."
+        "text": "[pause] Ray's blocked you, love. They patched it."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "The official PlayStation 2 memory card holds eight megabytes.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/PlayStation_2_accessories"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1704,7 +1698,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:blowing-into-the-cartridge/nostalgia"
+      "seed:gta-cheat-codes/hot_take"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -1954,7 +1948,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "I done ranked what my London co-host mean by «whatever» when we ordering. Third, anything but what you just said. Second, whatever's on your plate, in about ten minutes. And number one, noodles from one particular spot that closed in twenty nineteen. Y'all, I asked her was she sure, and she said «honestly, whatever». So I'm calling you from the sidewalk, asking the landlord could he reopen it.",
+    "text": "I gotta own up. Two gummies, nature documentary. Meerkat's on lookout. I'm like, he knows something. Twenty minutes later whole house is in the dark staring at the front door, me, my girl, the pizza dude. We held that watch till sunrise. [pause] Pizza dude got a sunburn on one side and won't clock out. He's head lookout now.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1967,8 +1961,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/ranking"
+      "topic:adult_life",
+      "seed:edible-movie-plot/confession"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -2006,7 +2000,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Kelly in Bakersfield has rung to report our West Coast man, who dozed off at her barbecue on Sunday at two. He woke at eight, looked up at the stars, asked who turned the sun off, and said turn it back on, he hadn't had a hot dog. Nobody wanted to upset him. So three grown adults held torches over a bun, and a fourth did birdsong.",
+    "text": "Kelly in Bakersfield rang, mid shift, from under table nine. She's so hungover she's been taking orders from the floor. A regular's just got down there with her. They've shared a hash brown and a very long cry about their exes. [pause] He's left a forty percent tip and a hickey, and she's asking if that goes in the tip pool.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2019,8 +2013,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:sunday-nap-confusion/roast"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/call_in"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",
@@ -2032,7 +2026,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "My ways of surviving a restaurant birthday song, ranked. Third, under the table. Second, the loo. And first, join the waiters. I borrowed an apron, clapped louder than anyone at my own birthday, and nobody had a clue. Flawless. Only the manager's put me on the rota, and I've now sung to nine strangers and been shouted at about table four.",
+    "text": "Breaking, from my own bedroom. Mid shag, one calf seizes. Woman lands on the carpet making noises her partner takes as a compliment. She yells «Drawer!» He opens the wrong drawer. The drawer. Out comes the entire collection, including a charger shaped like a swan. He sits there asking how much things were. [pause] The calf's still locked, and he's got the swan on.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2045,8 +2039,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/ranking"
+      "topic:adult_life",
+      "seed:finish-line-cramp/mock_news"
     ],
     "created_at": "2026-12-03T21:03:18Z",
     "created_by": "routine:station-baseline",

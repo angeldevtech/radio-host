@@ -9,35 +9,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "So I got a candle for Secret Santa. Twenty-dollar limit. I'm not complaining. I'm just… noting it."
+        "text": "Hot take. Sending yourself a drink is self care, and I won't hear otherwise."
       },
       {
         "persona": "en_h2",
-        "text": "That was me. Fresh candle."
+        "text": "Pricey care."
       },
       {
         "persona": "en_h3",
-        "text": "The label says «Generic Holiday Scent»."
+        "text": "I sent myself a champagne and a little note."
       },
       {
         "persona": "en_h2",
-        "text": "Yeah. They make it for when you don't know somebody."
+        "text": "Saying."
       },
       {
         "persona": "en_h3",
-        "text": "We've worked together for a year."
+        "text": "«You looked incredible walking to the loo.»"
       },
       {
         "persona": "en_h2",
-        "text": "Comes in three: Coworker, Neighbor, Mailman."
+        "text": "..."
       },
       {
         "persona": "en_h3",
-        "text": "Which one did I get?"
+        "text": "Then the barman read it to the whole queue."
       },
       {
         "persona": "en_h2",
-        "text": "Mailman."
+        "text": "Cold."
+      },
+      {
+        "persona": "en_h3",
+        "text": "With my handwriting held up next to my signature on the tab."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Busted."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] Yes, and a man in the queue agreed with the note, so who's laughing, in his Uber?"
       }
     ],
     "targets": {
@@ -51,8 +63,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:secret-santa-candle/fake_ad"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/hot_take"
     ],
     "created_at": "2026-12-03T03:25:54Z",
     "created_by": "routine:station-baseline",
@@ -190,35 +202,55 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Voicemail. Tasha, Sacramento. Wants to know the worst famous roommate."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Honestly? A celebrity chef. You'd make toast and someone would just shout «it's raw» at you."
+        "text": "Caller. Vegas. Wants her morning ranked."
       },
       {
         "persona": "en_h1",
-        "text": "Nah. A DJ. Testing drops at three in the morning. Every drop, you fall out the bed."
+        "text": "Aight, what she woke up with?"
       },
       {
         "persona": "en_h2",
-        "text": "Tasha says she already lives with one."
+        "text": "Resort fee. Face tattoo. Man named Dwight."
       },
       {
         "persona": "en_h3",
-        "text": "Who?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Her cat. Two million followers."
+        "text": "Oh, babes. Rank it. Third?"
       },
       {
         "persona": "en_h1",
-        "text": "That cat got more followers than this whole booth."
+        "text": "The fee. Fee you can fight."
       },
       {
         "persona": "en_h3",
-        "text": "And I bet it doesn't pay rent."
+        "text": "Second, the tattoo. That's makeup and a fringe."
+      },
+      {
+        "persona": "en_h1",
+        "text": "And number one?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Dwight. Dwight's still there."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Eating."
+      },
+      {
+        "persona": "en_h1",
+        "text": "What he eating, nephew?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Her wedding cake."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] Whose wedding?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Hers. Check the photos."
       }
     ],
     "targets": {
@@ -232,8 +264,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:celebrity-roommate/call_in"
+      "topic:adult_life",
+      "seed:las-vegas-resort-fee-morning/ranking"
     ],
     "created_at": "2026-12-03T03:25:54Z",
     "created_by": "routine:station-baseline",
@@ -359,27 +391,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Real talk. She was late this morning. I saw her coming across the parking lot doing the Naruto run."
+        "text": "Real talk. She got turned down by a man Saturday and went full Vegeta."
       },
       {
         "persona": "en_h3",
-        "text": "I was not. I was… carrying something."
+        "text": "I was testing him."
       },
       {
         "persona": "en_h1",
-        "text": "Arms straight back. Head down. Like a ninja late for the bus."
+        "text": "Arms folded. In the rain. «You have no idea what you passed on.»"
       },
       {
         "persona": "en_h3",
-        "text": "It's aerodynamic, actually."
+        "text": "He hadn't."
       },
       {
         "persona": "en_h1",
-        "text": "You were holding a croissant."
+        "text": "Powered up in the taxi line."
       },
       {
         "persona": "en_h3",
-        "text": "And it arrived perfectly safe. Which is more than your knees would."
+        "text": "I did a small scream, honestly."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Driver canceled. Then you texted the man «this ain't even my final form»."
+      },
+      {
+        "persona": "en_h3",
+        "text": "And what did he say?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Asked to see it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Well, he has. Twice. It's mainly a thong and a dressing gown."
       }
     ],
     "targets": {
@@ -394,7 +442,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:naruto-run-when-late/roast"
+      "seed:vegeta-energy/roast"
     ],
     "created_at": "2026-12-03T03:25:54Z",
     "created_by": "routine:station-baseline",
@@ -1069,7 +1117,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "It's two in the morning. Your ex just texted «hey». You got two choices. Answer it yourself and ruin your whole week. Or let Hey Blocker handle it. Hey Blocker replies «new phone, who dis» and blocks the number. Side effects may include peace of mind and missing some drama you were low-key looking forward to. Hey Blocker. Let it ride.",
+    "text": "Hot take, cuz. A man should be able to dispute bottle service on grounds he was handsome at the time. That wasn't me spending. That was lighting. I explained it to the bank lady. She asked to see the lighting. [pause] We back at the club now, she got the second bottle on her card, and she asking me for the fraud number.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1082,8 +1130,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:ex-texts-hey/would_you_rather"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/hot_take"
     ],
     "created_at": "2026-12-03T03:25:54Z",
     "created_by": "routine:station-baseline",
@@ -1150,35 +1198,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Saw Drake at the gas station."
+        "text": "Caller. Nia. Collecting the table deposit."
       },
       {
         "persona": "en_h3",
-        "text": "You did not."
+        "text": "Brave. How many have paid?"
       },
       {
         "persona": "en_h2",
-        "text": "Took a picture."
+        "text": "Her. Twice."
       },
       {
         "persona": "en_h3",
-        "text": "Show me. [pause] That's a man in a Raptors hoodie."
+        "text": "And the birthday girl?"
       },
       {
         "persona": "en_h2",
-        "text": "Yeah."
+        "text": "Asking why it's not a bigger table."
       },
       {
         "persona": "en_h3",
-        "text": "Fine. I'll confess. I once asked a waiter for an autograph because I thought he was Harry Styles."
+        "text": "Charming. What about the rest?"
       },
       {
         "persona": "en_h2",
-        "text": "He sign it?"
+        "text": "One sent a voice note crying. From Cancún."
       },
       {
         "persona": "en_h3",
-        "text": "He signed the bill. I still paid it."
+        "text": "Oh, that's got to be a refund."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Nia spent it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "On what?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] A table for one. Same club. Same night."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[sighs] Right next to them? Nia, I think I fancy you."
       }
     ],
     "targets": {
@@ -1192,8 +1256,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/confession"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/call_in"
     ],
     "created_at": "2026-12-03T03:25:54Z",
     "created_by": "routine:station-baseline",
