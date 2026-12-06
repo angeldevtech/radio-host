@@ -1,10 +1,10 @@
-# en_h2
+# en_h2 · Astro
 
 ## Identity
 
 - Persona `en_h2`
 - Station `en` (en-US)
-- Alias (pendiente)
+- Alias Astro
 - Role Houston side host and low-end specialist
 - Private writing reference — Travis Scott's public interviews and occasional performance ad-libs.
 

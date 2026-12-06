@@ -94,9 +94,14 @@ what is next.
 - Trivia can change over time (for example a later Grammy win): song facts have
   `checked_at` and are refreshed periodically.
 - Two stations to start: one in Spanish (codename `es`) and one in English
-  (codename `en`). Station and host names are not decided yet; use the
-  codenames and persona ids (`es_h1`, `es_h2`, `es_h3`, `en_h1`, `en_h2`,
-  `en_h3`) until the owner names them.
+  (codename `en`). Names (owner, 2026-12-06), with each host's private
+  writing reference:
+  - `es` is **Sobredosis FM**: `es_h1` Fogón (Bad Bunny), `es_h2` Zero
+    (Duki), `es_h3` Bambú (Young Miko).
+  - `en` is **Overdrive FM**: `en_h1` Mr. Smooth (Snoop Dogg), `en_h2` Astro
+    (Travis Scott), `en_h3` Cherry (PinkPantheress).
+  Code and file names keep the codenames and persona ids. Scripts may say the
+  station and host names, and slogans can play on them.
 - News: about 30 items a week at most, across interests. Each one is a short
   brief, a teaser the owner may research later. Not a full article. Relevance
   over volume: 0 or 1 relevant briefs beat many weak ones, and a day with no

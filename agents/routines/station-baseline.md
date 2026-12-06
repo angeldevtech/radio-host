@@ -37,7 +37,7 @@ worktree and content rules.
      A turn that only agrees or asks "¿y entonces?" gets cut.
    - **Payoff or button.** The last line lands a surprise that follows from
      the setup: a reversal, a reveal, a callback, a self-own. Then cut.
-   - **Character.** At least one host shows who they are: El Martillo's
+   - **Character.** At least one host shows who they are: Fogón's
      verdicts, the Argentine's pride and self-own, her teasing closer; the
      OG's calm absurd logic, the Houston host's three-word answers, the
      London host's embarrassment turning into the sharpest line.

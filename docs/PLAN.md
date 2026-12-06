@@ -25,12 +25,13 @@ reordering), and generating voice during playback.
 
 ### Stations
 
-Two stations to start. Names are pending, so we use codenames:
+Two stations to start. Code uses the codenames; on air they are Sobredosis FM
+(`es`) and Overdrive FM (`en`):
 
 | Station | Lang | Hosts |
 | --- | --- | --- |
-| `es` | es-419 | `es_h1`, `es_h2`, `es_h3` |
-| `en` | en-US | `en_h1`, `en_h2`, `en_h3` |
+| `es` | es-419 | `es_h1` Fogón, `es_h2` Zero, `es_h3` Bambú |
+| `en` | en-US | `en_h1` Mr. Smooth, `en_h2` Astro, `en_h3` Cherry |
 
 Every segment belongs to one station. All three hosts can read news for their
 station. The whole library is eligible on both stations by default, so each
@@ -255,7 +256,7 @@ pack. R4 and R5 add per-song content and sync.
 
 | Topic | Answer |
 | --- | --- |
-| Stations | Two: `es` and `en`. Names of stations and hosts come later; use codenames. |
+| Stations | Two: `es` (Sobredosis FM) and `en` (Overdrive FM). Code keeps the codenames. |
 | News | Found by the scheduled AI from a prompt (it may mention RSS feeds). At most about 30 a week. Short briefs (teasers), tuned over time. |
 | Schedulers | The owner toggles scheduled tasks in the Claude Code and Codex UIs, using the 20 USD subscriptions, no API spend. If one of them calls GitHub Actions, that is fine. |
 | Cloud | Free-tier cloud (Cloudflare R2/Worker/D1) is welcome, so the home PC does not need to stay on. |

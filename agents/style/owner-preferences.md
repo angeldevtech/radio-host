@@ -6,7 +6,7 @@ the taste faster than rules. Update after every review.
 ## Overall
 
 - Spanish baseline: Puerto Rican / Caribbean urbano lexicon and comic delivery
-  (Cocoteo FM, El Martillo in GTA VI), with Argentine trap flow and a playful
+  (Cocoteo FM, the GTA VI host that inspired Fogón), with Argentine trap flow and a playful
   PR female voice. Not Spain Spanish.
 - English baseline: laid-back West Coast OG lead with spontaneous absurd
   takes, a low Houston-trap side voice of few words, and a shy-but-sassy UK
@@ -42,6 +42,14 @@ the taste faster than rules. Update after every review.
 | Fiction disclaimers ("inventado", "ficticio") | Kill the joke |
 | Too many coffee references; "mano", "acho", "posta", "nephew" in every line | Repetition |
 | es_h1 bits in tone-v2 before polish | Didn't land; needed relatable Latin everyday chaos |
+| «Tan bien que el que terminó llorando fui yo» (Zero, VKP6PH) | Out of character if sincere; fine only as an obvious exaggerated joke |
+| «Audio de Wilnelia, de Caguas:» | Unclear opener; say «un audio de WhatsApp de…» (iMessage or text on Overdrive FM) |
+| Preworkout bit ending in a shared bathroom emergency (CF5Q40) | Awkward; the bathroom payoff didn't fit |
+| Zero calling Fogón «Boricua» | Not how Duki would address him; use names |
+| «Notario de Resaca» fake ad (DEFSEB) | Not understood |
+| A shuffle "ranking of betrayals" told as the host's own anecdote (ZDGGZP) | Better as a hypothetical: «imagínate tu ranking…» |
+| «Faltan diez segundos pa'l año nuevo…» (STQS91) | Ties a generic script to one moment; make it timeless or hypothetical |
+| «Moss // Stone», «Stay again..» in script text | TTS may stumble; write names as spoken |
 
 ## Wants later (see `docs/PLAN.md`)
 
