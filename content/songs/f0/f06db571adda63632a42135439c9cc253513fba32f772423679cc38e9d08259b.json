@@ -361,6 +361,304 @@
       "created_at": "2026-12-05T19:21:20Z",
       "created_by": "writer:songs-batch-13",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94B3WZ5K7JX7Q1YDJXJM224",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Escuchá la base: Nineteen85 la armó con un pedacito de «Why Can't We Live Together», de Timmy Thomas."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Por qué no podemos vivir juntos? Buena pregunta, mi amor."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Porque tienes dos novias y un solo cepillo de dientes."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TWXMR90DSKM8XJZD3ZG0P",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:12:31.5892565Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B3WZ5Y5EBMJJS8DK0GCRT",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Hotline Bling» se llevó dos Grammy en el diecisiete, canción de rap y rap cantado. Celos con premio."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Mi último novio merecía el suyo. Tenía tres celulares, un dron y mi ubicación."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿El dron pa' qué?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "Celos en exteriores."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TEQJR8VPA9CFDN8JNGV51",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-06T00:12:31.5892565Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B3WZ6ENJGKHNHZKSWATG0",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "«Hotline Bling» salió en julio del quince y en el dieciséis entró en «Views». A mí me suena la línea caliente todas las noches."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Quién te llama, loco bello?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "El banco. Voz sensual no tiene, pero qué constancia."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TEQJR8D8S9H10232TPJV0",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T00:12:31.5892565Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B4TZ8AFS3SJC53FWJ401B",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Hotline Bling» took two rap Grammys in twenty seventeen. Rap song and rap slash sung."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Is he rapping or singing?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Yes."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I do both in the shower. All I've had is a letter from the council."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TEQJR9909ZNVM9CV6XQMC",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T00:13:02.3119687Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B4TZ84FJYNAB3SZQBK2MV",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Nineteen85 built that beat off Timmy Thomas, «Why Can't We Live Together»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I dig records too. Found one at a swap meet with a phone number on the sleeve."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You call it?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "First ring. Man said he been waiting on that call since flip phones."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TWXMR8GZT3AN7S1GXZBG8",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T00:13:02.3119687Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B4TZ832H7CR4ADXG9S6AB",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Drake dropped that July twenty fifteen, then put it on «Views» the next year."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Song got every man checking who looking at his girl's stories."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You checking?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "I'm her number one viewer. She ain't my girl."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f06db571adda63632a42135439c9cc253513fba32f772423679cc38e9d08259b"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TEQJR99HVJR9W932WKXA2",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T00:13:02.3119687Z",
+      "created_by": "claude-sonnet-5-5",
+      "supersedes": null
     }
   ]
 }
