@@ -1,12 +1,13 @@
 {
   "track": {
+    "key": "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5",
     "artists": [
       "Kendrick Lamar"
     ],
     "title": "Not Like Us",
     "album": "Not Like Us",
     "year": 2024,
-    "key": "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+    "recording_mbid": null
   },
   "segments": [
     {
@@ -313,6 +314,304 @@
       "tags": [],
       "created_at": "2026-12-06T00:44:52Z",
       "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XJWZDSNP15G1J019B7HAP",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "«Not Like Us» salió el cuatro de mayo del veinticuatro, en plena pelea de Kendrick Lamar con Drake."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Mi marquesina se dividió en dos bandos."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Y vos de cuál?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Del que ponía las cervezas."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CZ41GP8RBTM450AGSTWVP",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T05:35:17.4853026Z",
+      "created_by": "writer:song-dialogues-b19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XJWZDH46DV7NN7CASFQ98",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Not Like Us» ganó Grabación del Año en los Grammy del veinticinco."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Un pleito con premio."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo discutí con un árbitro una vez, loco."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Y ganaste?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Gané una tarjeta roja y tres partidos de suspensión."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CZ41G9YVQMKZWTD82MAVD",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T05:35:17.4853026Z",
+      "created_by": "writer:song-dialogues-b19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XJWZDQ06F8NRA90A64FYT",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Mustard produjo el beat de «Not Like Us», uno de los que le había mandado a Kendrick."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Mandó varios y Kendrick escogió ese. Eso es criterio o es suerte."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Es la vida: mandas diez chistes y el amigo se ríe del que ibas a borrar."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CZ41GVH90Z000NE8S0R8D",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-06T05:35:17.4853026Z",
+      "created_by": "writer:song-dialogues-b19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XJXMQW4ASV8X32C0Y3G9S",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Mustard produced Not Like Us. It was one of the beats he'd sent Kendrick Lamar."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Best thing in the folder's always the one you sent by accident."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I wish my accidents sounded like that."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CZ41GQ565BKCJRA5YFYQX",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T05:35:18.1670782Z",
+      "created_by": "writer:song-dialogues-b19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XJXMQJZKXYAJEQKY5GVKK",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Not Like Us dropped May fourth, twenty twenty-four, right in the middle of the Kendrick and Drake feud."
+        },
+        {
+          "persona": "en_h3",
+          "text": "May the fourth, as it happens."
+        },
+        {
+          "persona": "en_h1",
+          "text": "The force was strong in that one."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CZ41GV0CRRAAE3RSD0DG3",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:callback"
+      ],
+      "created_at": "2026-12-06T05:35:18.1670782Z",
+      "created_by": "writer:song-dialogues-b19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XJXMQ5SHKEKRYVKFE6T20",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Not Like Us won Record of the Year at the twenty twenty-five Grammys."
+        },
+        {
+          "persona": "en_h1",
+          "text": "A diss track. That's employee of the month for roasting the manager."
+        },
+        {
+          "persona": "en_h2",
+          "text": "They gave a plaque."
+        },
+        {
+          "persona": "en_h3",
+          "text": "And the manager had to clap."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CZ41GT184D9EQJJZ0B110",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T05:35:18.1670782Z",
+      "created_by": "writer:song-dialogues-b19",
       "supersedes": null
     }
   ]
