@@ -94,23 +94,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "[excited] ¿La caja automática te trata como delincuente? Llegó Abogado de Pasillo."
+        "text": "Opinión: el turno de prueba sin paga es una cita en la que cocinás vos."
       },
       {
         "persona": "es_h1",
-        "text": "Un señor con corbata que se para contigo y declara: «Mi cliente sí puso el guineo en la bolsa»."
+        "text": "Se llama experiencia."
       },
       {
         "persona": "es_h2",
-        "text": "Y trae datos. De cada diez aguacates, nueve se cobran como cebolla."
+        "text": "Fregaste doscientos platos y te dieron las gracias."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el décimo?"
+        "text": "Y un pan."
       },
       {
         "persona": "es_h2",
-        "text": "Como cebolla morada."
+        "text": "Del día anterior."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Pero me miraron con potencial."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Te miraron el lomo cargando barriles."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Mira, si Daddy Yankee me pide una prueba gratis, yo voy."
+      },
+      {
+        "persona": "es_h2",
+        "text": "A vos te la pidió un señor llamado Toño, con una freidora rota."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Toño dijo que soy como un hijo. Por eso tampoco me paga."
       }
     ],
     "targets": {
@@ -124,8 +144,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:self-checkout/fake_ad"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/hot_take"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -835,35 +855,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Aneudy, de Bayamón, está en plena mudanza y dice que su pana llegó puntualísimo."
+        "text": "En línea, Jomar, de Cidra: puso la app en pausa porque se puso serio con alguien."
       },
       {
         "persona": "es_h1",
-        "text": "Milagro. Eso hay que estudiarlo."
+        "text": "Bonito gesto."
       },
       {
         "persona": "es_h3",
-        "text": "Y llegó con cajas."
+        "text": "Ella le encontró la pausa y preguntó por qué no la borró."
       },
       {
         "persona": "es_h1",
-        "text": "¿Vacías, pa' ayudar?"
+        "text": "Ahí se complicó."
       },
       {
         "persona": "es_h3",
-        "text": "Llenas. Una dice «mis gorras» y otra dice «mi consola»."
+        "text": "Él dijo que los likes guardados tienen valor sentimental."
       },
       {
         "persona": "es_h1",
-        "text": "Broder, ese hombre no vino a ayudar. Vino a mudarse."
+        "text": "Diablo. ¿Cuántos?"
       },
       {
         "persona": "es_h3",
-        "text": "Aneudy quiere saber cómo decirle que no."
+        "text": "Doce."
       },
       {
         "persona": "es_h1",
-        "text": "Ya es tarde. Que le pregunte con cariño si le presta la clave nueva del wifi."
+        "text": "Eso no es sentimental, es inventario."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues ella le abrió la cuenta y le dio match a la hermana de él por error."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¡No!"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] La hermana contestó «hola, guapo» antes de leer el nombre. Jomar llama desde terapia."
       }
     ],
     "targets": {
@@ -877,8 +909,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:moving-day-friend/call_in"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/call_in"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -1715,7 +1747,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Hoy armé un mueble y me agarró la nostalgia. El muñequito de las instrucciones sin palabras, loco: el mismo de cuando yo era pibe, sonriendo con su destornillador. Nunca me gritó, nunca me dijo «así no». Lo re extrañaba. Esta vez le hice caso en todo, menos en un dibujo que pedía dos personas. Estábamos él y yo, y el tipo no levantó ni una tabla.",
+    "text": "Me acuerdo de la primera vez que borré la app por amor. Le di a eliminar mirándola a los ojos, re solemne, con música y todo. La aplicación me preguntó el motivo y puse «encontré a alguien». Ella, al lado, borrando la suya... y yo veo que puso «me voy de viaje». [pause] Volvió a los diez días. De viaje. Se bajó la app en el aeropuerto.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1728,8 +1760,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:flat-pack-furniture/nostalgia"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/nostalgia"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",

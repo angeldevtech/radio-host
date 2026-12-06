@@ -1051,35 +1051,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "El que pasa la seguridad del aeropuerto sin olvidarse nada merece medalla olímpica."
+        "text": "Sostengo que en el gimnasio todo grito del que te asiste es amor."
       },
       {
         "persona": "es_h1",
-        "text": "Cuélgamela. El martes la pasé perfecto."
+        "text": "A mí me gritaron «¡quítate, animal!»."
       },
       {
         "persona": "es_h2",
-        "text": "A ver. ¿Cinturón?"
+        "text": "Apodo cariñoso."
       },
       {
         "persona": "es_h1",
-        "text": "Afuera antes de que lo pidieran."
+        "text": "Se me venía la barra encima."
       },
       {
         "persona": "es_h2",
-        "text": "¿Computadora aparte? ¿Botella vacía?"
+        "text": "Te estaba cuidando, che."
       },
       {
         "persona": "es_h1",
-        "text": "To'. Salí como un profesional, con los tenis puestos y la frente en alto."
+        "text": "Era el de la máquina de al lado. Yo le senté en la toalla."
       },
       {
         "persona": "es_h2",
-        "text": "Qué capo. ¿Y la mochila?"
+        "text": "¿Y qué entendiste?"
       },
       {
         "persona": "es_h1",
-        "text": "[pause] ¿Qué mochila?"
+        "text": "«Quédate, animal». Y me quedé, flexionando."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Cómo terminó?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Me levantó él a mí. Tres series. Nunca me había sentido tan liviano."
       }
     ],
     "targets": {
@@ -1093,8 +1101,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:airport-security/hot_take"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/hot_take"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1828,35 +1836,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Reportan desde un supermercado de Carolina: la caja automática lleva tres horas gritando «objeto inesperado en el área de empaque»."
+        "text": "Cuenta lo de la farmacia, que llegaste con los ojos como dos guindas."
       },
       {
         "persona": "es_h1",
-        "text": "El gerente le quitó la bolsa, la balanza y hasta la lamparita."
+        "text": "Fui por chicles."
       },
       {
         "persona": "es_h3",
-        "text": "Sigue gritando."
+        "text": "Escaneaste un pote de crema pa' hemorroides cuatro veces porque te gustó el pitido."
       },
       {
         "persona": "es_h1",
-        "text": "Llamaron a un técnico y lo declaró inesperado a él también."
+        "text": "Tenía buen tono."
       },
       {
         "persona": "es_h3",
-        "text": "Fuentes confirman que ya acusó a una señora, a un bebé y a una piña."
+        "text": "Se prendió la lucecita y vino la empleada."
       },
       {
         "persona": "es_h1",
-        "text": "La piña sí se veía rara."
+        "text": "A felicitarme."
       },
       {
         "persona": "es_h3",
-        "text": "Los clientes salen en puntitas, sin comprar, pa' que no los señale."
+        "text": "A preguntarte si el caso era tan grave."
       },
       {
         "persona": "es_h1",
-        "text": "Balance del día: cero robos y cero ventas. La gerencia la está evaluando pa' supervisora."
+        "text": "¿Y qué dije?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que era pa' un amigo, y gritaste mi nombre completo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Te lo llevé envuelto. De nada."
       }
     ],
     "targets": {
@@ -1870,8 +1886,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:self-checkout/mock_news"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/roast"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",

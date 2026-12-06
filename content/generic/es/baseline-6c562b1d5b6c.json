@@ -224,31 +224,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Antes uno ayudaba a mudarse por una pizza y un refresco de dos litros. Qué época."
+        "text": "A los veintiuno pagué mi primer depósito de mesa. Me sentí Don Omar."
       },
       {
         "persona": "es_h3",
-        "text": "Qué época pa' ti. Yo cargué tu nevera por la escalera."
+        "text": "Te sentaron al lado de la máquina de hielo."
       },
       {
         "persona": "es_h1",
-        "text": "Vinieron ocho. Se sentaban en las cajas, cantaban, subían de a poquito."
+        "text": "Era VIP con ventilación."
       },
       {
         "persona": "es_h3",
-        "text": "Habla claro. Éramos ocho en la foto y solo dos cargando."
+        "text": "Y la botella llegó con bengalas."
       },
       {
         "persona": "es_h1",
-        "text": "Porque seis creyeron que era un cumpleaños."
+        "text": "La mejor noche de mi vida."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y por qué iban a creer eso?"
+        "text": "Las bengalas prendieron el mantel."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Porque la invitación tenía globitos y decía «traigan regalo, y ropa cómoda»."
+        "text": "Fue un efecto."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Y el depósito se fue en el mantel, el extintor y la ceja del cumpleañero."
+      },
+      {
+        "persona": "es_h1",
+        "text": "El cumpleañero era yo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Por eso en las fotos de esa época sales sorprendido de un solo lado."
       }
     ],
     "targets": {
@@ -262,8 +274,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:moving-day-friend/nostalgia"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/nostalgia"
     ],
     "created_at": "2026-12-04T02:02:54.6622532Z",
     "created_by": "routine:station-baseline",
@@ -906,31 +918,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Lo que sobra al armar un mueble. Tercero: un tornillito simpático."
+        "text": "Ranking de excusas para no poner el depósito. Tercera: «te lo paso el lunes»."
       },
       {
         "persona": "es_h3",
-        "text": "Normal. Se guarda en un potecito eterno."
+        "text": "Clásica. El lunes no existe."
       },
       {
         "persona": "es_h2",
-        "text": "Segundo: una tabla larga, muy importante, que nadie sabe dónde iba."
+        "text": "Segunda: «yo no voy a tomar»."
       },
       {
         "persona": "es_h3",
-        "text": "Eso ya preocupa. ¿Y el primero?"
+        "text": "Y después se bebe hasta el florero."
       },
       {
         "persona": "es_h2",
-        "text": "Yo. Me quedé adentro del ropero."
+        "text": "Primera: «ya puse mi presencia, que es el regalo»."
       },
       {
         "persona": "es_h3",
-        "text": "[laughs] ¿Cómo que adentro? ¿Y cuánto llevas ahí?"
+        "text": "Esa te la oí a ti."
       },
       {
         "persona": "es_h2",
-        "text": "Te estoy hablando desde acá, con las instrucciones en la oscuridad."
+        "text": "Y funcionó."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Te pusimos de adorno en el centro de la mesa."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Me re bancaron."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Con una bengala en cada mano hasta que juntaste los treinta pesos en propinas."
       }
     ],
     "targets": {
@@ -944,8 +968,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:flat-pack-furniture/ranking"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/ranking"
     ],
     "created_at": "2026-12-04T02:02:54.6622532Z",
     "created_by": "routine:station-baseline",

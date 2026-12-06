@@ -1705,43 +1705,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Se largó el aguacero. Elegí: una bolsa en la cabeza o dos en los pies."
+        "text": "Salís de La Placita muerto de hambre. ¿Elegís un perro caliente con todo, o tu dignidad?"
       },
       {
         "persona": "es_h1",
-        "text": "En los pies. Los tenis primero."
+        "text": "Con to'. La dignidad no trae papitas."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el peinado?"
+        "text": "Con todo es con piña, maíz y salsa rosa chorreando hasta el codo."
       },
       {
         "persona": "es_h1",
-        "text": "El pelo se seca. El tenis queda traumatizado."
+        "text": "Dámelo doble."
       },
       {
         "persona": "es_h2",
-        "text": "O sea que vas a tu cita caminando como pingüino."
+        "text": "Y justo pasa la piba que venías persiguiendo toda la noche."
       },
       {
         "persona": "es_h1",
-        "text": "Un pingüino con tenis impecables."
+        "text": "La saludo con la boca llena."
       },
       {
         "persona": "es_h2",
-        "text": "Y haciendo fru-fru en cada paso. La piba te va a preguntar por las bolsas."
+        "text": "Le escupís un grano de maíz en el escote."
       },
       {
         "persona": "es_h1",
-        "text": "Pues escojo una tercera: que me carguen hasta la puerta."
+        "text": "Y se lo quito con respeto."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. ¿Y quién?"
+        "text": "¿Y ella?"
       },
       {
         "persona": "es_h1",
-        "text": "Tú. Y las bolsas te las pones tú."
+        "text": "[pause] Me quitó el perro caliente, me dio un beso y se fue con el perro."
       }
     ],
     "targets": {
@@ -1755,8 +1755,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:sudden-downpour/would_you_rather"
+      "topic:adult_life",
+      "seed:street-food-after-la-placita/would_you_rather"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",

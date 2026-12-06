@@ -839,31 +839,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Línea abierta, che. Un pibe atrapado desde el jueves en la pantalla de «cree una contraseña»."
+        "text": "Último momento desde Cupey: un pibe quedó acalambrado en pleno final."
       },
       {
         "persona": "es_h1",
-        "text": "¿Qué le pide ahora?"
+        "text": "¿En qué posición lo encontraron?"
       },
       {
         "persona": "es_h2",
-        "text": "Una mayúscula, un número, un símbolo y que no se parezca a las diez anteriores."
+        "text": "Una pata en el espaldar, la otra pidiendo auxilio."
       },
       {
         "persona": "es_h1",
-        "text": "Dile que ponga «incorrecta». Así, cuando la olvide, la máquina se la recuerda."
+        "text": "¿Y la pareja?"
       },
       {
         "persona": "es_h2",
-        "text": "Genio. La probó recién."
+        "text": "Declara que ella iba en lo mejor y no pensaba frenar por una pantorrilla."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y entró?"
+        "text": "Profesionalismo."
       },
       {
         "persona": "es_h2",
-        "text": "Le salió: «Su contraseña es incorrecta. Elija otra»."
+        "text": "Le estiraba la pierna con una mano y seguía en lo suyo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿El herido tiene algo que decir?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Que gritó «¡ay, ay, ay!» y ella lo tomó como crítica positiva."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Cinco estrellas y muletas."
       }
     ],
     "targets": {
@@ -877,8 +889,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:new-password-rules/call_in"
+      "topic:adult_life",
+      "seed:finish-line-cramp/mock_news"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",

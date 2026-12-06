@@ -9,35 +9,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Extraño cuando una apretaba to' los pisos del ascensor justo antes de bajarse."
+        "text": "Antes, cuando cortabas, devolvías un abrigo y se acababa."
       },
       {
         "persona": "es_h1",
-        "text": "Y dejaba al próximo con quince paradas de regalo."
+        "text": "Ahora tienes que hacer custodia de contraseñas."
       },
       {
         "persona": "es_h3",
-        "text": "Quince puertas abriendo y cerrando. Qué maldad más inocente."
+        "text": "Yo extraño tirar una caja con sus cosas por el balcón."
       },
       {
         "persona": "es_h1",
-        "text": "Yo era el próximo. Y la pasaba brutal."
+        "text": "Yo recibí esa caja. En la cabeza."
       },
       {
         "persona": "es_h3",
-        "text": "¿Disfrutabas eso?"
+        "text": "Tenía cariño."
       },
       {
         "persona": "es_h1",
-        "text": "Quince paradas con un vecino atrapado. Eso es audiencia."
+        "text": "Tenía una plancha."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, bendito. Dime que ya lo superaste."
+        "text": "Y ahora tú sigues viendo series en el perfil de tu ex de dos mil diecinueve."
       },
       {
         "persona": "es_h1",
-        "text": "Por eso los aprieto yo, me acomodo en la esquina y arranco: «Qué calor, ¿verdad? Tranquilo, que tenemos tiempo»."
+        "text": "Ella no ha cambiado la clave."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Porque ella se casó y la usa el marido."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Con razón me sale pura pesca. Y ya me tiene enganchado."
       }
     ],
     "targets": {
@@ -51,8 +59,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:elevator-small-talk/nostalgia"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/nostalgia"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -767,7 +775,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Ranking de crueldades del vecino que remodela el domingo a las siete. Tercera: el martillo. Es feo, pero tiene ritmo y una puede soñar que es dembow. Segunda: el taladro, que entra por la almohada y sale por las muelas. Y la primera, la más sucia: que pare. Diez minutitos de silencio. Una se confía, abraza la sábana, empieza un sueño bonito… y prende la sierra.",
+    "text": "Ranking de ruidos de roommate que he grabado sin querer. Tercero: cantando Shakira en el inodoro, con coreografía. Segundo: negociando con su propia entrepierna antes de una cita. Y primero: gimiendo mi nombre. Mi gente, me paralicé, le subí al audio y era él peleando con un frasco de pepinillos que bautizó como yo. Dice que ninguno de los dos se deja abrir.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -780,8 +788,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:neighbor-renovation-sunday/ranking"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/ranking"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",

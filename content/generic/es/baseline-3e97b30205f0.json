@@ -1138,31 +1138,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Nota de voz de Ricky, de Utuado: extraña cuando en casa ajena te ofrecían jugo antes que la clave del wifi."
+        "text": "Me escribe Keishla, de Ponce: estaba con un muchacho en un colchón inflable y sonaba como globo de cumpleaños."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora la clave es el saludo."
+        "text": "Eso da ambiente."
       },
       {
         "persona": "es_h3",
-        "text": "Ayer fue donde su padrino y pidió jugo, a la antigua."
+        "text": "La mamá de ella, en el cuarto de al lado, preguntó quién estaba haciendo perritos con globos."
       },
       {
         "persona": "es_h1",
-        "text": "Valiente. ¿Y qué pasó?"
+        "text": "¿Y qué contestaron?"
       },
       {
         "persona": "es_h3",
-        "text": "El señor no entendió. Llamó al técnico de la compañía."
+        "text": "Él dijo que era payaso."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el técnico qué resolvió?"
+        "text": "Rápido el hombre."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Dice que él tampoco se sabe la clave, pero se tomó el jugo."
+        "text": "Ahora la doña lo quiere pa' su fiesta el sábado."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y va a ir?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Está viendo tutoriales con la nariz puesta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Keishla, no lo sueltes. Ese aguanta cualquier cosa."
       }
     ],
     "targets": {
@@ -1176,8 +1188,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:relatives-wifi-password/nostalgia"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/call_in"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1823,31 +1835,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Ranking de paraguas de emergencia. Tercero, la bolsa del súper en la cabeza."
+        "text": "Ranking de sonidos de colchón inflable. Tercero, el chirrido cuando una se vira."
       },
       {
         "persona": "es_h2",
-        "text": "Segundo, la caja de pizza. Aguanta hasta el segundo trueno."
+        "text": "Segundo, el soplido finito de la fuga, que parece que alguien opina."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y el primero?"
+        "text": "Primero."
       },
       {
         "persona": "es_h2",
-        "text": "La tapa del zafacón. Cubre dos personas."
+        "text": "La explosión."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y quién va a ser la segunda?"
+        "text": "Con mi ex salimos disparados."
       },
       {
         "persona": "es_h2",
-        "text": "Vos."
+        "text": "¿Para dónde?"
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Yo prefiero llegar nadando."
+        "text": "Él pa'l piso, yo pa' la cómoda, y la lámpara pa'l pasillo, donde estaba su roommate."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y qué dijo el roommate?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Aplaudió y preguntó si había función de las once."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Era yo. Y sigo esperando la de las once."
       }
     ],
     "targets": {
@@ -1861,8 +1885,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:sudden-downpour/ranking"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/ranking"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",

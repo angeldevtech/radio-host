@@ -1822,35 +1822,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "En una fila que no avanza, ¿qué prefieres detrás: el señor que te cuenta su vida o la señora que te pega con el carrito?"
+        "text": "Opinión: si la previa es en casa de tu ex, una llega más buena que nunca y se va temprano."
       },
       {
         "persona": "es_h2",
-        "text": "El señor. Una buena historia me banco siempre."
+        "text": "Llegás temprano y te quedás hasta lavar los vasos."
       },
       {
         "persona": "es_h3",
-        "text": "Va por el tercer matrimonio y ustedes por el turno veinte."
+        "text": "Ese fue un solo vaso."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y cómo termina el segundo?"
+        "text": "Lo lavaste mirando al novio, con el escote lleno de espuma."
       },
       {
         "persona": "es_h3",
-        "text": "Habla claro: tú saliste de tu fila y te fuiste detrás de él a la otra ventanilla."
+        "text": "Higiene."
       },
       {
         "persona": "es_h2",
-        "text": "Es que lo llamaron justo cuando aparecía la cuñada."
+        "text": "El pibe te ofreció una esponja y ella te ofreció la puerta."
       },
       {
         "persona": "es_h3",
-        "text": "Perdiste el turno."
+        "text": "Pues me fui con la frente en alto."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Pero decime que no se quedó con la cuñada."
+        "text": "Y con el fernet de ellos en la cartera."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Y la esponja. Eso era mío desde el verano."
       }
     ],
     "targets": {
@@ -1864,8 +1868,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:line-that-never-moves/would_you_rather"
+      "topic:adult_life",
+      "seed:previa-con-el-ex/hot_take"
     ],
     "created_at": "2026-12-03T04:33:43Z",
     "created_by": "routine:station-baseline",

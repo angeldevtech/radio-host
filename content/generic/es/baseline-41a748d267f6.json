@@ -690,35 +690,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Última hora desde la barbería: un pibe pidió «las puntitas nomás» y salió sin una ceja."
+        "text": "Alerta en un gimnasio de Santurce: desaparece una toalla en el vestuario de hombres."
       },
       {
         "persona": "es_h3",
-        "text": "El barbero declaró que la ceja estaba en el camino."
+        "text": "El dueño la busca en pelotas, banco por banco."
       },
       {
         "persona": "es_h2",
-        "text": "El afectado pidió que por lo menos le dejaran el flequillo."
+        "text": "Testigos aseguran que preguntó «¿esta es la tuya?» señalando cosas que no eran toallas."
       },
       {
         "persona": "es_h3",
-        "text": "Y se lo dejó. En una bolsita."
+        "text": "La administración pide calma y que alguien le preste una media."
       },
       {
         "persona": "es_h2",
-        "text": "Re atento."
+        "text": "El sospechoso, un pibe argentino, alega que se secó de buena fe."
       },
       {
         "persona": "es_h3",
-        "text": "El joven pagó, dio propina y dijo «quedó perfecto»."
+        "text": "Alega que la toalla olía a coco y pensó que era un regalo."
       },
       {
         "persona": "es_h2",
-        "text": "Como hacemos todos."
+        "text": "El afectado exige disculpas."
       },
       {
         "persona": "es_h3",
-        "text": "Y sacó turno pa'l jueves, a ver qué más le sobra."
+        "text": "[pause] Y la fila de mironas en la puerta exige que no aparezca na'."
       }
     ],
     "targets": {
@@ -732,8 +732,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:just-a-little-off-the-top/mock_news"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/mock_news"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -1377,31 +1377,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Confieso: me sé de memoria el wifi de catorce casas."
+        "text": "Confieso: publiqué mi monoambiente como penthouse y cobré la visita."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cómo que catorce?"
+        "text": "¿Con qué fotos?"
       },
       {
         "persona": "es_h2",
-        "text": "Tías, primos, un dentista. Armé una ruta: los jueves almuerzo donde la señal es buena."
+        "text": "Las de un videoclip. Con jacuzzi y dos modelos."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuál es la mejor?"
+        "text": "¿Y quién fue a verlo?"
       },
       {
         "persona": "es_h2",
-        "text": "La de doña Nilda. Cuarenta caracteres, una joya."
+        "text": "Una pareja. Les dije que el jacuzzi estaba en mantenimiento."
       },
       {
         "persona": "es_h1",
-        "text": "¿Quién es doña Nilda?"
+        "text": "¿Y las modelos?"
       },
       {
         "persona": "es_h2",
-        "text": "Ni idea, loco. Pero los domingos ya me guarda plato."
+        "text": "También."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Broder, eso es un fraude brutal."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Lo peor es que lo quisieron igual y se mudaron."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y tú dónde vives?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] En la bañera. Pagan puntual y me dejan los restos de la comida."
       }
     ],
     "targets": {
@@ -1415,8 +1431,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:relatives-wifi-password/confession"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/confession"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",

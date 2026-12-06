@@ -1769,35 +1769,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "[sighs] Abrí el pote de mantecado en casa de tu abuela. Sofrito. Otra vez."
+        "text": "Elegí: pagás vos toda la nafta del chinchorreo, o manejás sobrio mientras todos toman."
       },
       {
         "persona": "es_h1",
-        "text": "No sufras más. Llegó el Pote al Revés: dice «habichuelas» y adentro hay mantecado."
+        "text": "Pago. Sobrio y con ustedes no sobrevivo."
       },
       {
         "persona": "es_h2",
-        "text": "Genial. Nadie lo va a abrir."
+        "text": "Son ciento veinte pesos."
       },
       {
         "persona": "es_h1",
-        "text": "Nadie quiere habichuelas frías a medianoche."
+        "text": "Entonces manejo."
       },
       {
         "persona": "es_h2",
-        "text": "Llevo tres. ¿Algo que deba saber?"
+        "text": "Doce paradas, boricua. Piña colada en cada una, y vos con jugo."
       },
       {
         "persona": "es_h1",
-        "text": "Letra pequeña: si abuela los encuentra, ella no pregunta."
+        "text": "¿Hay tercera opción?"
       },
       {
         "persona": "es_h2",
-        "text": "¿No pregunta qué?"
+        "text": "Ir en el baúl, gratis."
       },
       {
         "persona": "es_h1",
-        "text": "Los calienta. Hoy hay mantecado guisado con arroz blanco."
+        "text": "¿Con aire?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Con la neverita y con tu primo, el que se quita la camisa."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Cóbrame los ciento veinte. Y cinco más pa' que él se quede en tierra."
       }
     ],
     "targets": {
@@ -1811,8 +1819,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:ice-cream-tub-surprise/fake_ad"
+      "topic:adult_life",
+      "seed:chinchorreo-reparto-de-gasolina/would_you_rather"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",

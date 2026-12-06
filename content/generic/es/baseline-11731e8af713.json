@@ -545,35 +545,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿El chat de tu familia manda flores de «buenos días» a las cinco? Llegó Sobrino Automático: contesta por ti."
+        "text": "Escoge: tu vibrador llega donde el presidente del condominio, o donde tu ex."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y qué contesta?"
+        "text": "Mi qué."
       },
       {
         "persona": "es_h3",
-        "text": "«¡Qué lindas!», un pulgar arriba y un corazón, rotando."
+        "text": "Tu juguete, no te hagas."
       },
       {
         "persona": "es_h1",
-        "text": "Lo instalé ayer."
+        "text": "Donde el presidente. Ese archiva to' y no pregunta."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y cómo te fue?"
+        "text": "Ese convoca asamblea con la caja en la mesa."
       },
       {
         "persona": "es_h1",
-        "text": "Titi escribió que se le perdió el gato y yo contesté «¡qué lindas!»."
+        "text": "Pues donde la ex."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Ay, no. ¿Y qué hizo?"
+        "text": "Ella lo abre, lee el modelo y le escribe a to' tus panas: «Ahora entiendo»."
       },
       {
         "persona": "es_h1",
-        "text": "Sacó a to' los sobrinos. Quedamos en el grupo yo y el tío del pulgar, mirándonos."
+        "text": "¿Entiende qué?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que por fin alguien en tu casa dura más de cuatro minutos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Dame la asamblea. Yo llevo el acta."
       }
     ],
     "targets": {
@@ -587,8 +595,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:family-group-chat/fake_ad"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/would_you_rather"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -1144,7 +1152,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Me llama Dariel, de Comerío: pasó por casa de la abuela na' más a devolver un envase vacío. Salió con tres envases llenos, un racimo de guineos, una funda de aguacates y medio pernil. No cupo to' en el carro. [pause] Llama desde la guagua pública. El carro se lo quedó la comida, con la abuela guiando, que va a hacer la entrega ella misma.",
+    "text": "Nota de voz de Yamaris, de Orocovis: su pana no puso gasolina, pero vomitó en el asiento de atrás. Él alega que eso cuenta como aportación en especie. Ella ya le mandó la factura del lavado, cuarenta pesos, y él contestó con un recibo suyo: tres alcapurrias devueltas. [pause] Yamaris, mi vida, ese hombre no te debe gasolina. Te debe un carro.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1157,8 +1165,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:grandma-leftovers/call_in"
+      "topic:adult_life",
+      "seed:chinchorreo-reparto-de-gasolina/call_in"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",

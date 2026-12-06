@@ -1120,23 +1120,23 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Nos llama Héctor, de Toa Baja. Armó un clóset y le sobró un tornillo."
+        "text": "Llama Wilmarie, de Canóvanas: puso la app a cien metros en el trabajo."
       },
       {
         "persona": "es_h2",
-        "text": "Re normal, Héctor."
+        "text": "Peligro total. ¿Qué le salió?"
       },
       {
         "persona": "es_h1",
-        "text": "Pregunta si importa."
+        "text": "Su jefe. En la foto sale con un pez."
       },
       {
         "persona": "es_h2",
-        "text": "Mirá, si el mueble está parado, tirá el tornillo."
+        "text": "Siempre con un pez."
       },
       {
         "persona": "es_h1",
-        "text": "Dice que está parado."
+        "text": "Ella deslizó a la izquierda, bien rápido."
       },
       {
         "persona": "es_h2",
@@ -1144,23 +1144,31 @@
       },
       {
         "persona": "es_h1",
-        "text": "Pero la puerta le quedó en el techo."
+        "text": "Y le falló el dedo. Match."
       },
       {
         "persona": "es_h2",
-        "text": "Bueno, es un diseño."
+        "text": "Uh, no."
       },
       {
         "persona": "es_h1",
-        "text": "Y el gato está adentro y no hay cómo sacarlo."
+        "text": "El jefe escribió: «Ven a mi oficina»."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Seguro que sobró uno solo?"
+        "text": "¿Y fue?"
       },
       {
         "persona": "es_h1",
-        "text": "Uno. [pause] Una bolsa. Dice que sobró una bolsa."
+        "text": "Fue. Él quería hablar de su rendimiento."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿El laboral?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] El de él. Le pidió que le revise la biografía y le saque el pez."
       }
     ],
     "targets": {
@@ -1174,8 +1182,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:flat-pack-furniture/call_in"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/call_in"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",

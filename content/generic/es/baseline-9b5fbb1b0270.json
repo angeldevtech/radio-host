@@ -1054,35 +1054,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Pediste «un chin arriba» y saliste como un huevo? Llegó Gorra de Rescate."
+        "text": "Escoge: trabajas en una licorería con cincuenta por ciento, o en una tienda de ropa interior."
       },
       {
         "persona": "es_h2",
-        "text": "Yo ayer pedí «despuntame nomás»."
+        "text": "Ropa interior. Soy un pibe elegante."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y qué pasó?"
+        "text": "Te toca modelar la mercancía."
       },
       {
         "persona": "es_h2",
-        "text": "El peluquero lo tomó como un desafío personal."
+        "text": "¿Pagan extra?"
       },
       {
         "persona": "es_h1",
-        "text": "La gorra viene con excusa incluida: «Es a propósito, se usa en Europa»."
+        "text": "Te descuentan lo que estires."
       },
       {
         "persona": "es_h2",
-        "text": "La probé con mi vieja en videollamada."
+        "text": "La licorería, entonces."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y te creyó?"
+        "text": "Primer cheque: cero pesos y una deuda de ron."
       },
       {
         "persona": "es_h2",
-        "text": "Me preguntó en qué parte de Europa. [pause] Le dije «Ponce». Ahora quiere ir."
+        "text": "¿Y puedo combinar?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Trabajar encuero y borracho tiene otro nombre."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Sí, viernes. Y por eso me echaron de las dos."
       }
     ],
     "targets": {
@@ -1096,8 +1104,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:just-a-little-off-the-top/fake_ad"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/would_you_rather"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
