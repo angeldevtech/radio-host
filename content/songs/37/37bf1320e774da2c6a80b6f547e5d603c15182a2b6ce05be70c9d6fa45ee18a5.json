@@ -1,12 +1,13 @@
 {
   "track": {
+    "key": "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5",
     "artists": [
       "Daddy Yankee"
     ],
     "title": "Somos de Calle",
     "album": "Talento de Barrio",
     "year": 2025,
-    "key": "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+    "recording_mbid": null
   },
   "segments": [
     {
@@ -291,6 +292,218 @@
       "tags": [],
       "created_at": "2026-12-06T00:29:15Z",
       "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXCWYKY4W51GP1E8DG",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Somos de Calle» cierra la edición base de la banda sonora de «Talento de Barrio», dos mil ocho."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Cerrar con esa es como el último trago: nadie lo necesita y todo el mundo lo pide."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Y mañana todos dicen \"nunca más\", en coro."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Eso también es un coro."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BRB9VYTC6TGJCNKW8DKAK",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAX8BBR73K02NPBKX7P",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "El video original muestra etapas anteriores de la vida de Daddy Yankee."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo también tengo etapas. Etapa uno, flequillo. Etapa dos, aretes. Etapa tres, no me preguntes."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Y la actual?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "La actual es la que me pagan por esto."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BRB9V9MW138RMJ3GHWX1P",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXNGKBP94XGWJXZMGQ",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "«Somos de Calle» closes the base edition of the «Talento de Barrio» soundtrack. Twenty oh eight."
+        },
+        {
+          "persona": "en_h2",
+          "text": "A closer. You stay for those?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Always. Then I miss the last train and walk home forty minutes."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Worth it."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Not at minute thirty."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BRB9VTABBDBEG13PGNKRP",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXWZ6R773N6X47QPG2",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "The original video shows earlier stages of Daddy Yankee's life."
+        },
+        {
+          "persona": "en_h2",
+          "text": "A montage."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Every montage needs a song and a man doing push-ups in a hallway."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Don't skip the stairs."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Stairs. A dog. One very slow turn."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BRB9V7HNNWXEQMSQZ440Y",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
       "supersedes": null
     }
   ]
