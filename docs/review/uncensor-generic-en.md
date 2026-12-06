@@ -49,9 +49,9 @@ de escritura.
 
 ## Notas para escuchar
 
-- `[pause]` antes del remate sigue siendo frecuente en los guiones nuevos. Se
-  quitó de dos de cada tres diálogos que terminaban así; conviene escuchar si
-  aún suena a molde.
+- Pasada posterior de `[pause]`: de 163 de los 261 guiones reescritos (62,5 %)
+  se bajó a 86 (33,0 %). Queda solo donde la espera es parte del remate; no
+  cambió ninguna otra palabra.
 - `en_h3` cierra más escenas que antes, porque su perfil pide que la vergüenza
   acabe en la línea más afilada.
 - Las premisas de `adult_life` se repiten entre dos y cinco veces con ángulos
@@ -149,7 +149,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Having a sob in the car after seeing his new girlfriend? Try Weep Tint. Windows go black the moment your lip wobbles. Premium plays loud drill, so passers-by assume you're hard. Deluxe wipes your nose, which nobody should have to. [pause] Fine print. From outside, black windows and a rocking car look like something else. People have started applauding.
+> **en_h3** Having a sob in the car after seeing his new girlfriend? Try Weep Tint. Windows go black the moment your lip wobbles. Premium plays loud drill, so passers-by assume you're hard. Deluxe wipes your nose, which nobody should have to. Fine print. From outside, black windows and a rocking car look like something else. People have started applauding.
 
 #### `seg_01M8YWPPFHRXTAJ7FVHW9V8120` · skit · `bit`
 
@@ -161,7 +161,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Oh-nine. Everybody tuned. Me too. Broke up on voicemail. Full tune. «It's not you-ou-ou.» She played it at a party. Slapped. People asked for the file. Now it's her ringtone. New man dances to it. [pause] I want royalties.
+> **en_h2** Oh-nine. Everybody tuned. Me too. Broke up on voicemail. Full tune. «It's not you-ou-ou.» She played it at a party. Slapped. People asked for the file. Now it's her ringtone. New man dances to it. I want royalties.
 
 #### `seg_01M8ZC8W0DKKH14WDFE0HEZEGG` · exchange · `dialogue`
 
@@ -355,7 +355,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Oh-six, whole arena sang so loud the singer sat down and ate a sandwich. I seen it from row two. She held that mic out the whole second verse. Girl next to me sang straight into my ear, off key, with her whole chest. We got married in the parking lot, divorced by the encore. [pause] She still got my half of the sandwich.
+> **en_h1** Oh-six, whole arena sang so loud the singer sat down and ate a sandwich. I seen it from row two. She held that mic out the whole second verse. Girl next to me sang straight into my ear, off key, with her whole chest. We got married in the parking lot, divorced by the encore. She still got my half of the sandwich.
 
 ### `lookalike-gas` (6)
 
@@ -623,7 +623,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** I've found our West Coast man's secret storage unit, honestly. He told everyone it was old studio gear. I opened it. One velvet round bed, a mirror, a mini fridge and a framed photo of himself, signed, to himself. He says it's for reflection. [pause] There's a guest book. Every single entry's in his handwriting, and every one says he was fantastic.
+> **en_h3** I've found our West Coast man's secret storage unit, honestly. He told everyone it was old studio gear. I opened it. One velvet round bed, a mirror, a mini fridge and a framed photo of himself, signed, to himself. He says it's for reflection. There's a guest book. Every single entry's in his handwriting, and every one says he was fantastic.
 
 ### `voice-note-monologue` (5)
 
@@ -732,7 +732,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Hot take. Liking a twenty fifteen picture at two a.m. is the most honest thing a man can do. Flirting got rules. This got no rules. It say, I went all the way down, I seen the side part, and I'm still here. Tried it on a lady Friday. She liked one of mine back. Twenty oh nine. [pause] Cornrows and a visor, cuz. She said wear that Saturday.
+> **en_h1** Hot take. Liking a twenty fifteen picture at two a.m. is the most honest thing a man can do. Flirting got rules. This got no rules. It say, I went all the way down, I seen the side part, and I'm still here. Tried it on a lady Friday. She liked one of mine back. Twenty oh nine. Cornrows and a visor, cuz. She said wear that Saturday.
 
 #### `seg_01M8ZC8VPPT62XFETFZ9M53E6W` · exchange · `dialogue`
 
@@ -827,7 +827,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Hot take, cuz. A man should be able to dispute bottle service on grounds he was handsome at the time. That wasn't me spending. That was lighting. I explained it to the bank lady. She asked to see the lighting. [pause] We back at the club now, she got the second bottle on her card, and she asking me for the fraud number.
+> **en_h1** Hot take, cuz. A man should be able to dispute bottle service on grounds he was handsome at the time. That wasn't me spending. That was lighting. I explained it to the bank lady. She asked to see the lighting. We back at the club now, she got the second bottle on her card, and she asking me for the fraud number.
 
 ### `long-drop` (4)
 
@@ -943,7 +943,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Hold up, news from my own bathroom. A West Coast man hung a little Auto-Tune box off the soap dish. Water goes off, the box stays on. He answers the door in his towel singing «Who is iiit», perfect C. It's the water company. Dude pulls the bill and sings it right back. Eight bars about the balance. [pause] No box. That man just got range, and now I owe him two hundred dollars.
+> **en_h1** Hold up, news from my own bathroom. A West Coast man hung a little Auto-Tune box off the soap dish. Water goes off, the box stays on. He answers the door in his towel singing «Who is iiit», perfect C. It's the water company. Dude pulls the bill and sings it right back. Eight bars about the balance. No box. That man just got range, and now I owe him two hundred dollars.
 
 #### `seg_01M8YA376XC5ASJQW0CHGSXA17` · fake_ad · `dialogue`
 
@@ -973,7 +973,7 @@ de escritura.
 > **en_h2** Run.  
 > **en_h3** Any small print?  
 > **en_h2** Whatever happens in there counts as reps.  
-> **en_h3** [sighs] Then I've just done a personal best. [pause] I'd like it logged privately.  
+> **en_h3** [sighs] Then I've just done a personal best. I'd like it logged privately.  
 
 #### `seg_01M8YV8W5VKT7CDZ142SQT41RM` · exchange · `dialogue`
 
@@ -1082,7 +1082,7 @@ de escritura.
 > **en_h2** Said that's the bedroom song. Since before me.  
 > **en_h3** Is that why the whole loop smells of candles?  
 > **en_h2** He wants royalties.  
-> **en_h3** [pause] Pay him. Listening to that bassline, he did most of the work.  
+> **en_h3** Pay him. Listening to that bassline, he did most of the work.  
 
 #### `seg_01M8YASGHKA32GVD93N1TWDEVD` · riff · `bit`
 
@@ -1138,7 +1138,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Bouncer won't let your office loafers in? Try Night Soles. They snap right over. Pre-sticky from a real club floor. Premium comes with a bouncer who remembers approving your expense report and gets real nervous. Deluxe, you approve his. [pause] Fine print. That man expensed three bottles and a fog machine, and now your signature's on all of it.
+> **en_h1** Bouncer won't let your office loafers in? Try Night Soles. They snap right over. Pre-sticky from a real club floor. Premium comes with a bouncer who remembers approving your expense report and gets real nervous. Deluxe, you approve his. Fine print. That man expensed three bottles and a fog machine, and now your signature's on all of it.
 
 #### `seg_01M8YVG08ZV9MXH4XH3C4J0RMG` · skit · `bit`
 
@@ -1150,7 +1150,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Breaking, from my own bedroom. Mid shag, one calf seizes. Woman lands on the carpet making noises her partner takes as a compliment. She yells «Drawer!» He opens the wrong drawer. The drawer. Out comes the entire collection, including a charger shaped like a swan. He sits there asking how much things were. [pause] The calf's still locked, and he's got the swan on.
+> **en_h3** Breaking, from my own bedroom. Mid shag, one calf seizes. Woman lands on the carpet making noises her partner takes as a compliment. She yells «Drawer!» He opens the wrong drawer. The drawer. Out comes the entire collection, including a charger shaped like a swan. He sits there asking how much things were. The calf's still locked, and he's got the swan on.
 
 ### `cheat-day-never-ends` (3)
 
@@ -1355,7 +1355,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Your boy owe you? Keeps hearting the request? Get Heart Tax. Every little heart, five dollars. Fire emoji, ten. «Got you Friday,» double. Premium sends a man to his crib to heart him in person. Just stands there. Smiling. Holding a sign. Fine print. Our man owes us money too. [pause] He sent a heart. Not even mad. It was a real nice heart.
+> **en_h2** Your boy owe you? Keeps hearting the request? Get Heart Tax. Every little heart, five dollars. Fire emoji, ten. «Got you Friday,» double. Premium sends a man to his crib to heart him in person. Just stands there. Smiling. Holding a sign. Fine print. Our man owes us money too. He sent a heart. Not even mad. It was a real nice heart.
 
 #### `seg_01M8YWTX3FZ028YEHNQ7CHQYES` · exchange · `dialogue`
 
@@ -1506,7 +1506,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** I gotta confess. Dude spotting me kept yelling «Beautiful! Beautiful!» So I threw on forty more pounds. He yelling «Easy, easy!» I figured I made it look easy. Added a plate. Now I'm pinned under the bar and he's on his knees begging me to quit flirting with the weight. I said say beautiful one more time. [pause] He said it to the paramedic. She took it way better.
+> **en_h1** I gotta confess. Dude spotting me kept yelling «Beautiful! Beautiful!» So I threw on forty more pounds. He yelling «Easy, easy!» I figured I made it look easy. Added a plate. Now I'm pinned under the bar and he's on his knees begging me to quit flirting with the weight. I said say beautiful one more time. He said it to the paramedic. She took it way better.
 
 #### `seg_01M8YA370TFRW1N0B7GGREC9CA` · exchange · `dialogue`
 
@@ -1619,7 +1619,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** I gotta own up. Two gummies, nature documentary. Meerkat's on lookout. I'm like, he knows something. Twenty minutes later whole house is in the dark staring at the front door, me, my girl, the pizza dude. We held that watch till sunrise. [pause] Pizza dude got a sunburn on one side and won't clock out. He's head lookout now.
+> **en_h1** I gotta own up. Two gummies, nature documentary. Meerkat's on lookout. I'm like, he knows something. Twenty minutes later whole house is in the dark staring at the front door, me, my girl, the pizza dude. We held that watch till sunrise. Pizza dude got a sunburn on one side and won't clock out. He's head lookout now.
 
 #### `seg_01M8YBXV9PVBW2GCYD4J26S3VB` · skit · `dialogue`
 
@@ -1716,7 +1716,7 @@ de escritura.
 > **en_h1** Nephew, it's a inch long.  
 > **en_h2** Felt roomy.  
 > **en_h1** And the next morning?  
-> **en_h2** [pause] Rent was due. He still sending me the invoices.  
+> **en_h2** Rent was due. He still sending me the invoices.  
 
 #### `seg_01M8ZC8VWRGACR2FQVWV25JJEN` · exchange · `dialogue`
 
@@ -2076,7 +2076,7 @@ de escritura.
 > **en_h2** Terrell wants to know where y'all at.  
 > **en_h1** So you drop him one pin from both phones. Saves the man some data.  
 > **en_h2** He texted back.  
-> **en_h1** Yeah. Said don't lean on the left side of the headboard. [pause] Good looking out, Terrell.  
+> **en_h1** Yeah. Said don't lean on the left side of the headboard. Good looking out, Terrell.  
 
 #### `seg_01M8YAYCZERM4KT6SD5XME5D73` · exchange · `dialogue`
 
@@ -2165,7 +2165,7 @@ de escritura.
 > **en_h1** Got a nice nod back from the mirror.  
 > **en_h3** You tipped him twice to play along.  
 > **en_h1** Third round, he comped it. Said I'm the only one buying me anything.  
-> **en_h3** [sighs] Fine. I bought you the fourth. [pause] You looked so pleased with him.  
+> **en_h3** [sighs] Fine. I bought you the fourth. You looked so pleased with him.  
 
 #### `seg_01M8YASGHSBNFA8F37XWKY9V4B` · fake_ad · `bit`
 
@@ -2259,7 +2259,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Kemi in Peckham. She's got a first date with Sam at eight, and another first date, also with a Sam, at eight. Same wine bar. She decided to run both. Halfway through the starters she clocks them chatting at the bar. They're exes. [pause] They've got back together, split her bill with her, and asked if she's free Friday, as a sort of thank you. Kemi's shaving her legs.
+> **en_h3** Voice note from Kemi in Peckham. She's got a first date with Sam at eight, and another first date, also with a Sam, at eight. Same wine bar. She decided to run both. Halfway through the starters she clocks them chatting at the bar. They're exes. They've got back together, split her bill with her, and asked if she's free Friday, as a sort of thank you. Kemi's shaving her legs.
 
 ### `screen-time-roast` (3)
 
@@ -2355,7 +2355,7 @@ de escritura.
 > **en_h3** And if he won't?  
 > **en_h2** He won't.  
 > **en_h1** He laughing already. Pointing at you. Whole bar looking.  
-> **en_h3** [pause] Well, someone's coming over. Pity's still pulling, babes.  
+> **en_h3** Well, someone's coming over. Pity's still pulling, babes.  
 
 ### `secret-lyrics-holiday` (3)
 
@@ -2369,7 +2369,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Jodie in Wigan. Her boyfriend recreated a two-thousands video for their anniversary. White suit, pouring rain, slow turn. Only it's their shower, the suit's rented, and it's gone completely see-through. Jodie says it's the sexiest thing he's ever done. Then the rental bloke turned up early to collect. [pause] He's booked the same performance for next Friday, and Jodie's not invited.
+> **en_h3** Voice note from Jodie in Wigan. Her boyfriend recreated a two-thousands video for their anniversary. White suit, pouring rain, slow turn. Only it's their shower, the suit's rented, and it's gone completely see-through. Jodie says it's the sexiest thing he's ever done. Then the rental bloke turned up early to collect. He's booked the same performance for next Friday, and Jodie's not invited.
 
 #### `seg_01M8YA9492Y7RY9YAE4WR30S1S` · exchange · `dialogue`
 
@@ -2400,7 +2400,7 @@ de escritura.
 > **en_h1** You shower with the bathroom window open.  
 > **en_h2** Neighbor.  
 > **en_h1** Neighbor got a lawn chair set up.  
-> **en_h2** [pause] Selling tickets. Halftime's at seven.  
+> **en_h2** Selling tickets. Halftime's at seven.  
 
 #### `seg_01M8YV2TMYB4GVJ4T1VSM45721` · exchange · `dialogue`
 
@@ -2444,7 +2444,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Used to be your weed man knew your birthday 'cause he was at the party eating your cake. Now the dispensary texts at six a.m. «Happy birthday, valued guest.» Beat my mama by four hours and spelled my name right. So I showed up with ribs for the budtender. He already had a plate. Somebody else's birthday ribs. [pause] I been cheating on my family for a text he sends everybody.
+> **en_h1** Used to be your weed man knew your birthday 'cause he was at the party eating your cake. Now the dispensary texts at six a.m. «Happy birthday, valued guest.» Beat my mama by four hours and spelled my name right. So I showed up with ribs for the budtender. He already had a plate. Somebody else's birthday ribs. I been cheating on my family for a text he sends everybody.
 
 #### `seg_01M8Y9JBXSC8XM079VWH8JDH2M` · fake_ad · `bit`
 
@@ -2468,7 +2468,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Dee in Manchester. She took the wrong coat home from a club. Pockets: one false eyelash, a loyalty card for a chicken shop, nine stamps, and a pregnancy test, unopened, with a receipt from that evening. So she's tracked the owner down. They've swapped coats in a car park. [pause] The woman asked if Dee fancied waiting while she did it. Dee's now godmother, apparently.
+> **en_h3** Voice note from Dee in Manchester. She took the wrong coat home from a club. Pockets: one false eyelash, a loyalty card for a chicken shop, nine stamps, and a pregnancy test, unopened, with a receipt from that evening. So she's tracked the owner down. They've swapped coats in a car park. The woman asked if Dee fancied waiting while she did it. Dee's now godmother, apparently.
 
 ### `unasked-playlist` (3)
 
@@ -2482,7 +2482,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Gaz in Doncaster. His guilty pleasure is «Barbie Girl», but only in bed. It came on shuffle once and now nothing works without it. His girlfriend hums it at brunch to wind him up. [pause] Gaz says he's had to leave two meetings this month because it's his boss's ringtone. HR wants a word. Gaz wants a minute.
+> **en_h3** Voice note from Gaz in Doncaster. His guilty pleasure is «Barbie Girl», but only in bed. It came on shuffle once and now nothing works without it. His girlfriend hums it at brunch to wind him up. Gaz says he's had to leave two meetings this month because it's his boss's ringtone. HR wants a word. Gaz wants a minute.
 
 #### `seg_01M8YV8W6VZEDH07PF920H9F4A` · skit · `dialogue`
 
@@ -2591,7 +2591,7 @@ de escritura.
 > **en_h3** Side effects?  
 > **en_h1** Buyers get real relaxed. Offers way over asking.  
 > **en_h2** Way over.  
-> **en_h3** [pause] There's a couple on the carpet bidding against each other since Thursday.  
+> **en_h3** There's a couple on the carpet bidding against each other since Thursday.  
 
 #### `seg_01M8YWTX4F9955T7YC7G93X5QX` · exchange · `dialogue`
 
@@ -2728,7 +2728,7 @@ de escritura.
 > **en_h1** Cracker got patience.  
 > **en_h3** Fine print.  
 > **en_h1** Cracker may catch feelings for the headliner.  
-> **en_h3** [pause] It's gone backstage. It's on the rider now, being dipped in hummus by a bassist.  
+> **en_h3** It's gone backstage. It's on the rider now, being dipped in hummus by a bassist.  
 
 ### `can-only-hum` (2)
 
@@ -2742,7 +2742,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Newsflash. Man in Fontana found out the beat he been making love to for a whole year samples a song off a mattress store commercial. His girl knew. Never said nothing. Now every time it drop, she whisper «zero percent financing». Man can't perform without a coupon. [pause] Mattress store sent him a loyalty card.
+> **en_h1** Newsflash. Man in Fontana found out the beat he been making love to for a whole year samples a song off a mattress store commercial. His girl knew. Never said nothing. Now every time it drop, she whisper «zero percent financing». Man can't perform without a coupon. Mattress store sent him a loyalty card.
 
 #### `seg_01M8YWPPH09MFMNJ07CRCW5X2K` · riff · `bit`
 
@@ -2858,7 +2858,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Oh-sixteen. Filmed my first squat. Shorts split on rep one. Didn't know. Posted it. «Form check.» Eight thousand comments. Nobody checked form. One trainer slid in. «Depth is good.» Another lady slid in. Different reasons. We dated a year. [pause] Anniversary, she bought me the same shorts. Pre-ripped.
+> **en_h2** Oh-sixteen. Filmed my first squat. Shorts split on rep one. Didn't know. Posted it. «Form check.» Eight thousand comments. Nobody checked form. One trainer slid in. «Depth is good.» Another lady slid in. Different reasons. We dated a year. Anniversary, she bought me the same shorts. Pre-ripped.
 
 ### `failed-diet` (2)
 
@@ -2905,7 +2905,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Ana in Slough. Her local chemist knows the whole family, so she drove two towns over for condoms. Same chemist. He does Saturdays there. He bags the box, pops in a free sachet for cystitis and says, «Just in case, darling, that's a big pack.» [pause] Ana says it's the most thoughtful thing a man's done for her sex life since uni.
+> **en_h3** Voice note from Ana in Slough. Her local chemist knows the whole family, so she drove two towns over for condoms. Same chemist. He does Saturdays there. He bags the box, pops in a free sachet for cystitis and says, «Just in case, darling, that's a big pack.» Ana says it's the most thoughtful thing a man's done for her sex life since uni.
 
 ### `family-dance-uncle` (2)
 
@@ -3137,7 +3137,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Dreadful date? Book Exit Auntie. Fifteen minutes in, she rings in full hysterics: the boiler's exploded and the cat's eloped. If he offers to help, Premium Auntie turns up in her dressing gown and takes him home herself. Deluxe, she keeps him. [pause] We've lost nine dates this month and she's booked a couples' spa with number six.
+> **en_h3** Dreadful date? Book Exit Auntie. Fifteen minutes in, she rings in full hysterics: the boiler's exploded and the cat's eloped. If he offers to help, Premium Auntie turns up in her dressing gown and takes him home herself. Deluxe, she keeps him. We've lost nine dates this month and she's booked a couples' spa with number six.
 
 ### `karaoke-ban` (2)
 
@@ -3199,7 +3199,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Dev in Croydon. He says the aunties at his cousin's wedding demanded the same slow jam five times, and by the fifth, Auntie Reena had the DJ pinned to the cake table. Dev tried to cut in. She said it's her night. He said it's the bride's night. [pause] She said the bride had her go on Friday. Dev, I'm so sorry. And could you send the DJ's number? For research.
+> **en_h3** Voice note from Dev in Croydon. He says the aunties at his cousin's wedding demanded the same slow jam five times, and by the fifth, Auntie Reena had the DJ pinned to the cake table. Dev tried to cut in. She said it's her night. He said it's the bride's night. She said the bride had her go on Friday. Dev, I'm so sorry. And could you send the DJ's number? For research.
 
 #### `seg_01M8YA944NFAQ1KGWEJX01PQ24` · exchange · `dialogue`
 
@@ -3233,7 +3233,7 @@ de escritura.
 > **en_h1** Man gonna need a longer song.  
 > **en_h3** I'd stay underground. Dignity.  
 > **en_h1** You got four flatmates and a mould problem.  
-> **en_h3** [sighs] Fine. Rich. [pause] I've been rehearsing the Macarena naked since June, just in case.  
+> **en_h3** [sighs] Fine. Rich. I've been rehearsing the Macarena naked since June, just in case.  
 
 ### `losing-password` (2)
 
@@ -3528,7 +3528,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** I'm calling it. Hookups need terms and conditions. Who's staying, who's cooking, what happens to the hoodie. Handed mine over Friday, thirty pages. She scrolled to the bottom in one second and hit accept. So I read her clause twenty-eight out loud. [pause] Man gets the left side of the bed and helps her mama move. I wrote it drunk. Mama got a piano.
+> **en_h1** I'm calling it. Hookups need terms and conditions. Who's staying, who's cooking, what happens to the hoodie. Handed mine over Friday, thirty pages. She scrolled to the bottom in one second and hit accept. So I read her clause twenty-eight out loud. Man gets the left side of the bed and helps her mama move. I wrote it drunk. Mama got a piano.
 
 ### `secret-santa-candle` (2)
 
@@ -3609,7 +3609,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Cheap apartment. Wanna see it. Viewing fee, forty dollars. Premium listing. Photos got a furniture catalog stamp. Kitchen, page nine. Bedroom, page twelve, bed's on sale. Deluxe, agent walks you to a real house and yells you the tour through the fence. Fine print. A man comes out. [pause] He wants a viewing fee too.
+> **en_h2** Cheap apartment. Wanna see it. Viewing fee, forty dollars. Premium listing. Photos got a furniture catalog stamp. Kitchen, page nine. Bedroom, page twelve, bed's on sale. Deluxe, agent walks you to a real house and yells you the tour through the fence. Fine print. A man comes out. He wants a viewing fee too.
 
 #### `seg_01M8YWPPG36YTPP55GSQ08Q32H` · exchange · `dialogue`
 
@@ -3655,7 +3655,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Carly in Reading. She and her ex share the streaming account on a custody schedule, weekends and bank holidays. Then she noticed he'd started a dating show on her profile. Eight series. He's rated every woman on it. [pause] Carly says she's not even upset. She just wants to know why the blonde with her old haircut got a nine, and she's under «skip intro».
+> **en_h3** Voice note from Carly in Reading. She and her ex share the streaming account on a custody schedule, weekends and bank holidays. Then she noticed he'd started a dating show on her profile. Eight series. He's rated every woman on it. Carly says she's not even upset. She just wants to know why the blonde with her old haircut got a nine, and she's under «skip intro».
 
 #### `seg_01M8YWTX08R7N0BPDDQR4C4Y66` · exchange · `dialogue`
 
@@ -3830,7 +3830,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Caller. Ordered silk sheets. Cheap app. Showed up as a tarp. Blue. Crinkly. Used it anyway. Date night. Added baby oil. Slid off the bed. Through the door. Down the stairs. Landlord says nice entrance. [pause] Five stars. Reordering the king.
+> **en_h2** Caller. Ordered silk sheets. Cheap app. Showed up as a tarp. Blue. Crinkly. Used it anyway. Date night. Added baby oil. Slid off the bed. Through the door. Down the stairs. Landlord says nice entrance. Five stars. Reordering the king.
 
 ### `blowing-cartridge` (1)
 
@@ -3861,7 +3861,7 @@ de escritura.
 > **en_h1** I only ever used the tank code. On repo men.  
 > **en_h3** And your code for actual money?  
 > **en_h1** Up, down, left, right, call cousin Ray.  
-> **en_h3** [pause] Ray's blocked you, love. They patched it.  
+> **en_h3** Ray's blocked you, love. They patched it.  
 
 ### `grandma-restaurant` (1)
 
@@ -4076,7 +4076,7 @@ de escritura.
 > **en_h1** Wait, you got a bra in mind real specific.  
 > **en_h3** Black. Thirty-four C. He still wears the headset with it on.  
 > **en_h1** Girl, did you get it back?  
-> **en_h3** [pause] I've had two classes of custody. He's fighting me for weekends.  
+> **en_h3** I've had two classes of custody. He's fighting me for weekends.  
 
 #### `seg_01M8YA373C669MWAW2XPTX5797` · skit · `dialogue`
 
@@ -4146,7 +4146,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Here is how our West Coast man impresses a date. He tossed his keys to a bloke in a red jacket. Very smooth. Bit of a wink. The bloke was her dad, dressed for his lodge dinner. [pause] Her dad kept the car. Says he'll return it when our man returns his daughter, and nobody's heard from either of them since Friday. Honestly? Dad's having the better weekend.
+> **en_h3** Here is how our West Coast man impresses a date. He tossed his keys to a bloke in a red jacket. Very smooth. Bit of a wink. The bloke was her dad, dressed for his lodge dinner. Her dad kept the car. Says he'll return it when our man returns his daughter, and nobody's heard from either of them since Friday. Honestly? Dad's having the better weekend.
 
 #### `seg_01M8Y9RW3Z6XQ8AZBQKN5ENWQW` · skit · `dialogue`
 
@@ -4175,7 +4175,7 @@ de escritura.
 > **en_h2** Rude.  
 > **en_h3** It texted me for a second opinion.  
 > **en_h2** What you tell it.  
-> **en_h3** [pause] I said I've seen more movement from a houseplant. It gave you a medal for turning up.  
+> **en_h3** I said I've seen more movement from a houseplant. It gave you a medal for turning up.  
 
 #### `seg_01M8X3MMY8D1AHWGZ4FWQCHD5X` · fake_ad · `dialogue`
 
@@ -4203,7 +4203,7 @@ de escritura.
 > **en_h2** Fine print.  
 > **en_h1** If it's going bad, he stop pumping, and y'all sink to the floor in silence.  
 > **en_h2** ...  
-> **en_h1** [pause] Houston sank in four minutes. Patch Daddy asked for overtime anyway.  
+> **en_h1** Houston sank in four minutes. Patch Daddy asked for overtime anyway.  
 
 #### `seg_01M8YBXV9FBDN8XSNPB6331WF2` · fake_ad · `dialogue`
 
@@ -4341,7 +4341,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Left the club. Stamp's gone. Get Re-Ink. Tiny man in your pocket with every stamp in Houston. Premium, he does your forehead for sympathy. Deluxe stamps you VIP. Warning. Only stamp he has left says «paid». Tried it at the strip club. Dancer saw it. [pause] Gave me no more money. Which, same.
+> **en_h2** Left the club. Stamp's gone. Get Re-Ink. Tiny man in your pocket with every stamp in Houston. Premium, he does your forehead for sympathy. Deluxe stamps you VIP. Warning. Only stamp he has left says «paid». Tried it at the strip club. Dancer saw it. Gave me no more money. Which, same.
 
 #### `seg_01M8X2K24A1CV0WK2JZ0C19G5P` · exchange · `dialogue`
 
@@ -4466,7 +4466,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Cramp mid stroke? Charley Horse Hotline. Operator talks you down. «Breathe. Flex the toe. Don't stop.» Premium operator stays on to finish. Moral support. Deluxe, she counts. Warning. We recorded all calls for training. [pause] Mine's in the training video. They play it slow.
+> **en_h2** Cramp mid stroke? Charley Horse Hotline. Operator talks you down. «Breathe. Flex the toe. Don't stop.» Premium operator stays on to finish. Moral support. Deluxe, she counts. Warning. We recorded all calls for training. Mine's in the training video. They play it slow.
 
 #### `seg_01M8Y9JC1VVSP478WQ6ZSS9HA2` · skit · `bit`
 
@@ -4478,7 +4478,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Choose. The chemist asks your condom size over the tannoy, or your mum's behind you in the queue? I'd take the tannoy. I've had the mum. She leaned over, had a look at the box, and said «ambitious». [pause] Then she paid for it on her points card. I've never felt less sexy, and she's still got the receipt for the tax year.
+> **en_h3** Choose. The chemist asks your condom size over the tannoy, or your mum's behind you in the queue? I'd take the tannoy. I've had the mum. She leaned over, had a look at the box, and said «ambitious». Then she paid for it on her points card. I've never felt less sexy, and she's still got the receipt for the tax year.
 
 #### `seg_01M8YB34S6ETA9JDVMYTB72FV6` · call_in · `bit`
 
@@ -4490,7 +4490,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Message from Jo in Bristol. Estate agent. Bored. Before a viewing she had a cheeky spliff in the master en-suite, then the couple arrived early. So she blamed the vendor, who was stood right behind her. [pause] He said, «Fair enough, got any left?» They've all been sat in the bath since lunch, and Jo's accepted an offer of twelve crisps.
+> **en_h3** Message from Jo in Bristol. Estate agent. Bored. Before a viewing she had a cheeky spliff in the master en-suite, then the couple arrived early. So she blamed the vendor, who was stood right behind her. He said, «Fair enough, got any left?» They've all been sat in the bath since lunch, and Jo's accepted an offer of twelve crisps.
 
 #### `seg_01M8X340T3V36ZZ08KHZ2WGG3S` · skit · `bit`
 
@@ -4502,7 +4502,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Confession, and I hate it. I put my sex playlist on shuffle and it went straight from a slow jam into my own saved voice memo, a recipe for lentil soup. He didn't stop. Matched the rhythm to «then add your stock». [pause] Now he asks for it by name. I've had to record a second recipe because he's got bored of lentils, and I'm not telling you what goes in a risotto.
+> **en_h3** Confession, and I hate it. I put my sex playlist on shuffle and it went straight from a slow jam into my own saved voice memo, a recipe for lentil soup. He didn't stop. Matched the rhythm to «then add your stock». Now he asks for it by name. I've had to record a second recipe because he's got bored of lentils, and I'm not telling you what goes in a risotto.
 
 #### `seg_01M8X3XD8ARQYDHTXFFVXATWXQ` · fake_ad · `bit`
 
@@ -4514,7 +4514,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** News. Man toured a luxury loft. Paid viewing fee. Loft was a furniture store. Salesman didn't blink. Showed the bedroom. Man laid down. Woke up at closing with a lamp, a sectional and a Brenda from lighting. [pause] Update. They're splitting the rent. Store wants a deposit.
+> **en_h2** News. Man toured a luxury loft. Paid viewing fee. Loft was a furniture store. Salesman didn't blink. Showed the bedroom. Man laid down. Woke up at closing with a lamp, a sectional and a Brenda from lighting. Update. They're splitting the rent. Store wants a deposit.
 
 #### `seg_01M8X2490NAD0XMFQMH0CY78MB` · fake_ad · `dialogue`
 
@@ -4623,7 +4623,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Confession. I've been getting into my local club for a month on one stamp. Never washed that hand. Wore a glove to work, ate left-handed, held my boyfriend's face with my knuckles. Last night the bouncer squinted and said, «Love, that's from a petting zoo.» [pause] Let me in anyway. Said I clearly wanted it more than anyone.
+> **en_h3** Confession. I've been getting into my local club for a month on one stamp. Never washed that hand. Wore a glove to work, ate left-handed, held my boyfriend's face with my knuckles. Last night the bouncer squinted and said, «Love, that's from a petting zoo.» Let me in anyway. Said I clearly wanted it more than anyone.
 
 #### `seg_01M8X41P69ZCX8K1GMT72699G3` · fake_ad · `bit`
 
@@ -4679,7 +4679,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Caller. Jamal in Dallas. Bouncer says no sneakers. Jamal looks up. It's his intern. The one he made redo the deck nine times. Intern says, «Revise the shoes.» Jamal changed. Came back. «Revise again.» [pause] Nine pairs, three Ubers. He's in socks now. Intern says it's close, send it Monday.
+> **en_h2** Caller. Jamal in Dallas. Bouncer says no sneakers. Jamal looks up. It's his intern. The one he made redo the deck nine times. Intern says, «Revise the shoes.» Jamal changed. Came back. «Revise again.» Nine pairs, three Ubers. He's in socks now. Intern says it's close, send it Monday.
 
 #### `seg_01M8X41P4940C5WQZCDY40F4Q6` · riff · `bit`
 
@@ -4691,7 +4691,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** West Coast disputed the champagne. Told the bank it wasn't him. Bank pulled the video. Him. Shirt open. Pouring it on a potted fern. Calling the fern «baby». Bank lady asked if the fern consented to the bill. [pause] He said they split it. Fern ain't paid yet.
+> **en_h2** West Coast disputed the champagne. Told the bank it wasn't him. Bank pulled the video. Him. Shirt open. Pouring it on a potted fern. Calling the fern «baby». Bank lady asked if the fern consented to the bill. He said they split it. Fern ain't paid yet.
 
 #### `seg_01M8X2K202S02PZGB9MMW1MJYJ` · fake_ad · `dialogue`
 
@@ -4815,7 +4815,7 @@ de escritura.
 > **en_h2** Both.  
 > **en_h3** He got the manicure.  
 > **en_h1** And the other thing?  
-> **en_h3** [pause] She says he's been very optimistic with the sizing, bless him, and it's flapping.  
+> **en_h3** She says he's been very optimistic with the sizing, bless him, and it's flapping.  
 
 #### `seg_01M8YV2TRPKT0TP0ZS3FF3SVTD` · call_in · `bit`
 
@@ -4827,7 +4827,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Voice note from Dario in Mesa, defending himself. He says he signed for his neighbour's discreet parcel and opened it by mistake. Fine. Then he kept it. Then he left her a review of it. [pause] Under her account. Four stars, «grips well, a bit loud». Dario, you didn't just open her post, you've put your whole thumb on it. She wants a new one and a word with your girlfriend.
+> **en_h3** Voice note from Dario in Mesa, defending himself. He says he signed for his neighbour's discreet parcel and opened it by mistake. Fine. Then he kept it. Then he left her a review of it. Under her account. Four stars, «grips well, a bit loud». Dario, you didn't just open her post, you've put your whole thumb on it. She wants a new one and a word with your girlfriend.
 
 #### `seg_01M8YWPPGN3PE0NNX88P98MC4K` · exchange · `dialogue`
 
@@ -4901,7 +4901,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Man, I gotta tell on myself. Took a gummy before game night and played Twister like it was a court hearing. Left hand red, I objected. Right foot blue, I asked for a lawyer. Then I got tangled with a lady I ain't met and held that pose two hours. [pause] We been dating since. She still won't let me move my left foot.
+> **en_h1** Man, I gotta tell on myself. Took a gummy before game night and played Twister like it was a court hearing. Left hand red, I objected. Right foot blue, I asked for a lawyer. Then I got tangled with a lady I ain't met and held that pose two hours. We been dating since. She still won't let me move my left foot.
 
 #### `seg_01M8YBXVFRT06Y9G4MS8HVZG1F` · riff · `bit`
 
@@ -4913,7 +4913,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Hot take. Roommates who hear you should rate you. Honest feedback. Mine slid a note under the door. Seven out of ten. Strong open. Weak middle. So I asked him about the middle. Man pulled out a spreadsheet. [pause] Six months of data. Fridays are my best. He's been inviting people Fridays.
+> **en_h2** Hot take. Roommates who hear you should rate you. Honest feedback. Mine slid a note under the door. Seven out of ten. Strong open. Weak middle. So I asked him about the middle. Man pulled out a spreadsheet. Six months of data. Fridays are my best. He's been inviting people Fridays.
 
 #### `seg_01M8YV2TM266WA46W8A2BZCXDY` · fake_ad · `dialogue`
 
@@ -4955,7 +4955,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Roommate renting your room again? Try Squatter Stan. He gets in your bed first. Snores. Eats the guest's snacks. Premium Stan wears nothing. Deluxe Stan asks to spoon. Reviews drop to one star in a night. Warning. Stan don't leave. [pause] He's on the lease now. He's renting your room on Fridays.
+> **en_h2** Roommate renting your room again? Try Squatter Stan. He gets in your bed first. Snores. Eats the guest's snacks. Premium Stan wears nothing. Deluxe Stan asks to spoon. Reviews drop to one star in a night. Warning. Stan don't leave. He's on the lease now. He's renting your room on Fridays.
 
 #### `seg_01M8WYZTF7GFNNNJV67FDE4X3C` · exchange · `dialogue`
 
@@ -4984,7 +4984,7 @@ de escritura.
 > **en_h2** Cold.  
 > **en_h3** With my handwriting held up next to my signature on the tab.  
 > **en_h2** Busted.  
-> **en_h3** [pause] Yes, and a man in the queue agreed with the note, so who's laughing, in his Uber?  
+> **en_h3** Yes, and a man in the queue agreed with the note, so who's laughing, in his Uber?  
 
 #### `seg_01M8YW98G96XKJXC0R6H1QE52B` · exchange · `dialogue`
 
@@ -5055,7 +5055,7 @@ de escritura.
 
 **Después**
 
-> **en_h3** Kelly in Bakersfield rang, mid shift, from under table nine. She's so hungover she's been taking orders from the floor. A regular's just got down there with her. They've shared a hash brown and a very long cry about their exes. [pause] He's left a forty percent tip and a hickey, and she's asking if that goes in the tip pool.
+> **en_h3** Kelly in Bakersfield rang, mid shift, from under table nine. She's so hungover she's been taking orders from the floor. A regular's just got down there with her. They've shared a hash brown and a very long cry about their exes. He's left a forty percent tip and a hickey, and she's asking if that goes in the tip pool.
 
 #### `seg_01M8X3S3FAKTZS72MMQ5BDB7HJ` · riff · `bit`
 
@@ -5113,7 +5113,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Hooking up with a stranger? Run Mutual Check. We text everybody y'all both know. Premium rates the strokes. Deluxe, your cousin reviews. Warning. Cousin replied all. [pause] Whole barbecue knows your technique. Auntie says use your hips.
+> **en_h2** Hooking up with a stranger? Run Mutual Check. We text everybody y'all both know. Premium rates the strokes. Deluxe, your cousin reviews. Warning. Cousin replied all. Whole barbecue knows your technique. Auntie says use your hips.
 
 #### `seg_01M8YA37069B3TYZ506JKE4CSS` · exchange · `dialogue`
 
@@ -5445,7 +5445,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Forgot your anniversary again? Dispensary Daddy. We remember for you. Text her. Send gummies. Spell her name right. Premium, our budtender tells her she looks tired but cute. Deluxe, he stays. Warning. He remembers more than you. [pause] Six years in. They're very happy. You get the reward points.
+> **en_h2** Forgot your anniversary again? Dispensary Daddy. We remember for you. Text her. Send gummies. Spell her name right. Premium, our budtender tells her she looks tired but cute. Deluxe, he stays. Warning. He remembers more than you. Six years in. They're very happy. You get the reward points.
 
 #### `seg_01M8X3MN4P0CQD22P6ASJGDJ21` · fake_ad · `bit`
 
@@ -5457,7 +5457,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Weird stuff in a storage unit. Ranked. Three, wedding dress. Not hers. Two, a pole. Installed. One, a mannequin of me. Wearing my lost hoodie. Premium, it had candles. [pause] Called her. She said it listens better. Can't even argue.
+> **en_h2** Weird stuff in a storage unit. Ranked. Three, wedding dress. Not hers. Two, a pole. Installed. One, a mannequin of me. Wearing my lost hoodie. Premium, it had candles. Called her. She said it listens better. Can't even argue.
 
 #### `seg_01M8YA3741893ZZXWFP91S1Q7B` · fake_ad · `dialogue`
 
@@ -5490,7 +5490,7 @@ de escritura.
 > **en_h1** Deluxe.  
 > **en_h2** He rips his too. Solidarity.  
 > **en_h1** Fine print, nephew.  
-> **en_h2** [pause] Y'all been trending as a couple since leg day.  
+> **en_h2** Y'all been trending as a couple since leg day.  
 
 #### `seg_01M8YVX9QK6SC7D62NBWP6WFD5` · call_in · `dialogue`
 
@@ -5520,7 +5520,7 @@ de escritura.
 > **en_h2** Score.  
 > **en_h1** Seven forty.  
 > **en_h2** Whoa.  
-> **en_h1** [pause] Mama said never mind the apartment, marry him. She'll waive the fee.  
+> **en_h1** Mama said never mind the apartment, marry him. She'll waive the fee.  
 
 #### `seg_01M8X395164RW98C8QJD09ZW51` · riff · `bit`
 
@@ -5532,7 +5532,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Worst unpaid trials. Ranked. Three, car wash. Two, haunted house. Got punched by a grandma. One, strip club. Trial shift. No pay. Tips go to training. [pause] Trained nine hours. Owe them forty dollars and one pair of boots.
+> **en_h2** Worst unpaid trials. Ranked. Three, car wash. Two, haunted house. Got punched by a grandma. One, strip club. Trial shift. No pay. Tips go to training. Trained nine hours. Owe them forty dollars and one pair of boots.
 
 #### `seg_01M8YASGFTE2KVEWH9AY82G5WK` · exchange · `dialogue`
 
@@ -5587,7 +5587,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Ex still your emergency contact? Upgrade to Emergency Stranger. Big man. Shows up. Cries like he missed you. Premium whispers «I never stopped.» In front of the nurse. Deluxe fights your ex in the lobby. Fine print. He meant it. [pause] He's been in my bed since Sunday. Says it's still an emergency.
+> **en_h2** Ex still your emergency contact? Upgrade to Emergency Stranger. Big man. Shows up. Cries like he missed you. Premium whispers «I never stopped.» In front of the nurse. Deluxe fights your ex in the lobby. Fine print. He meant it. He's been in my bed since Sunday. Says it's still an emergency.
 
 #### `seg_01M8Y9RVYTYN6PJE1NAE2XX1A3` · fake_ad · `dialogue`
 
@@ -5663,7 +5663,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Scared to open the tab? Hire Receipt Reader. Woman in glasses. Reads it soft. Candle lit. «Forty dollars. Karaoke bribe.» Premium holds your hand at the strip club line. Warning. She gasped. [pause] Page two. Wedding deposit. She asked who the lucky girl is. Neither one of us knows.
+> **en_h2** Scared to open the tab? Hire Receipt Reader. Woman in glasses. Reads it soft. Candle lit. «Forty dollars. Karaoke bribe.» Premium holds your hand at the strip club line. Warning. She gasped. Page two. Wedding deposit. She asked who the lucky girl is. Neither one of us knows.
 
 #### `seg_01M8YAYD43VG4CSRM8Z059C6PP` · fake_ad · `bit`
 
@@ -5675,7 +5675,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Tre called from a stairwell in Oakland. He borrowed his date's dog so the walk home look innocent. Little pug. Dog knew a different route. Took him to three other buildings, scratched at every door, and a woman answered each one calling the dog by name. [pause] Tre say the pug got a better dating life than him, and now he's carrying its overnight bag.
+> **en_h1** Tre called from a stairwell in Oakland. He borrowed his date's dog so the walk home look innocent. Little pug. Dog knew a different route. Took him to three other buildings, scratched at every door, and a woman answered each one calling the dog by name. Tre say the pug got a better dating life than him, and now he's carrying its overnight bag.
 
 #### `seg_01M8Y9JC31T0F8JNV1JGAA6T7M` · skit · `dialogue`
 
@@ -5719,7 +5719,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Hot take, y'all. Taking a new date to your regular spot is like bringing her to meet your parents. Bartender your daddy. Waitress your mama. And the dude asleep at the end is your uncle, who been there. Last one, the staff asked her intentions. [pause] She got approved. They kept her. I'm barred on weekends.
+> **en_h1** Hot take, y'all. Taking a new date to your regular spot is like bringing her to meet your parents. Bartender your daddy. Waitress your mama. And the dude asleep at the end is your uncle, who been there. Last one, the staff asked her intentions. She got approved. They kept her. I'm barred on weekends.
 
 #### `seg_01M8X340SNWWW7HDQ3WF5PCRG2` · riff · `bit`
 
@@ -5731,7 +5731,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Caller. Dee. Spotted a man at the gym. He started moaning. «Yeah, harder.» She added plates. He yelled «stop». She thought safe word. Added more. [pause] He's in a brace now. Asked her out. Wants the same program. Fridays.
+> **en_h2** Caller. Dee. Spotted a man at the gym. He started moaning. «Yeah, harder.» She added plates. He yelled «stop». She thought safe word. Added more. He's in a brace now. Asked her out. Wants the same program. Fridays.
 
 #### `seg_01M8X2W88M6TNZDS1PJRXC8PAK` · fake_ad · `bit`
 
@@ -5743,7 +5743,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Too high to checkout? Kiosk Cuddle. Padded wall around the scanner. Soft lights. Machine says «you're doing great». Premium weighs your feelings. Deluxe, it lets one banana go free. Warning. Man fell in love. Visits daily. [pause] Brought flowers. Scanned 'em. It said unexpected item.
+> **en_h2** Too high to checkout? Kiosk Cuddle. Padded wall around the scanner. Soft lights. Machine says «you're doing great». Premium weighs your feelings. Deluxe, it lets one banana go free. Warning. Man fell in love. Visits daily. Brought flowers. Scanned 'em. It said unexpected item.
 
 #### `seg_01M8Y9JC4XK3CWXSFB31YSWXX3` · exchange · `dialogue`
 
@@ -5859,7 +5859,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Can't tell if your spotter flirting or fearing? Try Spot Translator. Clip it on the bar. «You got this» come out as «please drop it». «One more» come out as «she's single». Premium reads the grunts. Fine print, cuz. It got one wrong. [pause] Dude said «you're crushing me». I took it as a compliment for a whole minute.
+> **en_h1** Can't tell if your spotter flirting or fearing? Try Spot Translator. Clip it on the bar. «You got this» come out as «please drop it». «One more» come out as «she's single». Premium reads the grunts. Fine print, cuz. It got one wrong. Dude said «you're crushing me». I took it as a compliment for a whole minute.
 
 #### `seg_01M8YA949W2TMVFWJHTN22WVQA` · call_in · `dialogue`
 
@@ -5964,7 +5964,7 @@ de escritura.
 > **en_h2** ...  
 > **en_h1** She remain silent?  
 > **en_h2** She asked for the handcuffs.  
-> **en_h1** [pause] And that's when you called me, nephew? To ask how they work?  
+> **en_h1** And that's when you called me, nephew? To ask how they work?  
 
 #### `seg_01M8YWTWZPRXHBMDXVWWCYEY20` · exchange · `dialogue`
 
@@ -6039,7 +6039,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Confession. Broke up in the shower. Landlord brought a showing in. We stayed behind the curtain. Fighting quiet. Man opened it to show the water pressure. Turned it on. [pause] Couple said great pressure. Landlord said great couple. We got a lease renewal and a towel.
+> **en_h2** Confession. Broke up in the shower. Landlord brought a showing in. We stayed behind the curtain. Fighting quiet. Man opened it to show the water pressure. Turned it on. Couple said great pressure. Landlord said great couple. We got a lease renewal and a towel.
 
 #### `seg_01M8X3XD5S3BMYSS7JAQZ9N5NW` · exchange · `dialogue`
 
@@ -6106,7 +6106,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** Hot take. A smelly house is a bonus. So. Contact High Realty. Every showing, free. Walk in. Love the carpet. Love the sink. Love the agent. Sign in nine minutes. Warning. Buyers come to around Wednesday. [pause] One bought the same house twice. He thinks it's got a twin.
+> **en_h2** Hot take. A smelly house is a bonus. So. Contact High Realty. Every showing, free. Walk in. Love the carpet. Love the sink. Love the agent. Sign in nine minutes. Warning. Buyers come to around Wednesday. One bought the same house twice. He thinks it's got a twin.
 
 #### `seg_01M8X340WBR0J4403B6JG56CXX` · exchange · `dialogue`
 
@@ -6135,7 +6135,7 @@ de escritura.
 > **en_h3** Does she, though?  
 > **en_h1** Last time she brought her new man and a clipboard.  
 > **en_h3** What for?  
-> **en_h1** [pause] He wanted to know who gets my speakers if it go bad.  
+> **en_h1** He wanted to know who gets my speakers if it go bad.  
 > **en_h3** [sighs] Put me down. I've been after that left one for ages.  
 
 #### `seg_01M8X3XD82B30H7TBWQBT23R1Z` · exchange · `dialogue`
@@ -6180,7 +6180,7 @@ de escritura.
 
 **Después**
 
-> **en_h1** Hot take, y'all. A fake emergency call is the most romantic thing a friend can do. My boy called me mid date, told me his house on fire. I said let it burn, she funny. Called again, said his hair on fire. I said you got a hat. [pause] Turn out it was real. He at dinner with us now, no eyebrows, and she like him better.
+> **en_h1** Hot take, y'all. A fake emergency call is the most romantic thing a friend can do. My boy called me mid date, told me his house on fire. I said let it burn, she funny. Called again, said his hair on fire. I said you got a hat. Turn out it was real. He at dinner with us now, no eyebrows, and she like him better.
 
 #### `seg_01M8YBXVG4H1HDVCV6BVDTS044` · riff · `bit`
 
@@ -6192,7 +6192,7 @@ de escritura.
 
 **Después**
 
-> **en_h2** London took the night bus home in a borrowed feather boa. Shedding. Whole top deck sneezing. Man proposed to her through a mouthful of pink. She said yes till Zone three. Got off at Zone four. Left him the boa. [pause] He wears it to work. He's in HR. People are asking.
+> **en_h2** London took the night bus home in a borrowed feather boa. Shedding. Whole top deck sneezing. Man proposed to her through a mouthful of pink. She said yes till Zone three. Got off at Zone four. Left him the boa. He wears it to work. He's in HR. People are asking.
 
 #### `seg_01M8X3952F8EKBJAFZ63PH9F8N` · exchange · `dialogue`
 
@@ -6282,7 +6282,7 @@ de escritura.
 > **en_h3** On his thigh. With nine little chairs.  
 > **en_h1** So where everybody sitting Saturday?  
 > **en_h3** He says one at a time.  
-> **en_h1** [pause] Sign me up for chair four, cuz. I paid.  
+> **en_h1** Sign me up for chair four, cuz. I paid.  
 > **en_h3** [sighs] Chair four's mine, and it's very close to the middle.  
 
 #### `seg_01M8YBXVB2499GC6964TZE2FKC` · fake_ad · `dialogue`
