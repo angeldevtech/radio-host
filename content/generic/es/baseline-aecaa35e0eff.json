@@ -368,7 +368,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Mi primer celular aguantaba la carga hasta la quincena. Hoy, con dos por ciento, un señor en la parada me prestó el cable exacto. Un ángel. El problema es que el cable era cortito, así que me quedé pegado a él, y empezó a contarme su vida en orden. A los veinte minutos íbamos por kínder. Llegué a cien, desconecté con cariño, y me miró serio: «¿Te vas? Falta la intermedia».",
+    "text": "Me acuerdo de salir de La Placita a las cuatro con cinco pesos. El pinchero era psicólogo: «¿Con salsa o con ex?». Una noche pedí ex. Me dio dos pinchos, me prestó su celular y la llamamos. Contestó otro. El pinchero colgó, me dio la tercera brocheta gratis y me citó pa'l viernes. Llevo diez años en terapia de pincho, broder. Cobra por sesión y la salsa va aparte.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -381,8 +381,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:phone-at-two-percent/nostalgia"
+      "topic:adult_life",
+      "seed:street-food-after-la-placita/nostalgia"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",
@@ -820,39 +820,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Este hombre entró a casa de mi tía y, antes de decir buenas, saludó al router."
+        "text": "Llegas a la previa y tu ex vive ahí con el nuevo. ¿Te vas, o te quedas a caer bien?"
       },
       {
         "persona": "es_h2",
-        "text": "Es el más importante de la casa."
+        "text": "Me quedo y me hago pana de él."
       },
       {
         "persona": "es_h3",
-        "text": "Se agachó con linterna a leer los cuarenta caracteres en voz alta."
+        "text": "Pa' darle celos."
       },
       {
         "persona": "es_h2",
-        "text": "Había una zeta que parecía un dos."
+        "text": "Para que sufra. Le cuento que ella ronca como una moto."
       },
       {
         "persona": "es_h3",
-        "text": "Media hora probando combinaciones."
+        "text": "¿Y él qué dice?"
       },
       {
         "persona": "es_h2",
-        "text": "Y entré, che. Lo logré."
+        "text": "Que ahora ronca peor."
       },
       {
         "persona": "es_h3",
-        "text": "Entraste al wifi del vecino. Navegaste de gratis la tarde entera."
+        "text": "Uy. ¿Y tú?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el tipo se enteró?"
+        "text": "Le pasé mi truco de la almohada."
       },
       {
         "persona": "es_h3",
-        "text": "Cambió la clave y la puso en voseo, pa' que la entiendas: «Andate a tu casa»."
+        "text": "¿Y cómo terminó la previa?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Él y yo en el balcón brindando, y ella sola adentro. Ya tenemos grupo de apoyo."
       }
     ],
     "targets": {
@@ -866,8 +870,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:relatives-wifi-password/roast"
+      "topic:adult_life",
+      "seed:previa-con-el-ex/would_you_rather"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",
@@ -1367,7 +1371,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "«¡Que se pare, que se pare!». Los meseros se equivocaron de mesa y me rodearon con sombrero, palmas y bizcocho. Mi cumpleaños es en julio. ¿Qué hice? Soplé la vela, me aguanté las lágrimas y di un discurso. El verdadero cumpleañero me miraba desde la mesa tres, sin na'. Yo, triunfante. Hasta que llegó la cuenta, con el bizcocho de ocho pisos, y desde la mesa tres me gritaron: «¡Felicidades!».",
+    "text": "Me toca hablar claro: los sábados trabajo de portero en Santurce. Chaleco negro y cara de funcionario. El viernes llegó el jefe de mi otro trabajo, en zapatos de oficina. «Con ese calzado no, caballero». Me reconoció y se puso blanco. Le dije: «El lunes me aprueba la gasolina y entra descalzo». Entró descalzo y bailando como pato. El lunes me aprobó la gasolina, el peaje y un masaje.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1380,8 +1384,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/ranking"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/confession"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",
@@ -1519,7 +1523,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "♪ Si no se apaga, llamá a Pulmón ♪ Alquilamos un trompetista retirado para esas velitas mágicas que vuelven a prenderse. Llega, respira hondo, sopla… y la vela vuelve. Lo probé en la cabina: cinco horas, loco. Voló la torta, volaron los globos, el pobre hombre se puso violeta. Nos pidió que cantáramos para tomar aire. Desafinamos tan feo que la vela, de la vergüenza, se apagó sola.",
+    "text": "«¿Qué hay en el depósito, mi amor?». Si te lo preguntan, llamá a Coartada Almacenada: llenamos tu baulera de cosas aburridas antes de que tu pareja la abra. Yo tenía ahí una muñeca inflable y tres cartas de la ex. Me pusieron cajas de impuestos. Quedó perfecto, hasta que mi pareja abrió una caja y adentro estaba la muñeca con anteojos, leyendo la declaración jurada. Muy profesional no son.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1532,8 +1536,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/hot_take"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/fake_ad"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",
@@ -1701,43 +1705,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Se largó el aguacero. Elegí: una bolsa en la cabeza o dos en los pies."
+        "text": "Salís de La Placita muerto de hambre. ¿Elegís un perro caliente con todo, o tu dignidad?"
       },
       {
         "persona": "es_h1",
-        "text": "En los pies. Los tenis primero."
+        "text": "Con to'. La dignidad no trae papitas."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el peinado?"
+        "text": "Con todo es con piña, maíz y salsa rosa chorreando hasta el codo."
       },
       {
         "persona": "es_h1",
-        "text": "El pelo se seca. El tenis queda traumatizado."
+        "text": "Dámelo doble."
       },
       {
         "persona": "es_h2",
-        "text": "O sea que vas a tu cita caminando como pingüino."
+        "text": "Y justo pasa la piba que venías persiguiendo toda la noche."
       },
       {
         "persona": "es_h1",
-        "text": "Un pingüino con tenis impecables."
+        "text": "La saludo con la boca llena."
       },
       {
         "persona": "es_h2",
-        "text": "Y haciendo fru-fru en cada paso. La piba te va a preguntar por las bolsas."
+        "text": "Le escupís un grano de maíz en el escote."
       },
       {
         "persona": "es_h1",
-        "text": "Pues escojo una tercera: que me carguen hasta la puerta."
+        "text": "Y se lo quito con respeto."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. ¿Y quién?"
+        "text": "¿Y ella?"
       },
       {
         "persona": "es_h1",
-        "text": "Tú. Y las bolsas te las pones tú."
+        "text": "[pause] Me quitó el perro caliente, me dio un beso y se fue con el perro."
       }
     ],
     "targets": {
@@ -1751,8 +1755,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:sudden-downpour/would_you_rather"
+      "topic:adult_life",
+      "seed:street-food-after-la-placita/would_you_rather"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",
@@ -1853,43 +1857,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Escoge tu desgracia en la reunión por video: que se quede abierto el micrófono, o la cámara."
+        "text": "Escoge: un taxi sin chofer, o el taxista que te cuenta cómo lo dejó la mujer."
       },
       {
         "persona": "es_h2",
-        "text": "La cámara. Yo salgo siempre bien."
+        "text": "El robot. No opina."
       },
       {
         "persona": "es_h1",
-        "text": "¿Con el pantalón de dormir de patitos?"
+        "text": "El robot te graba besándote atrás."
       },
       {
         "persona": "es_h2",
-        "text": "De la cintura para arriba soy un gerente."
+        "text": "El taxista también, con el retrovisor."
       },
       {
         "persona": "es_h1",
-        "text": "Hasta que toquen el timbre y te pares."
+        "text": "Pero el taxista aplaude."
       },
       {
         "persona": "es_h2",
-        "text": "Bueno, el micrófono."
+        "text": "Y después te baja a mitad de camino porque le dio nostalgia."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y si se te sale lo que piensas de la reunión?"
+        "text": "Anoche me subí borracho a uno sin chofer y le conté mi vida."
       },
       {
         "persona": "es_h2",
-        "text": "Entonces elijo estar en mute para siempre."
+        "text": "¿Y te escuchó?"
       },
       {
         "persona": "es_h1",
-        "text": "Eso no estaba en las opciones."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Es la que uso desde marzo y nadie notó la diferencia."
+        "text": "Dio nueve vueltas a la misma cuadra. Yo creo que quería que terminara."
       }
     ],
     "targets": {
@@ -1904,7 +1904,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:youre-on-mute/would_you_rather"
+      "seed:robotaxi-vs-local-drivers/would_you_rather"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",
@@ -1916,7 +1916,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Atención: el audio que el boricua mandó al grupo el lunes todavía no termina. Quienes llegaron al minuto treinta confirman tres temas abiertos: un tapón, un primo y una receta. En el treinta y ocho apareció un personaje nuevo, con voz grave. Ya hay teorías, bandos y una señora pidiendo segunda temporada. Consultado, el autor no pudo responder: está grabando la contestación.",
+    "text": "Confieso: grabé un audio para quejarme de las paredes finas y el boricua me imitó desde el otro lado. Le sale igual: el gemido, el «¡posta!» y la tosecita del final. Lo grave es que mandé el audio al grupo de la radio con su imitación pegada. Ahora el productor cree que tenemos algo, y nos ofreció un segmento de madrugada a los dos, con tarifa nocturna. Aceptamos, loco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1929,8 +1929,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:voice-note-length/mock_news"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/confession"
     ],
     "created_at": "2026-12-03T21:23:09Z",
     "created_by": "routine:station-baseline",

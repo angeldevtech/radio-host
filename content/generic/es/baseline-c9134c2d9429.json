@@ -416,7 +416,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Preguntar cómo se usa la máquina o estirar al lado, con cara de que sabes? Llevo tres semanas estirando junto al aparato de los cables. Vino un señor enorme a preguntar si yo era el instructor de estiramiento. Dije que claro. Hoy tengo catorce alumnos, lunes y miércoles, y uno trae a la mamá. Nadie sabe usar la máquina, broder, pero qué flexibles estamos.",
+    "text": "Hablo claro: se me rajó el pantalón en peso muerto, lo oyeron hasta en la recepción y, en vez de irme, me amarré la camisa a la cintura y seguí sin camisa. Una señora se me quedó mirando el pecho. Después, atrás. La camisa se había caído hacía dos series. Me pidió que repitiera el ejercicio, despacito, pa' corregirme la postura. No es entrenadora. Vende seguros.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -429,8 +429,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/would_you_rather"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/confession"
     ],
     "created_at": "2026-12-03T15:57:49Z",
     "created_by": "routine:station-baseline",
@@ -1080,39 +1080,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Che, ¿querés sonar como tu compañero sin viajar? Probá el parche Acento Prestado."
+        "text": "Escoge: la pareja de la cita doble rompe en la mesa, o se reconcilia ahí mismo."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y a ti qué te pasó?"
+        "text": "Que rompan. Sobran camarones."
       },
       {
         "persona": "es_h3",
-        "text": "Me puse el parche argentino. Mirá cómo muevo las manitos. Re práctico."
+        "text": "Rompen, y ella se pone a llorar en tu hombro."
       },
       {
         "persona": "es_h1",
-        "text": "Pégame el boricua."
+        "text": "Soy un caballero."
       },
       {
         "persona": "es_h3",
-        "text": "Tú ya eres boricua."
+        "text": "Tu pareja te está mirando."
       },
       {
         "persona": "es_h1",
-        "text": "Pues quiero ser boricua doble."
+        "text": "Soy un caballero mirando pa'l techo."
       },
       {
         "persona": "es_h3",
-        "text": "Pará, que no está testeado."
+        "text": "Pues la reconciliación: se besan encima del flan."
       },
       {
         "persona": "es_h1",
-        "text": "[excited] ¡Acho, wepa, acho, brutal, acho, acho, ach, ach!"
+        "text": "¿Del mío?"
       },
       {
         "persona": "es_h3",
-        "text": "Se trabó. Eso no lo cubre la garantía."
+        "text": "Del tuyo, con lengua."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Que rompan to's. Yo me llevo el flan a otra mesa y a mi pareja si cabe."
       }
     ],
     "targets": {
@@ -1126,8 +1130,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:accent-swap/fake_ad"
+      "topic:adult_life",
+      "seed:double-date-breakup/would_you_rather"
     ],
     "created_at": "2026-12-03T15:57:49Z",
     "created_by": "routine:station-baseline",
@@ -1139,7 +1143,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Opinión: ningún restaurante puede anunciar «como el de la abuela» si el servicio no regaña. Fui a uno, probé el arroz y esperé. Na'. Pedí agua, na'. Llamé al muchacho y le rogué un «come más, que no has comido na'». Me miró, miró el plato y soltó bajito: «¿Y el novio pa' cuándo?». Me dio un escalofrío bellísimo. Dejé propina doble y volví el domingo con ropa de estar en casa.",
+    "text": "¡La pantorrilla, la pantorrilla! Así gritó mi muchacho en plena recta final. Yo pensé que era emoción y aceleré. Me tuvo que dirigir desde la cama: «El ungüento, la gaveta de abajo... ¡esa no, esa es mi caja de recuerdos!». Adentro, fotos de la ex, un mechón de pelo y una media. [pause] Le puse el ungüento, bien generosa, donde no era. El calambre ya es el menor de sus problemas.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1152,8 +1156,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:nobody-cooks-like-grandma/hot_take"
+      "topic:adult_life",
+      "seed:finish-line-cramp/confession"
     ],
     "created_at": "2026-12-03T15:57:49Z",
     "created_by": "routine:station-baseline",

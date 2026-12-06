@@ -445,43 +445,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí en el todo incluido: cinco platos chiquitos o uno solo, pero gigante."
+        "text": "Elegí: la cuenta del bar dice cien tequilas, o dice una sola cosa: «pony»."
       },
       {
         "persona": "es_h1",
-        "text": "Cinco. Uno en cada mano, dos en los antebrazos y el quinto en la cabeza."
+        "text": "Los tequilas. Eso tiene explicación."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y la bebida?"
+        "text": "La explicación es que invitaste a todo el local."
       },
       {
         "persona": "es_h1",
-        "text": "La amarro a la pulsera."
+        "text": "¿Y el pony cuánto?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo caminás así?"
+        "text": "Dos horas de alquiler."
       },
       {
         "persona": "es_h1",
-        "text": "Despacito, haciendo equilibrio, saludando con las cejas."
+        "text": "Está barato."
       },
       {
         "persona": "es_h2",
-        "text": "Re circense."
+        "text": "¿Elegís el pony?"
       },
       {
         "persona": "es_h1",
-        "text": "El hotel me vio y me puso en el show de las nueve."
+        "text": "Quiero saber si lo monté."
       },
       {
         "persona": "es_h2",
-        "text": "¿Ya cobrás?"
+        "text": "El video muestra al pony llevándote a casa de tu ex."
       },
       {
         "persona": "es_h1",
-        "text": "Me pagan en postres. Tengo que equilibrarlos también."
+        "text": "[pause] Ese animal sabe cosas. Págale la propina antes de que hable."
       }
     ],
     "targets": {
@@ -495,8 +495,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:all-inclusive-buffet/would_you_rather"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/would_you_rather"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -727,35 +727,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Noticia comercial: abrió el Examen «Escucho de To'», pa' comprobar si es verdad."
+        "text": "Última hora: abrió un karaoke con seguro contra amistades rotas."
       },
       {
         "persona": "es_h1",
-        "text": "Le ponemos bachata, cumbia, metal, jazz y un tema de flauta."
+        "text": "Si cantas completa la ópera de «Bohemian Rhapsody», te cubre la terapia."
       },
       {
         "persona": "es_h3",
-        "text": "Y anotamos cada vez que dice «bueno, menos esto»."
+        "text": "También cubre el rapidito de «Despacito»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Hay resultados?"
+        "text": "Yo lo estrené."
       },
       {
         "persona": "es_h3",
-        "text": "De cada diez que escuchan de to', once se saltan la flauta."
+        "text": "Testigos confirman que dos panas se bloquearon antes del coro."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cómo que once?"
+        "text": "El seguro les pagó a los dos."
       },
       {
         "persona": "es_h3",
-        "text": "Uno que ni estaba haciendo el examen pidió que la quitaran desde el estacionamiento."
+        "text": "Letra pequeña: la póliza se anula si el cantante se quita la camisa."
       },
       {
         "persona": "es_h1",
-        "text": "Ese fui yo. Y la flauta me debe una disculpa."
+        "text": "Con razón me cobraron a mí hasta el vidrio de la barra."
       }
     ],
     "targets": {
@@ -770,7 +770,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:everything-except/mock_news"
+      "seed:karaoke-friendship-enders/mock_news"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -871,31 +871,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Ranking de claves de wifi en casa ajena. Tercera: la del papelito en el router, con cuarenta caracteres."
+        "text": "Ranking de alquileres truchos. Tercero: la foto del sillón todavía tiene la etiqueta de la mueblería."
       },
       {
         "persona": "es_h1",
-        "text": "Con una letra que parece número. Brutal."
+        "text": "Segundo: «vista al mar» y es un póster."
       },
       {
         "persona": "es_h2",
-        "text": "Segunda: el nombre del perro, pero con signos y una arroba en la mitad."
+        "text": "Primero: pagás para visitar y te mandan al baño de una estación de servicio."
       },
       {
         "persona": "es_h1",
-        "text": "Hay que preguntarle al perro. ¿Y la primera?"
+        "text": "Yo fui a ese."
       },
       {
         "persona": "es_h2",
-        "text": "La que no existe. Te la dictan seria, la escribís cuatro veces y nunca entra."
+        "text": "¿Y qué hiciste?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Cómo que no existe?"
+        "text": "Lo alquilé."
       },
       {
         "persona": "es_h2",
-        "text": "El router está desenchufado desde agosto. Nadie quería decirlo, por respeto."
+        "text": "Boricua, ¿vivís en el baño de una gasolinera?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Tiene espejo grande."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y privacidad?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Ninguna. Pero to' el que toca la puerta pregunta si estoy bien. Nunca me habían querido tanto."
       }
     ],
     "targets": {
@@ -909,8 +921,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:relatives-wifi-password/ranking"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/ranking"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -962,31 +974,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Mi teoría: si un marciano pide una canción de los humanos, no le mandes la mejor. Mándale la que lo haga irse."
+        "text": "Opinión: un paquete íntimo con nombre falso es de cobardes. Yo pongo el mío y completo."
       },
       {
         "persona": "es_h2",
-        "text": "Una estrategia re militar. ¿Cuál?"
+        "text": "Re valiente. El cartero ya te saluda con sonrisa."
       },
       {
         "persona": "es_h1",
-        "text": "Ya la probé: le puse mi alarma del lunes."
+        "text": "Yo pido a nombre del argentino."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Perdón?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué hizo el visitante?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Estiró un tentáculo, apretó «posponer» y se acomodó."
+        "text": "Por eso te llegó una cosa de tres motores."
       },
       {
         "persona": "es_h2",
-        "text": "Es de los nuestros, che."
+        "text": "Creí que era un regalo."
       },
       {
         "persona": "es_h1",
-        "text": "Lleva siete posposiciones. La nave llega tarde a la invasión."
+        "text": "¿Y la devolviste?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Primero quería asegurarme de que funcionaba. Llevo un mes asegurándome."
       }
     ],
     "targets": {
@@ -1000,8 +1016,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:alien-asks-for-one-song/hot_take"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/hot_take"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -1068,7 +1084,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¡Feliz cumpleaños! Llegó la Vela Eterna: soplas, vuelve; soplas, vuelve. La estrenamos con una compañera de oficina. Tres semanas de fiesta, el bizcocho ya es patrimonio y la gente trae regalo en turnos. Llamé a un bombero experto pa' que la apagara. Llegó, la miró en silencio, respiró hondo, cerró los ojos [pause] y pidió un deseo. Ahora el cumpleaños es de él.",
+    "text": "Pa' que tu vecina no te vea comprando condones en la farmacia, existe Disfraz de Plomero: casco, overol y una bolsa de tuberías con todo adentro. Pasé la caja sin sospechas. En la puerta, la vecina: tenía el baño inundado. Cuatro horas destapando con una llave de utilería. Se me cayó la bolsa, leyó la caja y preguntó, con to' respeto, si de verdad necesito la extragrande.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1081,8 +1097,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:birthday-candle-wont-die/mock_news"
+      "topic:adult_life",
+      "seed:condoms-in-the-corner-shop/fake_ad"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -1252,35 +1268,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: que te canten diez mozos, o el cocinero solo, mirándote fijo, sin aplaudir."
+        "text": "Elegí: una semana de prueba sin paga en un restorán, o en un motel."
       },
       {
         "persona": "es_h1",
-        "text": "Los diez mozos, pa' poder pararme y cantar más duro que ellos."
+        "text": "En el motel. Se ve más descansado."
       },
       {
         "persona": "es_h2",
-        "text": "Es tu cumpleaños, boricua."
+        "text": "Te toca cambiar sábanas y avisar cuando se acaba la hora."
       },
       {
         "persona": "es_h1",
-        "text": "Con más razón. ¿Quién canta mi canción mejor que yo?"
+        "text": "¿Y se puede escuchar?"
       },
       {
         "persona": "es_h2",
-        "text": "Casi todos."
+        "text": "Es obligatorio, para calcular."
       },
       {
         "persona": "es_h1",
-        "text": "La semana pasada les robé el coro y la mesa del fondo me tiró propina."
+        "text": "¿Y si no terminan?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y los mozos?"
+        "text": "Golpeás y decís «caballero, su tiempo»."
       },
       {
         "persona": "es_h1",
-        "text": "Ofendidos. El sábado me contrataron pa' cantarle a otros, y a esos yo les subo un tono."
+        "text": "A mí me tocaron la puerta el martes."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará, ¿vos eras cliente?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "En mi descanso. Era semana de prueba y yo quería probarlo to'."
       }
     ],
     "targets": {
@@ -1294,8 +1318,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/would_you_rather"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/would_you_rather"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -1465,7 +1489,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Simulador de Sesión con Bizarrap, para que sepas si sobrevivís en la silla. Prueba uno: rimar con «colectivo» sin trabarte. Prueba dos: mirar a la cámara con gafas sin tentarte. Y la tres, la más brava: que la silla giratoria no dé la vuelta entera en mitad de la barra. Yo la fallé. Hice cuatro vueltas, grabé el estribillo mirando la pared y el pibe de atrás la sacó como remix.",
+    "text": "[excited] ¿La tía quiere salsa, el novio quiere trap y vos querés irte con la dama de honor? Llega DJ Chantaje: suena lo que pague el último. Una señora puso cien y fueron seis boleros seguidos. El novio puso doscientos y volvió el trap. Yo puse un fernet y mi número: salió una balada, me sacó la dama de honor, y el DJ me facturó la pista, la hora y cada beso.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1479,7 +1503,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:bizarrap-session-request/ranking"
+      "seed:wedding-playlist-politics/fake_ad"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",

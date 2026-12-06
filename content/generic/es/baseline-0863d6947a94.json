@@ -64,7 +64,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "[sighs] Una sola aplicación pa' toda la vida. Pensé en la música, en el mapa, en la cámara. Me quedé con la linterna, por práctico. No puedo llamar a nadie, pero encuentro lo que sea. Primera noche, debajo del sofá: un control, dos medias y la factura de la renta que yo daba por perdida. Con fecha. Cambio de aplicación. Dame la de las frutitas, que a esas no les debo na'.",
+    "text": "Me toca hablar: tenía un levante secreto, guardada como «Dentista». Un día, en pleno asunto, suenan los dos celulares: mi mejor pana, videollamada grupal. Contesté sin querer. Él nos miró bien y preguntó por qué mi dentista tiene puesta su camiseta de la suerte. Resulta que en el celular de ella, él también sale como «Dentista». Esto ya es una clínica, broder, y yo soy el paciente.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -77,8 +77,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:one-app-forever/ranking"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/confession"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -594,7 +594,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Escoge compañero de apartamento: un cantante de ópera o un gurú de la limpieza de esos de internet. Yo cogí el gurú. Lunes, me dobló las medias. Martes, me dobló las camisas por colores. Miércoles, dobló el sofá, el parlante y la pizza de anoche en tercios. El jueves amanecí en la gaveta, en forma de rollito, con una etiqueta que decía: «¿Este muchacho te da alegría?».",
+    "text": "Extraño mi primer brunch de mesero, con resaca de ron y ajustando el delantal en la guagua. Cargaba la bandeja temblando como flan. Una doña pidió tostadas francesas y yo oí «tostadas, Francis», y salí gritando por un tal Francis. Apareció un Francis. Era el esposo de otra. Se sentó con la doña. Todavía salen juntos y yo no he visto ni una propina por Cupido.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -607,8 +607,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:celebrity-roommate/would_you_rather"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/nostalgia"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -687,35 +687,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Tú cantas la letra a tu manera? Llegó Subtítulo Honesto: proyecta en la pared lo que de verdad te sale."
+        "text": "Yo a los veinte me tragaba completos los discos de reguetón con el skit del teléfono antes del perreo."
       },
       {
         "persona": "es_h1",
-        "text": "No la letra oficial. La tuya, sin piedad."
+        "text": "Un tipo diciendo «oye, ¿dónde tú estás, qué tienes puesto?»."
       },
       {
         "persona": "es_h3",
-        "text": "Lo montamos en tu karaoke de «Gasolina»."
+        "text": "Y la muchacha contestando bajito, súper bellaca."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo. ¿Qué salió en la pared?"
+        "text": "En casa había que bajarle el volumen o te botaban."
       },
       {
         "persona": "es_h3",
-        "text": "«Dame más mandarina», en letras gigantes."
+        "text": "Yo lo ponía con audífonos, a oscuras."
       },
       {
         "persona": "es_h1",
-        "text": "Pues la gente la coreó."
+        "text": "¿Pa' llegar al coro?"
       },
       {
         "persona": "es_h3",
-        "text": "La coreó to'l bar. Hoy la cantan en Ponce, en Aguadilla y en el aeropuerto."
+        "text": "Pa' estudiar el skit, mi amor. Ese era mi curso."
       },
       {
         "persona": "es_h1",
-        "text": "Y el señor de las frutas de la esquina ya me mandó un contrato de regalías."
+        "text": "¿Y aprendiste algo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "A contestar el teléfono así. Mi jefa todavía no se recupera."
       }
     ],
     "targets": {
@@ -730,7 +734,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:misheard-lyrics/fake_ad"
+      "seed:skipping-album-skits/nostalgia"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -746,35 +750,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Las canciones que me tienen prohibidas en karaoke. Tercera: «My Heart Will Go On», por treparme a la mesa."
+        "text": "Ranking de canciones peligrosas con la ex en la pista. Tercera: la que bailaron la primera noche."
       },
       {
         "persona": "es_h3",
-        "text": "La segunda me la sé. Fue una salsa y duraste el doble que el sonido."
+        "text": "Segunda: la que ella pide justo cuando te ve pegado a otra."
       },
       {
         "persona": "es_h1",
-        "text": "Los dos sopranos se rindieron antes que yo."
+        "text": "Y la primera, la que te dedicó y tú no te sabes completa."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y la primera?"
+        "text": "Esa la cantaste mal y ella vino a corregirte."
       },
       {
         "persona": "es_h1",
-        "text": "«Cumpleaños feliz»."
+        "text": "Vino cerquita."
       },
       {
         "persona": "es_h3",
-        "text": "¿Eso es de karaoke?"
+        "text": "Tan cerquita que tu cita pidió un carro."
       },
       {
         "persona": "es_h1",
-        "text": "Desde que la canté en versión larga. Cuando acabé, la nena del bizcocho ya había cumplido otro."
+        "text": "[excited] Fue un momento brutal."
       },
       {
         "persona": "es_h3",
-        "text": "Y tú pidiendo que prendieran las velitas nuevas."
+        "text": "Ella terminó el coro, te besó el cuello y pidió que le devuelvas el cargador."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Nunca me habían cobrado algo tan caliente."
       }
     ],
     "targets": {
@@ -788,8 +796,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:karaoke-ban/ranking"
+      "topic:adult_life",
+      "seed:reggaeton-song-and-the-ex/ranking"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -801,7 +809,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "De pibe aprendí que si algo no anda, se le sopla. Cartucho trabado, soplido. Consola rara, soplido. Nunca lo solté. Ayer se cayó el wifi del edificio, bajé en pantuflas, abrí la caja, soplé con el alma y volvió. Aplausos. Hoy hay fila en mi puerta: la heladera de la vecina, un ventilador, el auto del encargado. Cobro por soplido, loco. Y el ventilador me pidió que no pare.",
+    "text": "Me acuerdo del «Tetris» en el cíber a las tres, rogando por la pieza larga. Nunca caía. De grande, en el telo, me pasó igual: todo armado, todo encajando, faltaba la pieza larga en el momento justo. Y me salió un cuadradito, loco. La piba me miró, me dio una palmadita en la espalda y apretó «reintentar». Le dije que dale, pero que me quedaba una sola vida.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -815,7 +823,7 @@
     "tags": [
       "format:riff",
       "topic:anime_games",
-      "seed:blowing-into-the-cartridge/nostalgia"
+      "seed:tetris-long-piece/nostalgia"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -831,31 +839,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Línea abierta, che. Un pibe atrapado desde el jueves en la pantalla de «cree una contraseña»."
+        "text": "Último momento desde Cupey: un pibe quedó acalambrado en pleno final."
       },
       {
         "persona": "es_h1",
-        "text": "¿Qué le pide ahora?"
+        "text": "¿En qué posición lo encontraron?"
       },
       {
         "persona": "es_h2",
-        "text": "Una mayúscula, un número, un símbolo y que no se parezca a las diez anteriores."
+        "text": "Una pata en el espaldar, la otra pidiendo auxilio."
       },
       {
         "persona": "es_h1",
-        "text": "Dile que ponga «incorrecta». Así, cuando la olvide, la máquina se la recuerda."
+        "text": "¿Y la pareja?"
       },
       {
         "persona": "es_h2",
-        "text": "Genio. La probó recién."
+        "text": "Declara que ella iba en lo mejor y no pensaba frenar por una pantorrilla."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y entró?"
+        "text": "Profesionalismo."
       },
       {
         "persona": "es_h2",
-        "text": "Le salió: «Su contraseña es incorrecta. Elija otra»."
+        "text": "Le estiraba la pierna con una mano y seguía en lo suyo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿El herido tiene algo que decir?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Que gritó «¡ay, ay, ay!» y ella lo tomó como crítica positiva."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Cinco estrellas y muletas."
       }
     ],
     "targets": {
@@ -869,8 +889,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:new-password-rules/call_in"
+      "topic:adult_life",
+      "seed:finish-line-cramp/mock_news"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -1244,35 +1264,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Boricua, un lunes sos Leo, el martes Sagitario, hoy Capricornio."
+        "text": "Opinión: el que revisa la cuenta del bar al otro día no sabe vivir."
       },
       {
         "persona": "es_h1",
-        "text": "Soy flexible. El universo es amplio."
+        "text": "Yo la reviso pa' reconstruir los hechos."
       },
       {
         "persona": "es_h2",
-        "text": "Leés el que dice cosas lindas y listo."
+        "text": "Es un archivo policial."
       },
       {
         "persona": "es_h1",
-        "text": "Hoy Capricornio dice «recibirá dinero inesperado», y me quedo ahí."
+        "text": "Ayer decía: dos cubetas, un karaoke y «depilación»."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y cayó algo?"
+        "text": "¿Depilación?"
       },
       {
         "persona": "es_h1",
-        "text": "[excited] ¡Veinte pesos en el piso de la cabina, broder! Confirmado."
+        "text": "Cuarenta pesos. En una barra."
       },
       {
         "persona": "es_h2",
-        "text": "Los saqué del bolsillo hace un rato. Y mirá, el mío dice «hoy perderá veinte pesos»."
+        "text": "Boricua, subí la remera."
       },
       {
         "persona": "es_h1",
-        "text": "Pues qué bien nos va a los dos con la lectura."
+        "text": "Ni loco."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Te faltan los pelos del pecho en forma de inicial."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Diablo! ¿Qué inicial?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "La del bartender. Por eso el último trago salió gratis."
       }
     ],
     "targets": {
@@ -1286,8 +1318,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:booth-horoscopes/roast"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/hot_take"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -1461,39 +1493,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: «All I Want for Christmas Is You» en repetición hasta enero, o silencio total en la cabina."
+        "text": "Festival en el desierto: ¿perdés al grupo, o perdés los pantalones?"
       },
       {
         "persona": "es_h3",
-        "text": "La de Mariah, con lucecitas y gorrito."
+        "text": "Los pantalones. Una siempre lleva traje de baño."
       },
       {
         "persona": "es_h1",
-        "text": "Silencio. Mil veces silencio."
+        "text": "El grupo. Los panas pesan mucho."
       },
       {
         "persona": "es_h2",
-        "text": "El silencio te incluye a vos, boricua. Sin cantar, sin comentar."
+        "text": "Boricua, ya perdiste las dos cosas en marzo."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Pues Mariah."
+        "text": "Fue el calor."
       },
       {
         "persona": "es_h3",
-        "text": "¿Qué pasó con tus principios?"
+        "text": "Te encontramos en la carpa de primeros auxilios cantándole a un cactus."
       },
       {
         "persona": "es_h1",
-        "text": "Que encima de ella yo hago la voz, le subo el agudo y nadie nota el cambio."
+        "text": "El cactus tenía buen feeling."
       },
       {
         "persona": "es_h2",
-        "text": "Lo notaron los vecinos, el perro y la señora del quinto."
+        "text": "¿Y vos con quién amaneciste?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Con el que reparte agua. Hidratadísima."
       },
       {
         "persona": "es_h1",
-        "text": "Porque la mía es mejor, y alguien tenía que pedir mi autógrafo."
+        "text": "¿Y mis pantalones?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Los tiene puestos el cactus y no los quiere devolver."
       }
     ],
     "targets": {
@@ -1503,12 +1543,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2026-12-27T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:mariah-defrosting/would_you_rather"
+      "seed:festival-survival/would_you_rather"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -1520,7 +1560,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Presentamos Aux Democrático: cada canción de la cabina se decide por voto, con tres botones. Nadie impone na'. Lo estrenamos el lunes. El boricua pidió perreo, el argentino, trap, y yo, una balada con bajo. Empate. Repetimos. Empate. Nombramos comisión, se aprobó un reglamento y hubo receso pa' merendar. Llevamos cuatro días y la cabina nunca ha sonado tan respetuosa. No suena na'.",
+    "text": "Ranking de traiciones del shuffle en pleno romance. Tercera: un audio del entrenador gritando «una más, tú puedes». Segunda: el jingle de una compañía de préstamos, completo. Primera: un pódcast de estafadores describiendo a un tipo con el mismo lunar del que tengo encima. Mi gente, frené en seco, le miré el lunar y le pedí dos referencias. Siguió, pero con mi cartera debajo de la almohada.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1533,8 +1573,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:aux-cord-control/fake_ad"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/ranking"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",
@@ -1613,35 +1653,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Extrañas el cereal de sábado frente a los muñequitos? Llegó Sábado Retro: pijama, plato hondo y tele cuadrada."
+        "text": "¿Comiste gomita y ahora crees que la película te está hablando a ti?"
       },
       {
         "persona": "es_h3",
-        "text": "Con la cajita pa' leerle la parte de atrás veinte veces."
+        "text": "Presentamos Subtítulos de Rescate: abajo de la pantalla dice «no eres tú, es el actor»."
       },
       {
         "persona": "es_h1",
-        "text": "Y el juguete en el fondo, que hay que meter la mano completa."
+        "text": "Lo probé. El actor dijo «sé lo que hiciste»."
       },
       {
         "persona": "es_h3",
-        "text": "Yo lo contraté. La mano, hasta el codo, sin pena."
+        "text": "¿Y el subtítulo?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Qué te salió?"
+        "text": "«No eres tú, es el actor»."
       },
       {
         "persona": "es_h3",
-        "text": "Un papelito."
+        "text": "¿Te calmaste?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Premio?"
+        "text": "Hasta que añadió: «Pero lo del jueves sí fuiste tú»."
       },
       {
         "persona": "es_h3",
-        "text": "La factura. A mi nombre, mi vida, con interés desde el dos mil tres."
+        "text": "Ay, no. ¿Qué pasó el jueves?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Yo qué sé!"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Los subtítulos premium los escribe tu ex, mi amor. Revisa la letra pequeña."
       }
     ],
     "targets": {
@@ -1655,8 +1703,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:breakfast-debates/nostalgia"
+      "topic:adult_life",
+      "seed:edible-movie-plot/fake_ad"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",

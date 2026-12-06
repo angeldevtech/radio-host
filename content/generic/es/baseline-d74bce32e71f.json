@@ -222,7 +222,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Yo defiendo el «lo que sea». No es indecisión, es confianza en el otro. Ahora, la confianza tiene límites. Sushi no, que está frío. Pizza no, que ayer. Empanadas, sí, pero las de la esquina de mi casa en Lanús. China sí, pero sin arroz, sin salsa y que no sea china. Y el postre, que sea sorpresa, siempre que sea flan. Mirá, vos pedí lo que sea. Posta. Sos libre.",
+    "text": "Confieso: en el boliche me mando un trago a mí mismo para parecer deseado. Le doy propina doble al barman para que señale a una piba misteriosa al fondo. El sábado el tipo señaló a una de verdad. La mina miró el trago, me miró, vino y dijo: «Yo no te mandé nada, pero si estás pagando...». Tres tragos, dos tacos y un taxi después, ni me preguntó el nombre. La fantasía sale carísima, loco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -235,8 +235,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/hot_take"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/confession"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -319,52 +319,42 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Ranking de openings del doblaje latino. Tercero, «Pokémon». Segundo, «Caballeros del Zodiaco»."
+        "text": "El mejor truco de «GTA» para la vida adulta es el de la plata. No se discute."
       },
       {
         "persona": "es_h1",
-        "text": "Y primero, «Cha-La Head-Cha-La», sin discusión."
+        "text": "Mentira. El de bajar las estrellas de búsqueda."
       },
       {
         "persona": "es_h2",
-        "text": "La canto entera, como la grabó Ricardo Silva."
+        "text": "¿Para qué querés ese?"
       },
       {
         "persona": "es_h1",
-        "text": "Dale, sin mirar."
+        "text": "Pa' cuando salgo del motel y me ve la prima de mi novia."
       },
       {
         "persona": "es_h2",
-        "text": "«El cielo resplandece…», y después viene… chala, chala, chalita."
+        "text": "Seis estrellas, helicóptero y todo."
       },
       {
         "persona": "es_h1",
-        "text": "Esa parte no existe."
+        "text": "Tecleo el código y ella me saluda como si na'."
       },
       {
         "persona": "es_h2",
-        "text": "En mi casa existía."
+        "text": "¿Y si te olvidás la combinación?"
       },
       {
         "persona": "es_h1",
-        "text": "Con razón en tu grupo familiar te tienen guardado como «Chalita»."
+        "text": "La hice anoche, nervioso, broder. Me salió el tanque. [pause] Salí del motel en tanque y ahora me vio to'l barrio."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "Ricardo Silva cantó la versión latinoamericana de «Cha-La Head-Cha-La», el opening de Dragon Ball Z.",
-        "category": "anime",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Ricardo_Silva_Elizondo"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -372,7 +362,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:latin-dub-openings/ranking"
+      "seed:gta-cheat-codes/hot_take"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -384,7 +374,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "La caja automática es un ex celoso. Te acusa de cosas que no hiciste, te pide que pruebes tu edad y, cuando más la necesitas, llama a otra persona. Ayer le juré que no había puesto na' raro en la bolsa y me soltó «objeto inesperado», con un tonito. Era mi cartera. Me fui sin coger el recibo, a propósito. Que sufra. Que me escriba si quiere saber de mí.",
+    "text": "Pa' mí, quitar a tu ex de contacto de emergencia es más serio que borrar las fotos. Las fotos se recuperan. Pero cuando el dentista la llame porque estás anestesiado diciendo cosas, ¿quién quieres que oiga? Yo dejé a la mía. Salí de la muela del juicio cantándole una de Karol G con toa la gasa en la boca. [pause] Volvimos dos semanas, hasta que se me pasó la anestesia.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -397,8 +387,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:self-checkout/hot_take"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/hot_take"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -469,7 +459,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Veredicto de cabina: el peor pedido a un DJ no es reguetón en boda de salsa. Es «pon algo que no sea eso». ¿Eso qué? Pongo salsa: «eso no». Bolero: «eso no». Se me cae la señal y no suena na': «ay, ahí sí está bonito». Pues el sábado les di cuarenta minutos de silencio, mirando fijo a la pista. El dueño me pagó doble y ya me quiere pa' la boda de la hija.",
+    "text": "[excited] ¡Dos horas en la fila virtual de las boletas y el precio subiendo! Empecé a vender cosas: la tele, el aire, un riñón de un primo. Cuando me tocó, costaba el doble. Así que le escribí «te extraño» a mi ex, que tiene VIP. Me contestó con el código QR y una condición: vamos los tres, ella, yo y su marido nuevo. Broder, voy. En gafas, en el medio, y cantando con él.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -483,7 +473,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:dj-request-hell/hot_take"
+      "seed:ticket-queue/hot_take"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -881,39 +871,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Te preguntan tu mayor debilidad en la entrevista y te quedas en blanco? Llegó Defecto de Lujo, frases listas que suenan a virtud."
+        "text": "Ranking de pruebas sin paga que he aguantado. Tercera: heladería, probando sabores."
       },
       {
         "persona": "es_h2",
-        "text": "Dale, probame."
+        "text": "Eso es un regalo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Su mayor debilidad?"
+        "text": "Eran sesenta. Salí con el cerebro congelado."
       },
       {
         "persona": "es_h2",
-        "text": "«Me entrego demasiado»."
+        "text": "¿Segunda?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Dónde se ve en cinco años?"
+        "text": "Disfraz de condón gigante en una feria de salud."
       },
       {
         "persona": "es_h2",
-        "text": "«Creciendo junto a la empresa»."
+        "text": "Posta, qué dignidad."
       },
       {
         "persona": "es_h3",
-        "text": "Perfecto. ¿Y por qué salió de su último trabajo?"
+        "text": "Y primera: probar colchones en una tienda."
       },
       {
         "persona": "es_h2",
-        "text": "[sighs] Posta, porque nunca llegaba antes de las once."
+        "text": "¿Dormiste gratis?"
       },
       {
         "persona": "es_h3",
-        "text": "Esa no viene en el paquete. La sinceridad es el modelo gratis, y mira cómo te fue."
+        "text": "Había que demostrar resistencia con un cliente."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y quedaste contratada?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "No, mi amor. Pero el cliente se llevó el colchón y a mí en el combo."
       }
     ],
     "targets": {
@@ -927,8 +925,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:job-interview-classics/fake_ad"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/ranking"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1033,39 +1031,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Ella manda audios de ocho minutos que empiezan con «es rapidito»."
+        "text": "Confieso: dejo los mensajes en visto a las tres y doce a propósito, para parecer ocupado."
       },
       {
         "persona": "es_h3",
-        "text": "Es un formato."
+        "text": "Y a las tres y trece estás mirando si sufrió."
       },
       {
         "persona": "es_h2",
-        "text": "Tienen intro, desarrollo y un cameo de la gata."
+        "text": "Un minuto de dignidad, nomás."
       },
       {
         "persona": "es_h3",
-        "text": "La gata pide su crédito."
+        "text": "Yo tengo una peor: dos celulares. Uno pa' espiar sin que salga el azulito."
       },
       {
         "persona": "es_h2",
-        "text": "En el último pidió comida a la mitad y me dejó escuchando cómo regateaba la salsa."
+        "text": "Zarpada."
       },
       {
         "persona": "es_h3",
-        "text": "Estaba aprovechando el tiempo."
+        "text": "El sábado me confundí de aparato y contesté."
       },
       {
         "persona": "es_h2",
-        "text": "Minuto siete: «bueno, mejor te lo cuento en persona»."
+        "text": "¿Qué le pusiste?"
       },
       {
         "persona": "es_h3",
-        "text": "Y te lo conté en persona. Cumplí."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Dos horas, con cameo de la gata incluido."
+        "text": "[pause] «Qué rico lo que me mandaste». Y el muchacho todavía no me había mandado na'."
       }
     ],
     "targets": {
@@ -1080,7 +1074,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:seven-minute-voice-notes/roast"
+      "seed:read-receipts/confession"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1213,56 +1207,46 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Llama Liz, de Añasco: lleva años peleando con el marido sobre si Jack cabía en la puerta del «Titanic»."
+        "text": "Llama Liz, de Añasco: le puso trampas de «Mi pobre angelito» a quien le roba los condones de la gaveta."
       },
       {
         "persona": "es_h3",
-        "text": "Cabía. James Cameron hasta mandó a hacer pruebas años después."
+        "text": "¿Qué trampas?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Harina en la gaveta, bolitas en el piso y un cubo de pintura sobre la puerta."
       },
       {
         "persona": "es_h2",
-        "text": "Y dijo que capaz sí, si los dos se acomodaban muy bien."
+        "text": "Re metódica."
       },
       {
         "persona": "es_h1",
-        "text": "Liz dice que en su cama pasa lo mismo: ella arriba de la puerta y él en el agua."
+        "text": "Anoche cayó el ladrón, en medias, blanco de pies a cabeza y azul de la cintura pa' arriba."
       },
       {
         "persona": "es_h3",
-        "text": "¿En el agua?"
+        "text": "¿Su compañero de apartamento?"
       },
       {
         "persona": "es_h1",
-        "text": "En el borde, sin sábana, con un pie en el piso."
+        "text": "Su cita. Iba a la gaveta a sorprenderla."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y nunca pidió subir?"
+        "text": "Uh. ¿Y cómo terminó?"
       },
       {
         "persona": "es_h1",
-        "text": "Anoche. Y ella le dijo «no cabemos, mi amor»."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Cabían. En la otra mitad estaba el perro, acostado con almohada."
+        "text": "[pause] Tuvieron que bañarse juntos. Liz pregunta dónde se compra más harina."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "En el especial «Titanic: 25 Years Later», James Cameron probó la escena de la puerta y admitió que Jack podría haber sobrevivido en ciertas condiciones.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://www.rollingstone.com/tv-movies/tv-movie-features/james-cameron-finally-admits-jack-might-have-lived-titanic-raft-theory-leonardo-dicaprio-1234672596/"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1270,7 +1254,7 @@
     "tags": [
       "format:call_in",
       "topic:cinema_tv",
-      "seed:titanic-door/call_in"
+      "seed:home-alone-traps/call_in"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1831,7 +1815,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Qué es peor: «Gangnam Style» de alarma o de tono de llamada? Yo escogí alarma, pa' arrancar con energía. A las seis suena, me levanto galopando, le doy a la lámpara, despierto a mami, y el vecino de abajo sube en bata a quejarse. Le abro la puerta galopando todavía. Él me mira, mira la bata… y se pone a galopar conmigo. Ahora los martes madruga to' el edificio.",
+    "text": "Me toca confesar: antes del concierto me metí dos alcapurrias, un mofongo con ajo y una cerveza caliente. En general quedé pegadito a una muchacha. En la balada ella se vira pa' besarme y mi estómago suelta el drop antes que la tarima. To'l bloque miró. Yo señalé a un señor. El señor, con una dignidad brutal, aceptó la culpa. Le debo las boletas del año que viene.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1845,7 +1829,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:one-hit-wonders/would_you_rather"
+      "seed:worst-food-before-a-concert/confession"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1861,35 +1845,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Se acuerdan del «slam», el cuaderno de preguntas de la escuela? Hoy llenamos los perfiles de cita así, con la verdad."
+        "text": "Argentino, cuéntales de la previa en el apartamento de tu ex."
       },
       {
         "persona": "es_h2",
-        "text": "Yo tengo el slam original del boricua. Me lo prestó su prima."
+        "text": "No sabía que vivía ahí. Llegué con fernet y buena onda."
       },
       {
         "persona": "es_h1",
-        "text": "Bajen eso ahora mismo."
+        "text": "Llegaste, viste la foto de ella y te sentaste en el lado del novio."
       },
       {
         "persona": "es_h2",
-        "text": "Pregunta quince: «¿Quién te gusta?». Contestó: «La muchacha de la cabina»."
+        "text": "Era el sillón más cómodo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Qué cabina? Nos conocimos el año pasado."
-      },
-      {
-        "persona": "es_h1",
-        "text": "La cabina de teléfono frente a la escuela."
+        "text": "Le preguntaste al tipo si ella todavía deja la toalla mojada en la cama."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Había una chica adentro?"
+        "text": "Dato de convivencia, che."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Una voz muy dulce que me pedía veinticinco centavos."
+        "text": "Él te preguntó si tú todavía lloras después de acabar."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¡Ay! ¿Y qué hiciste?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Lloré ahí mismo, sin haber empezado nada."
       }
     ],
     "targets": {
@@ -1903,8 +1891,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/nostalgia"
+      "topic:adult_life",
+      "seed:previa-con-el-ex/roast"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",
@@ -1979,23 +1967,13 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "¿Tu comida trampa no impresiona a nadie? Probá Torre Titánica, inspirada en los pancakes que The Rock se come en su día libre. Ranking de clientes. Tercero, ella: probó una orillita y subió la foto. Segundo, el boricua: se comió la torre y pidió otra pa' la foto. Y primero, yo: la armé, la fotografié y la comí cuatro días, frío, parado, con la heladera abierta.",
+    "text": "Si Cristiano tiene perfume, yo también. Llegó Resaca Pour Homme: notas de fernet, sábana ajena y pizza fría a las nueve de la mañana. Un rocío y todos saben que anoche la pasaste bárbaro. La edición limitada trae un fondo de ex furiosa. Me lo puse para una entrevista, loco. El jefe cerró los ojos, olió hondo, preguntó dónde era la fiesta y se fue conmigo antes de firmar.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "Las comidas trampa de Dwayne Johnson con torres de pancakes se hicieron conocidas en sus redes.",
-        "category": "pop-culture",
-        "volatile": false,
-        "sources": [
-          "https://www.nzherald.co.nz/entertainment/dwayne-the-rock-johnsons-most-epic-cheat-meals/AXTF4OU44I2O7VWU7BXX56YFCA/"
-        ],
-        "checked_at": "2026-12-02"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -2003,7 +1981,7 @@
     "tags": [
       "format:fake_ad",
       "topic:pop_culture",
-      "seed:the-rock-cheat-meals/ranking"
+      "seed:celebrity-fragrance/fake_ad"
     ],
     "created_at": "2026-12-03T04:52:53Z",
     "created_by": "routine:station-baseline",

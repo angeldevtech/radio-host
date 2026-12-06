@@ -9,35 +9,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Extraño cuando una apretaba to' los pisos del ascensor justo antes de bajarse."
+        "text": "Antes, cuando cortabas, devolvías un abrigo y se acababa."
       },
       {
         "persona": "es_h1",
-        "text": "Y dejaba al próximo con quince paradas de regalo."
+        "text": "Ahora tienes que hacer custodia de contraseñas."
       },
       {
         "persona": "es_h3",
-        "text": "Quince puertas abriendo y cerrando. Qué maldad más inocente."
+        "text": "Yo extraño tirar una caja con sus cosas por el balcón."
       },
       {
         "persona": "es_h1",
-        "text": "Yo era el próximo. Y la pasaba brutal."
+        "text": "Yo recibí esa caja. En la cabeza."
       },
       {
         "persona": "es_h3",
-        "text": "¿Disfrutabas eso?"
+        "text": "Tenía cariño."
       },
       {
         "persona": "es_h1",
-        "text": "Quince paradas con un vecino atrapado. Eso es audiencia."
+        "text": "Tenía una plancha."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, bendito. Dime que ya lo superaste."
+        "text": "Y ahora tú sigues viendo series en el perfil de tu ex de dos mil diecinueve."
       },
       {
         "persona": "es_h1",
-        "text": "Por eso los aprieto yo, me acomodo en la esquina y arranco: «Qué calor, ¿verdad? Tranquilo, que tenemos tiempo»."
+        "text": "Ella no ha cambiado la clave."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Porque ella se casó y la usa el marido."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con razón me sale pura pesca. Y ya me tiene enganchado."
       }
     ],
     "targets": {
@@ -51,8 +59,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:elevator-small-talk/nostalgia"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/nostalgia"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -382,47 +390,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Que conste: yo no pido sobras. Las abuelas ajenas me las meten en la mochila."
+        "text": "La boricua salió de la disco con una campera que no era de ella."
       },
       {
         "persona": "es_h3",
-        "text": "Mi abuela dice que tú llegas con la mochila abierta."
+        "text": "Era negra, igualita."
       },
       {
         "persona": "es_h2",
-        "text": "Es ventilación."
+        "text": "Adentro había una crema para hemorroides, un anillo y la tarjeta de un dentista."
       },
       {
         "persona": "es_h3",
-        "text": "Del cumpleaños saliste con el centro de mesa relleno de arroz."
+        "text": "Cualquiera se confunde."
       },
       {
         "persona": "es_h2",
-        "text": "Era el envase que había."
+        "text": "La usaste tres días."
       },
       {
         "persona": "es_h3",
-        "text": "De la graduación del perro del vecino, con medio bizcocho en la gorra."
+        "text": "Me quedaba brutal."
       },
       {
         "persona": "es_h2",
-        "text": "Estaba invitado."
+        "text": "Llamaste al dentista."
       },
       {
         "persona": "es_h3",
-        "text": "Y anoche saliste del restaurante con la comida de la mesa de al lado."
-      },
-      {
-        "persona": "es_h2",
-        "text": "El señor no la iba a terminar."
-      },
-      {
-        "persona": "es_h3",
-        "text": "El señor estaba en el baño."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Entonces tardó un montón."
+        "text": "Es soltero, tiene casa y me hizo la limpieza gratis. La dueña que venga a buscar su vida, si puede."
       }
     ],
     "targets": {
@@ -436,8 +432,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:grandma-leftovers/roast"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/roast"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -489,43 +485,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Juro por mis uñas que vi a Karol G en la fila de la farmacia, con el pelo azul y to'."
+        "text": "El boricua se enredó con mi mejor amiga pensando que yo no me iba a enterar."
       },
       {
         "persona": "es_h1",
-        "text": "Gracias por tu preferencia. Disfrutaste nuestro servicio Famoso Casi."
+        "text": "Fue un secreto de adultos."
       },
       {
         "persona": "es_h3",
-        "text": "¿Cómo que Famoso Casi?"
+        "text": "Ella me iba mandando la reseña en vivo."
       },
       {
         "persona": "es_h1",
-        "text": "Alquilamos parecidos pa' que tengas algo que contar el lunes."
+        "text": "[excited] ¿Cómo que reseña?"
       },
       {
         "persona": "es_h3",
-        "text": "Le pedí que me cantara."
+        "text": "«Se dejó las medias puestas». «Pidió agua tres veces»."
       },
       {
         "persona": "es_h1",
-        "text": "El plan premium canta."
+        "text": "La hidratación es importante."
       },
       {
         "persona": "es_h3",
-        "text": "Desafinó brutal."
+        "text": "«Preguntó si tú hablas de él»."
       },
       {
         "persona": "es_h1",
-        "text": "Es que el que afina cuesta el doble."
+        "text": "¿Y hablas?"
       },
       {
         "persona": "es_h3",
-        "text": "Pues me dio un autógrafo y su número."
-      },
-      {
-        "persona": "es_h1",
-        "text": "¿Número? Los nuestros no reparten número. [pause] Diablo. La parecida la mandamos al supermercado."
+        "text": "Desde anoche sí. Tengo material pa' to' el mes."
       }
     ],
     "targets": {
@@ -539,8 +531,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/fake_ad"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/roast"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -783,7 +775,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Ranking de crueldades del vecino que remodela el domingo a las siete. Tercera: el martillo. Es feo, pero tiene ritmo y una puede soñar que es dembow. Segunda: el taladro, que entra por la almohada y sale por las muelas. Y la primera, la más sucia: que pare. Diez minutitos de silencio. Una se confía, abraza la sábana, empieza un sueño bonito… y prende la sierra.",
+    "text": "Ranking de ruidos de roommate que he grabado sin querer. Tercero: cantando Shakira en el inodoro, con coreografía. Segundo: negociando con su propia entrepierna antes de una cita. Y primero: gimiendo mi nombre. Mi gente, me paralicé, le subí al audio y era él peleando con un frasco de pepinillos que bautizó como yo. Dice que ninguno de los dos se deja abrir.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -796,8 +788,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:neighbor-renovation-sunday/ranking"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/ranking"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -1370,47 +1362,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Llama una novia del dos mil cuatro: la boda se la musicalizó un primo con un disco quemado."
+        "text": "Llama una piba: en el gimnasio le ponen salsa romántica justo en el peso muerto."
       },
       {
         "persona": "es_h3",
-        "text": "¿Decía «Varios» con marcador?"
+        "text": "¿Y qué le pasa?"
       },
       {
         "persona": "es_h2",
-        "text": "«Varios dos». El uno nunca apareció."
+        "text": "Llora y levanta el doble."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y el primer baile?"
+        "text": "Récord sentimental."
       },
       {
         "persona": "es_h2",
-        "text": "Tenía que ser la pista cinco. Saltó a la once."
+        "text": "Ya va por ciento veinte kilos pensando en un tal Joel."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué había en la once?"
+        "text": "¿Qué hizo Joel?"
       },
       {
         "persona": "es_h2",
-        "text": "Un perreo bastante explicativo."
+        "text": "La cortó con un emoji de manito."
       },
       {
         "persona": "es_h3",
-        "text": "¿Pararon?"
+        "text": "Que se lo agradezca."
       },
       {
         "persona": "es_h2",
-        "text": "Con todos mirando, no se animaron. Lo bailaron enterito, lentito, como un vals."
+        "text": "Le mandó el video del récord."
       },
       {
         "persona": "es_h3",
-        "text": "Qué lindo. ¿Y conservan el disco?"
+        "text": "¿Y Joel contestó?"
       },
       {
         "persona": "es_h2",
-        "text": "Cada aniversario lo ponen. Se traba en el mismo pedazo y los vecinos ya preguntan cuántos años van a cumplir."
+        "text": "Pidió volver. Ella dijo que sí, pero que la corte de nuevo una semana antes del torneo."
       }
     ],
     "targets": {
@@ -1425,7 +1417,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/nostalgia"
+      "seed:gym-playlist-power/call_in"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -1441,43 +1433,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Los que pagamos el gimnasio sin ir somos los verdaderos héroes del deporte."
+        "text": "Opinión: quien se seca en el vestuario con toalla ajena merece cárcel."
       },
       {
         "persona": "es_h1",
-        "text": "¿Héroes? Has ido dos veces."
+        "text": "Fue sin querer."
       },
       {
         "persona": "es_h3",
-        "text": "Con mi cuota arreglan las máquinas, lavan toallas y le pagan al entrenador."
+        "text": "Te secaste to', incluido donde no pega el sol."
       },
       {
         "persona": "es_h1",
-        "text": "O sea que tú eres como la dueña."
+        "text": "Toas las toallas son blancas."
       },
       {
         "persona": "es_h3",
-        "text": "Soy mecenas."
+        "text": "Esa decía «Don Julio» bordado."
       },
       {
         "persona": "es_h1",
-        "text": "Pues tus máquinas se están usando sin ti."
+        "text": "Pensé que venía del tequila."
       },
       {
         "persona": "es_h3",
-        "text": "Mejor. Menos desgaste de mi parte."
+        "text": "Don Julio estaba parado detrás de ti, encuero."
       },
       {
         "persona": "es_h1",
-        "text": "Hoy me paró el entrenador en la entrada. Preguntó quién es la del cargo mensual."
+        "text": "¿Y qué dijo el caballero?"
       },
       {
         "persona": "es_h3",
-        "text": "Que respete. Gracias a mí tiene uniforme."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Eso mismo dijo. Que la próxima se lo pagues una talla más grande."
+        "text": "[pause] Que te la quedes. Y que desde hoy te seca él los viernes."
       }
     ],
     "targets": {
@@ -1491,8 +1479,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:gym-membership-twice/hot_take"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/hot_take"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -1747,7 +1735,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Un récord de silencio vale más que cualquier medalla, y hoy rompo uno: el de más tiempo sin decir «re». Cronómetro. Arranco. Vengo bárbaro. Cinco segundos y ni uno. Diez. Lo tengo dominadísimo, che, sumamente tranquilo. Veinte segundos. No me tiembla nada. Treinta. Quiero agradecer a mi gente, porque sin ellos no llegaba. Posta, estoy re emocionado. [sighs] Otra vez de cero.",
+    "text": "Ranking de excusas para desconocer una botella en el banco. Tres: «me clonaron la tarjeta». Todos la usan, no emociona. Dos: «fue mi gemelo», que hay que bancarla con un gemelo. Y uno, la que usé yo: «Señorita, yo no consumo cosas con bengala». Me mandó la foto: yo con la bengala en la bragueta, haciendo de torta de cumpleaños. [sighs] Pagué la botella y la cremita para la quemadura.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1760,8 +1748,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:world-record-attempt/hot_take"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/ranking"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -2022,7 +2010,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Primer día de gimnasio y no entiendes ni una palanca? Llega Camiseta de Instructor: te la pones y nadie espera que expliques na'. Tú asientes, cruzas los brazos y dices «eso, eso». La estrené el lunes. Asentí tan bonito, broder, que me siguieron doce personas. Quedé con clase fija a las seis: estiramos juntos al lado de un aparato que yo juraba que era pa' colgar abrigos.",
+    "text": "¿Se te rajó el pantalón en plena sentadilla grabada? Llegó Short Excusa: trae un parlantito que grita «¡fue la rodilla!» cada vez que algo cruje. Lo estrené el lunes. A la tercera repetición gritó «¡fue la rodilla!», pero la rodilla estaba perfecta, broder. Lo que se vio no era la rodilla. El video va por cuarenta mil vistas y una marca de calzoncillos me quiere de modelo trasero.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2035,8 +2023,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/fake_ad"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/fake_ad"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",
@@ -2100,7 +2088,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Última hora: a las dos y siete entró un «hola» al celular de alguien en esta cabina. El afectado declara que no sabe quién es, que ni se acuerda y que eso quedó muy atrás. La prensa exigió ver la pantalla. Se informa que el contacto está guardado como «NO CONTESTAR», con tres corazones, foto en la playa y tono de llamada propio. El afectado no hará más declaraciones: está escribiendo.",
+    "text": "Flash: un gimnasio de Bayamón llama a la ex de un cliente porque dejó las llaves. La señora llega en mascarilla facial, con novio nuevo, y se lleva las llaves, el batido y la membresía. El afectado alega que ella era solo contacto de emergencia. Ella alega que la emergencia es que él todavía usa su contraseña de las series. El instructor, que oyó to', ya le pidió el número a ella.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2113,8 +2101,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:ex-texts-hey/mock_news"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/mock_news"
     ],
     "created_at": "2026-12-03T21:31:30Z",
     "created_by": "routine:station-baseline",

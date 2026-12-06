@@ -232,7 +232,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Pa' mí el primer día de gimnasio es pa' conocerse, nadie le debe na' a nadie. Me senté en una máquina rarísima, llena de palancas, y puse cara de que descanso entre series: toallita, botella y suspiro. Cuarenta minutos así. Se formó fila, el entrenador me felicitó la disciplina y un señor me preguntó, con mucho respeto, cuántas me faltaban. Le dije: [pause] «La primera».",
+    "text": "Noticia desde un gimnasio de Guaynabo: un preentreno color neón desata crisis en la fila del único baño. El entrenador tiene la llave y exige una última serie pa' entregarla. Hay un hombre haciendo sentadillas con las piernas cruzadas. Una señora le ofreció cincuenta pesos y otro se le declaró. Al cierre, el entrenador nunca había visto gente tan motivada. Mañana la llave sube a cien.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -245,8 +245,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/hot_take"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/mock_news"
     ],
     "created_at": "2026-12-03T20:58:48Z",
     "created_by": "routine:station-baseline",
@@ -627,39 +627,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¡Soltá ese celular! Son las dos de la mañana y te entró un «hola»."
+        "text": "Mi postura: si tu ex aparece en el parque con pareja nueva, tu perro tiene que bancarte."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo, broder. Ya iba por «hola, bella»."
+        "text": "Los perros no toman partido."
       },
       {
         "persona": "es_h2",
-        "text": "Para eso está Don Boleta: un señor responde por vos, hablando nada más de la factura de la luz."
+        "text": "Tienen la obligación de mearle las zapatillas al nuevo."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cómo suena eso?"
+        "text": "El tuyo corrió a lamerle la cara a ella."
       },
       {
         "persona": "es_h2",
-        "text": "«Hola. Me vino altísima. ¿Vos dejaste el termotanque prendido?»"
+        "text": "Es diplomático."
       },
       {
         "persona": "es_h1",
-        "text": "Con eso se muere cualquier romance."
+        "text": "Le llevó la pelota, hizo el truco y se le acostó encima."
       },
       {
         "persona": "es_h2",
-        "text": "Garantizado. Salvo en un caso."
+        "text": "Bueno, pero al nuevo lo ignoró."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cuál?"
+        "text": "Al nuevo le trajo tu chancleta."
       },
       {
         "persona": "es_h2",
-        "text": "Que tu ex tenga paneles solares. Llevan desde las dos y media comparando consumos, re enamorados."
+        "text": "[pause] Se la llevaron. El perro ahora tiene dos casas y yo una sola chancleta."
       }
     ],
     "targets": {
@@ -673,8 +673,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:ex-texts-hey/fake_ad"
+      "topic:adult_life",
+      "seed:ex-at-the-dog-park/hot_take"
     ],
     "created_at": "2026-12-03T20:58:48Z",
     "created_by": "routine:station-baseline",
@@ -716,35 +716,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Noticia desde el muelle de Ceiba: abrieron un carril pa' los que corren como Naruto cuando se les va la lancha."
+        "text": "Opinión: el que hace un bailecito de «Fortnite» en una boda no vuelve a tener acción jamás."
       },
       {
         "persona": "es_h2",
-        "text": "Primer día: cuarenta usuarios, brazos atrás, a las millas, ni un choque."
+        "text": "Es un movimiento clásico."
       },
       {
         "persona": "es_h1",
-        "text": "Y yo llegué primero. Como un cohete, mi gente."
+        "text": "El «floss» es elegancia pura."
       },
       {
         "persona": "es_h3",
-        "text": "Testigos confirman que le sacó media cuadra al resto."
+        "text": "Lo hiciste delante de la dama de honor que te tenía fichado."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Se emocionó."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Se fue con el fotógrafo."
       },
       {
         "persona": "es_h2",
-        "text": "Y que la lancha todavía estaba ahí, re tranquila."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Exacto. Misión cumplida."
+        "text": "Yo hice el baile default y me fue bárbaro."
       },
       {
         "persona": "es_h3",
-        "text": "Entonces, ¿por qué estás transmitiendo desde el muelle?"
+        "text": "¿Con quién?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Con el abuelo del novio. Quedamos sincronizados."
       },
       {
         "persona": "es_h1",
-        "text": "Porque el boleto está en el bolsillo de alante, y bajar los brazos delante de to' el mundo es rendirse."
+        "text": "Eso no cuenta."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Cuenta. El señor me dio plata para el telo y dijo que me lo merecía."
       }
     ],
     "targets": {
@@ -759,7 +771,7 @@
     "tags": [
       "format:exchange",
       "topic:anime_games",
-      "seed:naruto-run-when-late/mock_news"
+      "seed:fortnite-emotes-at-parties/hot_take"
     ],
     "created_at": "2026-12-03T20:58:48Z",
     "created_by": "routine:station-baseline",
@@ -1435,7 +1447,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Un oyente re emocionado: dio mil vueltas y consiguió lugar justo en la puerta del centro comercial. Llora de la alegría. Tanto que no se quiere bajar, porque le da pena dejar el lugar solito. Lleva ahí desde las doce. Pidió el almuerzo a la ventanilla, a los que esperan les dice que sigan... y lo que venía a comprar, lo pidió en línea, a la tienda que tiene enfrente.",
+    "text": "Nos escribe Nahuel, de Quilmes: le tiró las llaves a un tipo de chaleco para impresionar a su cita. El tipo las agarró, dijo «gracias, rey» y se fue manejando. No había valet en ese lugar. Era una parrilla de barrio. [pause] Y la piba, fascinada: «Qué generoso, regalaste el auto». Nahuel no se anima a decirle la verdad. Van cuatro citas en colectivo y ella cree que es millonario con conciencia.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1448,8 +1460,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:mall-parking-spot/call_in"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/call_in"
     ],
     "created_at": "2026-12-03T20:58:48Z",
     "created_by": "routine:station-baseline",
@@ -1941,39 +1953,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Pedí una sopa y vi en el mapita al repartidor dando vueltas por mi cuadra. Me puse a hacerle barra."
+        "text": "Me toca confesar: abrí un paquete discreto que no era mío."
       },
       {
         "persona": "es_h1",
-        "text": "¿Desde el balcón?"
+        "text": "Eso es delito, mi pana."
       },
       {
         "persona": "es_h3",
-        "text": "Con cartel. A la quinta vuelta le puse nombre. A la décima le tenía una playlist."
+        "text": "Venía a nombre del señor del segundo. Y era un juguetito bien sofisticado."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y él cómo se llama de verdad?"
+        "text": "Devuélvelo."
       },
       {
         "persona": "es_h3",
-        "text": "Ni idea. Pa' mí es Wilfredito y es un luchador."
+        "text": "Ya lo estrené. Con mucho respeto."
       },
       {
         "persona": "es_h1",
-        "text": "Por fin llegó, supongo."
+        "text": "[excited] ¡Diablo! ¿Y ahora?"
       },
       {
         "persona": "es_h3",
-        "text": "Llegó, entregó y se fue. Me dio un vacío horrible."
+        "text": "Le compré uno igual y se lo dejé en la puerta, envueltito."
       },
       {
         "persona": "es_h1",
-        "text": "Se te pasa comiendo."
+        "text": "Caso resuelto."
       },
       {
         "persona": "es_h3",
-        "text": "Pedí otra. Van siete sopas en la nevera y la cuadra nunca se había sentido tan acompañada."
+        "text": "Me escribió. Que al nuevo le faltan sus tres velocidades guardadas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y cómo sabes cuáles eran?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Las copié al mío. El señor tiene un gusto brutal."
       }
     ],
     "targets": {
@@ -1987,8 +2007,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:delivery-driver-circles/confession"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/confession"
     ],
     "created_at": "2026-12-03T20:58:48Z",
     "created_by": "routine:station-baseline",
@@ -2000,7 +2020,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "El reporte de pantalla debería llegar con musiquita suave y sin cifras. El mío dice que vi cuatro horas diarias de gente organizando neveras. Eso es estudio, ¿sabes? Potes transparentes, huevitos en fila, to' etiquetado. Abro la mía: medio limón, una salsa vencida y la lucecita. Saqué la cuenta: al ritmo que voy aprendiendo, la organizo en el dos mil cincuenta y tres.",
+    "text": "Ranking de pistas en el asiento del pasajero. Tercera: un pelo larguísimo, color zanahoria. Segunda: la memoria uno, guardada pa' alguien que mide como una nevera. Y primera: llego, el asiento calientito y reclinado a tope, y él jurando que fue el sol. Le dije «ajá», me acomodé, grabé mi posición encima de la uno y dejé una tanga de encaje en la guantera. Que la otra sufra también.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2013,8 +2033,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:screen-time-report/hot_take"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/ranking"
     ],
     "created_at": "2026-12-03T20:58:48Z",
     "created_by": "routine:station-baseline",

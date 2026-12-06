@@ -9,39 +9,55 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Confieso: armé tu mueble de la tele y me sobraron cuatro tornillos."
+        "text": "Confieso: todavía tengo a mi ex de contacto de emergencia, a propósito."
       },
       {
         "persona": "es_h1",
-        "text": "¿El que está en mi sala ahora mismo?"
+        "text": "¿Pa' qué?"
       },
       {
         "persona": "es_h3",
-        "text": "Ese mismito."
+        "text": "Pa' que cuando me pase algo, llegue corriendo y vea que estoy buena."
       },
       {
         "persona": "es_h1",
-        "text": "¡Tiene la tele nueva encima!"
+        "text": "¿Y ha pasado?"
       },
       {
         "persona": "es_h3",
-        "text": "Tranquilo, le puse un apoyo por debajo."
+        "text": "Me torcí un tobillo y me pinté los labios antes de que llamaran."
       },
       {
         "persona": "es_h1",
-        "text": "¿Qué apoyo?"
+        "text": "¿Llegó?"
       },
       {
         "persona": "es_h3",
-        "text": "Tu trofeo del torneo de dominó."
+        "text": "Con el novio nuevo."
       },
       {
         "persona": "es_h1",
-        "text": "¿El de la final del barrio? ¡Ese es sagrado!"
+        "text": "Ay, qué golpe."
       },
       {
         "persona": "es_h3",
-        "text": "Y está aguantando brutal. Es lo primero útil que hace desde que lo ganaste."
+        "text": "Enfermero."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿El novio?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Me sobó el tobillo con unas manos brutales."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y ahora?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Ahora me tuerzo los martes, que es cuando él está libre."
       }
     ],
     "targets": {
@@ -55,8 +71,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:flat-pack-furniture/confession"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/confession"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -98,35 +114,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Opinión: las papitas del delivery llegan frías porque to' el mundo vive demasiado lejos."
+        "text": "Opinión: el que invita al after y se acuesta primero es un genio del mal."
       },
       {
         "persona": "es_h3",
-        "text": "Tú vives arriba del restaurante."
+        "text": "Es un irresponsable. Deja veinte personas en su sala sin hielo."
       },
       {
         "persona": "es_h1",
-        "text": "Segundo piso. Es otra zona climática."
+        "text": "Deja veinte personas fregando sin saberlo."
       },
       {
         "persona": "es_h3",
-        "text": "Y pides por la aplicación."
+        "text": "Y a uno buscando condones en la gaveta de los cubiertos."
       },
       {
         "persona": "es_h1",
-        "text": "Pa' apoyar al repartidor."
+        "text": "¿Encontró?"
       },
       {
         "persona": "es_h3",
-        "text": "El repartidor es tu vecino. Te toca la pared."
+        "text": "Tres tenedores, una foto del ex y un recibo de pañales."
       },
       {
         "persona": "es_h1",
-        "text": "Eso es servicio puerta a puerta."
+        "text": "Diablo. ¿Y cuándo se enteraron de que el dueño roncaba?"
       },
       {
         "persona": "es_h3",
-        "text": "Y aun así te llegan frías, porque le abres a la media hora. Estabas escogiendo qué ver mientras comías."
+        "text": "A las siete, cuando salió en pantaloncillos preguntando quiénes éramos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Era mi casa. Y todavía no me acuerdo de nadie."
       }
     ],
     "targets": {
@@ -140,8 +160,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cold-delivery-fries/hot_take"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/hot_take"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -617,7 +637,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Te da pena pedir tenedor en un japonés? Llegó Palillo Secreto: parecen palillos, aprietas un botón y sale tenedor. Noticia de última hora: el argentino lo estrenó en Condado y quiso lucirse comiendo con una mano. Apretó el botón equivocado, salió un sacacorchos, y ahora en el restaurante lo creen experto en vinos. Ya le dieron delantal y turno de sábado.",
+    "text": "¿La noche de juegos pierde sentido cuando las gomitas pegan? Llegó Árbitro Sobrio: un señor que se sienta en la mesa y repite las reglas sin juzgar. Lo llevé el sábado. Explicó el juego once veces, un santo. A la doce se comió una gomita creyendo que era un dulce. Ahora está bajo la mesa abraza'o al dado y nos cobra horas extra en billetitos. El banquero, bien ido, le pagó doble.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -630,8 +650,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:chopsticks-first-time/mock_news"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/fake_ad"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -706,35 +726,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Llamada de Dianelys, de Lajas: su novio se duerme antes de salir de la marquesina."
+        "text": "Dianelys, de Lajas, fue a ver un apartamento y desde el ascensor olía a pasto."
       },
       {
         "persona": "es_h2",
-        "text": "Yo respeto el descanso ajeno."
+        "text": "¿Césped recién cortado?"
       },
       {
         "persona": "es_h3",
-        "text": "Porque te dormiste en la fila de la gasolinera."
+        "text": "Del otro, argentino. El corredor jura que es incienso del inquilino anterior."
       },
       {
         "persona": "es_h2",
-        "text": "Fue una pausa técnica."
+        "text": "Qué incienso zarpado."
       },
       {
         "persona": "es_h3",
-        "text": "Con la boca abierta y una papita pegada al labio."
+        "text": "Ella preguntó por el baño y de ahí salió un señor comiendo cereal directo de la caja."
       },
       {
         "persona": "es_h2",
-        "text": "La estaba guardando pa' después."
+        "text": "¿El inquilino anterior?"
       },
       {
         "persona": "es_h3",
-        "text": "Dianelys, copia nuestro método: a él le ponemos un audio que suena igualito a su jefe."
+        "text": "El corredor. Dijo «yo soy el incienso» y se acostó en el piso."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Ese era un audio? ¡Yo pedí disculpas y prometí llegar temprano!"
+        "text": "¿Y ella qué hizo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Firmó el contrato. Lleva dos días con él, mirando cómo brilla la nevera."
       }
     ],
     "targets": {
@@ -748,8 +772,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:road-trip-first-asleep/roast"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/call_in"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -761,7 +785,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Veredicto: el boricua maneja como esos que cambian de carril cada cinco segundos. Yo iba atrás contando: treinta y dos cambios entre Bayamón y San Juan, sin una sola señal, gritando «este sí avanza». Llegamos al semáforo, bajamos el vidrio, y al lado estaba doña Tere, en su bicicleta, comiendo pan sobao. Nos ofreció un pedacito, porque nos vio apurados.",
+    "text": "Ranking de torturas con resaca en una marquesina boricua. Tres: el tío que prueba el parlante nuevo con salsa a las ocho. Dos: la silla plástica pegada a los muslos, que al pararte te llevás puesta. Y uno: la señora de la casa friendo morcilla al lado de tu cara y preguntando si querés. [pause] Quise. Después devolví todo en la maceta de la orquídea. Ya no me invitan.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -774,8 +798,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:lane-changer-in-traffic/roast"
+      "topic:adult_life",
+      "seed:resaca-en-la-marquesina/ranking"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -854,39 +878,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Urgente: un joven lee los términos y condiciones completos por primera vez en la historia."
+        "text": "Ranking de gente colgada en mi cuenta de series. Tercero, el primo de mi ex."
       },
       {
         "persona": "es_h3",
-        "text": "Fuentes confirman que es el argentino."
+        "text": "Dos tiene que ser tu ex."
       },
       {
         "persona": "es_h2",
-        "text": "Setenta y dos páginas. Aceptó todo con orgullo."
+        "text": "Dos, mi ex, que me puso de nombre de perfil «Llorón»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué decía la página cuarenta?"
+        "text": "¿Y el número uno?"
       },
       {
         "persona": "es_h2",
-        "text": "Que la empresa puede usar mi voz en publicidad."
+        "text": "Un tal Nico. No lo conozco. Mira documentales de pulpos a las cuatro de la mañana."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y te molestó?"
+        "text": "Pues sácalo."
       },
       {
         "persona": "es_h2",
-        "text": "Al contrario. Me copó. Mi voz por todos lados."
+        "text": "Le escribí. Es el novio nuevo de mi ex y dice que le debo el mes."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Sale en un anuncio de crema pa' los hongos de los pies."
+        "text": "Habla claro, ¿pagaste?"
       },
       {
         "persona": "es_h2",
-        "text": "Bueno… igual se nota que la interpretación es bárbara."
+        "text": "Pagué. Con un tipo que sabe tanto de tentáculos no me meto."
       }
     ],
     "targets": {
@@ -901,7 +925,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:terms-and-conditions/mock_news"
+      "seed:password-sharing-chain/ranking"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -1099,47 +1123,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Llama Samary, de Aguada: fue a conocer a la familia de su novio argentino."
+        "text": "Elegí: el preentreno te pega en la prensa de piernas, o en plena primera cita."
       },
       {
         "persona": "es_h1",
-        "text": "Veredicto antes de oírla: se enredó con el mate."
+        "text": "En la cita. En el gimnasio hay testigos."
       },
       {
         "persona": "es_h2",
-        "text": "El suegro le pasó uno, ella tomó y dijo «gracias»."
+        "text": "En la cita hay velitas y ella pidiendo postre."
       },
       {
         "persona": "es_h1",
-        "text": "Y la dejaron sin mate toda la tarde."
+        "text": "Pues aguanto elegante."
       },
       {
         "persona": "es_h2",
-        "text": "Le gustó la regla y la empezó a usar con todo."
+        "text": "Con el estómago haciendo trap y el baño pegado a la mesa, con puerta de cartón."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cómo que con to'?"
+        "text": "[sighs] Prensa. Con noventa kilos arriba y el entrenador gritando «una más»."
       },
       {
         "persona": "es_h2",
-        "text": "Le sirvieron la cuarta milanesa: «gracias». La tía quiso contar su divorcio: «gracias»."
+        "text": "¿Y la hiciste, esa última?"
       },
       {
         "persona": "es_h1",
-        "text": "Esa mujer es un genio."
-      },
-      {
-        "persona": "es_h2",
-        "text": "El domingo el pibe se arrodilló y le propuso casamiento."
-      },
-      {
-        "persona": "es_h1",
-        "text": "¿Y qué le dijo?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "[pause] «Gracias». Está soltera."
+        "text": "Corriendo pal baño, broder. Con la máquina puesta."
       }
     ],
     "targets": {
@@ -1153,8 +1165,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:mate-etiquette/call_in"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/would_you_rather"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -1597,35 +1609,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Qué preferís: que te corten sin señal, o uno que pone la direccional y no dobla jamás?"
+        "text": "¿Qué preferís? ¿Que tu ex te devuelva la llave en una bolsita de regalo, o que no la devuelva nunca?"
       },
       {
         "persona": "es_h1",
-        "text": "El segundo. Ahí por lo menos hay esperanza."
+        "text": "Que no. Pa' tener emoción en las noches."
       },
       {
         "persona": "es_h2",
-        "text": "Hoy seguí a un señor con la lucecita prendida desde Caguas."
+        "text": "Ayer le pediste la bolsita llorando."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y dobló?"
+        "text": "Porque anoche entró."
       },
       {
         "persona": "es_h2",
-        "text": "Cuarenta minutos después, en su casa. Me bajé a preguntarle."
+        "text": "¿Entró? ¿A qué?"
       },
       {
         "persona": "es_h1",
-        "text": "Ese es mi tío Cheo. La tiene prendida desde Acción de Gracias."
+        "text": "A usar la lavadora. Yo encuero en el sofá y ella doblando mis medias."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Y pa' qué?"
+        "text": "Pará, ¿y no le dijiste nada?"
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Pa' que lo sigan. Cocina pa' ocho y vive solo."
+        "text": "Le pregunté si volvía. Dijo: «Por el suavizante, sí. Por eso que tienes ahí, no»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] ¿Y por qué compraste dos galones?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Fe."
       }
     ],
     "targets": {
@@ -1639,8 +1659,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:puerto-rico-driving-rules/would_you_rather"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/would_you_rather"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -1652,7 +1672,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Si yo dirigiera la apertura olímpica, le daría la antorcha al boricua. Cuatrocientos metros corriendo. Para motivarlo le digo que al final hay un camión de mantecado y capaz rompe un récord. A ella le dejo el discurso de bienvenida, que lo manda por audios y los juegos arrancan en marzo. Y yo cierro con un freestyle de cuarenta minutos. La delegación de Noruega ya pidió la hora de salida.",
+    "text": "Me toca blanquear: laburé en un brunch con una resaca de otro planeta. En la mesa seis, las mismas pibas que anoche me vieron sin remera arriba de la barra. Me pidieron la especialidad. Quise decir «mimosa de maracuyá» y salió «mimosa de mi vergüenza». Una me muestra el video y pregunta si el bailecito viene con la tostada o se cobra aparte. Se cobró aparte, loco. Con propina me saqué el delantal.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1665,8 +1685,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:directing-the-olympic-opening/roast"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/confession"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",
@@ -1990,35 +2010,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Opinión: las reglas de contraseña son un abuso. Mayúscula, símbolo, número, y que no sea ninguna de las diez anteriores."
+        "text": "Opinión: si el asiento del carro de tu pareja tiene posición guardada, tienes derecho a saber de quién."
       },
       {
         "persona": "es_h3",
-        "text": "Y tu solución fue ponerle mi nombre."
+        "text": "Eso es controlar. El uno puede ser pa' su mamá."
       },
       {
         "persona": "es_h1",
-        "text": "¿Quién te dijo eso?"
+        "text": "Mami no guía acostada."
       },
       {
         "persona": "es_h3",
-        "text": "El mismo teléfono, que me sugirió guardarla."
+        "text": "¿Y cómo tú sabes que está acostada?"
       },
       {
         "persona": "es_h1",
-        "text": "Es un nombre fácil de recordar."
+        "text": "Apreté el uno y quedé mirando el techo con vista panorámica."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y los numeritos?"
+        "text": "Ay, bendito. ¿Y qué hiciste?"
       },
       {
         "persona": "es_h1",
-        "text": "El día que nos conocimos. Pa' que veas que me importa."
+        "text": "Grabé mi posición en el dos. Que el tipo sufra también."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Qué detallazo. Pusiste la fecha mal."
+        "text": "¿Y quedaste en el dos, tranquilo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Me dijo que el dos estaba ocupado. Soy el siete, broder, y el carro tiene tres botones."
       }
     ],
     "targets": {
@@ -2032,8 +2056,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:new-password-rules/hot_take"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/hot_take"
     ],
     "created_at": "2026-12-03T04:55:46Z",
     "created_by": "routine:station-baseline",

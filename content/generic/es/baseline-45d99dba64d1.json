@@ -584,47 +584,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Hablo claro: cuando un pana se muda, yo llego temprano y me escondo en el carro hasta que suba el sofá."
+        "text": "Confieso: hice un after en casa y a las dos me fui a dormir."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Un carrito gris, a la vuelta de la esquina?"
-      },
-      {
-        "persona": "es_h3",
-        "text": "¿Cómo tú sabes?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "Estaba estacionado atrás, con el asiento reclinado."
+        "text": "Te fuiste a dormir con la llave del baño en el bolsillo."
       },
       {
         "persona": "es_h1",
-        "text": "O sea que el sábado yo me mudé solo y ustedes estaban ahí."
+        "text": "Veintitrés personas sin baño."
       },
       {
         "persona": "es_h3",
-        "text": "Apoyándote con la mirada."
+        "text": "Había matas en el balcón."
       },
       {
         "persona": "es_h2",
-        "text": "Yo casi me bajo en el tercer viaje."
+        "text": "Las matas quedaron irreconocibles."
       },
       {
         "persona": "es_h1",
-        "text": "¿Casi?"
+        "text": "Yo me quedé a limpiar."
       },
       {
         "persona": "es_h2",
-        "text": "Tocaba recibir las papitas del delivery."
+        "text": "Te quedaste en la bañera con una desconocida."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y dónde se las comieron, si se puede saber?"
+        "text": "Era la vecina buscando hielo."
       },
       {
         "persona": "es_h3",
-        "text": "En tu sofá nuevo, mientras bajabas a buscar la nevera. Está comodísimo."
+        "text": "¿Y encontró?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Hielo, un boricua y excusa para volver el sábado."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues el sábado el after es en casa de ella y yo me acuesto en su cama."
       }
     ],
     "targets": {
@@ -638,8 +638,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:moving-day-friend/confession"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/confession"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",
@@ -991,43 +991,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Para el que más chances tiene de llorar con un dibujito: Basurita en el Ojo, en aerosol."
+        "text": "El boricua se puso celoso del asiento del auto de su novia."
       },
       {
         "persona": "es_h1",
-        "text": "Eso no es pa' mí. Yo no lloro con muñequitos."
+        "text": "Estaba reclinado de manera sospechosa."
       },
       {
         "persona": "es_h2",
-        "text": "Te vi ayer con el anuncio del cereal."
+        "text": "Midió el ángulo con el celular."
       },
       {
         "persona": "es_h1",
-        "text": "El tigre llegó tarde al juego del nene."
+        "text": "Ciencia."
       },
       {
         "persona": "es_h2",
-        "text": "Es un tigre, loco."
+        "text": "Después se sentó, cerró los ojos y quiso sentir quién estuvo."
       },
       {
         "persona": "es_h1",
-        "text": "Un tigre con dos trabajos."
+        "text": "Hay energías."
       },
       {
         "persona": "es_h2",
-        "text": "Te dejo un frasco para disimular."
+        "text": "Declaró: «Un tipo alto, seguro de sí mismo, que huele rico»."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Ponme dos."
+        "text": "Me preocupé muchísimo."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el otro para quién?"
+        "text": "Era él, la noche anterior."
       },
       {
         "persona": "es_h1",
-        "text": "Pa'l tigre. Ese hombre también está pasando por algo."
+        "text": "¿Yo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Llegaste tan en pedo que no te reconocés. Y te tenés ganas, che."
       }
     ],
     "targets": {
@@ -1041,8 +1045,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:most-likely-to/fake_ad"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/roast"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",
@@ -1408,39 +1412,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Tres panas llaman bajito: el cuarto se quedó dormido antes de que arrancara el carro."
+        "text": "Llama Renzo desde Barranco, en Lima: se anotó al karaoke con el nombre de su ex, pa' pasar de incógnito."
       },
       {
         "persona": "es_h3",
-        "text": "¿Lo despiertan o le pintan un bigote?"
+        "text": "¿Y le funcionó?"
       },
       {
         "persona": "es_h1",
-        "text": "Peor. Nunca arrancaron. Siguen en la marquesina haciendo ruidos de carretera."
+        "text": "El animador es primo de ella."
       },
       {
         "persona": "es_h3",
-        "text": "¿Cómo que ruidos?"
+        "text": "Ay, qué horror. ¿Qué hizo el primo?"
       },
       {
         "persona": "es_h1",
-        "text": "Uno sopla como viento, otro mece el carro y la otra grita «¡peaje!» cada media hora."
+        "text": "Lo anunció así: «Con ustedes, la ex, versión barba»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y el dormido se lo cree?"
+        "text": "¿Cuántos piscos llevaba ese hombre?"
       },
       {
         "persona": "es_h1",
-        "text": "Abrió un ojo, preguntó por dónde iban y le contestaron «por Salinas»."
+        "text": "Siete. Cantó una de despecho de rodillas."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, bendito. ¿Y volvió a dormirse?"
+        "text": "¿Y el primo?"
       },
       {
         "persona": "es_h1",
-        "text": "Ya quisieran. Ahora exige parar a comer mariscos, y están buscando quién se los lleve a la marquesina."
+        "text": "Transmitiendo en vivo pa' la tía."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que corte la transmisión."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Tarde. Ella entró al bar y exigió que se la cante de nuevo, afinado."
       }
     ],
     "targets": {
@@ -1454,8 +1466,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:road-trip-first-asleep/would_you_rather"
+      "topic:adult_life",
+      "seed:pisco-sour-birthday-karaoke/call_in"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",
@@ -2038,7 +2050,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Me mandó un audio la muchacha del servicarro: tiene un T. rex en la ventanilla desde las diez y no alcanza la bolsa, por los bracitos. Le extendieron la comida con un palo de escoba. No encontraba la cartera y dejó de garantía el carro de atrás. Y ahora no se quiere ir. Abrió la cajita feliz, mi gente, y le salió de juguete un dinosaurio chiquito. Dice que ya está cansado de los estereotipos.",
+    "text": "Tengo en línea a Josniel, de Arecibo: citó a dos muchachas en la misma barra y la reserva lo delató. Corrió a esconderse en el baño de mujeres. Allí estaban las dos, compartiendo lápiz labial. Ahora salen juntas, él es el chofer y las espera en el carro con la calefacción puesta. En Arecibo. Con noventa grados. Josniel, mi amor, prende el aire y arranca.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2051,8 +2063,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:dinosaurs-never-died/call_in"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/call_in"
     ],
     "created_at": "2026-12-03T21:11:45Z",
     "created_by": "routine:station-baseline",

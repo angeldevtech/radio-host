@@ -530,39 +530,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "El captcha está mal pensado. Un robot reconoce semáforos. Que pregunte cosas humanas."
+        "text": "Veredicto: la inteligencia artificial da mejores consejos de levante que tus panas."
       },
       {
         "persona": "es_h1",
-        "text": "¿Como cuál?"
+        "text": "Mis panas dicen «tírale, que está solita»."
       },
       {
         "persona": "es_h2",
-        "text": "«Marque todos los potes de la heladera que no tienen tapa»."
+        "text": "La máquina dice que respetes sus límites y te lo pone con viñetas."
       },
       {
         "persona": "es_h1",
-        "text": "Ahí no pasa ni una persona."
+        "text": "Yo le pedí una frase caliente."
       },
       {
         "persona": "es_h2",
-        "text": "«Haga clic en la foto donde el jefe está molesto»."
+        "text": "¿Qué te tiró?"
       },
       {
         "persona": "es_h1",
-        "text": "Son nueve fotos y está molesto en las nueve."
+        "text": "«Eres como un buen contrato: quiero leerte completa»."
       },
       {
         "persona": "es_h2",
-        "text": "Y la prueba final: «Quédese quieto hasta que sienta algo»."
+        "text": "Eso es horrendo."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Llevo diez minutos en esa."
+        "text": "Funcionó. Era abogada."
       },
       {
         "persona": "es_h2",
-        "text": "Cerrá la página, capo. Ya te tiene anotado como tostadora."
+        "text": "[pause] ¿Y la leíste?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Hasta la letra chiquita, broder. La letra chiquita decía que tiene marido."
       }
     ],
     "targets": {
@@ -577,7 +581,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:captcha-traffic-lights/hot_take"
+      "seed:ai-chatbot-life-advice/hot_take"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -593,35 +597,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¡Atención, nostálgicos! Teletransporte Sobremesa: te comes un antojito y te devuelve al último sitio donde lo probaste."
+        "text": "Para el regreso de las siete en lentejuelas: Perrito Coartada, se alquila por hora."
       },
       {
         "persona": "es_h2",
-        "text": "Yo me comí una galletita de animalitos, de las de la escuela."
+        "text": "¿Camina rápido?"
       },
       {
         "persona": "es_h3",
-        "text": "Ay, qué ternura. ¿Y dónde caíste?"
+        "text": "Camina lento, huele cada poste y tarda lo que tarda una reputación."
       },
       {
         "persona": "es_h2",
-        "text": "En un pupitre de segundo grado, con las rodillas en el mentón."
+        "text": "Lo alquilé."
       },
       {
         "persona": "es_h3",
-        "text": "¿Estaba la maestra?"
+        "text": "¿Cómo te fue?"
       },
       {
         "persona": "es_h2",
-        "text": "Igualita. Me miró, ni preguntó nada, y me pidió la tarea."
+        "text": "Joya hasta el semáforo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Se la diste?"
+        "text": "¿Y qué pasó ahí?"
       },
       {
         "persona": "es_h2",
-        "text": "No la hice en su momento y no la iba a hacer hoy, che. Quedé castigado hasta las cinco."
+        "text": "Se sentó frente al boliche de donde venía y empezó a aullar tu nombre."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Mi nombre?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Es que anoche estuviste vos adentro con él, boluda. El perro tiene memoria y poca discreción."
       }
     ],
     "targets": {
@@ -635,8 +647,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:teleport-to-last-meal/nostalgia"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/fake_ad"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1017,7 +1029,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¡Frena! No publiques el resumen del año. Llama primero a Abogado del Aux, que demuestra que esa canción no la pusiste tú. Mi número uno era la musiquita de espera del banco. Él alegó llamadas largas, presentó facturas y ganamos brutal. La balada quedó limpia, mi nombre también. Lo llamé pa' darle las gracias y me dejó en espera. Adivina con qué musiquita. Ya va pa'l resumen del año que viene.",
+    "text": "¡No abras la cuenta del bar sin protección! Llegó Notario de Resaca: un señor serio que lee tus cargos antes que tú. Lo contraté el domingo. Leyó, se quitó los lentes y dijo «siéntese». Había una ronda pa' una despedida de soltera, un mariachi y el alquiler de una moto de agua. La moto está en mi sala, el mariachi también, y el notario me cobra por hora mientras ellos cantan.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1026,12 +1038,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-01-01T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:music-wrapped-embarrassment/hot_take"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/fake_ad"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1110,39 +1122,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Reglas de casa alquilada que me han hecho temblar. Tercera: «Prohibido freír pescado»."
+        "text": "Escoge: tu roommate alquila tu cama a una pareja en luna de miel, o a un grupo de despedida de soltero."
       },
       {
         "persona": "es_h2",
-        "text": "Cruel, pero se entiende."
+        "text": "La pareja. Son dos."
       },
       {
         "persona": "es_h1",
-        "text": "Segunda: «No mover el cuadro del delfín»."
+        "text": "Dos que no paran."
       },
       {
         "persona": "es_h2",
-        "text": "El delfín manda. ¿Y la primera?"
+        "text": "¿Y la despedida?"
       },
       {
         "persona": "es_h1",
-        "text": "«Al salir, deje la casa más feliz de como la encontró»."
+        "text": "Doce, un muñeco inflable y una máquina de espuma."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y qué hiciste, boricua?"
+        "text": "La despedida, loco. Por lo menos me invitan."
       },
       {
         "persona": "es_h1",
-        "text": "Le dejé un chiste buenísimo pegado en la nevera."
+        "text": "Te invitan a limpiar."
       },
       {
         "persona": "es_h2",
-        "text": "¿Te puso cinco estrellas?"
+        "text": "¿El muñeco lo limpio también?"
       },
       {
         "persona": "es_h1",
-        "text": "Me cobró limpieza profunda por el chiste."
+        "text": "Ese se queda a vivir. Ya firmó."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Paga la renta? Porque el otro roommate sos vos y debés tres meses."
       }
     ],
     "targets": {
@@ -1156,8 +1172,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:rental-house-rules/ranking"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/would_you_rather"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1169,7 +1185,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Lo reconozco: cuando consigo lugar en la puerta del shopping, no entro. Prendo la reversa, un auto pone la señal, se ilusiona... y la apago. Lo hice tres horas, con una actuación bárbara: miraba el espejo, acomodaba el asiento, suspiraba. Se juntaron seis esperando. Uno aplaudió. Cerró el shopping, me fui sin las medias que iba a comprar, y mañana vuelvo con función doble.",
+    "text": "Me toca blanquear: debo plata y contesto cada cobro con un corazón. Tres meses así. El flaco me escribía «pagame», y yo, corazoncito. «Hablo en serio», corazón con fueguito. La semana pasada me puso «yo también, hace rato», y ahora estamos saliendo. [pause] La deuda sigue igual, pero cada vez que la menciona le digo que está arruinando la magia.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1182,8 +1198,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:mall-parking-spot/confession"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/confession"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1199,27 +1215,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: te llega un audio de siete minutos o te cae una llamada sin aviso."
+        "text": "Elegí: despertarte con alguien que presume su puntaje del juego de palabras, o con alguien que ronca."
       },
       {
         "persona": "es_h3",
-        "text": "El audio. Lo pongo a doble velocidad mientras me pinto las uñas."
+        "text": "El que ronca. Ese no opina."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y si es de alguien que ya habla rápido?"
+        "text": "El otro te pone los cuadritos verdes en la cara."
       },
       {
         "persona": "es_h3",
-        "text": "Lo pongo normal y finjo que lo respeto."
+        "text": "Anoche me pasó: acabamos y agarró el celular a jugar."
       },
       {
         "persona": "es_h2",
-        "text": "Última oferta: un audio de siete minutos que al final dice «llamame»."
+        "text": "Uh. ¿Y cuál era la palabra del día?"
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Cambio de número."
+        "text": "«Lento»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará, ¿indirecta?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Él la sacó en el primer intento."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y vos?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Yo se la fui cambiando letra por letra, mirándolo fijo, hasta que quedó «adiós»."
       }
     ],
     "targets": {
@@ -1234,7 +1266,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:seven-minute-voice-notes/would_you_rather"
+      "seed:daily-puzzle-brag/would_you_rather"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1364,7 +1396,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Reporte semanal de pantalla, edición urgente. La aplicación más usada por el boricua fue la linterna: nueve horas y cuarto. Los investigadores sospechaban de un apagón, una cueva o una doble vida. Revisaron las grabaciones, lo siguieron cuarto por cuarto, y ya tienen respuesta oficial: estaba buscando el control de la tele. Se informa que lo tenía guardado en la nevera, al lado del recao.",
+    "text": "Reporte romántico: una app de citas le mandó a una pareja felizmente exclusiva el correo «¡feliz aniversario de tu primer like!». Adjuntó la galería de perfiles que él rechazó y tres que no rechazó, con fecha de la semana pasada. La pareja está reunida en la sala. Él alega falla del sistema. La app respondió con capturas. Su reportera sigue en vivo porque esa sala es la mía y falta la cuarta foto.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1377,8 +1409,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:screen-time-report/mock_news"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/mock_news"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1520,7 +1552,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Anoche le pasaron al argentino una guitarra de verdad, delante de to' el mundo. El hombre de «Guitar Hero» la miró, buscó los botones de colores, sudó. ¿Se rindió? Pidió cinco curitas de colores, las pegó en el mango y arrancó. Salió una nota, una sola, pero con una convicción brutal. Hoy la banda completa toca con curitas y él cobra como director musical.",
+    "text": "Confieso: en el motel intenté volverme Super Saiyan pa' impresionar. Grité, apreté, el ventilador me paró los pelos. A los tres minutos de grito ella preguntó si faltaba mucho. Le dije que Goku tarda capítulos. Se quedó dormida. Cuando por fin llegué al nivel dos, estaba solo, sudado, en una media, y el de la recepción tocando pa' preguntar si había alguien pariendo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1534,7 +1566,7 @@
     "tags": [
       "format:skit",
       "topic:anime_games",
-      "seed:guitar-hero-plastic-legends/roast"
+      "seed:dragon-ball-transformations-for-daily-problems/confession"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1672,7 +1704,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "«Su codo está en mi jurisdicción». Eso lo dice Escribano de Apoyabrazos, que viaja con vos y redacta turnos. Lo contraté en un vuelo largo. Cláusula tres: si el de la ventana ronca, pierde el codo. Roncó. Desde ahí el apoyabrazos es mío, con sello. La de adelante ya pidió contrato por el respaldo, el de atrás por mis rodillas, y el piloto quiere hablar del asiento.",
+    "text": "¿Cortaron y siguen compartiendo la cuenta de series? Llegó Divorcio de Perfiles: un abogado, un escribano y un pibe que borra tu historial vergonzoso antes de que lo vea tu ex. Yo lo contraté, loco. Me salvaron de diez realities de bodas y un documental de cómo llorar lindo. Pero en el reparto ella se quedó con el algoritmo. Ahora me la recomienda a mí, con noventa y siete de coincidencia.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1685,8 +1717,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:middle-seat-armrest/fake_ad"
+      "topic:adult_life",
+      "seed:breakup-streaming-profiles/fake_ad"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",
@@ -1901,39 +1933,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Este hombre llegó con una media de dinosaurios y otra que dice «Boda de Karen»."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Es una decisión de estilo, che."
+        "text": "El boricua puso a alquilar el cuarto de su roommate sin decirle na'."
       },
       {
         "persona": "es_h1",
-        "text": "Broder, tú no conoces a ninguna Karen."
+        "text": "Economía colaborativa."
       },
       {
         "persona": "es_h2",
-        "text": "La media estaba en la lavandería, sola, mirándome."
+        "text": "El roommate soy yo."
       },
       {
         "persona": "es_h3",
-        "text": "Y te la llevaste. Eso es secuestro de recuerdo."
+        "text": "Y te metieron una pareja recién casada en la cama."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Con pétalos y todo, che."
       },
       {
         "persona": "es_h1",
-        "text": "La tal Karen está en la línea. Dice que fue su boda y quiere la media."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Que me mande la otra. Una pareja no se separa."
+        "text": "Yo les puse velitas. Cinco estrellas."
       },
       {
         "persona": "es_h3",
-        "text": "Eso no lo dijiste ni en tus mejores relaciones."
+        "text": "¿Y dónde durmió el argentino?"
       },
       {
         "persona": "es_h2",
-        "text": "Ninguna combinaba tan bien con el dinosaurio."
+        "text": "En la bañera, escuchando la luna de miel."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Lo anuncié como «música en vivo»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Por mis ronquidos?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Por tu llanto. La pareja dijo que fue lo más romántico del viaje."
       }
     ],
     "targets": {
@@ -1947,8 +1987,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:washing-machine-socks/roast"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/roast"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",

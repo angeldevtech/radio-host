@@ -102,39 +102,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Cristian, de Guaynabo, lleva veinte minutos viendo en el mapita a su repartidor dar vueltas en la rotonda."
+        "text": "Veredicto: el que no pone pa' la gasolina del chinchorreo pierde el derecho a las alcapurrias."
       },
       {
         "persona": "es_h3",
-        "text": "¿Está perdido?"
+        "text": "Tú no pusiste."
       },
       {
         "persona": "es_h1",
-        "text": "Cristian salió en chancletas a rescatarlo."
+        "text": "Puse presencia."
       },
       {
         "persona": "es_h3",
-        "text": "¿Lo alcanzó?"
+        "text": "Y te ofreciste a cobrarle a to' el mundo desde el asiento de alante."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora en el mapa hay dos muñequitos dando vueltas."
+        "text": "Alguien tenía que administrar."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, Cristian."
+        "text": "Cobraste veinte por cabeza. Éramos cinco."
       },
       {
         "persona": "es_h1",
-        "text": "Dice que el muchacho busca la salida y él busca las papitas."
+        "text": "Hay gastos de gestión."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y dónde están las papitas?"
+        "text": "La gasolina fueron treinta."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Se las va comiendo el repartidor. Dice que tantas vueltas dan hambre."
+        "text": "Pues queda un fondo pa' la próxima."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Quedaba. [pause] Lo invertiste en un anillo pa' la señora de la fritura, que ya está pidiendo fecha."
       }
     ],
     "targets": {
@@ -148,8 +152,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:delivery-driver-circles/call_in"
+      "topic:adult_life",
+      "seed:chinchorreo-reparto-de-gasolina/hot_take"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -260,31 +264,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Jomarie, de Trujillo Alto, quiere frenar a su primo, que baila drum and bass como si fuera una obligación."
+        "text": "Jomarie, de Trujillo Alto, le pidió al DJ de una boda la misma canción cinco veces."
       },
       {
         "persona": "es_h2",
-        "text": "Para eso tenemos las Medias Velcro: se pega a la alfombra y listo."
+        "text": "¿Cuál canción?"
       },
       {
         "persona": "es_h3",
-        "text": "Las probó. Ahora baila de la cintura pa’ arriba, el doble de rápido."
+        "text": "La que le dedicaba el novio. El de la boda."
       },
       {
         "persona": "es_h2",
-        "text": "Sumale la campera de velcro."
+        "text": "Uh. ¿Es el ex?"
       },
       {
         "persona": "es_h3",
-        "text": "Quedó pegado a la pared."
+        "text": "Desde hace tres semanas. Él se saltó la parte de avisarle."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Problema resuelto."
+        "text": "Zarpado. ¿Y el DJ?"
       },
       {
         "persona": "es_h3",
-        "text": "Jomarie dice que está moviendo las cejas tan rápido que ya despegó un cuadro."
+        "text": "A la quinta agarró el micrófono: «Pa' Jomarie, y pa' que la novia vaya sabiendo»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará, ¿por qué haría eso?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Es el ex de la novia. Terminaron la noche tres solteros bailando y un bizcocho sin cortar."
       }
     ],
     "targets": {
@@ -299,7 +311,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:too-fast-to-dance/fake_ad"
+      "seed:dj-request-hell/call_in"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -315,35 +327,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "[whispers] Si tu resumen del año dice que tu artista número uno es el jingle de una mueblería, no estás solo."
+        "text": "[whispers] ¿Tu ex todavía sale como contacto de emergencia en el gimnasio?"
       },
       {
         "persona": "es_h2",
-        "text": "Resumen Con Clase te lo cambia por música re interesante."
+        "text": "Llegó Suplente de Urgencia: una señora seria que atiende como si fuera tu tía."
       },
       {
         "persona": "es_h1",
-        "text": "Jazz noruego, gaita electrónica y un señor que toca serrucho."
+        "text": "Yo la contraté. Me quedé atrapado en la prensa y la llamaron."
       },
       {
         "persona": "es_h2",
-        "text": "Lo subís, y quedás como un capo."
+        "text": "¿Y qué contestó?"
       },
       {
         "persona": "es_h1",
-        "text": "Yo lo subí. Una muchacha me escribió."
+        "text": "«Que se levante solo, que ya está grandecito»."
       },
       {
         "persona": "es_h2",
-        "text": "¿Ves? Éxito total."
+        "text": "Re profesional."
       },
       {
         "persona": "es_h1",
-        "text": "Me compró dos taquillas pa’l señor del serrucho. Son cuatro horas, broder."
+        "text": "El plan premium incluye a tu ex llorando de fondo, preocupadísima."
       },
       {
         "persona": "es_h2",
-        "text": "Letra chica: no hacemos devoluciones, y hay segunda parte."
+        "text": "¿Y ese sí funciona?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Pagué cien lágrimas y llegaron dos. Una era bostezo."
       }
     ],
     "targets": {
@@ -353,12 +369,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-01-01T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:music-wrapped-embarrassment/fake_ad"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/fake_ad"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -560,39 +576,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Si ella tuviera que comer una sola cosa pa’ siempre, escoge mantecado."
+        "text": "Escoge: tu anfitrión se acuesta a las dos, o se queda despierto enseñando fotos de sus vacaciones."
       },
       {
         "persona": "es_h3",
-        "text": "De parcha. Sin pensarlo."
+        "text": "Que se acueste. Yo me hago dueña de la casa."
       },
       {
         "persona": "es_h2",
-        "text": "A la semana estás re harta."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Mira quién habla. Escogiste alfajor y llevas to’ el día mirando mi pizza."
+        "text": "Las fotos. Capaz hay alguna en bolas."
       },
       {
         "persona": "es_h1",
-        "text": "Yo sí escogí bien: bufé."
+        "text": "Son cuatrocientas, todas de pies en la arena."
       },
       {
         "persona": "es_h2",
-        "text": "Un bufé no es una comida."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Es una comida con opciones."
+        "text": "Igual me quedo."
       },
       {
         "persona": "es_h3",
-        "text": "Tú, con bufé y to’, ibas a estar velando el plato del lado."
+        "text": "Mientras tanto yo le uso el jacuzzi."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y tú piensas terminarte esa pizza?"
+        "text": "No tiene jacuzzi."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y dónde me metí?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "En la nevera de playa grande, con las cervezas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "El anfitrión soy yo. Mañana esas cervezas las pagan los dos."
       }
     ],
     "targets": {
@@ -606,8 +626,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:one-food-forever/roast"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/would_you_rather"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -619,7 +639,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Ranking de miedos de hotel. Tercero: que la llave no abra. Segundo: la toalla en forma de cisne, que no sé si se usa o se alimenta. Y primero: la neverita con sensor. Levanté unas almendras pa' ver el precio y cayó el cargo. Las puse. Otro cargo. Les pedí perdón, las acomodé bonito. Salí del hotel debiendo catorce bolsas y con un hambre que no te cuento.",
+    "text": "Confieso: pa' disimular la vuelta a casa, le cogí el perro a un muchacho sin avisarle. Iba yo en tacones, con la pantalla del celular rota y un gran danés que pesa más que mi dignidad. Me arrastró por to' Miramar, delante de mi ex, mi dentista y la fila del brunch. [pause] El muchacho me puso denuncia por robo. La retiró cuando le ofrecí devolverle el perro el sábado en la noche, con desayuno.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -632,8 +652,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:hotel-minibar/ranking"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/confession"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -864,35 +884,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Ranking de excusas de caseros. Tres: «mañana paso». Dos: «el plomero está en un cumpleaños»."
+        "text": "Mi roommate alquila el sofá y armé ranking de hallazgos. Tercero, un alemán en ojotas."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y la primera?"
+        "text": "¿Y segundo?"
       },
       {
         "persona": "es_h2",
-        "text": "«La gotera le da carácter al departamento»."
+        "text": "Una pareja reconciliándose fuerte."
       },
       {
         "persona": "es_h3",
-        "text": "El mío me dijo que la mía es una fuente decorativa y me subió la renta."
+        "text": "¿Fuerte cómo?"
       },
       {
         "persona": "es_h2",
-        "text": "No te creo."
+        "text": "El sofá quedó con opiniones."
       },
       {
         "persona": "es_h3",
-        "text": "La mata de hongo la cobra como jardín."
+        "text": "¿Y el primero?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y vos pagaste?"
+        "text": "Yo. Volví en pedo, no reconocí mi cama y me pagué la noche por la aplicación."
       },
       {
         "persona": "es_h3",
-        "text": "Pagué. Le puse dos pececitos y ahora, cuando él viene a verlos, le cobro entrada."
+        "text": "Ay, no. ¿Y dejaste reseña?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "«Huésped ruidoso. Lloró abrazado a un control remoto». Una estrella. Y el reembolso me lo negué."
       }
     ],
     "targets": {
@@ -906,8 +930,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/ranking"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/ranking"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -949,46 +973,56 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Confieso: tengo un discurso de premio ensayado desde la escuela."
+        "text": "¿Tú qué aguantas mejor: que te arrebaten el micrófono como a Taylor en el dos mil nueve, o dar un discurso de una hora?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Pa’ cuál premio?"
+        "text": "Una hora. Yo tengo gente que agradecer."
       },
       {
         "persona": "es_h3",
-        "text": "El que caiga."
+        "text": "Al barbero, al que te presta el cargador y a la señora de los bacalaítos."
       },
       {
         "persona": "es_h1",
-        "text": "Tíralo."
+        "text": "Y a mis tres ex."
       },
       {
         "persona": "es_h3",
-        "text": "«No me lo esperaba. Primero, a mi gata, que nunca creyó en mí…»."
+        "text": "¿A las ex pa' qué?"
       },
       {
         "persona": "es_h1",
-        "text": "Te dejo terminar, pero…"
+        "text": "Pa' que me vean con el premio."
       },
       {
         "persona": "es_h3",
-        "text": "Ahí. Eso es lo que ensayo: seguir cuando me quitan el micrófono."
+        "text": "Pues a la segunda sube una, te quita el micro y dice «te dejo terminar, pero primero mis tres mensualidades»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y con quién practicas?"
+        "text": "Diablo. ¿Y el público?"
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Contigo. Llevas dos años interrumpiéndome sin cobrar."
+        "text": "De pie, pidiéndote recibo."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "En los MTV VMAs de 2009, Kanye West interrumpió el discurso de Taylor Swift.",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://www.rollingstone.com/music/music-country/kanye-west-storms-the-vmas-stage-during-taylor-swifts-speech-83468/amp/"
+        ],
+        "checked_at": "2026-12-05"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -996,7 +1030,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:award-show-moments/confession"
+      "seed:award-show-moments/would_you_rather"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1012,39 +1046,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Opinión: romper un propósito en enero es de principiantes. El profesional lo rompe en diciembre."
+        "text": "¿Se acaba la lista romántica y te entra un anuncio de plantillas ortopédicas en el momento cumbre?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Y eso se vende?"
+        "text": "Llegó Playlist Eterna: no termina, no mete anuncios y no juzga."
       },
       {
         "persona": "es_h1",
-        "text": "Propósito Adelantado. Fallas antes del treinta y uno y arrancas el año descansao."
+        "text": "Yo la puse el viernes."
       },
       {
         "persona": "es_h3",
-        "text": "¿Cuáles compraste?"
+        "text": "¿Y qué tal?"
       },
       {
         "persona": "es_h1",
-        "text": "Dieta, gimnasio y no escribirle a nadie de madrugada."
+        "text": "Las primeras dos horas, brutal. En la tercera sonaba música de sala de dentista."
       },
       {
         "persona": "es_h3",
-        "text": "¿Ya rompiste alguno?"
+        "text": "Trae botón de emergencia."
       },
       {
         "persona": "es_h1",
-        "text": "Los tres, anoche, en una sola jugada."
+        "text": "No lo encontramos. Íbamos por polka."
       },
       {
         "persona": "es_h3",
-        "text": "Ah, tú eras el del mensaje con la boca llena de lechón, desde el sofá."
+        "text": "¿Y pararon?"
       },
       {
         "persona": "es_h1",
-        "text": "Eficiencia."
+        "text": "[pause] Con polka no se para. Ahora ella no quiere otra cosa y ya me compró pantaloncitos con tirantes."
       }
     ],
     "targets": {
@@ -1054,12 +1088,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-02-01T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:resolutions-already-broken/hot_take"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/fake_ad"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1101,35 +1135,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Tu familia deja intacta la ensalada de coditos? Presentamos el Comensal Fantasma, una cuchara que deja huella para que parezca que gustó."
+        "text": "Boricua, tu lista para la cama se llama «bellaqueo premium»."
       },
       {
         "persona": "es_h1",
-        "text": "La estrené en casa de titi."
+        "text": "Curada con amor."
       },
       {
         "persona": "es_h2",
-        "text": "Incluye grabación de «mmm, qué cosa»."
+        "text": "La segunda canción es la narración de un juego de los Cangrejeros."
       },
       {
         "persona": "es_h1",
-        "text": "Puse la grabación en repetición."
+        "text": "Se coló."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y se sintió feliz la señora?"
+        "text": "La quinta, una clase de inglés. «Repeat after me»."
       },
       {
         "persona": "es_h1",
-        "text": "Felicísima. Lloró de la emoción."
+        "text": "Ella repitió."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Cliente satisfecho."
+        "text": "La octava sos vos, grabado, diciéndote que sos un tigre."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Este año hizo tres bandejas y nos puso nombre en cada una."
+        "text": "Afirmaciones."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y la piba qué hizo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Rugió. Y luego me pidió que le pase la octava, que ella también quiere sentirse así."
       }
     ],
     "targets": {
@@ -1143,8 +1185,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:dish-nobody-eats/fake_ad"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/roast"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1417,39 +1459,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Ranking de quién se sabe mi temón favorito sin haberlo pedido. Tres: el cartero."
+        "text": "¿Qué prefieres: grabar el concierto entero, o besarte con el de al lado sin pruebas?"
       },
       {
         "persona": "es_h1",
-        "text": "Dos tiene que ser la vecina."
+        "text": "Las dos. Grabo y beso."
       },
       {
         "persona": "es_h3",
-        "text": "Dos, la vecina. Y uno, la cotorra del tercer piso."
+        "text": "Una mano pal celular y la otra pa' agarrarlo."
       },
       {
         "persona": "es_h1",
-        "text": "¿La canta?"
+        "text": "Y una pal trago."
       },
       {
         "persona": "es_h3",
-        "text": "Con las segundas voces."
+        "text": "Son tres manos, mi amor."
       },
       {
         "persona": "es_h1",
-        "text": "Esa cotorra tiene futuro."
+        "text": "La tercera la presta el de atrás, que es un caballero."
       },
       {
         "persona": "es_h3",
-        "text": "Ayer la arrancó antes de que yo le diera play."
+        "text": "Pues subiste el video: hora y media de una nuca calva."
       },
       {
         "persona": "es_h1",
-        "text": "Te quitó la primicia."
+        "text": "¿Y el beso no se ve?"
       },
       {
         "persona": "es_h3",
-        "text": "Y ahora la dueña de la cotorra dice que el temón es de ellas y que quiere regalías."
+        "text": "[pause] Se oye clarito. Pero el que te besa es el dueño de la nuca."
       }
     ],
     "targets": {
@@ -1464,7 +1506,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:song-on-repeat-neighbors/ranking"
+      "seed:filming-the-whole-concert/would_you_rather"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1573,39 +1615,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Noticia de convivencia: un pibe de Rosario alquiló una pieza con un chef famoso de la tele."
+        "text": "Escándalo en la puerta de un boliche: patovica reconoce a su jefe de oficina en la fila."
       },
       {
         "persona": "es_h1",
-        "text": "Comida brutal gratis."
+        "text": "¿Lo dejó pasar?"
       },
       {
         "persona": "es_h2",
-        "text": "El chef le puso nota a su huevo frito."
+        "text": "Le pidió documento tres veces."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cuánto sacó?"
+        "text": "Eso es rencor."
       },
       {
         "persona": "es_h2",
-        "text": "Dos. Y lo anunció delante de las visitas."
+        "text": "Después, aumento de sueldo."
       },
       {
         "persona": "es_h1",
-        "text": "Qué bochorno."
+        "text": "¿Ahí, en la fila?"
       },
       {
         "persona": "es_h2",
-        "text": "Fuentes aseguran que el pibe practicó tres meses de madrugada."
+        "text": "Testigos vieron al jefe firmando en la espalda de una piba."
       },
       {
         "persona": "es_h1",
-        "text": "¿Mejoró?"
+        "text": "¿Y la piba?"
       },
       {
         "persona": "es_h2",
-        "text": "Tanto que ahora él le pone nota al chef. El famoso se mudó con la sartén y sin despedirse."
+        "text": "Pidió su porcentaje."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Fin del boletín. La piba ya es la gerente de los dos."
       }
     ],
     "targets": {
@@ -1619,8 +1665,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:celebrity-roommate/mock_news"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/mock_news"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1729,47 +1775,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Interrumpimos este programa: el argentino ha perdido la memoria."
+        "text": "En una película de terror el argentino muere primero."
       },
       {
         "persona": "es_h2",
-        "text": "¿Quién soy? ¿Dónde estoy? ¿Quién es este hombre con gorra?"
+        "text": "Ni loco. Yo soy el que investiga los ruidos."
       },
       {
         "persona": "es_h1",
-        "text": "Un hombre a quien le debes cien pesos."
+        "text": "En toalla y diciendo «¿hola, bombón?»."
       },
       {
         "persona": "es_h2",
-        "text": "Qué raro. Eso no me suena para nada."
+        "text": "Es un saludo."
       },
       {
         "persona": "es_h1",
-        "text": "Pero del cumpleaños de la prima sí te acuerdas."
+        "text": "Bajas al sótano porque oíste gemidos."
       },
       {
         "persona": "es_h2",
-        "text": "Retazos."
+        "text": "Había que ver si necesitaban ayuda."
       },
       {
         "persona": "es_h1",
-        "text": "Los médicos hablan de amnesia selectiva."
+        "text": "El asesino te ofrece un trago y tú brindas."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y si fue mi gemelo malvado?"
+        "text": "¡Se veía bueno!"
       },
       {
         "persona": "es_h1",
-        "text": "Lo encontramos hace un rato."
+        "text": "Pues te liquida antes de la canción de los créditos."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y pagó?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "[pause] Tatáaan. El gemelo tampoco se acuerda."
+        "text": "No creo. Me quedo a charlar, loco. A la hora el tipo me está contando de su ex y se le fue la noche."
       }
     ],
     "targets": {
@@ -1784,7 +1826,7 @@
     "tags": [
       "format:skit",
       "topic:cinema_tv",
-      "seed:telenovela-twists/mock_news"
+      "seed:horror-movie-rules/roast"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",

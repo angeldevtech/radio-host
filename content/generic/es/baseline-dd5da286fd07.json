@@ -304,39 +304,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Piso tres. Ay, no, se montó el vecino que habla del clima."
+        "text": "Tu cita va horrible. ¿Te llamo con una emergencia, o te dejo sufrir?"
       },
       {
         "persona": "es_h2",
-        "text": "Rápido, hacé que atendés una llamada."
+        "text": "Llamame. Decí que se me inunda el departamento."
       },
       {
         "persona": "es_h3",
-        "text": "«Sí, claro, dile al abogado que yo no firmo»."
+        "text": "Va. [excited] ¡Argentino, se te inunda el apartamento!"
       },
       {
         "persona": "es_h2",
-        "text": "Re convincente. El tipo se asustó."
+        "text": "¡No! ¡Mis zapatillas!"
       },
       {
         "persona": "es_h3",
-        "text": "Y en eso me suena el teléfono, pegado a la oreja, con el tono del coquí."
+        "text": "La muchacha ya agarró la cartera: «Yo te ayudo, tengo carro»."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Cómo salís de esa?"
+        "text": "Pará, decile que ya se secó."
       },
       {
         "persona": "es_h3",
-        "text": "Se lo pasé al vecino y le dije: «Es para usted»."
+        "text": "«Ay, qué bueno, ya se secó»."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y atendió?"
+        "text": "¿Qué contesta?"
       },
       {
         "persona": "es_h3",
-        "text": "Lleva veinte minutos hablando del clima con mi dentista."
+        "text": "Que entonces van a tu casa a celebrar."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Mi casa es un colchón y un termo. Inventate un incendio, boluda."
       }
     ],
     "targets": {
@@ -350,8 +354,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:elevator-small-talk/confession"
+      "topic:adult_life",
+      "seed:confession-fake-alarm/would_you_rather"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -403,31 +407,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Tengo a alguien gritando antes de que lo salude: hay dos concursos de dobles el sábado y no sabe a cuál ir."
+        "text": "Tengo a una oyente llorando: le pagó a un famoso un saludo de cumpleaños pa' su novio."
       },
       {
         "persona": "es_h2",
-        "text": "Que elija, loco. ¿Dobles de quién?"
+        "text": "Qué detallazo. ¿Salió?"
       },
       {
         "persona": "es_h1",
-        "text": "De Messi o de La Roca. Dice que es bajito, calvo y con una ceja que se le sube sola."
+        "text": "Salió el señor en la cama, sin camisa, con bata."
       },
       {
         "persona": "es_h2",
-        "text": "Messi, por la altura."
+        "text": "Re cercano."
       },
       {
         "persona": "es_h1",
-        "text": "La Roca, por la ceja. El premio de Messi es una camiseta. El de La Roca, cargar la nevera del organizador pa' probar que eres."
+        "text": "Y dijo: «Feliz cumpleaños, Kevin»."
       },
       {
         "persona": "es_h2",
-        "text": "Entonces va al de Messi y listo."
+        "text": "¿Y el novio se llama?"
       },
       {
         "persona": "es_h1",
-        "text": "Ya fue el año pasado. Perdió contra doña Luz, que domina la bola con chancletas."
+        "text": "Kenny."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Uh. ¿Quién es Kevin?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "El de antes. Ella repitió el pedido del año pasado."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] ¿Y Kenny qué hizo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Pagó otro video del mismo señor pa' anunciar que ya no hay Kenny."
       }
     ],
     "targets": {
@@ -442,7 +462,7 @@
     "tags": [
       "format:call_in",
       "topic:pop_culture",
-      "seed:lookalike-contest/would_you_rather"
+      "seed:celebrity-cameo-videos/call_in"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -757,39 +777,51 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Tengo el ranking de excusas pa' comer pizza el primer día de dieta. Tercera, la del argentino: «Es masa finita, casi aire»."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Aire con muzzarella. Comprobado."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Segunda, la del boricua: «Yo le quito el queso»."
+        "text": "Descubrí que el boricua paga un depósito hace dos años."
       },
       {
         "persona": "es_h1",
-        "text": "Y se lo quité."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Y te lo comiste aparte, enrolladito."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Eso ya es otra comida."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Primera, la mía: pedirla con brócoli."
+        "text": "Es un archivo."
       },
       {
         "persona": "es_h2",
-        "text": "¿Eso es excusa?"
+        "text": "¿De qué cosas?"
       },
       {
         "persona": "es_h3",
-        "text": "Es compañía. El brócoli sigue en la caja, solito, haciendo dieta por mí."
+        "text": "Tres cajas de peluches y una silla."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Una silla muy importante."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Importante por qué?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Dice que en esa silla se le declaró a cuatro personas distintas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Uh. Una silla con antecedentes."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Funciona. No la puedo botar."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues ayer te la cogí prestada."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¿Pa' qué?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Pa' probarla. Funciona brutal. Ahora la quiero con custodia compartida."
       }
     ],
     "targets": {
@@ -803,8 +835,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:diet-day-pizza/ranking"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/roast"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -816,7 +848,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "En casa de abuela nadie salía con las manos vacías: un pote de mantequilla con arroz, otro con habichuelas y uno con mantequilla, pa' confundir. Yo pensé que eso se había perdido. El martes vino el muchacho del internet, arregló la señal y, sin darme cuenta, le estaba amarrando una funda de pernil: «Pa' que no digas que aquí no se come». Volvió el jueves con el internet perfecto. Traía el pote.",
+    "text": "Confieso: pa' impresionar a mi cita bajé el vidrio y le tiré las llaves a un muchacho de camisa blanca. «Parquéalo con cariño, campeón». Era el date de la mesa tres, esperando a la suya. Se lo llevó. A los veinte minutos pasó frente al ventanal en mi carro, con ella perreando en el asiento. Pagué mi cuenta, su Uber y la gasolina. Mi cita quedó impresionadísima con el otro.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -829,8 +861,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:grandma-leftovers/nostalgia"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/confession"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -846,35 +878,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Domingo, siete de la mañana, taladro. Mando al argentino, que es el valiente."
+        "text": "Denuncia en un pasillo de Hato Rey: roommate presenta grabación de ruidos nocturnos."
       },
       {
         "persona": "es_h2",
-        "text": "Dejámelo a mí. Toco la puerta: «Señor, esto es una falta de respeto»."
+        "text": "El audio dura cuarenta segundos y tiene gemidos, un golpe y «¡dale, que vos podés!»."
       },
       {
         "persona": "es_h1",
-        "text": "Así, firme."
+        "text": "El acusado asegura que estaba armando un mueble."
       },
       {
         "persona": "es_h2",
-        "text": "Abre un tipo con casco, el taladro prendido y unos brazos como dos troncos."
+        "text": "Peritos escucharon el audio doce veces."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y mantuviste la frase?"
+        "text": "¿Pa' la investigación?"
       },
       {
         "persona": "es_h2",
-        "text": "Le dije: «Señor, es una falta de respeto... que nadie le sostenga la escalera»."
+        "text": "Las primeras dos."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] ¿Cuántas horas llevas sosteniendo?"
+        "text": "¿Y el mueble?"
       },
       {
         "persona": "es_h2",
-        "text": "Cinco, loco. Y me pidió que el domingo que viene venga con zapatos cerrados."
+        "text": "No apareció. Apareció una prima del denunciante con una media puesta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] El denunciante retiró la queja y pidió el número del carpintero."
       }
     ],
     "targets": {
@@ -888,8 +924,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:neighbor-renovation-sunday/roast"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/mock_news"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -1321,7 +1357,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Anoche me picaba la oreja, a las tres, y busqué. Tercer diagnóstico: los auriculares. Segundo: algo rarísimo que solo le pasa a un médico de serie en la temporada seis. Y primero, según un foro con dibujitos: están hablando de vos. Me copó ese. Lo confirmé: abrí el grupo de la cabina y llevaban una hora votando quién me avisa que ronco en las pausas.",
+    "text": "Ranking de pedidos que te matan sirviendo brunch con resaca. Tres: huevos poché, que te miran como un ojo mío esta mañana. Dos: la mesa que quiere cantar el cumpleaños con vos, a los gritos. Y uno: «traeme un ceviche bien fuerte de olor». Lo llevé conteniendo el alma, loco. Llegué, lo apoyé, y le devolví el fernet de anoche arriba del plato. El tipo preguntó si eso era la leche de tigre.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1334,8 +1370,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:googling-symptoms/ranking"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/ranking"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -1351,43 +1387,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Última hora desde una boda en Hatillo, con nuestro enviado escondido."
+        "text": "Llama Samary, de Aguada: el pibe con el que sale le habla siempre con Auto-Tune."
       },
       {
         "persona": "es_h1",
-        "text": "[whispers] Las titis tomaron la consola. Exigen salsa gorda hasta nuevo aviso."
-      },
-      {
-        "persona": "es_h3",
-        "text": "¿Cómo está la pista?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Un trap quedó a la mitad y el DJ se encerró en el baño con la laptop."
+        "text": "¿Hasta en la cama?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Alguien está negociando?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "La novia ofreció dos merengues y una balada."
+        "text": "Tiene un pedal debajo de la almohada."
       },
       {
         "persona": "es_h3",
-        "text": "¿Aceptaron?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Con una condición: que el novio les baile la primera, una por una."
+        "text": "Eso es compromiso artístico."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y vos desde dónde reportás?"
+        "text": "Ella le pidió oír la voz de verdad."
       },
       {
         "persona": "es_h1",
-        "text": "[whispers] Debajo de la mesa de regalos. Soy el novio."
+        "text": "¿Y la oyó?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Apagó el pedal, dijo «te quiero» y sonó a señor pidiendo diésel."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ay, no, apaga y vámonos."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Anoche se rompió el pedal. Samary pregunta si alguien vende uno usado, sin preguntas."
       }
     ],
     "targets": {
@@ -1402,7 +1434,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:wedding-playlist-politics/mock_news"
+      "seed:auto-tune-debate/call_in"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -1418,35 +1450,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¡Subasta de objetos perdidos! Lote uno: una chancleta izquierda, talla once."
+        "text": "¿Tu ex te debe una llave y sigue entrando a «buscar un cargador»?"
       },
       {
         "persona": "es_h1",
-        "text": "Ideal pa' el que nada más tiene frío en un pie."
+        "text": "Cerradura Con Memoria: reconoce a tu ex y le pone un bolero a todo volumen."
       },
       {
         "persona": "es_h3",
-        "text": "Lote dos: pulsera de festival, válida para absolutamente nada desde hace dos años."
+        "text": "La instalé."
       },
       {
         "persona": "es_h1",
-        "text": "Se la lleva alguien con muchos recuerdos y poca vergüenza."
+        "text": "¿Funcionó?"
       },
       {
         "persona": "es_h3",
-        "text": "Lote tres: una gorra negra, sudada, con una pelusa histórica."
+        "text": "Entró, oyó el bolero, lloró en la sala y se quedó a dormir."
       },
       {
         "persona": "es_h1",
-        "text": "Doy cinco pesos."
+        "text": "Pues cámbiale la canción a algo agresivo."
       },
       {
         "persona": "es_h3",
-        "text": "Esa es la tuya."
+        "text": "Le puse metal."
       },
       {
         "persona": "es_h1",
-        "text": "Pues doy cincuenta, y que nadie me la toque."
+        "text": "¿Y?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Entró bailando y trajo amigos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Letra pequeña: si tu ex tiene mejor gusto que tú, el seguro no cubre."
       }
     ],
     "targets": {
@@ -1460,8 +1500,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:lost-and-found-box/fake_ad"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/fake_ad"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",
@@ -1568,27 +1608,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Cada vez que el boricua dice «broder, una preguntita», yo escucho la música de «Tiburón»."
+        "text": "Elegí: vivir en el depto de «Friends», o laburar en «The Office»."
       },
       {
         "persona": "es_h1",
-        "text": "Es una preguntita inocente."
+        "text": "«Friends». Esa gente se besaba entre to'."
       },
       {
         "persona": "es_h2",
-        "text": "La del lunes fue un préstamo. La del martes, una mudanza."
+        "text": "Con una renta imposible y cero privacidad."
       },
       {
         "persona": "es_h1",
-        "text": "Por eso cambié de táctica. Ahora llego tarareando la estrellita de Mario."
+        "text": "Se besan entre to', repito."
       },
       {
         "persona": "es_h2",
-        "text": "Eso me pone re contento, no sé qué tiene."
+        "text": "En «The Office» hay fiestas, tragos y escritorios resistentes."
       },
       {
         "persona": "es_h1",
-        "text": "Ya lo sé. Anoche te saqué cuarenta pesos antes de que se te apagara la estrella."
+        "text": "Y Michael Scott opinando."
+      },
+      {
+        "persona": "es_h2",
+        "text": "En «Friends» al menos existe «estábamos en un descanso»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Yo respeto muchísimo el descanso!"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Vos estás en un descanso desde marzo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Y bien ocupado, broder."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Ella también. Su descanso se llama Wilfredo."
       }
     ],
     "targets": {
@@ -1603,7 +1663,7 @@
     "tags": [
       "format:exchange",
       "topic:cinema_tv",
-      "seed:jaws-two-notes/roast"
+      "seed:friends-or-the-office/would_you_rather"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",

@@ -9,35 +9,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Vi el video del argentino bailando perico ripiao y pensé que estaba en cámara rápida."
+        "text": "En el concierto el argentino cantó tan duro que el artista se quitó el audífono pa' mirarlo."
       },
       {
         "persona": "es_h3",
-        "text": "La música sí. Él iba como quien hace fila en el banco."
+        "text": "Y le hizo señas de que bajara."
       },
       {
         "persona": "es_h2",
-        "text": "Es una estrategia. Bailo a la mitad de la velocidad y lo disfruto el doble."
+        "text": "Era una invitación a subir."
       },
       {
         "persona": "es_h1",
-        "text": "Se acabó el merengue, pusieron tres temas más y tú seguías en el primero."
+        "text": "Fue a buscarte seguridad."
+      },
+      {
+        "persona": "es_h2",
+        "text": "A escoltarme al escenario."
       },
       {
         "persona": "es_h3",
-        "text": "Cuando entró la balada estabas dando brinquitos como un loco."
-      },
-      {
-        "persona": "es_h2",
-        "text": "Claro, ahí recién me llegaba la parte rápida."
+        "text": "Te escoltaron al estacionamiento, sin camisa y todavía en el coro."
       },
       {
         "persona": "es_h1",
-        "text": "Hay una señora esperando desde el sábado la vuelta que le prometiste."
+        "text": "¿Y la camisa?"
       },
       {
         "persona": "es_h2",
-        "text": "Decile que ya sale. Calculá que le llega en junio."
+        "text": "Se la tiré a la tarima en la parte emotiva."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues la tiene puesta el guitarrista."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] ¿Ven? Estoy entrando a la banda por partes."
       }
     ],
     "targets": {
@@ -52,7 +60,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:too-fast-to-dance/roast"
+      "seed:crowd-sings-louder/roast"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -157,39 +165,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Hay un señor emocionado en la línea. Extraña la lavadora de dos tubos que tenían en su marquesina."
+        "text": "Tengo a Yahaira, de Ciales: una pana le debe seiscientos y a cada cobro le manda una carita llorando."
       },
       {
         "persona": "es_h2",
-        "text": "¿La que caminaba solita cuando exprimía? Una leyenda."
+        "text": "Re sensible la deudora."
       },
       {
         "persona": "es_h3",
-        "text": "Esa. Cada semana desaparecía una media y en su casa le echaban la culpa al perro."
+        "text": "Ayer Yahaira le puso: «O pagas, o cuento lo de la despedida»."
       },
       {
         "persona": "es_h2",
-        "text": "Pobre bicho."
+        "text": "Uh. ¿Qué pasó en la despedida?"
       },
       {
         "persona": "es_h3",
-        "text": "El día que la botaron la abrieron. Adentro había ciento doce medias."
+        "text": "Un stripper, un extintor y el futuro suegro."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Y el perro?"
+        "text": "¿Y pagó?"
       },
       {
         "persona": "es_h3",
-        "text": "Le pidieron perdón con un bistec."
+        "text": "Contestó con una foto: Yahaira abrazada al extintor."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y a él qué le quedó de todo eso?"
+        "text": "Empate técnico."
       },
       {
         "persona": "es_h3",
-        "text": "Cada domingo le echa una media sola a la lavadora nueva, pa' que no pase hambre."
+        "text": "Ahora Yahaira le debe doscientos a ella, y le manda caritas llorando."
       }
     ],
     "targets": {
@@ -203,8 +211,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:washing-machine-socks/nostalgia"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/call_in"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -463,31 +471,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Exclusiva de enero: mi resolución de no comprar ni una gorra más sigue intacta."
+        "text": "¿Tú quieres un asistente que se distrae mirando culos, o uno que grita «tú puedes» cuando ya no puedes?"
       },
       {
         "persona": "es_h3",
-        "text": "Fuentes confirman que llegaste hoy con una nueva."
+        "text": "El distraído. Ese no mete presión."
       },
       {
         "persona": "es_h1",
-        "text": "Es una visera. La ley de la gorra no la cubre."
+        "text": "Tienes la barra en el cuello."
       },
       {
         "persona": "es_h3",
-        "text": "Testigos dicen que la traes puesta encima de otra, también nueva."
+        "text": "Le grito «mira acá» y le doy algo mejor que mirar."
       },
       {
         "persona": "es_h1",
-        "text": "Esa estaba en especial. Dejarla ahí era una falta de respeto."
+        "text": "¿Con la barra en el cuello?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Y la tercera, la que se asoma por detrás?"
+        "text": "Una tiene recursos."
       },
       {
         "persona": "es_h1",
-        "text": "Esa es la de la resolución. Mandé a bordar «Ni una gorra más», pa' que no se me olvide."
+        "text": "Yo escojo el motivador. Anoche me gritó «dale, rico, dale» y le metí veinte libras más."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Mi amor, ese no te hablaba a ti."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y a quién? La barra era mía."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Al de las sentadillas de atrás. Tú estabas atravesado en un romance."
       }
     ],
     "targets": {
@@ -497,12 +517,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-02-01T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:resolutions-already-broken/mock_news"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/would_you_rather"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -607,35 +627,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Una muchacha pregunta por teléfono: ¿casero que dice «mañana» pa' siempre, o casero que llega a las seis a arreglar sin avisar?"
+        "text": "Pregunta Nelsymar, de Manatí: salió del baño en toalla y en su cama había una familia sueca desempacando."
       },
       {
         "persona": "es_h2",
-        "text": "El del mañana. Con ese por lo menos dormís."
-      },
-      {
-        "persona": "es_h1",
-        "text": "El madrugador, mil veces. Ese hombre resuelve."
+        "text": "¿Cómo que sueca?"
       },
       {
         "persona": "es_h3",
-        "text": "Pues a ella le tocó el madrugador."
+        "text": "Cinco. Su roommate alquiló el cuarto mientras ella se depilaba."
       },
       {
         "persona": "es_h1",
-        "text": "¡Bendecida con herramientas!"
+        "text": "Bienvenida internacional."
       },
       {
         "persona": "es_h3",
-        "text": "Esta semana le cambió la puerta, la ducha y el color de la sala. Na' de eso estaba roto."
+        "text": "El papá le preguntó dónde guardan las sábanas limpias."
       },
       {
         "persona": "es_h2",
-        "text": "Che, ¿y la gotera que sí tenía?"
+        "text": "¿Y el roommate?"
       },
       {
         "persona": "es_h3",
-        "text": "Dice que esa la mira mañana."
+        "text": "En Culebra, con la plata."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Que los bote a to's."
+      },
+      {
+        "persona": "es_h3",
+        "text": "No puede, la reseña sale a su nombre."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y entonces?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Que les cobre el desayuno y lo sirva en la toalla. Eso son cinco estrellas suecas."
       }
     ],
     "targets": {
@@ -649,8 +681,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/would_you_rather"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/call_in"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -829,7 +861,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "«¿Chino?». «No». «¿Pizza?». «Anoche». «¿Y qué tú quieres?». «Lo que sea». Si ese soy yo, y en esta cabina lo soy, existe Caja Cerrada: te llega una comida sorpresa, sellada, sin devolución. Yo la pedí. La miré, la olí por la esquinita y la veté. Sin abrirla, broder. Eso ya no es ser mañoso, eso es talento. La caja lleva ahí desde el jueves y tampoco le gusto yo.",
+    "text": "Pa' los que salen a fumar y vuelven sin sello: llegó Sello Eterno, un tatuaje de la disco que no se borra ni con gasolina. Yo me lo hice. Entré gratis to' los fines. El lío es que la disco cerró y ahora es una ferretería. Me dejan pasar igual, broder. Perreo entre los martillos, el guardia me saluda, y el domingo me vendieron un taladro con descuento de VIP.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -842,8 +874,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/confession"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/fake_ad"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1019,35 +1051,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "El que pasa la seguridad del aeropuerto sin olvidarse nada merece medalla olímpica."
+        "text": "Sostengo que en el gimnasio todo grito del que te asiste es amor."
       },
       {
         "persona": "es_h1",
-        "text": "Cuélgamela. El martes la pasé perfecto."
+        "text": "A mí me gritaron «¡quítate, animal!»."
       },
       {
         "persona": "es_h2",
-        "text": "A ver. ¿Cinturón?"
+        "text": "Apodo cariñoso."
       },
       {
         "persona": "es_h1",
-        "text": "Afuera antes de que lo pidieran."
+        "text": "Se me venía la barra encima."
       },
       {
         "persona": "es_h2",
-        "text": "¿Computadora aparte? ¿Botella vacía?"
+        "text": "Te estaba cuidando, che."
       },
       {
         "persona": "es_h1",
-        "text": "To'. Salí como un profesional, con los tenis puestos y la frente en alto."
+        "text": "Era el de la máquina de al lado. Yo le senté en la toalla."
       },
       {
         "persona": "es_h2",
-        "text": "Qué capo. ¿Y la mochila?"
+        "text": "¿Y qué entendiste?"
       },
       {
         "persona": "es_h1",
-        "text": "[pause] ¿Qué mochila?"
+        "text": "«Quédate, animal». Y me quedé, flexionando."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Cómo terminó?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Me levantó él a mí. Tres series. Nunca me había sentido tan liviano."
       }
     ],
     "targets": {
@@ -1061,8 +1101,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:airport-security/hot_take"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/hot_take"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1133,7 +1173,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Noticia desde un restaurante de Ponce: pa' lograr el sabor, contrataron a una abuela de verdad. Primer problema: no mide na', echa «hasta que se vea bien». Segundo: al que deja habichuelas no le trae la cuenta, le trae más. Y tercero: cierra la cocina a las dos pa' ver su novela y manda a to' el mundo a fregar. Local lleno, mi gente. Hay lista de espera pa' coger la esponja.",
+    "text": "Ranking de amistades a la salida de La Placita cuando queda un solo pincho. Tercera: la que dice «ni tengo hambre» mirándolo fijo. Segunda: el ex, que aparece de la nada con cariño y ketchup. Y primera: un tipo que no he visto en mi vida, me dice «comadre», me abraza, se come el pincho entero y me pide el número. Se lo di. Mi gente, estaba lindísimo. Me debe un pincho y dos besos.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1146,8 +1186,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:nobody-cooks-like-grandma/mock_news"
+      "topic:adult_life",
+      "seed:street-food-after-la-placita/ranking"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1163,39 +1203,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Está llamando un tipo que asegura que, después de doscientas vueltas, una canción es legalmente suya."
+        "text": "Llama un tipo que cantó tan duro en un concierto que la novia le pidió un break."
       },
       {
         "persona": "es_h2",
-        "text": "Tiene lógica, posta. A la vuelta ciento cincuenta ya la sentís hija."
+        "text": "¿Del concierto o de la relación?"
       },
       {
         "persona": "es_h1",
-        "text": "Así que le mandó carta al artista pa' cobrar su parte."
+        "text": "De las dos cosas."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y contestó?"
+        "text": "Drástica la piba."
       },
       {
         "persona": "es_h1",
-        "text": "El artista no. El vecino."
+        "text": "Él estaba cantando la parte romántica, mirando a los ojos."
       },
       {
         "persona": "es_h2",
-        "text": "¿Qué quiere el vecino?"
+        "text": "Qué lindo gesto."
       },
       {
         "persona": "es_h1",
-        "text": "Derechos de coautor. Él puso los golpes en la pared, justito en cada coro."
+        "text": "A los ojos de la muchacha de adelante."
       },
       {
         "persona": "es_h2",
-        "text": "Che, esos golpes quedan re bien."
+        "text": "Ah, pará, ahí tiene razón."
       },
       {
         "persona": "es_h1",
-        "text": "Tanto que ahora son dúo. Ensayan los jueves, con la pared en el medio."
+        "text": "Dice que la de adelante tenía mejor segunda voz."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y hoy con quién anda?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con la de adelante. Ensayan en un motel porque la acústica, según él, es brutal."
       }
     ],
     "targets": {
@@ -1210,7 +1258,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:song-on-repeat-neighbors/hot_take"
+      "seed:crowd-sings-louder/call_in"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1443,23 +1491,13 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "¿Prestaste tu tarjeta de memoria en el dos mil cinco y nunca volvió? Rescate Ocho Megas entra de noche y te la trae. Un cliente la recuperó ayer: sus ochenta horas, borradas. Adentro hay tres carreras del que se la llevó, un equipo llamado «Los Capos» y, en el banco, un jugador con la cara del cliente. Lleva veinte años sentado. No lo ponen ni los últimos cinco minutos.",
+    "text": "¿Tu setup tiene más luces que un boliche y jugás al solitario? Probá Silla Seductora: sillón gamer de cuero, luces violetas y un parlantito que susurra «qué jugador». La armé para impresionar una cita. Entró, vio las luces, me sentó en el piso, puso música y se puso a jugar ella. Va por el nivel noventa y yo le llevo fernet. Che, soy el soporte técnico más feliz del barrio.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "La tarjeta de memoria estándar de PlayStation 2 tenía 8 MB de capacidad.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/PlayStation_2_accessories"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1467,7 +1505,7 @@
     "tags": [
       "format:fake_ad",
       "topic:anime_games",
-      "seed:blowing-into-the-cartridge/roast"
+      "seed:rgb-gaming-setup/fake_ad"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1650,43 +1688,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "[whispers] Maestro, te llamo desde un patio. El asador se metió al baño y el chorizo se está quemando."
+        "text": "Informamos desde una sala en Carolina: hombre comió una gomita de las fuertes antes de un thriller."
       },
       {
         "persona": "es_h2",
-        "text": "Ni se te ocurra tocarlo. ¿Tenés autorización?"
+        "text": "Y ya tiene teoría."
       },
       {
         "persona": "es_h1",
-        "text": "Tengo humo. Mucho humo."
+        "text": "Según él, el asesino es el abrigo de la silla."
       },
       {
         "persona": "es_h2",
-        "text": "Miralo con respeto y no le soples."
+        "text": "Re sospechoso. Lleva toda la peli sin moverse."
       },
       {
         "persona": "es_h1",
-        "text": "Ya está negro por los dos lados."
+        "text": "Su novia fue a hacer popcorn y volvió con el abrigo en interrogatorio."
       },
       {
         "persona": "es_h2",
-        "text": "Es el carácter. El asador sabe lo que hace."
+        "text": "¿Y confesó?"
       },
       {
         "persona": "es_h1",
-        "text": "El asador sigue en el baño con el celular. El chorizo prendió en fuego y hace ruiditos."
+        "text": "El hombre jura que sí, con acento francés."
       },
       {
         "persona": "es_h2",
-        "text": "Tranqui. Reglamento en mano: mientras sea comida, no se toca."
+        "text": "Che, ¿y la peli de qué trataba?"
       },
       {
         "persona": "es_h1",
-        "text": "Maestro, ya es un pedazo de carbón."
-      },
-      {
-        "persona": "es_h2",
-        "text": "[pause] Ah, entonces sí. Metelo abajo de la parrilla y arrancá de nuevo."
+        "text": "[pause] No había peli. El televisor estaba apagado desde las ocho."
       }
     ],
     "targets": {
@@ -1700,8 +1734,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:asado-rules/call_in"
+      "topic:adult_life",
+      "seed:edible-movie-plot/mock_news"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1772,7 +1806,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "En tercer grado me tocó llevarme el hámster del salón un fin de semana. El lunes devolví uno el triple de grande, de otro color y con bigote distinto. La maestra lo miró un buen rato y me preguntó qué le había dado. Contesté: «Arroz con habichuelas». Me creyó. Desde ese día me mandaban a casa to' lo chiquito del colegio. Una mata, una tortuga y al nene más flaquito de la clase.",
+    "text": "Me acuerdo del primer brownie raro de mi vida, en una casa en Utuado, viendo «Titanic». Cuando el barco se partió yo ya llevaba rato explicándole a un ventilador que ahí cabían los dos en la puerta. El ventilador decía que no con la cabeza. Discutimos hasta los créditos. Nunca he perdido una discusión así. Todavía paso por su lado y no le hablo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1785,8 +1819,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:booth-mascot/nostalgia"
+      "topic:adult_life",
+      "seed:edible-movie-plot/nostalgia"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",
@@ -1802,35 +1836,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Reportan desde un supermercado de Carolina: la caja automática lleva tres horas gritando «objeto inesperado en el área de empaque»."
+        "text": "Cuenta lo de la farmacia, que llegaste con los ojos como dos guindas."
       },
       {
         "persona": "es_h1",
-        "text": "El gerente le quitó la bolsa, la balanza y hasta la lamparita."
+        "text": "Fui por chicles."
       },
       {
         "persona": "es_h3",
-        "text": "Sigue gritando."
+        "text": "Escaneaste un pote de crema pa' hemorroides cuatro veces porque te gustó el pitido."
       },
       {
         "persona": "es_h1",
-        "text": "Llamaron a un técnico y lo declaró inesperado a él también."
+        "text": "Tenía buen tono."
       },
       {
         "persona": "es_h3",
-        "text": "Fuentes confirman que ya acusó a una señora, a un bebé y a una piña."
+        "text": "Se prendió la lucecita y vino la empleada."
       },
       {
         "persona": "es_h1",
-        "text": "La piña sí se veía rara."
+        "text": "A felicitarme."
       },
       {
         "persona": "es_h3",
-        "text": "Los clientes salen en puntitas, sin comprar, pa' que no los señale."
+        "text": "A preguntarte si el caso era tan grave."
       },
       {
         "persona": "es_h1",
-        "text": "Balance del día: cero robos y cero ventas. La gerencia la está evaluando pa' supervisora."
+        "text": "¿Y qué dije?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que era pa' un amigo, y gritaste mi nombre completo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Te lo llevé envuelto. De nada."
       }
     ],
     "targets": {
@@ -1844,8 +1886,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:self-checkout/mock_news"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/roast"
     ],
     "created_at": "2026-12-03T21:05:48Z",
     "created_by": "routine:station-baseline",

@@ -94,23 +94,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "[excited] ¿La caja automática te trata como delincuente? Llegó Abogado de Pasillo."
+        "text": "Opinión: el turno de prueba sin paga es una cita en la que cocinás vos."
       },
       {
         "persona": "es_h1",
-        "text": "Un señor con corbata que se para contigo y declara: «Mi cliente sí puso el guineo en la bolsa»."
+        "text": "Se llama experiencia."
       },
       {
         "persona": "es_h2",
-        "text": "Y trae datos. De cada diez aguacates, nueve se cobran como cebolla."
+        "text": "Fregaste doscientos platos y te dieron las gracias."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el décimo?"
+        "text": "Y un pan."
       },
       {
         "persona": "es_h2",
-        "text": "Como cebolla morada."
+        "text": "Del día anterior."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Pero me miraron con potencial."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Te miraron el lomo cargando barriles."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Mira, si Daddy Yankee me pide una prueba gratis, yo voy."
+      },
+      {
+        "persona": "es_h2",
+        "text": "A vos te la pidió un señor llamado Toño, con una freidora rota."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Toño dijo que soy como un hijo. Por eso tampoco me paga."
       }
     ],
     "targets": {
@@ -124,8 +144,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:self-checkout/fake_ad"
+      "topic:adult_life",
+      "seed:work-trial-unpaid-shift/hot_take"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -222,31 +242,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Anuncio pa' DJs desesperados: la Pulsera «Pon Algo Bueno». Detecta al que viene a pedir."
+        "text": "El argentino armó la lista de una boda y metió puro trap, con la abuela de la novia en primera fila."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y qué le hace? ¿Le tira agua?"
+        "text": "La señora pidió uno de Duki."
       },
       {
         "persona": "es_h1",
-        "text": "Peor. Le ofrece trabajo cargando parlantes."
+        "text": "Pidió que te sacaran."
       },
       {
         "persona": "es_h2",
-        "text": "Zarpado. No vuelve más."
+        "text": "Después bailó. Me pidió repetir."
       },
       {
         "persona": "es_h1",
-        "text": "Noventa y nueve de cada cien. El otro aceptó."
+        "text": "Te pidió el número."
       },
       {
         "persona": "es_h2",
-        "text": "Joya, te conseguiste ayudante."
+        "text": "Una admiradora con experiencia."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora es DJ en la tarima de al lado, se compró la pulsera y no me deja pedirle na'."
+        "text": "Tiene setenta y ocho y te escribió «ven a mi cuarto con el parlante»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y fui. Quería que le explique la métrica."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Toda la noche?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Tres horas. La señora tiene más aguante que vos."
       }
     ],
     "targets": {
@@ -261,7 +293,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:dj-request-hell/fake_ad"
+      "seed:wedding-playlist-politics/roast"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -590,7 +622,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Pa' mí la parada en la gasolinera era un parque de diversiones. De chiquita me daban un peso y yo cuarenta minutos frente a los dulces, sufriendo, pa' escoger siempre el mismo chicle. Ayer paré en el mismo sitio, adulta, con tarjeta y to'. Cuarenta y cinco minutos, fila detrás, el argentino pegado al pito del carro. Y salí con el chicle. Que conste: ahora fue una decisión madura.",
+    "text": "A los veintiuno, comprar condones en el colmado era una misión. Una pedía pan, leche, una vela, pilas, y al final, bajitico, «y eso». Don Cheo gritaba hacia atrás: «¡Mami, de qué talla es eso!». Salía la doña con el delantal a opinar. Todavía paso por ahí y ella me pregunta si me funcionaron. Del dos mil veinte pa' acá. Le doy el reporte porque me fía.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -603,8 +635,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:gas-station-stop/nostalgia"
+      "topic:adult_life",
+      "seed:condoms-in-the-corner-shop/nostalgia"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -823,35 +855,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Aneudy, de Bayamón, está en plena mudanza y dice que su pana llegó puntualísimo."
+        "text": "En línea, Jomar, de Cidra: puso la app en pausa porque se puso serio con alguien."
       },
       {
         "persona": "es_h1",
-        "text": "Milagro. Eso hay que estudiarlo."
+        "text": "Bonito gesto."
       },
       {
         "persona": "es_h3",
-        "text": "Y llegó con cajas."
+        "text": "Ella le encontró la pausa y preguntó por qué no la borró."
       },
       {
         "persona": "es_h1",
-        "text": "¿Vacías, pa' ayudar?"
+        "text": "Ahí se complicó."
       },
       {
         "persona": "es_h3",
-        "text": "Llenas. Una dice «mis gorras» y otra dice «mi consola»."
+        "text": "Él dijo que los likes guardados tienen valor sentimental."
       },
       {
         "persona": "es_h1",
-        "text": "Broder, ese hombre no vino a ayudar. Vino a mudarse."
+        "text": "Diablo. ¿Cuántos?"
       },
       {
         "persona": "es_h3",
-        "text": "Aneudy quiere saber cómo decirle que no."
+        "text": "Doce."
       },
       {
         "persona": "es_h1",
-        "text": "Ya es tarde. Que le pregunte con cariño si le presta la clave nueva del wifi."
+        "text": "Eso no es sentimental, es inventario."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues ella le abrió la cuenta y le dio match a la hermana de él por error."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¡No!"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] La hermana contestó «hola, guapo» antes de leer el nombre. Jomar llama desde terapia."
       }
     ],
     "targets": {
@@ -865,8 +909,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:moving-day-friend/call_in"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/call_in"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -1026,7 +1070,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Kiara, de Lajas, preguntó si un robot podría hacer mi turno. Lo probamos. Primero leyó los mensajes completos, hasta un «jajajaja» letra por letra. Después se puso a coquetear con el microondas de la cabina, que le contestó pitando y prendiendo la lucecita. Kiara, el robot está contentísimo. La que está dolida soy yo, que ese microondas me juró que ese pitido era na' más pa' mí.",
+    "text": "Me escribe Natacha, de Fajardo: su mejor amigo y su levante resultaron conocerse porque comparten barbero. El barbero, que es una tumba abierta, ya les contó a los dos que ella pide que le dejen puestas las medias de rayas. [pause] Natacha, mi vida, el problema no son los panas. Es que ahora hay lista de espera en la barbería pa' oír el próximo capítulo, y tu abuelo cogió turno.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1039,8 +1083,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:robot-replaces-a-host/call_in"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/call_in"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -1178,7 +1222,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Le escribí al argentino la biografía honesta pa' la app de citas, en tres puntos. Uno: habla en voseo hasta dormido. Dos: si le dan el aux, no lo suelta. Tres: borré to' lo anterior y puse «cocina brutal». Mentira completa, pero le explotaron los mensajes. Ahora hay una muchacha en la puerta de la cabina con un envase vacío y él está atrás de la consola, tratando de hervir agua.",
+    "text": "Interrumpimos: en una terraza de Isla Verde un hombre citó a dos primeras citas la misma noche. Las dos llegaron con el mismo vestido. El sospechoso fue de mesa en mesa diciendo «voy al baño» doce veces. El mozo, por veinte pesos, juró que era cirujano de guardia. A las once las dos pidieron que operara a alguien. El acusado huyó por la cocina, con el flan y sin un zapato.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1191,8 +1235,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/ranking"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/mock_news"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",
@@ -1703,7 +1747,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Hoy armé un mueble y me agarró la nostalgia. El muñequito de las instrucciones sin palabras, loco: el mismo de cuando yo era pibe, sonriendo con su destornillador. Nunca me gritó, nunca me dijo «así no». Lo re extrañaba. Esta vez le hice caso en todo, menos en un dibujo que pedía dos personas. Estábamos él y yo, y el tipo no levantó ni una tabla.",
+    "text": "Me acuerdo de la primera vez que borré la app por amor. Le di a eliminar mirándola a los ojos, re solemne, con música y todo. La aplicación me preguntó el motivo y puse «encontré a alguien». Ella, al lado, borrando la suya... y yo veo que puso «me voy de viaje». [pause] Volvió a los diez días. De viaje. Se bajó la app en el aeropuerto.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1716,8 +1760,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:flat-pack-furniture/nostalgia"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/nostalgia"
     ],
     "created_at": "2026-12-03T16:12:15Z",
     "created_by": "routine:station-baseline",

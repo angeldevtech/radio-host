@@ -354,7 +354,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Diccionario Barbero a Cliente. «Un chin arriba» significa «to' lo que yo quiera». «Eso crece» significa «ya no hay vuelta». Y «confía en mí»... esa todavía no la hemos podido traducir. Se la pregunté a mi barbero, me miró fijo por el espejo y prendió la maquinita. Salí corriendo. Llevo desde el lunes con la mitad del recorte, y la capa todavía puesta.",
+    "text": "Broder, tu relación es exclusiva y la app todavía te manda «tienes doce admiradoras». Llegó Pausa Con Candado: la aplicación se traga tu perfil y te devuelve un señor calvo con gorra, vendiendo seguros. Yo lo puse pa' demostrar fidelidad. A mi muchacha le salió ese perfil y le dio like. Ahora tiene cita con el señor calvo. Y me pide que le preste la gorra.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -367,8 +367,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:just-a-little-off-the-top/call_in"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/fake_ad"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -769,31 +769,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Confieso algo: con dos por ciento me pongo a ver videos largos, por la adrenalina."
+        "text": "Confieso: me enredé con alguien en un colchón inflable con un hoyito."
       },
       {
         "persona": "es_h3",
-        "text": "Eso es un deporte extremo."
+        "text": "¿Y no lo parcharon?"
       },
       {
         "persona": "es_h1",
-        "text": "El martes vi medio documental de ballenas y se me apagó."
+        "text": "Nadie quiso parar. Los dos fingimos que estar bajito era moda."
       },
       {
         "persona": "es_h3",
-        "text": "Yo te confieso una peor: llevo un cargador en la cartera y nunca te lo ofrezco."
+        "text": "¿Cuánto bajó?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Desde cuándo?"
+        "text": "A la media hora estábamos en la losa, envueltos en plástico."
       },
       {
         "persona": "es_h3",
-        "text": "Desde el verano. Me encanta verte sudar."
+        "text": "Pues yo confieso: ese hoyito se lo hice yo."
       },
       {
         "persona": "es_h1",
-        "text": "Pues confieso la última. Ese cargador es mío. Te lo presté «por una horita»."
+        "text": "¿Cómo que tú?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ese colchón es mío. Se lo presté pa' las visitas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y el hoyo cuándo fue?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Un sábado anterior. Ese colchón tiene más historial que tú, mi amor."
       }
     ],
     "targets": {
@@ -807,8 +819,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:phone-at-two-percent/confession"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/confession"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -824,42 +836,52 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: una semana escuchando literalmente de todo, o una semana sin tu parlante."
+        "text": "Elegí un capricho de camerino: una bañera de champán, o alguien que te seque con la toalla."
       },
       {
         "persona": "es_h1",
-        "text": "De todo. Yo soy un hombre abierto."
+        "text": "El secador humano. Pa' no resbalarme."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Arrancamos con polka, seguimos con gaita escocesa y cerramos con serrucho."
+        "text": "Van Halen pedía los M&M's sin los marrones."
       },
       {
         "persona": "es_h1",
-        "text": "Un momento. Yo escucho de to', menos eso."
+        "text": "Eso es de principiante. Yo pido los marrones na' más, y que me los den en la boca."
       },
       {
         "persona": "es_h2",
-        "text": "Entonces, sin parlante."
+        "text": "¿Y si el promotor dice que no?"
       },
       {
         "persona": "es_h1",
-        "text": "Perfecto, porque tengo el de repuesto."
+        "text": "Le hago rebaja: que me los dé él."
       },
       {
         "persona": "es_h2",
-        "text": "Sin parlante es sin sonido, boricua."
+        "text": "Zarpado. ¿Aceptó?"
       },
       {
         "persona": "es_h1",
-        "text": "Ah. [pause] Pues súbele al serrucho."
+        "text": "[pause] Con anillo. Llevamos tres fechas y ya no sé si es gira o luna de miel."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "El rider de gira de Van Halen prohibía los M&M's marrones.",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://www.snopes.com/fact-check/brown-out/"
+        ],
+        "checked_at": "2026-12-05"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -867,7 +889,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:everything-except/would_you_rather"
+      "seed:tour-rider-demands/would_you_rather"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1126,31 +1148,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Nota de voz de Ricky, de Utuado: extraña cuando en casa ajena te ofrecían jugo antes que la clave del wifi."
+        "text": "Me escribe Keishla, de Ponce: estaba con un muchacho en un colchón inflable y sonaba como globo de cumpleaños."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora la clave es el saludo."
+        "text": "Eso da ambiente."
       },
       {
         "persona": "es_h3",
-        "text": "Ayer fue donde su padrino y pidió jugo, a la antigua."
+        "text": "La mamá de ella, en el cuarto de al lado, preguntó quién estaba haciendo perritos con globos."
       },
       {
         "persona": "es_h1",
-        "text": "Valiente. ¿Y qué pasó?"
+        "text": "¿Y qué contestaron?"
       },
       {
         "persona": "es_h3",
-        "text": "El señor no entendió. Llamó al técnico de la compañía."
+        "text": "Él dijo que era payaso."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el técnico qué resolvió?"
+        "text": "Rápido el hombre."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Dice que él tampoco se sabe la clave, pero se tomó el jugo."
+        "text": "Ahora la doña lo quiere pa' su fiesta el sábado."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y va a ir?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Está viendo tutoriales con la nariz puesta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Keishla, no lo sueltes. Ese aguanta cualquier cosa."
       }
     ],
     "targets": {
@@ -1164,8 +1198,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:relatives-wifi-password/nostalgia"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/call_in"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1424,48 +1458,42 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Confieso: con el guante de Thanos, yo borraría los audios de más de un minuto."
+        "text": "Dilema de motel: la pastilla roja te muestra el chat completo de tu pareja. La azul te deja feliz."
       },
       {
         "persona": "es_h2",
-        "text": "Boricua, el que mandaste ayer duraba seis."
+        "text": "En el motel la azul hace otra cosa, loco."
       },
       {
         "persona": "es_h1",
-        "text": "El mío es contenido."
+        "text": "Mejor. Dame la azul."
       },
       {
         "persona": "es_h2",
-        "text": "Igual el chasquido borra la mitad nomás."
+        "text": "Pero no vas a leer el chat."
       },
       {
         "persona": "es_h1",
-        "text": "Perfecto, que borre la mitad de los míos."
+        "text": "Leo con una mano."
       },
       {
         "persona": "es_h2",
-        "text": "Te quedan tres minutos."
+        "text": "¿Y si dice que le gusta tu mejor pana?"
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Los mejores. La parte donde me saludo a mí mismo."
+        "text": "Con la azul puesta tengo cuatro horas pa' pensarlo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará. La cajita dice que si pasa de las cuatro horas se llama a un médico. Al pana, no."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "En «Avengers: Infinity War», Thanos busca eliminar a la mitad de la vida del universo.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Avengers:_Infinity_War"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1473,7 +1501,7 @@
     "tags": [
       "format:exchange",
       "topic:cinema_tv",
-      "seed:thanos-snap-list/confession"
+      "seed:matrix-pills/would_you_rather"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1515,35 +1543,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "En su cumple, cantaron los mozos y ella puso cara de «ay, no me lo esperaba»."
+        "text": "Depósito de la mesa de cumpleaños: trescientos pesos. El grupo se partió en tres."
       },
       {
         "persona": "es_h3",
-        "text": "No me lo esperaba."
+        "text": "Yo puse lo mío."
       },
       {
         "persona": "es_h1",
-        "text": "Hiciste tú la reserva. Escribiste: «Cumpleañera, con sombrero grande»."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Pa' que saliera bonito."
+        "text": "Tú pusiste un corazón y una foto de tus uñas."
       },
       {
         "persona": "es_h2",
-        "text": "Y pediste que repitieran el coro, porque no te salió la lágrima."
-      },
-      {
-        "persona": "es_h3",
-        "text": "La primera toma quedó seca."
+        "text": "Y vos, boricua, de golpe no sabés leer."
       },
       {
         "persona": "es_h1",
-        "text": "La segunda también."
+        "text": "Es que el mensaje era largo."
       },
       {
         "persona": "es_h3",
-        "text": "En la tercera lloré real. Fue cuando llegó la cuenta y vi que me tocaba."
+        "text": "Eran cinco palabras: «Paguen o no entran, cabrones»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Pues yo pagué por tres panas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Cuáles panas?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Los que me juraron que me invitan al after."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Habla claro, ¿y dónde están?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "En la mesa de al lado, brindando con mi depósito."
       }
     ],
     "targets": {
@@ -1557,8 +1597,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/roast"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/roast"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1716,7 +1756,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Llegó Respuestas Capas: un asistente contesta los mensajes de la cabina por vos. Lo estrené con dos que entraron juntos: una propuesta de matrimonio y una pregunta por la receta del arroz. Se los cruzó. A la señora de la receta le puso «sí, acepto, para toda la vida». Y al enamorado, «dos tazas de agua por una de arroz». Ella ya reservó salón. Él se compró una olla.",
+    "text": "Ranking de reacciones de moroso. Tres: la carita pidiendo paciencia, como si la plata estuviera en camino a pie. Dos: el pulgar arriba, que es un «ya vi y no me importa» con uña. Y uno: el corazón, a las tres de la mañana, borracho. Ese me lo mandó la mina que me debe doscientos. Lo tomé como seña, le llevé flores, loco, y me pidió prestados cien más. Se los di. Tenía puesto un perfume.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1729,8 +1769,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:fan-mail-and-dms/fake_ad"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/ranking"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1805,31 +1845,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Ranking de paraguas de emergencia. Tercero, la bolsa del súper en la cabeza."
+        "text": "Ranking de sonidos de colchón inflable. Tercero, el chirrido cuando una se vira."
       },
       {
         "persona": "es_h2",
-        "text": "Segundo, la caja de pizza. Aguanta hasta el segundo trueno."
+        "text": "Segundo, el soplido finito de la fuga, que parece que alguien opina."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y el primero?"
+        "text": "Primero."
       },
       {
         "persona": "es_h2",
-        "text": "La tapa del zafacón. Cubre dos personas."
+        "text": "La explosión."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y quién va a ser la segunda?"
+        "text": "Con mi ex salimos disparados."
       },
       {
         "persona": "es_h2",
-        "text": "Vos."
+        "text": "¿Para dónde?"
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Yo prefiero llegar nadando."
+        "text": "Él pa'l piso, yo pa' la cómoda, y la lámpara pa'l pasillo, donde estaba su roommate."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y qué dijo el roommate?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Aplaudió y preguntó si había función de las once."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Era yo. Y sigo esperando la de las once."
       }
     ],
     "targets": {
@@ -1843,8 +1895,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:sudden-downpour/ranking"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/ranking"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",
@@ -1901,7 +1953,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Repartí los trabajos en Marte, de menos a más peligroso. Tercero, ella, administradora: se queda con las llaves. Segundo, el argentino, agricultor: mira la tierra roja y dice que está perfecta pa' una cancha. Y el puesto de mayor riesgo, el mío: avisarle al argentino que el cohete de regreso va lleno con mis tenis.",
+    "text": "Última hora: la ex de un muchacho de Carolina devolvió la llave y se quedó con la copia, la copia de la copia y el control del portón. El afectado la encontró el martes en su sofá viendo la final de la NBA con su pai. Su pai alega que ella es mejor compañía. El muchacho ofreció cambiar la cerradura. El pai ofreció cambiar de hijo. Seguimos en vivo.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1914,8 +1966,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:mars-colony-jobs/ranking"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/mock_news"
     ],
     "created_at": "2026-12-03T16:20:02Z",
     "created_by": "routine:station-baseline",

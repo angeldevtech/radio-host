@@ -75,7 +75,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Reporte animal desde la cabina: ya cada cual tiene compañero. El boricua pidió una cotorra, que repite todo el día «una canción más y me voy». El argentino adoptó un mapache que le registra la mochila. Yo escogí una gata que juzga en silencio. Testigos aseguran que anoche los tres se reunieron. [pause] La cotorra ya confesó: vienen por el control de la música.",
+    "text": "Confieso: fumé antes de mostrar el apartamento de mi tía. Pa' tapar el olor prendí cinco velas de vainilla, rocié perfume y freí ajo. Llegó una pareja y dijo que olía a heladería italiana quemada. Les dio un hambre brutal. Terminamos los tres en el piso comiendo galletas con salsa de pizza. Mi tía llegó a las dos horas. La pareja ya no quiere alquilar. Quiere adoptarme.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -88,8 +88,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:animal-sidekick/mock_news"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/confession"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -167,28 +167,40 @@
     "text": null,
     "turns": [
       {
-        "persona": "es_h3",
-        "text": "¿Te toca bajar en el ascensor con la persona que dejaste durmiendo sin despedirte? Llegó Piso Mudo."
-      },
-      {
         "persona": "es_h1",
-        "text": "¿Y qué hace?"
+        "text": "Anuncio pa' la oficina: el Cubículo con Cortina. Pones la app de citas a quinientos metros y, si te sale un compañero, la cortina baja sola."
       },
       {
         "persona": "es_h3",
-        "text": "Aprietas un botón y te entra una llamada falsa de tu mamá, llorando, con to' y sollozos."
+        "text": "¿Y si es del cubículo de al lado?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Y si vive en el piso doce y la llamada no alcanza?"
+        "text": "La cortina se pone negra y toca musiquita."
       },
       {
         "persona": "es_h3",
-        "text": "La versión prémium suelta un peo tan feo que la otra persona se baja en el tres."
+        "text": "Mi prima la compró. Le salió el de contabilidad."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Ese modelo yo lo traigo de fábrica."
+        "text": "¿Funcionó?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Bajó la cortina con los dos adentro."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Eso no es un defecto, es un extra."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pues salieron a las seis y media sudados, con la factura sin hacer."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Ahí lo ves: horas extra de verdad."
       }
     ],
     "targets": {
@@ -202,8 +214,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:elevator-small-talk/fake_ad"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/fake_ad"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -533,27 +545,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "El que llega a la mudanza cuando el sofá ya está adentro debe las cervezas. Eso es ley."
+        "text": "Escoge: tu vibrador llega donde el presidente del condominio, o donde tu ex."
       },
       {
         "persona": "es_h1",
-        "text": "Falso. Yo llegué a supervisar."
+        "text": "Mi qué."
       },
       {
         "persona": "es_h3",
-        "text": "Llegaste, te acostaste en el sofá y te comiste la pizza."
+        "text": "Tu juguete, no te hagas."
       },
       {
         "persona": "es_h1",
-        "text": "Alguien tenía que probar que aguantaba."
+        "text": "Donde el presidente. Ese archiva to' y no pregunta."
       },
       {
         "persona": "es_h3",
-        "text": "Lo probaste con compañía. Dejaste un arete y una media."
+        "text": "Ese convoca asamblea con la caja en la mesa."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Pues ya está certificado pa' dos. Me debes tú la consultoría."
+        "text": "Pues donde la ex."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Ella lo abre, lee el modelo y le escribe a to' tus panas: «Ahora entiendo»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Entiende qué?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Que por fin alguien en tu casa dura más de cuatro minutos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Dame la asamblea. Yo llevo el acta."
       }
     ],
     "targets": {
@@ -567,8 +595,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:moving-day-friend/hot_take"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/would_you_rather"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -1069,27 +1097,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Cuatro punto dos estrellas en la app de viajes. Argentino, eso no es una nota, es una orden de alejamiento."
+        "text": "Reporte desde una marquesina en Humacao: asiento de pasajero declara tras meses de silencio."
       },
       {
         "persona": "es_h2",
-        "text": "Los choferes están muy sensibles."
+        "text": "El tapizado asegura que ha visto cosas."
       },
       {
         "persona": "es_h3",
-        "text": "Saliendo del club le vomitaste la guantera a un señor."
+        "text": "La pareja actual exige nombres y posiciones."
       },
       {
         "persona": "es_h2",
-        "text": "Una sola vez, y le ofrecí pagar."
+        "text": "El asiento confirma tres posiciones: sentada, dormida y una que requiere gimnasia."
       },
       {
         "persona": "es_h3",
-        "text": "Le ofreciste un freestyle como pago."
+        "text": "El dueño alega que esa era para buscar el celular."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Y me puso una estrella. Yo a él le puse dos, porque no seguía la base."
+        "text": "¿Con los pies en el techo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Fuentes aseguran que había huellas."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Talla cuarenta y cuatro."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Mi gente, la novia calza treinta y seis. Seguimos con el dueño, que ya está llorando."
       }
     ],
     "targets": {
@@ -1103,8 +1143,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:passenger-rating/roast"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/mock_news"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
@@ -1116,7 +1156,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Me llama Dariel, de Comerío: pasó por casa de la abuela na' más a devolver un envase vacío. Salió con tres envases llenos, un racimo de guineos, una funda de aguacates y medio pernil. No cupo to' en el carro. [pause] Llama desde la guagua pública. El carro se lo quedó la comida, con la abuela guiando, que va a hacer la entrega ella misma.",
+    "text": "Nota de voz de Yamaris, de Orocovis: su pana no puso gasolina, pero vomitó en el asiento de atrás. Él alega que eso cuenta como aportación en especie. Ella ya le mandó la factura del lavado, cuarenta pesos, y él contestó con un recibo suyo: tres alcapurrias devueltas. [pause] Yamaris, mi vida, ese hombre no te debe gasolina. Te debe un carro.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1129,8 +1169,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:grandma-leftovers/call_in"
+      "topic:adult_life",
+      "seed:chinchorreo-reparto-de-gasolina/call_in"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",

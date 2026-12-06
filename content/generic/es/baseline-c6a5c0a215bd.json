@@ -90,35 +90,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Mañana se habla cantando, por ley. ¿Qué prefieres: pelear con tu mamá cantando o pedir en el servicarro cantando?"
+        "text": "¿Montaste el after y a las dos te quieres acostar?"
       },
       {
         "persona": "es_h3",
-        "text": "Depende. ¿Quién pone la pista?"
+        "text": "Llegó Anfitrión Inflable: se parece a ti, brinda solo y no abre el cuarto."
       },
       {
         "persona": "es_h1",
-        "text": "Pista Express, el parlante que te acompaña: balada pa' pedir perdón, salsa pa' reclamar y redoble pa' pedir papitas."
+        "text": "Yo lo estrené el sábado."
       },
       {
         "persona": "es_h3",
-        "text": "Pues peleo. Con coro y segunda voz. ¿Tú?"
+        "text": "Cuéntalo."
       },
       {
         "persona": "es_h1",
-        "text": "El servicarro. Ahí yo me luzco."
+        "text": "Dormí como un angelito. A las ocho salí y el inflable estaba rodeado."
       },
       {
         "persona": "es_h3",
-        "text": "Ya te luciste. Anoche le cantaste un bolero al muchacho pa' que te regalara salsa de ajo."
+        "text": "¿Rodeado de qué?"
       },
       {
         "persona": "es_h1",
-        "text": "Y me la dio."
+        "text": "De gente que lo quería más que a mí."
       },
       {
         "persona": "es_h3",
-        "text": "Te dio cinco potecitos. Pa' que arrancaras."
+        "text": "Ay, qué fuerte."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Mi pana le pidió consejos. Mi crush le dio un beso."
+      },
+      {
+        "persona": "es_h3",
+        "text": "A mí también, mi amor. Besa brutal. Y no ronca."
       }
     ],
     "targets": {
@@ -132,8 +140,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:musical-theater-rules/would_you_rather"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/fake_ad"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -448,7 +456,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Todavía me acuerdo del día que vi a Bad Bunny en la gasolinera de la carretera tres, con gafas y capucha. Me temblaban las rodillas. Le pedí la foto, me firmó el recibo y me saludó con esa voz ronca. Dos años presumiendo la foto. El sábado me lo encontré otra vez, vendiendo bacalaítos en Loíza. Se llama Eduardo. Tiene la voz así desde un catarro del dos mil diecinueve.",
+    "text": "Antes el walk of shame se hacía sin escudo. A los veintidós yo salía de Santurce a las siete, en lentejuelas y con el eyeliner en la oreja. Ahora le pido prestado el perro al muchacho, pa' que parezca paseo mañanero. El sábado salí con su pitbull y nadie sospechó. Hasta que el perro me arrastró derechito a otra casa, abrió la verja con el hocico y se tiró panza arriba. Conocía a la dueña, mi vida.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -461,8 +469,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:celebrity-lookalike-sighting/nostalgia"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/nostalgia"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -478,35 +486,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Noticia en vivo: dos desconocidos atrapados en un ascensor ya agotaron el tema del calor."
+        "text": "Boletín desde una arrocera en Piñones: una cita doble se rompió antes de los aperitivos."
       },
       {
         "persona": "es_h1",
-        "text": "Y van por «parece que va a llover»."
+        "text": "La pareja anfitriona terminó mientras leía el menú."
       },
       {
         "persona": "es_h3",
-        "text": "Piso cuatro. Un minuto de silencio. Uno de ellos miró los numeritos con una pasión enorme."
+        "text": "Ella pidió la cuenta y él pidió camarones."
       },
       {
         "persona": "es_h1",
-        "text": "Ese era yo. Estaban emocionantes."
+        "text": "Un hombre con prioridades."
       },
       {
         "persona": "es_h3",
-        "text": "El otro rompió el hielo: «Qué ascensor, ¿no?»."
+        "text": "Los invitados no saben a quién consolar y quién paga el vino."
       },
       {
         "persona": "es_h1",
-        "text": "Y yo: «Sí. Sube»."
+        "text": "Fuentes confirman que ya se repartieron: ella se lleva a la amiga, él se lleva el pan."
       },
       {
         "persona": "es_h3",
-        "text": "A la hora llegaron los bomberos y abrieron la puerta."
+        "text": "La invitada declaró que su novio se fue con el bando de los camarones."
       },
       {
         "persona": "es_h1",
-        "text": "Se la cerramos. Don Efraín iba por la mejor parte de su operación de la rodilla."
+        "text": "Al cierre quedaban cuatro solteros y un mofongo que nadie quiere soltar."
       }
     ],
     "targets": {
@@ -520,8 +528,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:elevator-small-talk/mock_news"
+      "topic:adult_life",
+      "seed:double-date-breakup/mock_news"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -622,35 +630,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Le tenés pánico al minibar del hotel? Llegó Patovica de Heladerita: se sienta encima y no te deja tocar nada."
+        "text": "¿Vas arrebatado a hacer las compras? Probá Escolta de Pasillo."
       },
       {
         "persona": "es_h1",
-        "text": "Llama Yadira, de Naguabo, que lo contrató en Orlando."
+        "text": "Llama Yadira, que ya lo contrató."
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo le fue?"
+        "text": "Che, Yadira, ¿qué tal salió?"
       },
       {
         "persona": "es_h1",
-        "text": "Durmió tranquila. No tocó ni un maní."
+        "text": "Dice que el escolta le quitó dieciocho bolsas de papitas."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Producto impecable."
+        "text": "Buen trabajo."
       },
       {
         "persona": "es_h1",
-        "text": "Al otro día el sensor marcó que el señor pesa lo mismo que toa la mercancía. Le cobraron el minibar completo."
+        "text": "Y la sacó del pasillo de helados cuando se acostó a abrazar uno."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Y lo pagó?"
+        "text": "Re profesional."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Lo pagó y se llevó al señor. Ahora lo tiene sentado encima de la nevera en Naguabo."
+        "text": "El problema fue en la caja."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿La caja automática?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] El escolta escaneó a Yadira por error. Salió como pechuga en oferta y se la llevó un señor."
       }
     ],
     "targets": {
@@ -664,8 +680,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:hotel-minibar/call_in"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/fake_ad"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -924,39 +940,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Primer día de gimnasio del boricua. Ranking de máquinas que no entendió."
+        "text": "Tengo el video del boricua haciendo sentadillas con el pantaloncito blanco."
       },
       {
         "persona": "es_h1",
-        "text": "«No entendí» es una palabra muy fuerte."
+        "text": "Ese video no existe."
       },
       {
         "persona": "es_h3",
-        "text": "Tercera: la elíptica. La usaste de percha."
+        "text": "Existe, en cámara lenta y con música de Rauw."
       },
       {
         "persona": "es_h1",
-        "text": "Buen sitio pa' la toalla."
+        "text": "Fue la tela."
       },
       {
         "persona": "es_h3",
-        "text": "Segunda: la de las piernas. Te sentaste al revés y preguntaste dónde iba el vaso."
+        "text": "Fue la tela, y abajo no había na' más."
       },
       {
         "persona": "es_h1",
-        "text": "Estaba cómoda."
+        "text": "Es que respira mejor."
       },
       {
         "persona": "es_h3",
-        "text": "Y primera: estiraste veinte minutos al lado de una máquina que no sabías pa' qué era."
+        "text": "Respiró en la cara de la instructora."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y pa' qué era?"
+        "text": "Ella dijo que mi técnica era buena."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Pa' vender agua. Le hiciste tres series."
+        "text": "Dijo «veo todo muy bien», que no es lo mismo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y tú por qué lo has visto tantas veces?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Estoy estudiando la técnica. Cállate."
       }
     ],
     "targets": {
@@ -970,8 +994,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/ranking"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/roast"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1243,39 +1267,35 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "El argentino paga gimnasio desde enero y ha ido dos veces."
+        "text": "El argentino entiende «¡pará, pará!» como «¡poné más, poné más!»."
       },
       {
         "persona": "es_h2",
-        "text": "Tres."
+        "text": "El chabón gritaba con una pasión que motivaba."
       },
       {
         "persona": "es_h1",
-        "text": "La tercera fue a buscar una chancleta."
+        "text": "Tenías la cara color berenjena."
       },
       {
         "persona": "es_h2",
-        "text": "Igual transpiré. El casillero estaba re lejos."
+        "text": "Le puse dos discos más para agradecerle."
       },
       {
         "persona": "es_h1",
-        "text": "Te llamaron pa' ofrecerte un descuento si sigues sin ir."
+        "text": "Y él rogando: «¡Que te vas a cagar!»."
       },
       {
         "persona": "es_h2",
-        "text": "Soy un cliente premium."
+        "text": "Yo entendí «que te vas a ganar»."
       },
       {
         "persona": "es_h1",
-        "text": "Eres el que paga la luz. Hay una foto tuya en la entrada."
+        "text": "Te ganaste el pantalón nuevo."
       },
       {
         "persona": "es_h2",
-        "text": "¿En serio? ¿Como socio del mes?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Como socio ideal. Paga puntual y no suda las máquinas."
+        "text": "[pause] Y una toalla del gimnasio. Me dijeron que no la querían de vuelta."
       }
     ],
     "targets": {
@@ -1289,8 +1309,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:gym-membership-twice/roast"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/roast"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1460,7 +1480,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Tu perfil de citas no pega? Aquí está Pez Prestado: te alquilamos un chillo congelado pa' la foto, el espejo del gimnasio y la frase «busco mi cómplice». Última hora: dos solteros de Arecibo hicieron match y se vieron en persona. Ella reconoció el pescado. Era el mismo, con la misma mordidita en la cola. Se están conociendo, pero el chillo ya pidió regresar al congelador.",
+    "text": "Interrumpimos: a las tres y veinte alguien de esta cabina le dio like a una foto en bikini del dos mil quince. De la ex de su primo. El sospechoso quitó el like, lo volvió a poner por los nervios y después comentó «sin querer». La víctima contestó «¿Y los otros cuarenta y tres?». Expertos explican que el dedo estaba solo en la casa. El acusado se declara en modo avión y no piensa aterrizar.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1474,7 +1494,7 @@
     "tags": [
       "format:fake_ad",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/mock_news"
+      "seed:liked-an-old-photo/mock_news"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1638,39 +1658,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Llama Nicole, de Guaynabo. Compró el Árbitro de Desayuno, un aparatito que decide si va primero el cereal o la leche."
+        "text": "Llama Alondra, de Gurabo: noche de dominó y gomitas. Su abuelo se comió la bolsa creyendo que eran para la tos."
       },
       {
         "persona": "es_h2",
-        "text": "El cereal. No hace falta aparato."
+        "text": "No. ¿Cómo está?"
       },
       {
         "persona": "es_h3",
-        "text": "El aparato dijo leche."
+        "text": "Ganando."
       },
       {
         "persona": "es_h2",
-        "text": "Está roto."
+        "text": "¿Ganando?"
       },
       {
         "persona": "es_h3",
-        "text": "Eso gritó el marido. El aparato le sacó tarjeta amarilla."
+        "text": "Lleva once partidas, dice que ve las fichas por detrás."
       },
       {
         "persona": "es_h2",
-        "text": "Re parcial. ¿Hay forma de convencerlo?"
+        "text": "Re peligroso ese señor."
       },
       {
         "persona": "es_h3",
-        "text": "Letra pequeña: el árbitro le da la razón al que haga los pancakes."
+        "text": "Ya les quitó la renta, el carro y los tenis a dos nietos."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y los hizo el marido?"
+        "text": "¿Y qué quiere Alondra?"
       },
       {
         "persona": "es_h3",
-        "text": "Los está haciendo ahora, descalzo, a las nueve de la noche, pa' que le quiten la tarjeta."
+        "text": "Saber cuánto dura el efecto."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Unas horas."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Dice el abuelo que mandes la dirección de la tienda, que mañana hay torneo."
       }
     ],
     "targets": {
@@ -1684,8 +1712,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:food_travel",
-      "seed:breakfast-debates/fake_ad"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/call_in"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -1845,31 +1873,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Llevas cuarenta minutos dando vueltas en el centro comercial pa' parquearte en la puerta? Te presento a Doña Parqueo: se planta en el espacio con la cartera y no deja pasar a nadie."
+        "text": "Primera cita en tu barra. ¿Que el bartender te llame «campeón», o que le cuente a ella tu récord?"
       },
       {
         "persona": "es_h1",
-        "text": "Eso ya existe. Se llama mi titi."
+        "text": "Depende. ¿Récord de qué?"
       },
       {
         "persona": "es_h3",
-        "text": "La nuestra es profesional. Mira feo en tres niveles."
+        "text": "De citas en un mes."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuánto cobra?"
+        "text": "Campeón."
       },
       {
         "persona": "es_h3",
-        "text": "Ni un peso. Cuando llegas, te pide que la acompañes a buscar unos zapatos."
+        "text": "Te lo dice y te choca el puño: «¡La novena!»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Adentro?"
+        "text": "Ahí le doy propina pa' que se calle."
       },
       {
         "persona": "es_h3",
-        "text": "Adentro, en toditas las tiendas. Terminas caminando más que si te parqueabas en el pueblo de al lado."
+        "text": "Él acepta y suelta: «Con esta no llores como con la octava»."
+      },
+      {
+        "persona": "es_h1",
+        "text": "La octava tenía unos ojos bien lindos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "La octava era yo practicando contigo cómo no llorar."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Y mira lo bien que me salió. Apenas llevo dos servilletas."
       }
     ],
     "targets": {
@@ -1883,8 +1923,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:mall-parking-spot/fake_ad"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/would_you_rather"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",

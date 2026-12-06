@@ -400,35 +400,35 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Veredicto: no existe canción demasiado rápida pa' bailar. Existe gente floja."
+        "text": "La boricua llora en el carro y dice que son las alergias."
       },
       {
         "persona": "es_h3",
-        "text": "Tu primo Juancho intentó bailar drum and bass en la boda."
+        "text": "Son las alergias. Santurce está en flor."
       },
       {
         "persona": "es_h1",
-        "text": "Juancho es un atleta."
+        "text": "Tienes una balada de Ricardo Arjona en repetición y el rímel por la barbilla."
       },
       {
         "persona": "es_h3",
-        "text": "Tenía un pie en el ritmo y el otro pidiendo ayuda."
+        "text": "Esa es de limpieza facial."
       },
       {
         "persona": "es_h1",
-        "text": "Eso es técnica."
+        "text": "Ayer te vi estacionada frente al motel donde te dejaron plantada."
       },
       {
         "persona": "es_h3",
-        "text": "A los cuarenta segundos le gritó al DJ que la bajara. ¿Y tú qué hiciste?"
+        "text": "Estaba esperando un delivery."
       },
       {
         "persona": "es_h1",
-        "text": "Pedí que la subieran y salí a enseñarle."
+        "text": "¿De qué?"
       },
       {
         "persona": "es_h3",
-        "text": "Y duraste once segundos. El resto de la canción la bailaste sentado, moviendo una ceja."
+        "text": "De la dignidad. Dicen que está en camino desde marzo."
       }
     ],
     "targets": {
@@ -443,7 +443,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:too-fast-to-dance/hot_take"
+      "seed:crying-in-the-car/roast"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -887,35 +887,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Tu lavadora se come una media de cada par? Llegó el Trío Seguro: te vendemos las medias de tres en tres."
+        "text": "Si tu levante y tu mejor pana se conocen, te presentamos el Bloqueo Social."
       },
       {
         "persona": "es_h3",
-        "text": "Llama Zulma, de Aguas Buenas, que compró el paquete."
+        "text": "¿Y qué bloquea?"
       },
       {
         "persona": "es_h1",
-        "text": "Una clienta feliz."
+        "text": "Toda foto, toda historia, toda llamada en que salgan los dos."
       },
       {
         "persona": "es_h3",
-        "text": "Dice que ahora se come dos y le deja la más fea."
+        "text": "Lo instalé. Se me desaparecieron cuatro amigos."
       },
       {
         "persona": "es_h1",
-        "text": "Pues va el premium: un rastreador escondido en el talón."
+        "text": "Eso es un buen filtro."
       },
       {
         "persona": "es_h3",
-        "text": "Lo puso. Marca que las medias están en casa del vecino."
+        "text": "Y mi muchacho. Resulta que conoce a to' el mundo."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo. ¿Y cómo llegaron?"
+        "text": "¿A to'?"
       },
       {
         "persona": "es_h3",
-        "text": "En los pies. El vecino lleva un mes usándole la lavadora por la ventana."
+        "text": "Al carnicero, a la dentista, a mi ex y a tu mamá."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Un momento. ¿Cómo que a mi mami?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] De pilates. Dice que hace unas planchas brutales."
       }
     ],
     "targets": {
@@ -929,8 +937,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:washing-machine-socks/call_in"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/fake_ad"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -972,35 +980,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Se publicó el resumen del año del boricua. Artista número uno: un canal de sonidos de lluvia."
+        "text": "Boricua, tu cuenta del sábado dio cuatrocientos ochenta pesos."
       },
       {
         "persona": "es_h1",
-        "text": "Es pa' concentrarme."
+        "text": "Esa barra me asaltó."
       },
       {
         "persona": "es_h2",
-        "text": "Seiscientas horas. ¿Concentrarte en qué?"
+        "text": "Leamos. Tus tragos y una ronda para un señor «por su cumpleaños»."
       },
       {
         "persona": "es_h1",
-        "text": "En dormirme."
+        "text": "Se veía feliz."
       },
       {
         "persona": "es_h2",
-        "text": "Y la canción más escuchada: «Aguacero en techo de zinc, parte tres»."
+        "text": "No cumplía años. Celebraba que se divorció."
       },
       {
         "persona": "es_h1",
-        "text": "Porque la parte uno tarda en arrancar."
+        "text": "Eso merece ronda."
       },
       {
         "persona": "es_h2",
-        "text": "La app dice que estás en el cero coma uno por ciento de fans de la lluvia en el planeta."
+        "text": "Segunda ronda para la ex del señor, que llegó a pelear."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] ¿Y quién me está ganando?"
+        "text": "Mediación, broder."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y el cargo final: un anillo de la maquinita de la entrada. Le pediste casamiento a la ex."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Diablo. ¿Y qué dijo?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Que sí. La fiesta la paga tu tarjeta."
       }
     ],
     "targets": {
@@ -1010,12 +1030,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-01-01T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:music-wrapped-embarrassment/roast"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/roast"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -1031,31 +1051,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Si los dinosaurios siguieran vivos, ranking de quién sufre más en el servicarro. Tercero, el T. rex, que con esos bracitos no alcanza la ventanilla."
+        "text": "El boricua le dio copia de la llave a to' sus ex."
       },
       {
         "persona": "es_h2",
-        "text": "Segundo, el cuellilargo: pide desde la otra cuadra y no oye el total."
+        "text": "¿A todas?"
       },
       {
         "persona": "es_h3",
-        "text": "Y primero, el que va atrás en la fila."
+        "text": "Tiene más llaveros en la calle que una ferretería."
       },
       {
         "persona": "es_h2",
-        "text": "Pobre gente."
+        "text": "¿Y vos cómo sabés?"
       },
       {
         "persona": "es_h3",
-        "text": "El sábado hubo uno que se puso a pitarle al T. rex porque tardaba escogiendo salsa."
+        "text": "El sábado llegaron tres a la vez y se pusieron de acuerdo."
       },
       {
         "persona": "es_h2",
-        "text": "Un impaciente."
+        "text": "¿Para matarlo?"
       },
       {
         "persona": "es_h3",
-        "text": "El T. rex se viró con toditos los dientes y tú le pediste disculpas en voseo, en inglés y en señas."
+        "text": "Pa' hacer horario. Lunes una, jueves otra."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y él?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Contento, hasta que vio que le dejaron los viernes pa' limpiar."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pasame el calendario, que quedó libre el domingo y yo banco un horario."
       }
     ],
     "targets": {
@@ -1069,8 +1101,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:dinosaurs-never-died/ranking"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/roast"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -1209,39 +1241,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Llama Brian, de Carolina: el casero le dice «mañana» desde marzo."
+        "text": "Llama Brian, de Carolina: encontró un depto en Condado por trescientos pesos, pero había que pagar la visita."
       },
       {
         "persona": "es_h3",
-        "text": "Brian, tu casero y el argentino se criaron juntos."
+        "text": "Brian, mi vida, eso huele a estafa desde Bayamón."
       },
       {
         "persona": "es_h2",
-        "text": "Yo cumplo mis cosas."
+        "text": "Pagó. Le mandaron la dirección y era una barra."
       },
       {
         "persona": "es_h3",
-        "text": "Me debes un audífono desde el dos mil veinticuatro."
+        "text": "Ay, no."
       },
       {
         "persona": "es_h2",
-        "text": "Mañana te lo traigo."
+        "text": "El agente lo recibió con un trago y le dijo que la cocina «viene después»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Ves? Brian, preséntalos, a ver si entre los dos se anulan."
+        "text": "¿Y las fotos del apartamento?"
       },
       {
         "persona": "es_h2",
-        "text": "Che, Brian escribe que el casero apareció hoy."
+        "text": "Sacadas de un catálogo. El sofá todavía tenía el precio."
       },
       {
         "persona": "es_h3",
-        "text": "¡Wepa! ¿Y arregló la ducha?"
+        "text": "Pues que lo denuncie."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] No. Le pidió prestado un audífono y quedó en devolverlo mañana."
+        "text": "No puede. Desde el viernes el agente es él. Ya cobró nueve visitas."
       }
     ],
     "targets": {
@@ -1255,8 +1287,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/roast"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/call_in"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -1371,39 +1403,35 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Te asusta el reporte de pantalla del domingo? Llegó Reporte Maquillado: convierte nueve horas de videítos en «estudios internacionales»."
+        "text": "El argentino mandó un audio al grupo quejándose de las paredes finas."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, qué elegante."
+        "text": "Se oye clarito: «La de al lado grita como cantante de ópera»."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Era una observación artística."
       },
       {
         "persona": "es_h1",
-        "text": "Tres horas de gatos pasan a «investigación veterinaria»."
-      },
-      {
-        "persona": "es_h2",
-        "text": "¿Y siete horas viendo historias de cierta chica?"
+        "text": "Y atrás se oye una voz haciendo tu imitación: «¡Posta, posta, posta, ahí va!»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Qué chica?"
+        "text": "Es la vecina. Te tiene de memoria desde marzo."
       },
       {
         "persona": "es_h2",
-        "text": "Una hipotética."
+        "text": "Pará, si desde marzo estoy solo."
       },
       {
         "persona": "es_h1",
-        "text": "Eso el aparato lo pone como «seguimiento de fuentes»."
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] La hipotética soy yo. Me sale quién las mira primero, y desde junio sale el mismo."
+        "text": "[pause] ¿Y entonces a quién le dices «ahí va»?"
       },
       {
         "persona": "es_h2",
-        "text": "Reporte Maquillado, mandame dos."
+        "text": "[sighs] Me doy ánimos, loco. Alguien tiene que apoyar el proyecto."
       }
     ],
     "targets": {
@@ -1417,8 +1445,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:screen-time-report/fake_ad"
+      "topic:adult_life",
+      "seed:roommate-sounds-on-record/roast"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -1594,51 +1622,35 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Escoge: te subes a la báscula ahora, o me cuentas tu semana."
+        "text": "Escoge: se te borra el sello de la disco, o te sale estampado en la frente."
       },
       {
         "persona": "es_h2",
-        "text": "La semana. Arranqué la dieta el lunes."
+        "text": "En la frente. Ya me pasó: me dormí encima de la mano."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el martes?"
+        "text": "¿Y quisiste volver a entrar?"
       },
       {
         "persona": "es_h2",
-        "text": "Cumpleaños."
+        "text": "El patovica me miró la frente y dijo que el sello estaba al revés."
       },
       {
         "persona": "es_h1",
-        "text": "¿Miércoles?"
+        "text": "¿Y qué hiciste?"
       },
       {
         "persona": "es_h2",
-        "text": "Las sobras del cumpleaños. No se tira comida."
+        "text": "La vertical en la vereda, con los bolsillos cayéndose."
       },
       {
         "persona": "es_h1",
-        "text": "¿Jueves?"
+        "text": "Diablo. ¿Entraste?"
       },
       {
         "persona": "es_h2",
-        "text": "Una alcapurria que estaba solita."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Y hoy viernes, ¿empiezas otra vez?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "Obvio, hoy sí."
-      },
-      {
-        "persona": "es_h1",
-        "text": "¿A qué hora?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "Después de la tripleta, pa' llegar con fuerzas."
+        "text": "Cargado por el patovica, cabeza abajo, saludando a mi ex."
       }
     ],
     "targets": {
@@ -1652,8 +1664,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:cheat-day-to-cheat-week/would_you_rather"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/would_you_rather"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -1665,7 +1677,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Ranking de momentos duros en la fila de seguridad del aeropuerto. Tres: te quitas los tenis y la media tiene tronera. Dos: sacas la laptop y viene pegado un cantito de bizcocho. Y uno: te dicen que la botella de agua no pasa, y tú, por no perder los chavos, te la bebes entera ahí mismo. [pause] Litro y medio, broder. Y el baño del avión estaba clausurado.",
+    "text": "Confieso: me tomé dos medidas de preentreno pa' impresionar a la rubia de la caminadora. Me hormigueaba hasta el lóbulo, le hablé a mil por hora, le conté mi infancia en once segundos y le propuse matrimonio. Ahí me bajó to' al estómago. Corrí al baño y estaba ocupado. Por ella. Con la misma lata. [pause] Salimos juntos del gimnasio, sin mirarnos. Eso ya es intimidad.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1678,8 +1690,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:airport-security/ranking"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/confession"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",
@@ -1861,47 +1873,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Yo me adelanté: me puse resoluciones en diciembre. ¿Qué prefieres romper primero, la del gimnasio o la del ex?"
+        "text": "Escoge: tus dos citas llegan juntas, o una a las ocho y la otra a las ocho y cuarto."
       },
       {
         "persona": "es_h3",
-        "text": "La del gimnasio. Esa no me escribe."
+        "text": "Juntas. Se conocen, se caen bien y yo me voy comiendo gratis."
       },
       {
         "persona": "es_h1",
-        "text": "La del ex ya la rompiste."
+        "text": "Eso me pasó el viernes."
       },
       {
         "persona": "es_h3",
-        "text": "¿Quién dijo?"
+        "text": "¿Y se cayeron bien?"
       },
       {
         "persona": "es_h1",
-        "text": "Tu estado: «Año nuevo, la misma yo»."
+        "text": "Brutal. A los diez minutos estaban comparando mis mensajes."
       },
       {
         "persona": "es_h3",
-        "text": "Eso es amor propio."
+        "text": "¿Qué les habías escrito?"
       },
       {
         "persona": "es_h1",
-        "text": "Lo subiste a las tres de la mañana, a un solo contacto."
+        "text": "A las dos: «Tú eres diferente»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y la tuya? ¿No era dejar el pan?"
+        "text": "Ay, qué papelón."
       },
       {
         "persona": "es_h1",
-        "text": "La cumplo al pie de la letra."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Tienes migas de pan sobao hasta en la ceja."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Sobao. Es otra categoría."
+        "text": "[pause] Se fueron juntas pa'l motel, felices. La cuenta me la dejaron a mí, con dos flanes."
       }
     ],
     "targets": {
@@ -1911,12 +1915,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-02-01T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:resolutions-already-broken/would_you_rather"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/would_you_rather"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",

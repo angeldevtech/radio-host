@@ -90,31 +90,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "De chamaquito fui a un todo incluido en Rincón. La pulsera no me la quité en to' el año."
+        "text": "Me acuerdo de lamer el sello de un pana pa' pasármelo a la mano y entrar gratis."
       },
       {
         "persona": "es_h2",
-        "text": "¿Para qué, loco? Si ya te habías ido."
+        "text": "Qué asco, boricua. ¿Funcionaba?"
       },
       {
         "persona": "es_h1",
-        "text": "Pa' que la gente supiera que yo era de comida ilimitada."
+        "text": "Salía al revés, pero de noche nadie lee."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y alguien se lo creyó?"
+        "text": "¿Y el pana?"
       },
       {
         "persona": "es_h1",
-        "text": "Todavía me la pongo. Ayer fui a la panadería y levanté la muñeca bien orgulloso."
+        "text": "Sudado, mano salada, sabor a ron y llavero."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y te dieron algo?"
+        "text": "¿Cuántos fines?"
       },
       {
         "persona": "es_h1",
-        "text": "Un señor pensó que me había escapado del hospital y me llevó de vuelta. [pause] Comí gelatina brutal."
+        "text": "Un verano entero. El pana ya me la ofrecía solo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará, eso ya es una relación."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Me escribió ayer. Que abrieron una disco nueva y que él tiene la mano lista."
       }
     ],
     "targets": {
@@ -128,8 +136,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:all-inclusive-buffet/nostalgia"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/nostalgia"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -145,35 +153,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí: vas de pasajera con el que cambia de carril cada cinco segundos, o con el que va a cuarenta por la izquierda."
+        "text": "Elegí: el asiento del auto de tu pareja guarda otra posición, o el parlante se conecta solo a otro celular."
       },
       {
         "persona": "es_h3",
-        "text": "El lento. Con ese me da tiempo de maquillarme, contestar y arrepentirme."
+        "text": "La posición. Con la música sí que no juego."
       },
       {
         "persona": "es_h2",
-        "text": "El otro es pura adrenalina."
+        "text": "¿Y si en la pantalla sale «celular de Yadira»?"
       },
       {
         "persona": "es_h3",
-        "text": "El otro llega a la misma luz que to' el mundo, con mi estómago en el asiento de atrás."
+        "text": "Le conecto el mío encima."
       },
       {
         "persona": "es_h2",
-        "text": "El tuyo no llega nunca. ¿Cómo lo aguantás?"
+        "text": "Ayer me dio un aventón y arrancó solita una lista: «Pa' Yadira, de noche»."
       },
       {
         "persona": "es_h3",
-        "text": "Ya llevo un mes saliendo con él."
+        "text": "[excited] ¿Y qué sonaba?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y cómo va la cosa?"
+        "text": "Baladas de los noventa."
       },
       {
         "persona": "es_h3",
-        "text": "Despacito. Todavía no ha puesto la direccional pa' darme un beso."
+        "text": "Ah, pues tranquila."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Y un audio de él pidiéndole que ponga la tercera, que es «la de ustedes»."
       }
     ],
     "targets": {
@@ -187,8 +199,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:lane-changer-in-traffic/would_you_rather"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/would_you_rather"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -388,39 +400,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Te la digo sin vueltas: la vela es el mejor regalo del amigo secreto. Nadie puede devolverla sin quedar como un monstruo."
+        "text": "Escribe un tal Wiwi, de Cayey: puso tres botellas de la mesa en su tarjeta y quiere reversar el cargo."
       },
       {
         "persona": "es_h1",
-        "text": "La vela es el regalo del que se enteró anoche."
+        "text": "¿Y qué dice el banco?"
       },
       {
         "persona": "es_h2",
-        "text": "Es el regalo que te salva cuando se va la luz."
+        "text": "Que demuestre que no autorizó."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y si no se va?"
+        "text": "¿Tiene prueba?"
       },
       {
         "persona": "es_h2",
-        "text": "Esperás. Tarde o temprano se va."
+        "text": "Tiene un video donde él grita «¡pa' que sepan quién manda aquí!»."
       },
       {
         "persona": "es_h1",
-        "text": "Tú la defiendes porque te sobran. Hay diecisiete en tu locker."
+        "text": "Eso es una firma con coro."
       },
       {
         "persona": "es_h2",
-        "text": "Re colección. Y la de este año es para vos. La elegí con mucho cariño."
+        "text": "Pidió ayuda en el chat del grupo."
       },
       {
         "persona": "es_h1",
-        "text": "Broder, esa caja… esa es la vela que yo te regalé el año pasado."
+        "text": "¿Y?"
       },
       {
         "persona": "es_h2",
-        "text": "Por eso. Ya sé que es tu estilo."
+        "text": "Se salieron todos. Quedan él y el banco."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Wiwi, invita al banco a salir. Es el único que no se fue."
       }
     ],
     "targets": {
@@ -430,12 +446,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-01-10T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:secret-santa-candle/hot_take"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/call_in"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -599,31 +615,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "«¡Señor, lleva cuarenta minutos mirando las papitas!». Si te gritan eso, ¿qué preferís: seguir sufriendo o llamar a Pana Express?"
+        "text": "Si vas a mostrar tu departamento y huele a faso hasta en el timbre, llegó Incienso Inocente."
       },
       {
         "persona": "es_h3",
-        "text": "Pana Express entra corriendo, agarra tres bolsas sin mirar y te saca cargado hasta el carro."
+        "text": "¿Huele a qué?"
       },
       {
         "persona": "es_h2",
-        "text": "Lo probé. Me sacó con pistachos."
+        "text": "A abuelita horneando galletas."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y te gustaron?"
+        "text": "Suena bien."
       },
       {
         "persona": "es_h2",
-        "text": "Odio los pistachos. Pero qué libertad, che. Cero decisiones, cero angustia, kilómetros por delante."
+        "text": "Lo usé. Los visitantes entraron y pidieron galletas."
       },
       {
         "persona": "es_h3",
-        "text": "Mira qué maduro. Te felicito."
+        "text": "¿Tenías?"
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Pegá la vuelta. Había unas de limón y no las estoy superando."
+        "text": "De las especiales, en la mesa."
+      },
+      {
+        "persona": "es_h3",
+        "text": "No me digas que se las comieron."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Los tres. Y el corredor."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y alquilaron?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Llevan dos días adentro mirando el techo y no quieren firmar por no moverse."
       }
     ],
     "targets": {
@@ -637,8 +669,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:gas-station-stop/would_you_rather"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/fake_ad"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -832,39 +864,39 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Estrené Copiloto Criollo, el parlante que te enseña a manejar en la isla. Pongo la señal para doblar…"
+        "text": "Informe inmobiliario: abrieron para visitas un apartamento en Río Piedras y el olor a porro llegó a la avenida."
       },
       {
         "persona": "es_h1",
-        "text": "¡Quítala, broder! Vas a confundir a la gente."
+        "text": "El corredor insiste en que es incienso de lavanda."
       },
       {
         "persona": "es_h2",
-        "text": "Llego a la luz verde y el de adelante no arranca."
+        "text": "Testigos aseguran que el incienso tenía hambre y pidió pizza."
       },
       {
         "persona": "es_h1",
-        "text": "Está saludando a un primo. Eso se respeta."
+        "text": "Ya llegaron cuarenta interesados."
       },
       {
         "persona": "es_h2",
-        "text": "¿Cuánto tarda un saludo?"
+        "text": "¿A ver el apartamento?"
       },
       {
         "persona": "es_h1",
-        "text": "Lo que dure el cuento. Hoy trae divorcio."
+        "text": "A respirar. La fila va por la panadería."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y si le pito?"
+        "text": "Un señor dejó depósito sin mirar la cocina."
       },
       {
         "persona": "es_h1",
-        "text": "Un pitazo es insulto, dos es saludo y tres es que quieres saber del divorcio."
+        "text": "¿Cuál cocina?"
       },
       {
         "persona": "es_h2",
-        "text": "Le toqué tres. [pause] Estoy sentado en su carro, loco, y ya me puse del lado de ella."
+        "text": "No tiene. Pero el señor lleva dos horas friendo huevos ahí igual."
       }
     ],
     "targets": {
@@ -878,8 +910,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:puerto-rico-driving-rules/fake_ad"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/mock_news"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -946,7 +978,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "¿Diez años cantando mal un estribillo y no pensás cambiar? Llega Letra a Medida. No te corregimos a vos: corregimos la canción. Llamamos al artista, le explicamos con calma que está equivocado y, si insiste, le cantamos tu versión por teléfono hasta que dude. El primero aguantó una semana. Anoche llamó llorando, loco: ya no se acuerda cómo iba y pide que se la mandes por audio.",
+    "text": "¿Te salteás los interludios y después no entendés por qué el rapero llora en la pista siete? Probá Resumidor de Skits: un pibe escucha todo y te lo cuenta en tres puteadas. Lo usé con un disco de dos horas. Informe: «Un audio de la abuela, un tiroteo de juguete y seis minutos buscando el micrófono». Ahora escucho solamente el resumen, loco, y es lo mejor del disco.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -960,7 +992,7 @@
     "tags": [
       "format:fake_ad",
       "topic:music_talk",
-      "seed:misheard-lyrics/hot_take"
+      "seed:skipping-album-skits/fake_ad"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -976,39 +1008,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "«¡Que se lo quite él!». Así entró la llamada: una señora y un señor en el supermercado con el mismo conjunto turquesa."
+        "text": "Escoge: pagas tú todo el depósito de la mesa, o le cobras al corillo uno por uno."
       },
       {
         "persona": "es_h2",
-        "text": "Un clásico. ¿Quién llegó primero?"
+        "text": "Pago. Cobrar es perder amigos."
       },
       {
         "persona": "es_h1",
-        "text": "Ella, por las frutas. Él, por los detergentes."
+        "text": "Pagaste en marzo y no has cobrado."
       },
       {
         "persona": "es_h2",
-        "text": "Por antigüedad gana la señora."
+        "text": "Porque soy buena gente."
       },
       {
         "persona": "es_h1",
-        "text": "Él alega que el suyo tiene franja dorada."
+        "text": "Porque la que cumplía era la que te gusta."
       },
       {
         "persona": "es_h2",
-        "text": "Ah, pará. La franja es jerarquía."
+        "text": "Una inversión sentimental."
       },
       {
         "persona": "es_h1",
-        "text": "El gerente, pa' acabar la pelea, les prestó a los dos el uniforme de la tienda."
+        "text": "¿Y cómo va la inversión?"
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Resuelto."
+        "text": "Se fue con el que llevó el bizcocho."
       },
       {
         "persona": "es_h1",
-        "text": "Llevan hora y media empacando compra, discutiendo a quién le queda mejor el chaleco."
+        "text": "[excited] ¿El del bizcocho de supermercado?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "De supermercado, boricua. Y se sacaron la foto sentados en mi mesa."
       }
     ],
     "targets": {
@@ -1022,8 +1058,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:matching-outfits/call_in"
+      "topic:adult_life",
+      "seed:birthday-table-deposit/would_you_rather"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -1272,43 +1308,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Informamos desde la consola: el sistema pide contraseña nueva con mayúscula, número, símbolo y un sentimiento."
+        "text": "Informamos: peritos analizan la cuenta del bar del boricua."
       },
       {
         "persona": "es_h1",
-        "text": "Pon «tristeza»."
+        "text": "Soy inocente."
       },
       {
         "persona": "es_h2",
-        "text": "Muy débil."
+        "text": "Cargo uno: ocho tragos «para el de seguridad»."
       },
       {
         "persona": "es_h1",
-        "text": "«TristezaBrutal99», con signo de exclamación."
+        "text": "Se veía tenso."
       },
       {
         "persona": "es_h2",
-        "text": "«Usted ya usó esa tristeza»."
+        "text": "Cargo dos: taxi para un tipo disfrazado de banana."
       },
       {
         "persona": "es_h1",
-        "text": "Es que la estoy usando desde marzo."
+        "text": "Era el cumpleaños de la banana."
       },
       {
         "persona": "es_h2",
-        "text": "Recomienda algo que no puedas olvidar jamás."
+        "text": "La banana declara que no te conoce."
       },
       {
         "persona": "es_h1",
-        "text": "El nombre de mi ex."
+        "text": "¡Malagradecida!"
       },
       {
         "persona": "es_h2",
-        "text": "«Rechazada. La adivina cualquiera que lo haya oído hablar quince minutos»."
+        "text": "Cargo tres: depósito de alquiler por una cabra."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Hasta la computadora está en el chat del corillo."
+        "text": "[pause] Diablo. ¿Y dónde está la cabra?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "En tu marquesina, comiéndose el recibo."
       }
     ],
     "targets": {
@@ -1322,8 +1362,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:new-password-rules/mock_news"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/mock_news"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -1544,7 +1584,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "«Alerta, alerta». Ese es mi superpoder: se me paran los pelitos diez segundos antes de que me caiga un audio de siete minutos. Diez segundos. ¿Qué hago con eso? ¿Apagar el celular? Me tardo once. ¿Esconderme? El audio me encuentra. Ayer por fin llegué a tiempo y lancé el teléfono a la piscina. Hermoso. Y se me paran los pelitos otra vez: venía otro, por el reloj, y no sale con agua.",
+    "text": "[excited] ¡Alerta de salud desde Trujillo Alto! Un reloj inteligente interrumpió la acción pa' felicitar a su dueño por llegar a cien latidos. La muchacha preguntó si eso era récord. El reloj contestó que sí, pero del mes. El caballero exige soporte técnico. Mientras tanto, ella se puso el reloj, está rompiendo sus propias marcas sola y ya va por ciento sesenta.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1557,8 +1597,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:useless-superpower/hot_take"
+      "topic:adult_life",
+      "seed:bedroom-smart-watch/mock_news"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -1836,23 +1876,13 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Extraño el zumbido del Messenger. Te temblaba toda la pantalla y sabías que alguien te quería, o que estaba re aburrido. Yo ponía de estado versos de canciones tristes para que ella me preguntara qué me pasaba. Tres semanas, cambiando de verso cada noche, con emoticón de lluvia. Por fin una tarde me zumbó la ventana. Era ella. Escribió: «Esa letra está mal».",
+    "text": "Confieso: en un boliche me crucé a un cantante famoso y no tenía papel. Le pedí que me firmara la nalga. Firmó re prolijo, con rúbrica. Llegué a casa y la piba con la que salgo preguntó de quién era ese nombre. Me refregué con una esponja de metal y no salió. Ahora somos tres en la cama, loco, y el autógrafo es el único que a ella la hace suspirar.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "MSN Messenger permitía enviar «nudges» (zumbidos) y mensajes de estado personales.",
-        "category": "product",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/MSN_Messenger"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1860,7 +1890,7 @@
     "tags": [
       "format:riff",
       "topic:pop_culture",
-      "seed:y2k-things/nostalgia"
+      "seed:autograph-on-the-wrong-thing/confession"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
@@ -1898,7 +1928,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Ahí viene, ahí viene, tiki tiki tiki… ¿Salto ya y quedo como un chamaquito, o aguanto? Aguanté. Subió otra vez. Me dio tiempo de saludar a un pana, comprar agua y llamar al banco desde la pista. Tiki tiki tikitikití… Y cuando por fin cayó, yo estaba deletreándole al banco mi segundo apellido. Brinqué solo, tardísimo, en la fila del baño.",
+    "text": "¡Dale, una más! Así me grito cuando suena la canción que me sube diez libras. Confieso que es una balada de despecho. Entra el coro, me acuerdo de la ex, levanto la barra como si fuera el carro del tipo nuevo y la lanzo. Rompí el piso, el espejo y la fe del instructor. Me lo cobraron to'. Y la ex me mandó el video con un corazón: le gustaron los brazos.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1912,7 +1942,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:waiting-for-the-drop/would_you_rather"
+      "seed:gym-playlist-power/confession"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",

@@ -86,35 +86,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Yo me acuerdo del Coyote pintando un túnel en la piedra, y el Correcaminos pasaba pa'l otro lado como si na'."
+        "text": "El argentino vio a su ex en el parque con el nuevo y se puso a hacer lagartijas."
       },
       {
         "persona": "es_h2",
-        "text": "Y el Coyote iba atrás y se estampaba. De pibe me pareció re injusto."
+        "text": "Era mi rutina."
       },
       {
         "persona": "es_h3",
-        "text": "Es que el que pinta la mentira no la puede usar."
+        "text": "Sin camisa, al lado del bebedero de los perros."
       },
       {
         "persona": "es_h2",
-        "text": "Yo probé. Pinté una puerta en la pared de mi pieza con témpera."
+        "text": "Hidratación cerca."
       },
       {
         "persona": "es_h3",
-        "text": "¿Pa' qué?"
+        "text": "Un labrador se te montó en la espalda."
       },
       {
         "persona": "es_h2",
-        "text": "Pa' salir sin pasar por el living."
+        "text": "Sumaba peso."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y pasaste?"
+        "text": "Y se puso romántico."
       },
       {
         "persona": "es_h2",
-        "text": "Yo no. [pause] Pero de madrugada salió por ahí el Correcaminos, me hizo «bip, bip» en la cara y me vació la heladera."
+        "text": "Eso lo editamos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Tu ex lo grabó completo y el nuevo le puso música de Feid."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y quedó bien, por lo menos?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "El perro, brutal. Ya tiene página. Tú sales de colchón."
       }
     ],
     "targets": {
@@ -128,8 +140,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:cartoon-physics/nostalgia"
+      "topic:adult_life",
+      "seed:ex-at-the-dog-park/roast"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -226,31 +238,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "En línea, Edgardo, de Bayamón, que entró gritando. Dice que «All I Want for Christmas Is You» debería estar prohibida hasta el veinte de diciembre."
+        "text": "En línea, Edgardo, de Bayamón: estaba en la cama con la novia, suena su perreo favorito y ella salta: «¡Esa es la canción de mi mamá!»."
       },
       {
         "persona": "es_h3",
-        "text": "Edgardo, ¿tú trabajas en una tienda?"
+        "text": "Uy. ¿Tiene sample?"
       },
       {
         "persona": "es_h2",
-        "text": "En una tienda. Desde octubre."
+        "text": "De una balada vieja, entera, con la voz de la señora."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora to' se entiende. Estudios de esta cabina: un empleado la oye cuatrocientas veces antes del primer lechón."
+        "text": "Y ahí se apagó la bellaquera."
       },
       {
         "persona": "es_h3",
-        "text": "Y a la cuatrocientas una ya le salen las notas altas solitas."
+        "text": "Edgardo, mi vida, cambia la canción."
       },
       {
         "persona": "es_h2",
-        "text": "Edgardo dice que eso es mentira, que él está perfec… [excited] ¡iiiiiii!"
+        "text": "La cambió. La siguiente también samplea a la señora."
       },
       {
         "persona": "es_h1",
-        "text": "Veredicto: Edgardo, ya estás descongelado."
+        "text": "¿Qué carrera tuvo esa mujer?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "Coros en media isla. Y ahora está en la puerta del cuarto haciendo las armonías."
       }
     ],
     "targets": {
@@ -260,12 +276,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2026-12-27T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:mariah-defrosting/hot_take"
+      "seed:sample-surprise/call_in"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -281,31 +297,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Noticia de última hora: dos señores llegan a la misma boda con la misma camisa de palmeras."
+        "text": "¿Te fuiste de la disco con el abrigo de un desconocido y su vida entera en el bolsillo?"
       },
       {
         "persona": "es_h1",
-        "text": "Este reportaje lo auspicia Camisa de Emergencia: un sobrecito de bolsillo que se infla en una camisa nueva en tres segundos."
+        "text": "Llegó Bolsillo Falso: le metemos a tu jacket pruebas de que eres interesante."
       },
       {
         "persona": "es_h3",
-        "text": "Testigos aseguran que uno la activó en plena ceremonia."
+        "text": "¿Como cuáles?"
       },
       {
         "persona": "es_h1",
-        "text": "Se infló brutal. Parecía un salvavidas."
+        "text": "Un boleto a Tokio, un número escrito con labial y la llave de un yate."
       },
       {
         "persona": "es_h3",
-        "text": "El hombre salió flotando dos mesas y aterrizó en el bizcocho."
+        "text": "¿Y la gente se lo cree?"
       },
       {
         "persona": "es_h1",
-        "text": "Resultado: ya nadie habla de las palmeras."
+        "text": "El premium trae un anillo, pa' que crean que dejaste una boda a mitad."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] El novio, que era el de la otra camisa, pide que le devuelvan el bizcocho."
+        "text": "Lo probé. El muchacho revisó mi chaqueta y me buscó por las redes."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y cayó?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Cayó su esposa. El anillo era de él, mi vida. Revisen sus proveedores."
       }
     ],
     "targets": {
@@ -319,8 +343,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:matching-outfits/mock_news"
+      "topic:adult_life",
+      "seed:coat-check-wrong-pocket/fake_ad"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -607,27 +631,47 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Qué prefieres: un finde entero en modo avión o un finde con el celular al uno por ciento?"
+        "text": "Escoge: el mensaje pa' tu ex te lo redacta la inteligencia artificial, o tu pana borracho."
       },
       {
         "persona": "es_h2",
-        "text": "Modo avión, posta. Ya lo hice: me puse la almohadita en el cuello, apagué la luz y le pedí maní a todos."
+        "text": "El borracho. Por lo menos se acuerda de ella."
       },
       {
         "persona": "es_h1",
-        "text": "Broder, el modo avión es un botón del teléfono."
+        "text": "Yo probé la máquina. Le pedí sonar maduro."
       },
       {
         "persona": "es_h2",
-        "text": "Ah. Con razón el vecino no me quería traer la mantita."
+        "text": "¿Y qué te escribió?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el cinturón que le pusiste al sofá?"
+        "text": "«Entiendo tu dolor. Aquí tienes cinco pasos para sanar»."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Esperá que aterrice y te contesto."
+        "text": "Re frío."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Lo mandé así, con los numeritos."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y contestó?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Su inteligencia artificial. Dice que ella está ocupada, pero que la mía le parece interesante."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Che, ¿las máquinas están saliendo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Desde el martes. Y a nosotros nos tienen bloqueados."
       }
     ],
     "targets": {
@@ -642,7 +686,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:airplane-mode-weekend/would_you_rather"
+      "seed:ai-chatbot-life-advice/would_you_rather"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -658,35 +702,35 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Última hora desde la barbería: un pibe pidió «las puntitas nomás» y salió sin una ceja."
+        "text": "Alerta en un gimnasio de Santurce: desaparece una toalla en el vestuario de hombres."
       },
       {
         "persona": "es_h3",
-        "text": "El barbero declaró que la ceja estaba en el camino."
+        "text": "El dueño la busca en pelotas, banco por banco."
       },
       {
         "persona": "es_h2",
-        "text": "El afectado pidió que por lo menos le dejaran el flequillo."
+        "text": "Testigos aseguran que preguntó «¿esta es la tuya?» señalando cosas que no eran toallas."
       },
       {
         "persona": "es_h3",
-        "text": "Y se lo dejó. En una bolsita."
+        "text": "La administración pide calma y que alguien le preste una media."
       },
       {
         "persona": "es_h2",
-        "text": "Re atento."
+        "text": "El sospechoso, un pibe argentino, alega que se secó de buena fe."
       },
       {
         "persona": "es_h3",
-        "text": "El joven pagó, dio propina y dijo «quedó perfecto»."
+        "text": "Alega que la toalla olía a coco y pensó que era un regalo."
       },
       {
         "persona": "es_h2",
-        "text": "Como hacemos todos."
+        "text": "El afectado exige disculpas."
       },
       {
         "persona": "es_h3",
-        "text": "Y sacó turno pa'l jueves, a ver qué más le sobra."
+        "text": "Y la fila de mironas en la puerta exige que no aparezca na'."
       }
     ],
     "targets": {
@@ -700,8 +744,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:just-a-little-off-the-top/mock_news"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/mock_news"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -713,7 +757,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¡Atención, corillo! Si llevas ocho minutos con los brazos arriba esperando el drop, existe Brazo Suplente: dos brazos inflables que se quedan celebrando mientras tú resuelves. Yo los usé el sábado. Me fui, comí un pincho, pagué la luz, bañé al perro, volví y la canción seguía subiendo. Los brazos ya van por la estratosfera. Si alguien los ve, díganles que cayó.",
+    "text": "Atención, corillo: denuncian a un boricua por usar Auto-Tune en la cama. La víctima asegura que iba to' bien hasta que oyó un «ay, mami» afinado en si bemol y con eco. Peritos revisaron el colchón y hallaron un micrófono pegado con cinta. El acusado, que soy yo, alega que a capela desafina. Esta noche sale el remix. Dura cuatro minutos, o sea, tres más que el original.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -727,7 +771,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:waiting-for-the-drop/fake_ad"
+      "seed:auto-tune-debate/mock_news"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -1041,43 +1085,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Tenemos a Tatiana, de Arecibo, al dos por ciento. Habla rápido."
+        "text": "Veredicto: la app de citas a un kilómetro del trabajo es la forma más eficiente de amar."
       },
       {
         "persona": "es_h2",
-        "text": "Dice que el único con el cable correcto es un señor en la fila."
+        "text": "Hasta que te aparece el de recursos humanos."
       },
       {
         "persona": "es_h1",
-        "text": "Que se lo pida."
+        "text": "Con foto en la playa. Muy profesional."
       },
       {
         "persona": "es_h2",
-        "text": "Se lo presta si ella escucha la historia del cable."
+        "text": "¿Y le diste que sí?"
       },
       {
         "persona": "es_h1",
-        "text": "Uno por ciento, Tatiana."
+        "text": "Pa' tener buen expediente."
       },
       {
         "persona": "es_h2",
-        "text": "El cable es del dos mil doce, vivió en tres casas y tuvo un adaptador."
+        "text": "¿Y a la contadora, a doscientos metros, que busca algo casual?"
       },
       {
         "persona": "es_h1",
-        "text": "¡Cuelga y corre!"
+        "text": "Ahí estaba mi aumento."
       },
       {
         "persona": "es_h2",
-        "text": "Se cayó la llamada. Pará, entra otra."
+        "text": "Boricua, la que te firma las vacaciones puso «sin dramas»."
       },
       {
         "persona": "es_h1",
-        "text": "¿Tatiana?"
-      },
-      {
-        "persona": "es_h2",
-        "text": "[pause] El señor. Desde el celular de ella, ya cargadito, y quiere seguir con lo del adaptador."
+        "text": "[pause] Hicimos match. Ahora, pa' pedir un viernes libre, tengo que quedarme a dormir el jueves."
       }
     ],
     "targets": {
@@ -1091,8 +1131,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:phone-at-two-percent/call_in"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/hot_take"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -1286,39 +1326,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Confesión de Wilmer, de Ponce: pa' pedirle perdón a la novia, le llegó derrapando como en «Rápidos y Furiosos»."
+        "text": "Confiesa Wilmer, de Ponce: le hizo a su ex una oferta que no podía rechazar, con voz de «El padrino»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y ella, impresionada?"
+        "text": "¿Qué le ofreció el caballero?"
       },
       {
         "persona": "es_h1",
-        "text": "Muchísimo, el guardia del estacionamiento."
+        "text": "Volver con él, o dejarla sin la clave del gimnasio."
       },
       {
         "persona": "es_h3",
-        "text": "Wilmer, ¿qué carro tú guías?"
+        "text": "Qué capo. ¿Y la voz?"
       },
       {
         "persona": "es_h1",
-        "text": "Un Yaris."
+        "text": "Con algodones en los cachetes y to'."
       },
       {
         "persona": "es_h3",
-        "text": "Con el aire prendido."
+        "text": "¿Y ella tembló?"
       },
       {
         "persona": "es_h1",
-        "text": "Y en bajada."
+        "text": "Contraoferta: que le devuelva los dos mil que le prestó, o manda a su hermano."
       },
       {
         "persona": "es_h3",
-        "text": "¿Cuánto le duró el derrape?"
+        "text": "¿Es peligroso el hermano?"
       },
       {
         "persona": "es_h1",
-        "text": "Once minutos. A ella le dio tiempo de comprarse un mantecado y volver a estar molesta."
+        "text": "[pause] Es dentista. Wilmer ya está pagando en cuotas, con los algodones puestos."
       }
     ],
     "targets": {
@@ -1333,7 +1373,7 @@
     "tags": [
       "format:call_in",
       "topic:cinema_tv",
-      "seed:fast-and-furious-family/confession"
+      "seed:godfather-offer/call_in"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -1349,31 +1389,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Confieso: me sé de memoria el wifi de catorce casas."
+        "text": "Confieso: publiqué mi monoambiente como penthouse y cobré la visita."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cómo que catorce?"
+        "text": "¿Con qué fotos?"
       },
       {
         "persona": "es_h2",
-        "text": "Tías, primos, un dentista. Armé una ruta: los jueves almuerzo donde la señal es buena."
+        "text": "Las de un videoclip. Con jacuzzi y dos modelos."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuál es la mejor?"
+        "text": "¿Y quién fue a verlo?"
       },
       {
         "persona": "es_h2",
-        "text": "La de doña Nilda. Cuarenta caracteres, una joya."
+        "text": "Una pareja. Les dije que el jacuzzi estaba en mantenimiento."
       },
       {
         "persona": "es_h1",
-        "text": "¿Quién es doña Nilda?"
+        "text": "¿Y las modelos?"
       },
       {
         "persona": "es_h2",
-        "text": "Ni idea, loco. Pero los domingos ya me guarda plato."
+        "text": "También."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Broder, eso es un fraude brutal."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Lo peor es que lo quisieron igual y se mudaron."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Y tú dónde vives?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] En la bañera. Pagan puntual y me dejan los restos de la comida."
       }
     ],
     "targets": {
@@ -1387,8 +1443,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:relatives-wifi-password/confession"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/confession"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -1554,7 +1610,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "De chamaquito, pa' ir a Orlando, en casa metían pernil en aluminio en el bulto. To' el avión olía a Navidad y yo me tapaba la cara. Ayer pagué diecinueve pesos por un sándwich frío en el aeropuerto. Lo miré, lo envolví en aluminio, lo metí en el bulto y me paseé por la fila oliéndolo. No huele a na'. Estoy reclamando reembolso por falta de infancia.",
+    "text": "Informamos desde Plaza Las Américas: empleado de tienda de gorras cobra su quincena en gorras. El joven alega que el descuento era demasiado bueno. Su casero declara que no acepta viseras. La novia asegura que ya van dos veces que él se deja una puesta en plena intimidad, con la etiqueta, pa' devolverla. [pause] Gerencia confirma que no admite el cambio. Está sudada.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1567,8 +1623,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:airport-food-prices/nostalgia"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/mock_news"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",

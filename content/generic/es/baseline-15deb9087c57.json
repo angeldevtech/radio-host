@@ -257,15 +257,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Tu pana repite la misma camisa toda la semana? Como en Mean Girls: los miércoles, rosado. Llegó Miércoles Rosa, una camisa rosada que te llega a la casa cada semana."
+        "text": "¿Quieres salir del motel sin que te vea nadie, como agente secreto?"
       },
       {
         "persona": "es_h1",
-        "text": "Yo me suscribí. Ahora tengo una sola camisa, rosada, y me la pongo de lunes a lunes."
+        "text": "Presentamos Gafas Cero Cero Chisme: detectan a tu titi a tres cuadras."
       },
       {
         "persona": "es_h3",
-        "text": "Miércoles Rosa. No cambia a tu pana, pero por lo menos ahora combina con algo."
+        "text": "Y el reloj lanza una cortina de humo."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Lo estrené el viernes. Me envolvió completo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Te escapaste?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Sonó la alarma de fuego y salió to'l motel en toalla."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Incluida tu prima."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Con su profesor de salsa."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Gafas Cero Cero Chisme: no te esconden, pero ahora tienes con qué negociar."
       }
     ],
     "targets": {
@@ -280,7 +304,7 @@
     "tags": [
       "format:fake_ad",
       "topic:cinema_tv",
-      "seed:mean-girls-rules/roast"
+      "seed:bond-gadgets/fake_ad"
     ],
     "created_at": "2026-12-03T03:25:54Z",
     "created_by": "routine:station-baseline",

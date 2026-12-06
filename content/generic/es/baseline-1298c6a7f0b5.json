@@ -86,27 +86,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Confieso mi superpoder inútil: sé qué canción viene cuando ya empezó."
+        "text": "Cuenta lo del jueves, que reservaste dos citas en la misma pizzería."
       },
       {
         "persona": "es_h2",
-        "text": "El mío es peor. Encuentro cualquier cosa perdida, pero justo después de comprar la nueva."
+        "text": "Fue un error de calendario."
       },
       {
         "persona": "es_h3",
-        "text": "Eso te pasó una vez."
+        "text": "Les dijiste lo mismo a las dos: «Pedí lo que quieras, bombón»."
       },
       {
         "persona": "es_h2",
-        "text": "Lo anoté. Cien por ciento de efectividad. Tengo nueve controles remotos."
+        "text": "Soy coherente."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y las llaves de tu casa?"
+        "text": "Y pediste una pizza mitad y mitad, pa' llevarla de mesa en mesa."
       },
       {
         "persona": "es_h2",
-        "text": "Aparecieron ayer. [pause] Diez minutos después de que se fue el cerrajero."
+        "text": "Optimización."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Se te cayó la mitad de ella en la falda de la otra."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y a vos quién te contó todo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Yo era la mesera. Y me debes la propina de dos mesas y el quitamanchas."
       }
     ],
     "targets": {
@@ -120,8 +132,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:useless-superpower/confession"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/roast"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -480,7 +492,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "[excited] Si pusiste «busco mi cómplice» en tu perfil, ya va en camino Cómplice a Domicilio. Nahomi, de Isabela, pidió el suyo. El pibe se lo tomó re en serio: llegó con guantes, linterna y un mapa de la casa. Ahora vigila la puerta mientras ella come helado a escondidas de la dieta. Cobra por turno y, si lo interrogan, asegura que estaban haciendo yoga.",
+    "text": "¿Mañana te hacés famoso y tu historial te manda en cana? Probá Historial Decente: cambia «videos porno a las tres» por «tutoriales de cerámica». «Cómo saber si le gusto» pasa a «recetas de budín». Lo usé antes de una entrevista, loco, y quedé impecable. Tanto que un canal me invitó a hacer cerámica en vivo. Dos horas con el barro girando. Lo que me salió lo tuvieron que pixelar.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -494,7 +506,7 @@
     "tags": [
       "format:fake_ad",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/call_in"
+      "seed:browser-history-fame/fake_ad"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -642,27 +654,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Amigo secreto, elegí: una vela con olor a oficina, o una con olor a tu jefe."
+        "text": "Elegí: se te raja la calza grabando una sentadilla, o bailando delante de tu ex."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y a qué huele un jefe?"
+        "text": "¿Con ropa interior o sin?"
       },
       {
         "persona": "es_h2",
-        "text": "A café recalentado y a «tenemos reunión»."
+        "text": "Sin. Era día de lavado."
       },
       {
         "persona": "es_h3",
-        "text": "La de oficina. Por lo menos esa no pide informes."
+        "text": "El gimnasio. Por lo menos ahí no hay historia previa."
       },
       {
         "persona": "es_h2",
-        "text": "Yo la del jefe. La prendés cuando querés que la visita se vaya."
+        "text": "Hay historia nueva: doce testigos y un espejo."
       },
       {
         "persona": "es_h3",
-        "text": "Pues funciona. El domingo me la prendiste y a los cinco minutos yo estaba pidiendo vacaciones."
+        "text": "Pues que miren. Una invierte en glúteos pa' algo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y el video lo borrás?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Lo subo con filtro y musiquita."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y si tu ex le da like?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Lo bloqueo. Que pague la membresía como to' el mundo."
       }
     ],
     "targets": {
@@ -672,12 +700,12 @@
     "facts": [],
     "confidence": "high",
     "status": "draft",
-    "expires_at": "2027-01-10T00:00:00Z",
+    "expires_at": null,
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:secret-santa-candle/would_you_rather"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/would_you_rather"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1109,7 +1137,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Escuela de Pitazo Boricua. Porque la señal de doblar es opcional, pero el pitazo es un idioma. Uno corto: «dímelo». Dos cortitos: «te vi, prima». Uno largo: «la luz lleva verde desde ayer». El profesor es don Wilfredo, que lleva dieciséis años en el mismo tapón de la veintidós y practica con alumnos reales. Pregunta por él. No se ha movido.",
+    "text": "Reservaste cita doble y la otra pareja llegó peleando por un emoji. Tranquilo: llegó Plato Mediador, la fuente de mariscos con un botón. Si alguien dice «¿quién es esa?», suelta humo de camarón y música de violín. Yo la estrené. Se reconciliaron ellos, de lo más lindo, y terminaron la noche juntitos. La que me botó fue la mía. Dice que olía a langostino hasta en la ropa interior.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1122,8 +1150,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:puerto-rico-driving-rules/hot_take"
+      "topic:adult_life",
+      "seed:double-date-breakup/fake_ad"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1139,61 +1167,46 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Ranking del peor inglés de la marquesina. Tercero, «Wannabe»: to' el mundo grita «zigazig-ah» como si supiera qué es."
+        "text": "Karaoke con tu suegra: ¿la ópera de «Bohemian Rhapsody» o «Despacito» completo?"
       },
       {
         "persona": "es_h1",
-        "text": "Nadie sabe. Segundo, «Umbrella», que en casa creíamos que Rihanna llamaba a una tal Ella."
+        "text": "La ópera. Yo tengo falsete."
       },
       {
         "persona": "es_h3",
-        "text": "«Ella, ella». Tu tía contestaba desde la cocina."
+        "text": "Tienes un grito de gato encerrado."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y el primero?"
+        "text": "«Despacito», entonces."
       },
       {
         "persona": "es_h3",
-        "text": "Tú cantando «Hotel California» como «Hotel Cataño»."
+        "text": "Cántale delante la parte de desnudar a besos."
       },
       {
         "persona": "es_h1",
-        "text": "Así lo dice la canción. Tanto que el mes pasado llamé a reservar."
+        "text": "Bueno, mirando pa' la pared."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y existe?"
+        "text": "Ella estaba recostada en esa pared, haciéndote el coro."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Existe un señor en Cataño que ya me dio tarifa de fin de semana."
+        "text": "Ay, no. ¿Y mi novia?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Pidió que la repitieran sin mamá. Tu suegra pidió una tercera, sin hija."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "«Wannabe», de las Spice Girls, incluye en la letra la palabra «zigazig-ah».",
-        "category": "release",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Wannabe"
-        ],
-        "checked_at": "2026-12-03"
-      },
-      {
-        "claim": "«Umbrella», de Rihanna, tiene como gancho la repetición «ella, ella».",
-        "category": "recording",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Umbrella_(song)"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1201,7 +1214,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:misheard-lyrics/ranking"
+      "seed:karaoke-friendship-enders/would_you_rather"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1505,7 +1518,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Probé Clave Imposible: te genera una contraseña de cuarenta caracteres que nadie adivina. Verdad. Ni yo. Desde ayer el banco no me conoce, el wifi me pide dos identificaciones y mi propio celular me ofreció llamar a la policía. La nevera inteligente se trancó. Estoy en el balcón comiendo galletas de emergencia, y el vecino, que oyó los intentos, ya me va ganando.",
+    "text": "Ranking de calambres en pleno bellaqueo. Tercero, el del dedo gordo, que uno disimula y parece que está gozando. Segundo, el de la nalga: ahí se acabó la coreografía. Y primero, el calambre en la lengua. [pause] Intenté explicarle lo que me pasaba y sonaba como un señor pidiendo un taco con anestesia. Ella pensó que era un acento y le encantó.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1518,8 +1531,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:new-password-rules/fake_ad"
+      "topic:adult_life",
+      "seed:finish-line-cramp/ranking"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1641,7 +1654,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Confieso: le copio los outfits al boricua. De ahí salió mi marca, Gemelo Sin Querer, que te avisa qué se puso tu pana. El viernes llegué con su misma gorra, su misma cadena y su misma cara de sorpresa. Quise cobrarle derechos de coincidencia. El tipo ya me estaba esperando con mi buzo puesto, mis auris colgando y un acento argentino que, posta, le sale mejor que a mí.",
+    "text": "Laburá en la tienda que amás con Sueldo Circular: cobrás, comprás con descuento de empleado y devolvés toda la plata antes de salir. Primer mes estrené tres camperas y debo el alquiler. Segundo mes me ascendieron a cliente. El plan premium te deja dormir en el probador. Anoche la gerente me encontró ahí en calzoncillos, con las tres camperas puestas, y me cobró la estadía. Con descuento.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1654,8 +1667,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:matching-outfits/confession"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/fake_ad"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1799,7 +1812,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Mi postura: el único invitado famoso que sirve pa' una cena familiar es uno de la NBA. No pa' la foto. Pa' bajar el caldero grande que está arriba del gabinete desde el dos mil doce. Lo reciben, lo miden, le dan un beso, y a la media hora está cambiando bombillas, limpiando el abanico de techo y colgando cortinas. Se fue sin comer, con una lista pa'l sábado.",
+    "text": "Pa' mí, el portero que te conoce del trabajo debería dejarte entrar gratis y con trago. Es compañerismo. El mío me vio en chancletas, me reconoció del banco y me soltó: «Caballero, con esas fachas no se aprueba na'». Mi propia frase, broder, la de cuando él pidió el préstamo. Me hizo esperar tres horas. Le ofrecí mejorar los intereses y me dejó entrar con una sola chancleta.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1812,8 +1825,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:famous-guest-at-family-dinner/hot_take"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/hot_take"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
