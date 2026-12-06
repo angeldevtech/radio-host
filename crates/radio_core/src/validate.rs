@@ -897,7 +897,7 @@ fn validate_tag_corrections(batches: &[Source<Vec<TagCorrection>>], output: &mut
             for (tag, values) in &correction.set {
                 let valid = match tag.as_str() {
                     "ARTIST" => !values.is_empty(),
-                    "ALBUM" | "ALBUMARTIST" | "VERSION" => values.len() == 1,
+                    "TITLE" | "ALBUM" | "ALBUMARTIST" | "VERSION" => values.len() == 1,
                     "DATE" | "YEAR" => matches!(values.as_slice(), [year] if
                         year.len() == 4 && year.bytes().all(|c| c.is_ascii_digit())
                             && !year.starts_with('0')),
