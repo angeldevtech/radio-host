@@ -1,5 +1,6 @@
 {
   "track": {
+    "key": "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043",
     "artists": [
       "Bob Marley",
       "The Wailers"
@@ -7,7 +8,7 @@
     "title": "Is This Love",
     "album": "Kaya",
     "year": null,
-    "key": "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+    "recording_mbid": null
   },
   "segments": [
     {
@@ -312,6 +313,316 @@
       "tags": [],
       "created_at": "2026-12-06T05:22:44Z",
       "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94Y7NNVTY7GZC3ADKGY13MW",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Bob Marley and the Wailers, «Is This Love». Del disco Kaya, del setenta y ocho."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Una canción que pregunta si esto es amor. Yo contesto por experiencia."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Y qué es?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "Casi siempre hambre. [pause] O barra libre."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94W8M1MFFDDHHEAECAXE5J7",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T05:46:38.1383023Z",
+      "created_by": "writer:song-dialogues-b20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94Y7NNVN48E4NNS1G5N40C2",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "El video lo filmaron en el Keskidee Youth Centre, en Londres."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Bob cantando de amor en esa ciudad. Con ese clima el amor es pura calefacción."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Y uno se enamora de cualquiera que tenga una manta."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ahí sí que ni pregunto el nombre."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94W8M1MDK2HHW2NJHN5RES8",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T05:46:38.1383023Z",
+      "created_by": "writer:song-dialogues-b20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94Y7NNVKNBKP8B54W4AVVGA",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "El video oficial trae a Naomi Campbell de niña."
+        },
+        {
+          "persona": "es_h1",
+          "text": "De niña. Yo a esa edad aparecí en el video de la boda de un primo, de espaldas."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo hice de árbol en la obra de la escuela. Sin diálogo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y qué tal el árbol?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Me tiraron una zapatilla."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94WVXNRAW6BDYY2SWNKKFB2",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T05:46:38.1383023Z",
+      "created_by": "writer:song-dialogues-b20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94Y7NNV39WVSCFJFZKPV4ZW",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Bob Marley and the Wailers, \"Is This Love.\" The video was shot at the Keskidee Youth Centre in London."
+        },
+        {
+          "persona": "en_h3",
+          "text": "A youth centre. Mine had a table tennis table and one bat."
+        },
+        {
+          "persona": "en_h1",
+          "text": "One bat?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "We took turns. Fourteen years old, learning about sharing and loss."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94W8M1M40ATDYRSGRY9XC3E",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T05:46:38.1383023Z",
+      "created_by": "writer:song-dialogues-b20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94Y7NNVH77R1NX5V1600BZ2",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "\"Is This Love\" is on Kaya. Nineteen seventy-eight."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Great album. Soft and warm. Makes you forget why you had plans."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Is that the music or the album's name?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "[pause] I'm going to say the music."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94W8M1MWPX6ZWTGXVJ8WNZ8",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-06T05:46:38.1383023Z",
+      "created_by": "writer:song-dialogues-b20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94Y7NNVBEYVXNBM26EB0HVQ",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "The official video has Naomi Campbell in it. As a child."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Naomi? Whoa."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Kid had a Bob Marley video before she had a library card."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I'm well past that age and my library card has expired."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94WVXNRC57SVFK4Z2C30B99",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T05:46:38.1383023Z",
+      "created_by": "writer:song-dialogues-b20",
       "supersedes": null
     }
   ]
