@@ -1,0 +1,319 @@
+{
+  "track": {
+    "artists": [
+      "Kendrick Lamar"
+    ],
+    "title": "Not Like Us",
+    "album": "Not Like Us",
+    "year": 2024,
+    "key": "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+  },
+  "segments": [
+    {
+      "id": "seg_01M94CZ41GZ9JTVCFKVXCJAWS3",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Kendrick, «Not Like Us». El problema con hacer una tiraera pegajosa es que al otro se la cantan hasta los que no saben de qué fue el pleito.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GKQW7D6S6A7SHEMP9",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Not Like Us». A mí me preocupa lo rápido que pasé de «yo no me meto en eso» a cantarla con una seguridad que tú no sabes.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GP8RBTM450AGSTWVP",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si te perdiste en el ida y vuelta con Drake, «Not Like Us» salió de single en mayo del veinticuatro. Poné esa. Vas a entender por qué se escuchó hasta afuera.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Kendrick Lamar released Not Like Us as a single on May 4, 2024 during his rap feud with Drake.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/not-like-us-single/1744776162",
+            "https://live.grammy.com/news/kendrick-lamar-not-like-us-wins-record-of-the-year-2025-grammys/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41G9YVQMKZWTD82MAVD",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Kendrick se llevó el Grammy a grabación del año con «Not Like Us». Tú empiezas con un pleito de rap y terminas buscando dónde poner el trofeo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Not Like Us won Record of the Year at the 2025 Grammys.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/songs/not-like-us/",
+            "https://live.grammy.com/news/kendrick-lamar-not-like-us-wins-record-of-the-year-2025-grammys/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GVH90Z000NE8S0R8D",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Ese beat de «Not Like Us» se lo mandó Mustard. Yo oigo esas cuerdas y entiendo por qué hasta la gente que vino a mirar terminó cantando.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Mustard produced the beat of Not Like Us, which was one of the beats he had sent Kendrick Lamar.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.musicradar.com/artists/years-from-now-kids-are-going-to-be-like-damn-remember-when-kendrick-and-drake-battled-the-story-of-kendrick-lamars-ferocious-chart-smashing-diss-track-not-like-us",
+            "https://live.grammy.com/news/kendrick-lamar-not-like-us-wins-record-of-the-year-2025-grammys/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GZHBDDC1MW7J5PKHK",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Kendrick Lamar, «Not Like Us». Cold thing about a catchy diss is you can't even run errands. Somebody at the checkout knows the hook.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GBXE4K3FYBQM542E6",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "«Not Like Us». Whole room got real good at taking sides the second the drums came on.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GV0CRRAAE3RSD0DG3",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Kendrick put «Not Like Us» out in the middle of the Drake feud, May twenty twenty-four. You could tell yourself you'd catch up in the morning. As if anyone was going to let you sleep.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Kendrick Lamar released Not Like Us as a single on May 4, 2024 during his rap feud with Drake.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/not-like-us-single/1744776162",
+            "https://live.grammy.com/news/kendrick-lamar-not-like-us-wins-record-of-the-year-2025-grammys/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GT184D9EQJJZ0B110",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Not Like Us» took Record of the Year at the twenty twenty-five Grammys. Man, imagine your rap beef needing a space cleared on the mantel.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Not Like Us won Record of the Year at the 2025 Grammys.",
+          "category": "award",
+          "volatile": true,
+          "sources": [
+            "https://www.grammy.com/songs/not-like-us/",
+            "https://live.grammy.com/news/kendrick-lamar-not-like-us-wins-record-of-the-year-2025-grammys/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CZ41GQ565BKCJRA5YFYQX",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Mustard sent Kendrick the beat for «Not Like Us». That little run of strings does work. You could hear it in the next car and know exactly what time it was.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:ca470f4fc0dec7a1ad8fab61f74c273268a26e7f96e4e9182375d18d20a675e5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Mustard produced the beat of Not Like Us, which was one of the beats he had sent Kendrick Lamar.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.musicradar.com/artists/years-from-now-kids-are-going-to-be-like-damn-remember-when-kendrick-and-drake-battled-the-story-of-kendrick-lamars-ferocious-chart-smashing-diss-track-not-like-us",
+            "https://live.grammy.com/news/kendrick-lamar-not-like-us-wins-record-of-the-year-2025-grammys/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:44:52Z",
+      "created_by": "writer:songs-batch-19",
+      "supersedes": null
+    }
+  ]
+}
