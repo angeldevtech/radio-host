@@ -15,7 +15,7 @@
       "station": "es",
       "persona": "es_h1",
       "lang": "es-419",
-      "text": "Yankee, «Somos de Calle». Oye esa voz. El que habla de dónde viene así de serio ya se cansó de que se lo pregunten.",
+      "text": "Yankee, «Somos de Calle». Oye cómo entra. Al que te cuente de tu propia cuadra, déjale que acabe y después ponle esto.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -124,6 +124,30 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C2HMR0EHZP51PN5XKWPPT",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Somos de Calle». Me gusta cómo Yankee dice de dónde viene. Así quisiera yo oír a alguien cuando le preguntan de qué lado está en una discusión.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:29:15Z",
       "created_by": "writer:songs-batch-17",
       "supersedes": null
     },
@@ -242,6 +266,30 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C2HMRR8CGKMJX1W62X248",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Daddy Yankee, «Somos de Calle». I'd let him finish this story before asking him where he's from.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:29:15Z",
       "created_by": "writer:songs-batch-17",
       "supersedes": null
     }

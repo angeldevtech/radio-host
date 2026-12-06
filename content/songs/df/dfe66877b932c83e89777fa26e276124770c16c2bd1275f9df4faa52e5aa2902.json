@@ -16,7 +16,7 @@
       "station": "es",
       "persona": "es_h3",
       "lang": "es-419",
-      "text": "Yankee con Randy, «Salgo Pa' la Calle». ¿La excusa de hoy? Que estaba lista desde antes que pusieran el tema.",
+      "text": "Yankee con Randy, «Salgo Pa' la Calle». Si preguntan, yo tenía otros planes hasta que Randy abrió la boca.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -125,6 +125,30 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C2HMR3PVQHEF54T67X1G2",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Salgo Pa' la Calle». Con Randy invitando así, te olvidás hasta de qué excusa habías inventado para quedarte.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:29:15Z",
       "created_by": "writer:songs-batch-17",
       "supersedes": null
     },
@@ -243,6 +267,30 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C2HMRE7953DSTTPVQR2A5",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Daddy Yankee and Randy. «Salgo Pa' la Calle». If you're already on the way out, check your pockets. That hook ain't carrying your money.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:29:15Z",
       "created_by": "writer:songs-batch-17",
       "supersedes": null
     }
