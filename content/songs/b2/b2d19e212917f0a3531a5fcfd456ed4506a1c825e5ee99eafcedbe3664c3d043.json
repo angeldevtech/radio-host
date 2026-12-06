@@ -1,0 +1,318 @@
+{
+  "track": {
+    "artists": [
+      "Bob Marley",
+      "The Wailers"
+    ],
+    "title": "Is This Love",
+    "album": "Kaya",
+    "year": null,
+    "key": "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+  },
+  "segments": [
+    {
+      "id": "seg_01M94W8M1MPV9SNYYN2G43EHAK",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Bob Marley, «Is This Love». Si me vas a decir que me amas, dímelo con esa calma. Me asusta más cuando mandas cuatro signos de pregunta.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1MCV30G9C46S78HFZ3",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "«Is This Love». Bob te pregunta de lo más tranquilo. Yo quiero aprender eso, porque a mí se me sale el «¿y entonces?» al segundo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1MFFDDHHEAECAXE5J7",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "¿Querés dejar que siga esa calma? «Is This Love» está en «Kaya», el disco del setenta y ocho. Ponelo entero. A mí con un tema me queda corta la tregua.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Is This Love is on Bob Marley and the Wailers' 1978 album Kaya.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=69RdQFDuYPI",
+            "https://www.bobmarley.com/history/"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1MDK2HHW2NJHN5RES8",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "El video de «Is This Love» lo hicieron en un centro juvenil de Londres. Me gusta que Bob llega ahí y hace que el sitio se sienta como casa ajena en que sí te dan comida.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official video was filmed at London's Keskidee Youth Centre.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=69RdQFDuYPI",
+            "https://artsandculture.google.com/asset/bob-marley-is-this-love-official-music-video/WAESl7AT3AuYGw?hl=en"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94WVXNRAW6BDYY2SWNKKFB2",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Busca el video de «Is This Love». Sale Naomi Campbell de chamaquita. Imagínate que te pidan una foto de cuando eras chiquito y tú puedes mandar un video de Bob Marley.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official Is This Love video includes a childhood appearance by Naomi Campbell.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://artsandculture.google.com/asset/bob-marley-is-this-love-official-music-video/WAESl7AT3AuYGw?hl=en"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:22:44Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1MJSW5562B8WQ164AQ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Bob Marley and the Wailers, «Is This Love». See if you can hold that question for three minutes without checking their typing bubble.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1MNMJZE1VGXRHG134D",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Is This Love». I love how long he lets the question hang. I'd have ruined it by saying never mind before the first chorus.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1MWPX6ZWTGXVJ8WNZ8",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "You can keep that feeling a little longer. «Is This Love» is on «Kaya», seventy-eight. Let the rest of the record help you sit still.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Is This Love is on Bob Marley and the Wailers' 1978 album Kaya.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=69RdQFDuYPI",
+            "https://www.bobmarley.com/history/"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W8M1M40ATDYRSGRY9XC3E",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "They shot «Is This Love» at a youth centre in London. That's what I like about the video. You feel like someone would pull up a chair for you.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official video was filmed at London's Keskidee Youth Centre.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=69RdQFDuYPI",
+            "https://artsandculture.google.com/asset/bob-marley-is-this-love-official-music-video/WAESl7AT3AuYGw?hl=en"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94WVXNRC57SVFK4Z2C30B99",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Naomi Campbell turns up as a child in the «Is This Love» video. Imagine being asked for a childhood photo and being able to send people straight to Bob Marley.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official Is This Love video includes a childhood appearance by Naomi Campbell.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://artsandculture.google.com/asset/bob-marley-is-this-love-official-music-video/WAESl7AT3AuYGw?hl=en"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:22:44Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    }
+  ]
+}
