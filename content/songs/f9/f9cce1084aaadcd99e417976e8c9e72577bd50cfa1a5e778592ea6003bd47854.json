@@ -247,6 +247,214 @@
       "created_at": "2026-12-06T00:11:30Z",
       "created_by": "writer:songs-batch-16",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94CBE954K4614PD739F7PT4",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "El video de «Sua Cara» se rodó en el desierto en Marruecos. Diplo en un four track, y Anitta con Pabllo Vittar bailando."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo me pido el four track."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Claro, pa' no tener que bailar."
+        },
+        {
+          "persona": "es_h1",
+          "text": "A mí me ponen a perrear en esa arena y a los dos minutos también pido el four track."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94B20TGWSJB1PZ2A9EZSCHY",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:callback"
+      ],
+      "created_at": "2026-12-06T00:34:07.2697922Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CBE95RSEXB7QHX0W6CEV1",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Sua Cara», con Anitta y Pabllo Vittar, salió en «Know No Better», el EP de Major Lazer del diecisiete."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Saber, lo que se dice saber, yo a las tres sé poco."
+        },
+        {
+          "persona": "es_h3",
+          "text": "A las cuatro sabes menos."
+        },
+        {
+          "persona": "es_h1",
+          "text": "A las cinco ni sé mi apellido, pero sé exactamente dónde venden alitas."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94B20TGZ6F8XG3CDB57NAKJ",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T00:34:07.2697922Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CBE960BKFCM0SJB0PD70M",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Major Lazer with Anitta and Pabllo Vittar. «Sua Cara», from the «Know No Better» EP, twenty seventeen."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Know no better. That's my legal defense."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You're a grown man with reading glasses."
+        },
+        {
+          "persona": "en_h1",
+          "text": "And I know no better with 'em on."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94B20TGM5X8T372YK6N183X",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:callback"
+      ],
+      "created_at": "2026-12-06T00:34:07.2697922Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CBE961BYC3T54094EXC0E",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Shot that video out in the Moroccan desert. Anitta and Pabllo Vittar dancing, Diplo on a four-wheeler."
+        },
+        {
+          "persona": "en_h3",
+          "text": "He got the best job. Sit down and look busy."
+        },
+        {
+          "persona": "en_h2",
+          "text": "I could do that."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You are doing that. It's been your whole evening."
+        },
+        {
+          "persona": "en_h2",
+          "text": "And I look incredible."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94B20TGM024BVSDPZJ9XQ7A",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:34:07.2697922Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
     }
   ]
 }
