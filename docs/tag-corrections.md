@@ -70,3 +70,21 @@ Keep SHINO's downloader and enrichment idle while applying corrections. The
 script checks SHINO's PID files and serializes Radio writes to the same metadata
 workspace. Restore audio from a separate copy if you need to undo a file write.
 The overrides backup restores SHINO's source of truth for future exports.
+
+## Owner tag conventions (2026-12-06)
+
+Writers proposing corrections follow the owner's normalization, so SHINO
+overrides stay uniform:
+
+- `VERSION` holds one plain value, no parentheses or slashes:
+  `Radio Edit` (also for "Radio Mix"), `Live` (any live performance),
+  `Cover` (any language), the main remix name only (`Example Remix`,
+  not `… / Radio Edit`), and `Mashup Remake` when the remaker is not well
+  known. Leave `VERSION` empty when the file is the plain release, not an edit.
+- `ARTIST` credits the original artist next to the performer when a cover or
+  flip samples or reuses the original recording or vocals (for example
+  a remixer with the original vocalist), and keeps the artist an
+  upload credits for a festival cut (a guest DJ on a festival
+  recording).
+- Do not propose a change that only rewrites a value into a longer or more
+  specific form of the same convention.
