@@ -310,6 +310,316 @@
       "created_at": "2026-12-05T19:35:49Z",
       "created_by": "writer:songs-batch-15",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94BJ2QWHDAMXCHQGEGQ1G15",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "En «Perro Negro» mencionan a Belinda."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ahora toda Belinda del planeta jura que es con ella."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Por ahí alguna ya cobra la foto."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Yo conozco una en Ponce. Cambió el nombre del salón de uñas y subió los precios."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93V9871GN8R48X4AYJTWWME",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T00:20:16.2520173Z",
+      "created_by": "writer:dialogues-b15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BJ2QWNYHXHWSYP9WWZNNT",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Esa ganó el Latin Grammy del veinticuatro, mejor interpretación reggaetón."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Pues cuando suene en el after hay que escucharla con respeto."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Respeto cómo?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Sin camisa, pero derechito."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú no has estao derecho en un after en tu vida."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93V9871PSS1534J4GACM1J5",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:20:16.2520173Z",
+      "created_by": "writer:dialogues-b15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BJ2QWV88EWEX8Y4XCFA97",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "«Perro Negro», Benito y Feid, octubre del veintitrés. ¿Por qué negro el perro, che?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Pa' que no se le noten las manchas después del after."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Práctico."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo me visto igual y por la misma razón."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93V9871W1C7AQ1B26GCAGE8",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-06T00:20:16.2520173Z",
+      "created_by": "writer:dialogues-b15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BJ2QWEVSQZB1PSQQ2G2TB",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Perro Negro» took the Latin Grammy in twenty twenty-four. Best reggaeton performance."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Performance."
+        },
+        {
+          "persona": "en_h3",
+          "text": "So some poor person has to sit there judging hips."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I been judgin' that from my couch for years. Undefeated. Never been overturned."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93V98719M6TEPRN14S6YQ6X",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T00:20:16.2520173Z",
+      "created_by": "writer:dialogues-b15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BJ2QWQBMB54JPW4NP99A5",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Belinda gets a mention in that one."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Name in a Bad Bunny song. Big."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I've only ever been mentioned in one lad's voice note."
+        },
+        {
+          "persona": "en_h2",
+          "text": "What he say?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "«The quiet one with the fringe, I think.» He thinks."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93V9871W5DJHSAFT3R95D7C",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T00:20:16.2520173Z",
+      "created_by": "writer:dialogues-b15",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BJ2QWZM143W4ZCCYYZHM2",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Perro Negro», Feid and Bad Bunny."
+        },
+        {
+          "persona": "en_h3",
+          "text": "On an album called «nadie sabe lo que va a pasar mañana»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "My dog know three things about tomorrow. Breakfast. The mailman. And where I hid the good shit."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6cb9cb0f7485d3dfbdc2045b7b9436edc498c0c1a1050f9d811ac605ab6acde8"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93V9871SP5FWW60JRGQ8BR5",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-06T00:20:16.2520173Z",
+      "created_by": "writer:dialogues-b15",
+      "supersedes": null
     }
   ]
 }
