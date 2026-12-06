@@ -1411,7 +1411,17 @@
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "Bad Bunny encabezó el medio tiempo del Super Bowl LX el 8 de febrero de 2026.",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://thewrap.com/media-platforms/tv/bad-bunny-super-bowl-halftime-show-guests-lady-gaga-ricky-martin"
+        ],
+        "checked_at": "2026-12-05"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,

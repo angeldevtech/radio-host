@@ -1770,7 +1770,26 @@
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "Prince actuó en el medio tiempo del Super Bowl XLI (2007) bajo la lluvia y cerró con «Purple Rain».",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Super_Bowl_XLI_halftime_show"
+        ],
+        "checked_at": "2026-12-05"
+      },
+      {
+        "claim": "Rihanna reveló su embarazo durante el medio tiempo del Super Bowl LVII (2023).",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://www.rollingstone.com/music/music-news/rihanna-super-bowl-halftime-show-performance-watch-1234676420/"
+        ],
+        "checked_at": "2026-12-05"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,

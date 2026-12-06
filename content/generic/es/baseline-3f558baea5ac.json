@@ -1012,7 +1012,17 @@
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "En los MTV VMAs de 2009, Kanye West interrumpió el discurso de Taylor Swift.",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://www.rollingstone.com/music/music-country/kanye-west-storms-the-vmas-stage-during-taylor-swifts-speech-83468/amp/"
+        ],
+        "checked_at": "2026-12-05"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,

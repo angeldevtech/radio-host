@@ -871,7 +871,17 @@
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [],
+    "facts": [
+      {
+        "claim": "El rider de gira de Van Halen prohibía los M&M's marrones.",
+        "category": "pop-culture",
+        "volatile": false,
+        "sources": [
+          "https://www.snopes.com/fact-check/brown-out/"
+        ],
+        "checked_at": "2026-12-05"
+      }
+    ],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1746,7 +1756,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Ranking de reacciones de moroso. Tres: la carita de rezo, como si la plata fuera a caer del cielo. Dos: el pulgar arriba, que es un «ya vi y no me importa» con uña. Y uno: el corazón, a las tres de la mañana, borracho. Ese me lo mandó la mina que me debe doscientos. Lo tomé como seña, le llevé flores, loco, y me pidió prestados cien más. Se los di. Tenía puesto un perfume.",
+    "text": "Ranking de reacciones de moroso. Tres: la carita pidiendo paciencia, como si la plata estuviera en camino a pie. Dos: el pulgar arriba, que es un «ya vi y no me importa» con uña. Y uno: el corazón, a las tres de la mañana, borracho. Ese me lo mandó la mina que me debe doscientos. Lo tomé como seña, le llevé flores, loco, y me pidió prestados cien más. Se los di. Tenía puesto un perfume.",
     "turns": null,
     "targets": {
       "tracks": [],
