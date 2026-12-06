@@ -129,7 +129,7 @@ Se reescribieron en sitio 264 guiones genéricos de `es`: las 162 filas 55–216
 **`RGM7NA`**
 
 - Antes: `dj-request-hell/hot_take` · h1: Veredicto de cabina: el peor pedido a un DJ no es reguetón en boda de salsa. Es «pon algo que no sea eso». ¿Eso qué? Pongo salsa: «eso no». Bolero: «eso no». Se me cae la señal y no suena na': «ay, ahí sí está bonito». Pues el sábado les di cuarenta minutos de silencio, mirando fijo a la pista. El dueño me pagó doble y ya me quiere pa' la boda de la hija.
-- Después: `ticket-queue/hot_take` · h1: [excited] ¡Noventa mil personas delante pa' las boletas y subiendo el precio! Empecé a vender cosas: la tele, el aire, un riñón de un primo. Cuando me tocó, costaba el doble. Así que le escribí «te extraño» a mi ex, que tiene VIP. Me contestó con el código QR y una condición: vamos los tres, ella, yo y su marido nuevo. Broder, voy. En gafas, en el medio, y cantando con él.
+- Después: `ticket-queue/hot_take` · h1: [excited] ¡Dos horas en la fila virtual de las boletas y el precio subiendo! Empecé a vender cosas: la tele, el aire, un riñón de un primo. Cuando me tocó, costaba el doble. Así que le escribí «te extraño» a mi ex, que tiene VIP. Me contestó con el código QR y una condición: vamos los tres, ella, yo y su marido nuevo. Broder, voy. En gafas, en el medio, y cantando con él.
 
 **`PQQ36B`**
 
