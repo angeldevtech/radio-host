@@ -1,0 +1,297 @@
+{
+  "track": {
+    "artists": [
+      "Daddy Yankee"
+    ],
+    "title": "Somos de Calle",
+    "album": "Talento de Barrio",
+    "year": 2025,
+    "key": "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+  },
+  "segments": [
+    {
+      "id": "seg_01M94BRB9V0ESJ3S52C28EAE3X",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Yankee, «Somos de Calle». Oye cómo entra. Al que te cuente de tu propia cuadra, déjale que acabe y después ponle esto.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9VVMXJS6D9M0K7HV7A",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Eso fue «Somos de Calle». Si vas a hablar de la cuadra, bancate a que el de la cuadra venga a corregirte. Yankee suena listo para eso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9VYTC6TGJCNKW8DKAK",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Cuando quieras volver a «Somos de Calle», vete pal final de la banda sonora de «Talento de Barrio», la del ocho. Después de ese cierre yo ni pondría los créditos.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Somos de Calle cierra la edición base de la banda sonora de Talento de Barrio, publicada en 2008.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=5w95WJfdoZ4",
+            "https://music.apple.com/us/album/talento-de-barrio-original-motion-picture-soundtrack/287837891"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9V9MW138RMJ3GHWX1P",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "El video original de «Somos de Calle» va por etapas de la vida de Yankee. Mira, yo enseño un álbum de fotos y en la tercera ya me están diciendo que guarde eso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video original de Somos de Calle presenta etapas anteriores de la vida de Daddy Yankee.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=IcWUy754seA",
+            "https://en.wikipedia.org/wiki/Somos_de_Calle"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C2HMR0EHZP51PN5XKWPPT",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Somos de Calle». Me gusta cómo Yankee dice de dónde viene. Así quisiera yo oír a alguien cuando le preguntan de qué lado está en una discusión.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:29:15Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9VGVKREYV092N1MWMJ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Daddy Yankee, «Somos de Calle». You can hear him mean every bit of where he's from. Leave some room for that.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9V5SBP1GKPXF2KJ2G2",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Somos de Calle». That's the kind of record makes you think of the block you left. Then one face in particular comes to mind.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9VTABBDBEG13PGNKRP",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "You get «Somos de Calle» at the end of the «Talento de Barrio» soundtrack, the oh-eight release. I'd certainly sit through the credits if that's playing.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Somos de Calle cierra la edición base de la banda sonora de Talento de Barrio, publicada en 2008.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=5w95WJfdoZ4",
+            "https://music.apple.com/us/album/talento-de-barrio-original-motion-picture-soundtrack/287837891"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BRB9V7HNNWXEQMSQZ440Y",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "The original «Somos de Calle» video walks back through Daddy Yankee's life. When he says where he's from, you get to see what he means.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video original de Somos de Calle presenta etapas anteriores de la vida de Daddy Yankee.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=IcWUy754seA",
+            "https://en.wikipedia.org/wiki/Somos_de_Calle"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:23:41Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C2HMRR8CGKMJX1W62X248",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Daddy Yankee, «Somos de Calle». I'd let him finish this story before asking him where he's from.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:37bf1320e774da2c6a80b6f547e5d603c15182a2b6ce05be70c9d6fa45ee18a5"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:29:15Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    }
+  ]
+}
