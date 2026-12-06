@@ -404,7 +404,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "License office. One person every twenty minutes. Get a Line Cousin. Stands with you. Sighs with you. Says «they got six windows, why's one open». Premium Line Cousin actually works there. Booked her. Great hire. Closed her window and came to stand with me.",
+    "text": "West Coast disputed the champagne. Told the bank it wasn't him. Bank pulled the video. Him. Shirt open. Pouring it on a potted fern. Calling the fern «baby». Bank lady asked if the fern consented to the bill. [pause] He said they split it. Fern ain't paid yet.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -417,8 +417,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:line-that-never-moves/fake_ad"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/roast"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -434,64 +434,46 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Guitar Hero Two. «Free Bird»."
+        "text": "News. Man hits the Floss at a bachelor party."
       },
       {
         "persona": "en_h1",
-        "text": "You was a legend on that plastic."
+        "text": "Dancer asked him to stop."
       },
       {
         "persona": "en_h2",
-        "text": "Expert."
+        "text": "Tipped her to watch."
       },
       {
         "persona": "en_h1",
-        "text": "Then your uncle put a real one in your lap."
+        "text": "Then did the default dance for forty minutes straight."
       },
       {
         "persona": "en_h2",
-        "text": "Looked for the buttons."
+        "text": "She put a dollar on him."
       },
       {
         "persona": "en_h1",
-        "text": "You strummed it once and waited on the little green light."
+        "text": "His first one ever."
       },
       {
         "persona": "en_h2",
-        "text": "Still waiting."
+        "text": "Now he wants a stage name."
       },
       {
         "persona": "en_h1",
-        "text": "You still got that real guitar in the corner for company?"
+        "text": "Oh, nah. What he pick?"
       },
       {
         "persona": "en_h2",
-        "text": "Painted five dots on it."
-      },
-      {
-        "persona": "en_h1",
-        "text": "And what can you play now?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Green."
+        "text": "Default Daddy."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "\"Free Bird\" by Lynyrd Skynyrd is one of the songs in Guitar Hero II.",
-        "category": "film-tv",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Guitar_Hero_II"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -499,7 +481,7 @@
     "tags": [
       "format:skit",
       "topic:anime_games",
-      "seed:guitar-hero-plastic-legends/nostalgia"
+      "seed:fortnite-emotes-at-parties/mock_news"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -808,43 +790,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Breaking, this week's screen-time report is out. A man who says he only checks the weather."
+        "text": "Hot take. A walk of shame is fine if you borrow his dog."
       },
       {
         "persona": "en_h1",
-        "text": "A responsible citizen."
+        "text": "A dog ain't hiding sequins at nine in the morning."
       },
       {
         "persona": "en_h3",
-        "text": "Thirty-one hours on the weather app."
+        "text": "It's a very wholesome look. Early walk. Fresh air. Last night's eyeliner."
       },
       {
         "persona": "en_h1",
-        "text": "That radar real soothing."
+        "text": "What if the dog don't walk?"
       },
       {
         "persona": "en_h3",
-        "text": "Sources say he's been following one small cloud across Nebraska."
+        "text": "He didn't. He's a dachshund. I carried him up the hill like a clutch bag."
       },
       {
         "persona": "en_h1",
-        "text": "His name Gerald."
+        "text": "Neighbors see you?"
       },
       {
         "persona": "en_h3",
-        "text": "You've named it."
+        "text": "They said, «Lovely dog, what's his name?»"
       },
       {
         "persona": "en_h1",
-        "text": "He started out as wisp, girl. I watched that boy grow."
+        "text": "And?"
       },
       {
         "persona": "en_h3",
-        "text": "And where's Gerald now?"
-      },
-      {
-        "persona": "en_h1",
-        "text": "Rained out Tuesday. I took the afternoon off."
+        "text": "Didn't know. So I said Gary. [pause] Gary's the man in the bed."
       }
     ],
     "targets": {
@@ -858,8 +836,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:screen-time-report/mock_news"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/hot_take"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -871,7 +849,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Caller. Andre, Mesa. Sink's busted. Landlord says tomorrow. Daily. Introducing the Tomorrow Mirror. Hang it by the door. Anybody asks for anything, it answers for you. Andre loves it. Dishes. Tomorrow. Gym. Tomorrow. Rent day. Landlord knocks. Mirror says tomorrow. Man nodded with real respect and left.",
+    "text": "Hosting but sleepy? Get Host Dummy. Inflatable you. Nods. Says «mi casa». Premium dummy mixes drinks. Deluxe dummy kisses your guests goodnight. Fine print. Somebody took the dummy upstairs. Stayed an hour. Came down fixing their shirt. [pause] Now they want the dummy's number. Dummy ain't answering.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -884,8 +862,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:landlord-says-tomorrow/call_in"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/fake_ad"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -1142,68 +1120,54 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Recap day, and I got a confession. My number one song is my washing machine saying it's done."
+        "text": "Hungover at brunch shift? Meet Cardboard You. Life size, big smile."
       },
       {
         "persona": "en_h2",
-        "text": "Cold."
+        "text": "Talks?"
       },
       {
         "persona": "en_h1",
-        "text": "It's Schubert, nephew. So I built Recap Rinse. Run your top five through a fancy cycle."
+        "text": "Says «bottomless mimosas» once, then falls over."
       },
       {
         "persona": "en_h2",
-        "text": "Comes out as?"
+        "text": "Realistic."
       },
       {
         "persona": "en_h1",
-        "text": "Jazz. Foreign films. A French man whispering."
+        "text": "Deluxe model throws up in the mop sink and asks table six about hash browns."
       },
       {
         "persona": "en_h2",
-        "text": "Premium?"
+        "text": "Table six was out with us."
       },
       {
         "persona": "en_h1",
-        "text": "Premium swap your list with Houston's."
+        "text": "That's why Cardboard You don't make eye contact."
       },
       {
         "persona": "en_h2",
-        "text": "Mine's hard."
+        "text": "Why?"
       },
       {
         "persona": "en_h1",
-        "text": "Yours is one lullaby, eight hundred times."
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Goes hard."
+        "text": "Fine print. [pause] He went home with table six. He ain't clocked in since."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "Samsung washing machines use the melody of Schubert's \"Die Forelle\" as their end-of-cycle tune.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Die_Forelle"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": "2027-01-01T00:00:00Z",
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:music-wrapped-embarrassment/confession"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/fake_ad"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -1413,47 +1377,39 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "First day at the gym. Ask a stranger how the machine work, or pretend you know?"
-      },
-      {
-        "persona": "en_h3",
-        "text": "Pretend. Obviously."
+        "text": "Board games ranked by how bad they go with gummies. Third, Scrabble."
       },
       {
         "persona": "en_h2",
-        "text": "Asked."
+        "text": "Word."
       },
       {
         "persona": "en_h1",
-        "text": "You asked, and then said «yeah» to everything the man told you."
+        "text": "Second, Monopoly. Houston been banker an hour and ain't paid a soul."
       },
       {
         "persona": "en_h2",
-        "text": "Yeah."
+        "text": "Money's pink."
+      },
+      {
+        "persona": "en_h1",
+        "text": "First is any game with a booklet."
       },
       {
         "persona": "en_h3",
-        "text": "So what did you do after?"
+        "text": "I've explained the booklet three times. He keeps asking if he's allowed to be the dog."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Am I?"
       },
       {
         "persona": "en_h2",
-        "text": "Sat on it backwards."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Don't laugh. She pretended on the water fountain for three sets."
+        "text": "You're the dog now."
       },
       {
         "persona": "en_h3",
-        "text": "I had a really good burn going."
-      },
-      {
-        "persona": "en_h1",
-        "text": "From the fountain?"
-      },
-      {
-        "persona": "en_h3",
-        "text": "It was the hot tap."
+        "text": "[sighs] And now the banker's under the table, feeding the little metal dog. [pause] Waiting for it to chew."
       }
     ],
     "targets": {
@@ -1467,8 +1423,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:first-day-at-the-gym/would_you_rather"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/ranking"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -1591,68 +1547,54 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Kelsey rang about her cousin, who insists on dancing to drum and bass."
+        "text": "Is that a sample on your new one?"
       },
       {
         "persona": "en_h2",
-        "text": "One seventy."
+        "text": "Confession. It's old."
       },
       {
         "persona": "en_h3",
-        "text": "He tries to hit every single beat, with every single limb."
+        "text": "Lovely."
       },
       {
         "persona": "en_h2",
-        "text": "Cardio."
+        "text": "Played it for my dad."
       },
       {
         "persona": "en_h3",
-        "text": "At her nan's retirement lunch."
+        "text": "And?"
       },
       {
         "persona": "en_h2",
-        "text": "Respect."
+        "text": "He closed the curtains."
       },
       {
         "persona": "en_h3",
-        "text": "Kelsey would like some advice."
+        "text": "Oh, no."
       },
       {
         "persona": "en_h2",
-        "text": "Half time."
+        "text": "Said that's the bedroom song. Since before me."
       },
       {
         "persona": "en_h3",
-        "text": "She says he tried that, and now he's doing it all in slow motion, still sweating."
+        "text": "Is that why the whole loop smells of candles?"
       },
       {
         "persona": "en_h2",
-        "text": "Quarter time."
+        "text": "He wants royalties."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, lovely. He's just standing there now."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Nailed it."
+        "text": "[pause] Pay him. Listening to that bassline, he did most of the work."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "Drum and bass is usually between 160 and 180 beats per minute.",
-        "category": "recording",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Drum_and_bass"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -1660,7 +1602,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:too-fast-to-dance/call_in"
+      "seed:sample-surprise/confession"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -1676,51 +1618,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Caller. Vanessa. Her horoscope app keep ruining her mornings."
+        "text": "Caller Monique wanna roast her ex. Dude borrowed a puppy to run into her."
       },
       {
         "persona": "en_h2",
-        "text": "Horoscope Bleep."
+        "text": "Weak."
       },
       {
         "persona": "en_h1",
-        "text": "What's that do?"
+        "text": "Walked up in a tight shirt, whistling."
       },
       {
         "persona": "en_h2",
-        "text": "Covers the bad parts. Air horn."
+        "text": "Whose dog."
       },
       {
         "persona": "en_h1",
-        "text": "She tried it. «Today your boss will, air horn.»"
+        "text": "Rented. By the hour."
       },
       {
         "persona": "en_h2",
-        "text": "Surprise."
+        "text": "Broke."
       },
       {
         "persona": "en_h1",
-        "text": "«In love, air horn, air horn, air horn.»"
+        "text": "Puppy peed on him and walked off with her."
       },
       {
         "persona": "en_h2",
-        "text": "Premium's all horn."
+        "text": "Smart dog."
       },
       {
         "persona": "en_h1",
-        "text": "Vanessa say she finally at peace."
+        "text": "Now ex owe forty an hour on a dog he don't have."
       },
       {
         "persona": "en_h2",
-        "text": "Classic Libra."
-      },
-      {
-        "persona": "en_h1",
-        "text": "How you know she a Libra?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Horn told me."
+        "text": "Monique charging him sixty. For visits."
       }
     ],
     "targets": {
@@ -1734,8 +1668,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:booth-horoscopes/fake_ad"
+      "topic:adult_life",
+      "seed:ex-at-the-dog-park/roast"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -1777,51 +1711,35 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Confession. Never lost a sock."
+        "text": "News. Man leaves club. Naps on his own hand. Wakes with the stamp on his forehead."
       },
       {
         "persona": "en_h3",
-        "text": "Everybody's lost a sock."
+        "text": "Backwards."
       },
       {
         "persona": "en_h2",
-        "text": "Wear any two."
+        "text": "Bouncer asks for the original."
       },
       {
         "persona": "en_h3",
-        "text": "That's not a confession, that's giving up."
+        "text": "He shows his hand. Totally blank."
       },
       {
         "persona": "en_h2",
-        "text": "Yours."
+        "text": "Forehead it is."
       },
       {
         "persona": "en_h3",
-        "text": "Fine. I keep every widow in a drawer until the other one comes home."
+        "text": "Bouncer holds up a little mirror, reads it, and says, «That's not ours.»"
       },
       {
         "persona": "en_h2",
-        "text": "How many."
+        "text": "Whose?"
       },
       {
         "persona": "en_h3",
-        "text": "Ninety-one. Some of them have names."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Whoa."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Lesley's been waiting since sixth form."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Wearing Lesley."
-      },
-      {
-        "persona": "en_h3",
-        "text": "[whispers] Take her off. Now."
+        "text": "A strip club's. Tuesday lunchtime. He told his girlfriend he was at the dentist."
       }
     ],
     "targets": {
@@ -1835,8 +1753,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:washing-machine-socks/confession"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/mock_news"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -1878,39 +1796,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Right. I've ranked who's allowed to bring potato salad. Third, the cousin who leaves the deli receipt on."
+        "text": "Right. I watched you send yourself a drink last night."
       },
       {
         "persona": "en_h1",
-        "text": "Least he honest."
+        "text": "Prove it."
       },
       {
         "persona": "en_h3",
-        "text": "Second, your grandma."
+        "text": "The bartender said, «From the gentleman at the end.» The gentleman at the end is you."
       },
       {
         "persona": "en_h1",
-        "text": "Grandma second? Girl, they gonna escort you out the yard."
+        "text": "I got great taste."
       },
       {
         "persona": "en_h3",
-        "text": "And first, an empty bowl. Everyone's safe."
+        "text": "Then you acted surprised. Raised your glass to yourself."
       },
       {
         "persona": "en_h1",
-        "text": "Hold on. Who brought that empty bowl last summer?"
+        "text": "Got a nice nod back from the mirror."
       },
       {
         "persona": "en_h3",
-        "text": "It was lovely and clean."
+        "text": "You tipped him twice to play along."
       },
       {
         "persona": "en_h1",
-        "text": "My uncle stood there with a spoon for an hour."
+        "text": "Third round, he comped it. Said I'm the only one buying me anything."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] And did he get ill? No."
+        "text": "[sighs] Fine. I bought you the fourth. [pause] You looked so pleased with him."
       }
     ],
     "targets": {
@@ -1924,8 +1842,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cookout-potato-salad/ranking"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/roast"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -2034,47 +1952,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Confession. I'd keep the whole door."
+        "text": "Pills, ranked. Second, red. First, blue."
       },
       {
         "persona": "en_h1",
-        "text": "Jack your man, and you ain't gonna scoot?"
+        "text": "Blue just wakes you up in your bed."
       },
       {
         "persona": "en_h2",
-        "text": "Starfish."
+        "text": "Safe."
       },
       {
         "persona": "en_h1",
-        "text": "That's cold."
+        "text": "Whose bed, though?"
       },
       {
         "persona": "en_h2",
-        "text": "Water is."
+        "text": "Don't know."
       },
       {
         "persona": "en_h1",
-        "text": "You did that on the couch Sunday."
+        "text": "Then you need the red one. Red shows the truth."
       },
       {
         "persona": "en_h2",
-        "text": "Starfish."
+        "text": "Truth is you're in her bed and your car's on a tow truck."
       },
       {
         "persona": "en_h1",
-        "text": "I watched that whole three-hour movie from the floor."
+        "text": "Yeah?"
       },
       {
         "persona": "en_h2",
-        "text": "Gave you a blanket."
+        "text": "Her ex is driving it."
       },
       {
         "persona": "en_h1",
-        "text": "You dropped it on my face."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Rose never offered."
+        "text": "[pause] Blue. Gimme the whole bottle and shut them blinds."
       }
     ],
     "targets": {
@@ -2089,7 +2003,7 @@
     "tags": [
       "format:exchange",
       "topic:cinema_tv",
-      "seed:titanic-door/confession"
+      "seed:matrix-pills/ranking"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -2105,7 +2019,15 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "I played one song two hundred times, and I've ranked the neighbours. Third, a polite little knock."
+        "text": "Game soundtracks ranked by how badly they kill the mood. Third, football menu music."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That one slaps."
+      },
+      {
+        "persona": "en_h3",
+        "text": "You kept stopping to pick a formation."
       },
       {
         "persona": "en_h2",
@@ -2113,39 +2035,27 @@
       },
       {
         "persona": "en_h3",
-        "text": "A note through the door with the lyrics, corrected."
+        "text": "Racing games. Someone gets competitive and finishes first."
       },
       {
         "persona": "en_h1",
-        "text": "And number one?"
-      },
-      {
-        "persona": "en_h3",
-        "text": "The man downstairs has released a remix."
+        "text": "Man was drifting."
       },
       {
         "persona": "en_h2",
-        "text": "Heat."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Hold up, you on it?"
+        "text": "First."
       },
       {
         "persona": "en_h3",
-        "text": "I'm the intro. It's me through the ceiling going «once more, then»."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Streaming."
+        "text": "The shop theme from a farming game. Halfway through he asked if I'd water something."
       },
       {
         "persona": "en_h1",
-        "text": "Y'all getting paid?"
+        "text": "Did you?"
       },
       {
         "persona": "en_h3",
-        "text": "He says I'm a sample."
+        "text": "The fern. It was real. He cried. Honestly, strong night."
       }
     ],
     "targets": {
@@ -2160,7 +2070,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:song-on-repeat-neighbors/ranking"
+      "seed:video-game-soundtracks/ranking"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",
@@ -2172,7 +2082,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Would you rather break your resolution day one, or hang on till February and break it real loud? Day one. Saves everybody time. This year I swore off midnight snacks. Twelve oh one, I'm in the kitchen holding a slice of cake. But technically that cake from last year. A grown man gotta finish his old business.",
+    "text": "Left a Houston after-hours at sunrise and hopped in my whip. Three strangers inside, plus a valet eating wings. I said y'all in my car. They scooted over. Real polite. We smoked, they roasted my playlist, I defended it, valet drove us to waffles. Coming out, I see a car just like mine across the lot. Windows down. Engine running. [pause] Mine. Since Friday. It's got its own regulars now.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2185,8 +2095,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:resolutions-already-broken/would_you_rather"
+      "topic:adult_life",
+      "seed:houston-afterhours-parking/confession"
     ],
     "created_at": "2026-12-03T04:54:17Z",
     "created_by": "routine:station-baseline",

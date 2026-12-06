@@ -9,35 +9,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Island rule. Three albums, food stays plain. Or one album, whole buffet."
+        "text": "Confession. Told my girl I was home. Was at a lock-in in London."
       },
       {
         "persona": "en_h3",
-        "text": "Three albums. I'm not spending forty years with one man's feelings."
+        "text": "With me, unfortunately."
       },
       {
         "persona": "en_h2",
-        "text": "Plain rice. Forever."
+        "text": "Sent her a photo of my pillow."
       },
       {
         "persona": "en_h3",
-        "text": "I'm British. That's just dinner."
+        "text": "Which was the pub's bar towel."
       },
       {
         "persona": "en_h2",
-        "text": "No salt."
+        "text": "Good angle."
       },
       {
         "persona": "en_h3",
-        "text": "Still dinner."
+        "text": "Then she asked for a goodnight video."
       },
       {
         "persona": "en_h2",
-        "text": "Whoa. Which three?"
+        "text": "Lay on the pool table."
       },
       {
         "persona": "en_h3",
-        "text": "Rain, more rain, and a bus pulling away without me. [pause] So I don't get homesick."
+        "text": "Under a snooker lamp, pretending to yawn."
+      },
+      {
+        "persona": "en_h2",
+        "text": "She bought it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She did. Until the landlord shouted «last pint, sweetheart» in the background."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Said it's the TV."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He walked in shot and kissed your forehead. She's asked who the sweetheart is."
       }
     ],
     "targets": {
@@ -51,8 +67,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:desert-island-albums/would_you_rather"
+      "topic:adult_life",
+      "seed:pub-lock-in-group-chat/confession"
     ],
     "created_at": "2026-12-03T21:10:54Z",
     "created_by": "routine:station-baseline",
@@ -254,43 +270,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Cartoon rules. Rank. Third."
+        "text": "Rather. Six a.m., no car. Walk home. Or ride with the DJ."
       },
       {
         "persona": "en_h1",
-        "text": "Getting flattened. You walk it off like a accordion, nephew."
+        "text": "DJ. Easy."
       },
       {
         "persona": "en_h2",
-        "text": "Two."
+        "text": "Still mixing."
       },
       {
         "persona": "en_h1",
-        "text": "Painting a tunnel on a wall."
+        "text": "In the whip?"
       },
       {
         "persona": "en_h2",
-        "text": "Birds only."
+        "text": "Won't let the song end."
       },
       {
         "persona": "en_h1",
-        "text": "Number one. You don't fall till you look down."
+        "text": "Aight, I'll walk."
       },
       {
         "persona": "en_h2",
-        "text": "Why one?"
+        "text": "Sixteen miles. One sandal."
       },
       {
         "persona": "en_h1",
-        "text": "That's how I treat my bank account. Ain't looked since spring. Ain't dropped yet."
+        "text": "DJ."
       },
       {
         "persona": "en_h2",
-        "text": "Landlord looked."
+        "text": "He takes requests. From his ex. On speaker."
       },
       {
         "persona": "en_h1",
-        "text": "Well, that's his fall."
+        "text": "She crying?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "She directing."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Then we all going to her house, cuz, and I'm cooking."
       }
     ],
     "targets": {
@@ -304,8 +328,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:cartoon-physics/ranking"
+      "topic:adult_life",
+      "seed:houston-afterhours-parking/would_you_rather"
     ],
     "created_at": "2026-12-03T21:10:54Z",
     "created_by": "routine:station-baseline",
@@ -410,39 +434,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "«That machine at the skating rink still owe me a dollar.»"
+        "text": "Line one, Tasha in Brooklyn. Dude on her date said he can get her a one bedroom."
       },
       {
         "persona": "en_h2",
-        "text": "Who's this?"
+        "text": "Terms."
       },
       {
         "persona": "en_h1",
-        "text": "Lucille on line one. At ten, she swore if she ever hit the lotto, she gon' buy it."
+        "text": "Fifteen percent. And a second date."
       },
       {
         "persona": "en_h2",
-        "text": "She hit?"
+        "text": "See it."
       },
       {
         "persona": "en_h1",
-        "text": "Eight hundred dollars in April. Rink was closing. She bought the whole machine."
+        "text": "She saw it. It's his mama's."
       },
       {
         "persona": "en_h2",
-        "text": "Revenge."
+        "text": "Mama there."
       },
       {
         "persona": "en_h1",
-        "text": "Dragged it up two flights. Plugged it in. Fed it a dollar."
+        "text": "Mama there, frying plantains, asking about her credit."
       },
       {
         "persona": "en_h2",
-        "text": "And?"
+        "text": "Score."
       },
       {
         "persona": "en_h1",
-        "text": "[pause] Kept it."
+        "text": "Seven forty."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Whoa."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Mama said never mind the apartment, marry him. She'll waive the fee."
       }
     ],
     "targets": {
@@ -456,8 +488,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:lottery-first-purchase/nostalgia"
+      "topic:adult_life",
+      "seed:new-york-broker-fee-date/call_in"
     ],
     "created_at": "2026-12-03T21:10:54Z",
     "created_by": "routine:station-baseline",
@@ -1342,43 +1374,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "You was clicking traffic lights for eleven minutes yesterday."
+        "text": "Hot take. Read receipts should work in the bedroom."
       },
       {
         "persona": "en_h2",
-        "text": "Hard ones."
+        "text": "Explain."
       },
       {
         "persona": "en_h1",
-        "text": "Then it asked you for buses."
+        "text": "Little blue check when somebody actually heard you."
       },
       {
         "persona": "en_h2",
-        "text": "Blurry."
+        "text": "«Slower.»"
       },
       {
         "persona": "en_h1",
-        "text": "Then bicycles."
+        "text": "Delivered. Not read."
       },
       {
         "persona": "en_h2",
-        "text": "Tiny."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "Then it quit asking, nephew. Popped up and said «you know what, just go on in»."
+        "text": "Nephew, you been left on read by your own girl."
       },
       {
         "persona": "en_h2",
-        "text": "Trust."
+        "text": "Seen it."
       },
       {
         "persona": "en_h1",
-        "text": "That's pity. First time a computer ever let a man in 'cause he looked tired."
+        "text": "And?"
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Still in."
+        "text": "She typing."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Right now? In bed?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Three dots. Since Easter."
       }
     ],
     "targets": {
@@ -1393,7 +1433,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:captcha-traffic-lights/roast"
+      "seed:read-receipts/hot_take"
     ],
     "created_at": "2026-12-03T21:10:54Z",
     "created_by": "routine:station-baseline",
@@ -2010,7 +2050,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "T. rex at the window. Best customer. Tiny arms. Can't reach his change. Every time. «Keep it.» Ain't a choice. Drive-thru girl bought a boat.",
+    "text": "Forgot your anniversary again? Dispensary Daddy. We remember for you. Text her. Send gummies. Spell her name right. Premium, our budtender tells her she looks tired but cute. Deluxe, he stays. Warning. He remembers more than you. [pause] Six years in. They're very happy. You get the reward points.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2023,8 +2063,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:dinosaurs-never-died/hot_take"
+      "topic:adult_life",
+      "seed:dispensary-loyalty-birthday/fake_ad"
     ],
     "created_at": "2026-12-03T21:10:54Z",
     "created_by": "routine:station-baseline",

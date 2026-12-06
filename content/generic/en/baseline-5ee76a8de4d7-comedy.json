@@ -9,39 +9,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "We interrupt this record. A build-up in a Sacramento club has entered its second week."
+        "text": "Confession. I own forty records and nothing to play them on."
       },
       {
         "persona": "en_h1",
-        "text": "Folks holding up?"
+        "text": "So that's furniture."
       },
       {
         "persona": "en_h3",
-        "text": "A man who raised both arms on Monday is being spoon-fed by volunteers."
+        "text": "It's for men."
       },
       {
         "persona": "en_h1",
-        "text": "That's loyalty. What the DJ say?"
+        "text": "Explain yourself."
       },
       {
         "persona": "en_h3",
-        "text": "He says it's coming, and he's added another snare roll."
+        "text": "He comes over, I'm knelt by the crate going, «Oh, this pressing's a bit rare.»"
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. Anybody gone home?"
+        "text": "Then?"
       },
       {
         "persona": "en_h3",
-        "text": "One woman. The drop landed as she shut the taxi door."
+        "text": "He says put it on."
       },
       {
         "persona": "en_h1",
-        "text": "Drop always know when you leaving."
+        "text": "Uh oh."
       },
       {
         "persona": "en_h3",
-        "text": "She's back in the queue, and he's started building again."
+        "text": "So I take my top off instead."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Every time?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "Except Thursdays. Thursdays is the one man in North London with a turntable."
       }
     ],
     "targets": {
@@ -56,7 +64,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:waiting-for-the-drop/mock_news"
+      "seed:vinyl-no-record-player/confession"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",
@@ -319,47 +327,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Shondra in Dallas ranked her uncle's wedding moves. Number three, the knee slide."
+        "text": "Line two, Andre in Sacramento."
       },
       {
         "persona": "en_h2",
-        "text": "Classic."
+        "text": "Talk."
       },
       {
         "persona": "en_h1",
-        "text": "Number two, the worm, straight across the bride's train."
+        "text": "Coworker said she can't cover his Friday. Too busy."
       },
       {
         "persona": "en_h2",
-        "text": "Whoa."
+        "text": "Mm."
       },
       {
         "persona": "en_h1",
-        "text": "Number one, he snatched the cousin who was filming and dipped him."
+        "text": "On his break Andre drops the dating app radius to one mile."
       },
       {
         "persona": "en_h2",
-        "text": "Who filmed."
+        "text": "Uh oh."
       },
       {
         "persona": "en_h1",
-        "text": "Groom had to. Nobody else free."
+        "text": "There she go. Thirty feet away. «Free Friday, looking for something fun.»"
       },
       {
         "persona": "en_h2",
-        "text": "Vows."
+        "text": "Cold."
       },
       {
         "persona": "en_h1",
-        "text": "On hold. Groom say the footage too good to stop."
+        "text": "He swiped right just to bring it up. She matched."
       },
       {
         "persona": "en_h2",
-        "text": "Bride."
+        "text": "So who's covering Friday?"
       },
       {
         "persona": "en_h1",
-        "text": "She got tired of waiting, nephew. She doing the worm."
+        "text": "[pause] The manager. Both of 'em called out sick."
       }
     ],
     "targets": {
@@ -373,8 +381,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:wedding-dance-floor-uncle/ranking"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/call_in"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",
@@ -593,47 +601,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "One app forever. Would you rather keep the map or the camera? Trick question. Get Pocket Marvin."
+        "text": "Taking date number nine to the same bar? Get Amnesia Tab, for your bartender."
       },
       {
         "persona": "en_h3",
-        "text": "And what does he do?"
+        "text": "And what does it do to him?"
       },
       {
         "persona": "en_h1",
-        "text": "He's one app. Real dude. You ask, he figure it out."
+        "text": "He forget your face, your order, and last Friday."
       },
       {
         "persona": "en_h3",
-        "text": "Directions?"
+        "text": "Premium?"
       },
       {
         "persona": "en_h1",
-        "text": "«Left where the video store used to be.»"
+        "text": "He greets you like a first timer. «Never seen this fine gentleman.»"
       },
       {
         "persona": "en_h3",
-        "text": "Weather?"
+        "text": "Deluxe."
       },
       {
         "persona": "en_h1",
-        "text": "«Look out the window.»"
+        "text": "He say it to your face while holding your jacket."
       },
       {
         "persona": "en_h3",
-        "text": "Camera?"
+        "text": "Side effects?"
       },
       {
         "persona": "en_h1",
-        "text": "He draw you."
+        "text": "He forgot his own wife."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, that's quite flattering. And can he do my banking?"
+        "text": "Oh, that's grim."
       },
       {
         "persona": "en_h1",
-        "text": "Marvin say he got it. Ain't nobody seen Marvin since."
+        "text": "She's been drinking free at table four. Now she the one on dates."
       }
     ],
     "targets": {
@@ -647,8 +655,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:one-app-forever/would_you_rather"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/fake_ad"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",
@@ -988,7 +996,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Liv in Austin wants us to rank the dating bios we'd write each other. Third, mine for Houston. «Good listener, possibly asleep.» Second, his for our West Coast man. «Has ribs.» And first, theirs for me. «Pretty. Sorry. Will cancel.» I was livid. Then forty men matched it. I've cancelled on every single one.",
+    "text": "Liv in Austin rang. First date at a swanky place. She tosses her keys to a fit man by the door and goes, «Careful with her.» He's not the valet. He's waiting for his own date. Both get stood up on the same step, split a garlic bread, and at midnight he asks where she parked. [pause] Best night she's had in years. Also her car's been towed with his coat in it.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1001,8 +1009,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:dating-profile-for-cohost/ranking"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/call_in"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",
@@ -1617,47 +1625,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Computer won't take your password? Hire my man Pete."
+        "text": "Hot take. Working somewhere for the discount is a raise."
       },
       {
         "persona": "en_h3",
-        "text": "What does Pete do?"
+        "text": "You spend your entire wage there."
       },
       {
         "persona": "en_h1",
-        "text": "He changed his legal name to one that pass. Capital P, exclamation point, seven. You just type him."
+        "text": "At thirty percent off. That's profit."
       },
       {
         "persona": "en_h3",
-        "text": "His poor mother."
+        "text": "You work at an adult shop."
       },
       {
         "persona": "en_h1",
-        "text": "She call him Seven."
+        "text": "Wellness retail."
       },
       {
         "persona": "en_h3",
-        "text": "And what happens in ninety days?"
+        "text": "You own eleven massagers."
       },
       {
         "persona": "en_h1",
-        "text": "Gotta change it."
+        "text": "Man got a lot of neck."
       },
       {
         "persona": "en_h3",
-        "text": "To anything he likes?"
+        "text": "Your manager's made you employee of the month."
       },
       {
         "persona": "en_h1",
-        "text": "Can't be none of his last ten."
+        "text": "See that?"
       },
       {
         "persona": "en_h3",
-        "text": "So who is he this week?"
-      },
-      {
-        "persona": "en_h1",
-        "text": "[pause] He don't know. He locked out his own house."
+        "text": "And customer of the year. You owe her four hundred quid."
       }
     ],
     "targets": {
@@ -1671,8 +1675,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:new-password-rules/fake_ad"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/hot_take"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",
@@ -1993,39 +1997,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Caller. Ray, Chicago. In an elevator. Talker."
+        "text": "Hot take. Watch should count it as cardio."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, Ray. What's he getting?"
+        "text": "Whose cardio? You lie there."
       },
       {
         "persona": "en_h2",
-        "text": "«Some floors, huh.»"
+        "text": "Heart rate."
       },
       {
         "persona": "en_h3",
-        "text": "Dreadful. Get off early."
+        "text": "Spiked once. When your food arrived."
       },
       {
         "persona": "en_h2",
-        "text": "Did. Man got off too."
+        "text": "Closed my ring."
       },
       {
         "persona": "en_h3",
-        "text": "Right, the stairs. Nobody chats on stairs."
+        "text": "The next morning it said, «Great stretch.»"
       },
       {
         "persona": "en_h2",
-        "text": "Taking 'em."
+        "text": "Rude."
       },
       {
         "persona": "en_h3",
-        "text": "Is he free? Tell me he's free."
+        "text": "It texted me for a second opinion."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] «Some stairs, huh.»"
+        "text": "What you tell it."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] I said I've seen more movement from a houseplant. It gave you a medal for turning up."
       }
     ],
     "targets": {
@@ -2039,8 +2047,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:elevator-small-talk/call_in"
+      "topic:adult_life",
+      "seed:bedroom-smart-watch/hot_take"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",
@@ -2115,7 +2123,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "This just in. Somebody in this booth tried a cheat day like The Rock. Pancake stack so tall a pilot asked about it. My London co-host took one bite and wrote it a apology. Me, I made it to nineteen. Then the stack started leaning. This broadcast now coming to you from underneath, y'all. It's warm. It's quiet. Somebody send butter.",
+    "text": "Remember the duck face? Back in oh-ten I hit one so hard in the gym mirror, somebody offered to call a doctor. Held it for the whole photo. Then the light timer clicked off. Me in the dark, lips out, asking who's there. Somebody kissed me. [pause] Never found out who. I still go back at closing. Membership lapsed in twenty twelve. Love didn't.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2129,7 +2137,7 @@
     "tags": [
       "format:skit",
       "topic:pop_culture",
-      "seed:the-rock-cheat-meals/mock_news"
+      "seed:selfie-poses-through-time/nostalgia"
     ],
     "created_at": "2026-12-03T15:53:34Z",
     "created_by": "routine:station-baseline",

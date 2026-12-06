@@ -194,51 +194,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Pick one outta lost-and-found. One roller skate, or them mystery keys."
+        "text": "Mystery charges from last night, ranked. Third, a eighteen dollar tip to the coat rack."
       },
       {
         "persona": "en_h2",
-        "text": "Keys."
+        "text": "Generous."
       },
       {
         "persona": "en_h1",
-        "text": "Keys to what?"
+        "text": "Second, thirty bucks for a rose. For who?"
       },
       {
         "persona": "en_h2",
-        "text": "Trying doors."
+        "text": "Bouncer."
       },
       {
         "persona": "en_h1",
-        "text": "Anything open?"
+        "text": "Did he keep it?"
       },
       {
         "persona": "en_h2",
-        "text": "Silver hatchback."
+        "text": "Behind his ear."
       },
       {
         "persona": "en_h1",
-        "text": "That's my ride! That's my spare, I lost it in April."
+        "text": "And number one, nine hundred dollars to a saxophone man."
       },
       {
         "persona": "en_h2",
-        "text": "Claim form."
+        "text": "What he play."
       },
       {
         "persona": "en_h1",
-        "text": "For my own car?"
+        "text": "My girl's whole voicemail, live."
       },
       {
         "persona": "en_h2",
-        "text": "Thirty days."
+        "text": "[pause] Take her back?"
       },
       {
         "persona": "en_h1",
-        "text": "And what I'm supposed to get home on till then?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] One skate."
+        "text": "Nah, she took him."
       }
     ],
     "targets": {
@@ -252,8 +248,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:lost-and-found-box/would_you_rather"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/ranking"
     ],
     "created_at": "2026-12-03T20:56:06Z",
     "created_by": "routine:station-baseline",
@@ -651,43 +647,51 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Relatives' wifi passwords, ranked. Third, my uncle, who's made his a riddle."
+        "text": "Mutual friends who ruin a hookup, ranked. Third, the one who likes both your photos, same minute."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Passive."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Second, the one who rings on speaker while you're still in the bed."
       },
       {
         "persona": "en_h2",
-        "text": "Second."
+        "text": "Nosy."
       },
       {
         "persona": "en_h3",
-        "text": "My nan, who reads hers out from memory, a different one every time."
+        "text": "First, the one who set you up and wants a report."
       },
       {
         "persona": "en_h1",
-        "text": "Number one gotta be a cousin."
+        "text": "That's a service."
       },
       {
         "persona": "en_h3",
-        "text": "I'd rather not."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Go ahead, we family."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Fine. It's mine. «Please be nice to me», all one word."
+        "text": "You sent me a form."
       },
       {
         "persona": "en_h2",
-        "text": "Say it."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Every guest has to, out loud, at the router."
+        "text": "Stars?"
       },
       {
         "persona": "en_h1",
-        "text": "Girl, I said it Sunday. And I meant it."
+        "text": "One to five. Room for comments."
+      },
+      {
+        "persona": "en_h3",
+        "text": "You gave yourself five for matchmaking."
+      },
+      {
+        "persona": "en_h2",
+        "text": "What'd the man get?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "A four. And this one's getting blocked."
       }
     ],
     "targets": {
@@ -701,8 +705,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:relatives-wifi-password/ranking"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/ranking"
     ],
     "created_at": "2026-12-03T20:56:07Z",
     "created_by": "routine:station-baseline",
@@ -718,47 +722,39 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Breaking. Phone at two percent. Owner joined it."
+        "text": "Got exclusive but your app still pinging? Try Ghost Mode Gary."
       },
       {
         "persona": "en_h1",
-        "text": "Joined it how?"
+        "text": "What Gary do?"
       },
       {
         "persona": "en_h2",
-        "text": "Low power mode. Personally."
+        "text": "Take over your profile. Bores every match."
       },
       {
         "persona": "en_h1",
-        "text": "This report brought to you by Human Battery Saver. What he switch off?"
+        "text": "How?"
       },
       {
         "persona": "en_h2",
-        "text": "Small talk. Blinking. Left leg."
+        "text": "Talks about his sourdough."
       },
       {
         "persona": "en_h1",
-        "text": "How the man get home?"
+        "text": "Premium?"
       },
       {
         "persona": "en_h2",
-        "text": "Hopped. Dimly."
+        "text": "Gary shows up to the date. Brings the sourdough."
       },
       {
         "persona": "en_h1",
-        "text": "And the phone make it?"
+        "text": "Fine print, nephew."
       },
       {
         "persona": "en_h2",
-        "text": "Died. Two blocks back."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Then who he still saving it for?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Habit."
+        "text": "[pause] Your girl matched with Gary. Says he's very attentive. Bread's incredible."
       }
     ],
     "targets": {
@@ -772,8 +768,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:phone-at-two-percent/mock_news"
+      "topic:adult_life",
+      "seed:dating-app-pause-breakup/fake_ad"
     ],
     "created_at": "2026-12-03T20:56:07Z",
     "created_by": "routine:station-baseline",
@@ -982,39 +978,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Tried that Mariah high note out in the front yard."
+        "text": "Pick one, nephew. Your girl catch you crying to «Barbie Girl», or catch you with your ex?"
       },
       {
         "persona": "en_h2",
-        "text": "Result."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "Every dog on the block showed up."
+        "text": "Man, you thinking."
       },
       {
         "persona": "en_h2",
-        "text": "Angry."
+        "text": "Ex."
       },
       {
         "persona": "en_h1",
-        "text": "Nah. Backing vocals."
+        "text": "Explain yourself."
       },
       {
         "persona": "en_h2",
-        "text": "Touring."
+        "text": "Ex she understands. Barbie she won't."
       },
       {
         "persona": "en_h1",
-        "text": "Three houses a night. Little poodle singing lead."
+        "text": "What if it's both?"
       },
       {
         "persona": "en_h2",
-        "text": "Split."
+        "text": "Both what."
       },
       {
         "persona": "en_h1",
-        "text": "I offered fifty-fifty. [pause] Poodle say that's disrespectful. Now he solo."
+        "text": "You crying to «Barbie Girl» with your ex."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] That's closure."
+      },
+      {
+        "persona": "en_h1",
+        "text": "That's three therapists, nephew."
       }
     ],
     "targets": {
@@ -1029,7 +1033,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:mariah-defrosting/confession"
+      "seed:guilty-pleasure-songs/would_you_rather"
     ],
     "created_at": "2026-12-03T20:56:07Z",
     "created_by": "routine:station-baseline",
@@ -1704,7 +1708,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Superb defence work from Ohio, where Hollie started a diet and the office ordered pizza. She's ranked her methods. Third, sitting on her hands. Second, crunching celery right at them. And first, she told everyone the pizza was made to a British recipe, and the whole floor backed away. Hollie, that's our national reputation you're spending. Oh, go on, then. It's not busy.",
+    "text": "Voice note from Ana in Slough. Her local chemist knows the whole family, so she drove two towns over for condoms. Same chemist. He does Saturdays there. He bags the box, pops in a free sachet for cystitis and says, «Just in case, darling, that's a big pack.» [pause] Ana says it's the most thoughtful thing a man's done for her sex life since uni.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1717,8 +1721,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:diet-day-pizza/ranking"
+      "topic:adult_life",
+      "seed:condoms-in-the-corner-shop/call_in"
     ],
     "created_at": "2026-12-03T20:56:07Z",
     "created_by": "routine:station-baseline",
@@ -1808,7 +1812,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Dario in Mesa reckons the friend who turns up after the sofa's in is the true hero, for morale. Absolutely not. He says he arrives playing the «Rocky» theme on a speaker. Still no. He says the last bloke he did it for carried a fridge up alone, weeping with pride. Dario. I'm moving Friday. Don't you dare be early.",
+    "text": "Voice note from Dario in Mesa, defending himself. He says he signed for his neighbour's discreet parcel and opened it by mistake. Fine. Then he kept it. Then he left her a review of it. [pause] Under her account. Four stars, «grips well, a bit loud». Dario, you didn't just open her post, you've put your whole thumb on it. She wants a new one and a word with your girlfriend.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1821,8 +1825,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:moving-day-friend/hot_take"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/roast"
     ],
     "created_at": "2026-12-03T20:56:07Z",
     "created_by": "routine:station-baseline",
@@ -1964,7 +1968,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Would you rather a British large drink or an American small? I took the American small. Foolishly. It wouldn't fit in my bag, so I walked it to the bus, and it needed its own seat. The driver had a long look at it. Then he charged it a child's fare, and honestly, it's tall for its age.",
+    "text": "Confession. I was at a bloke's flat when I spotted a framed photo on his shelf. Him and my best mate, arms round each other. I rang her mid-snog to ask. She said he's her ex, and then, «Is he still doing the thing with the ear?» [pause] He was. He did. I held the phone up so she could confirm it's the same ear.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1977,8 +1981,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:american-portions-uk-eyes/would_you_rather"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/confession"
     ],
     "created_at": "2026-12-03T20:56:07Z",
     "created_by": "routine:station-baseline",

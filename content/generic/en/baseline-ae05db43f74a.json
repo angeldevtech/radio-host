@@ -451,7 +451,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "At every family do, someone puts on a song at about a hundred and seventy beats a minute, and my cousin Josh decides this is his moment. He's done it for nineteen years. He doesn't dance to the beat. He dances to all of them. Mum finally filmed him and played it back in slow motion to find out what it was. [pause] The Hokey Cokey. Absolutely flawless.",
+    "text": "Confession. I cry in cars, and not tastefully. Last week it was a slow song on a petrol forecourt, mascara down to my chin. A man tapped on the window to ask if I was all right. I said it's allergies. He said, «To what?» I said, «Craig.» He went very quiet and said, «Which Craig?» [pause] Turns out we've both had him. We're getting lunch.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -465,7 +465,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:too-fast-to-dance/nostalgia"
+      "seed:crying-in-the-car/confession"
     ],
     "created_at": "2026-12-03T04:33:51Z",
     "created_by": "routine:station-baseline",
@@ -636,7 +636,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Auntie asking when's the wedding? Get Chew Shield. Plate that never empties. She asks, you chew. Look real busy. My man in the booth tried it. Chewed four hours. Auntie waited. Pulled up a chair. Brought dessert. He's still chewing. She booked the hall. Chew Shield.",
+    "text": "Left the club. Stamp's gone. Get Re-Ink. Tiny man in your pocket with every stamp in Houston. Premium, he does your forehead for sympathy. Deluxe stamps you VIP. Warning. Only stamp he has left says «paid». Tried it at the strip club. Dancer saw it. [pause] Gave me no more money. Which, same.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -649,8 +649,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:family-party-interrogation/roast"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/fake_ad"
     ],
     "created_at": "2026-12-03T04:33:51Z",
     "created_by": "routine:station-baseline",
@@ -814,43 +814,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Tired of saying «whatever» and then hating every option? Try the Whatever Box."
+        "text": "Double date's broken up at the starters. Do you pick a side, or let Switzerland Sue do it?"
       },
       {
         "persona": "en_h2",
-        "text": "What's in it?"
+        "text": "Sue."
       },
       {
         "persona": "en_h3",
-        "text": "Whatever."
+        "text": "She agrees with both and finishes their wine."
       },
       {
         "persona": "en_h2",
-        "text": "Tacos or wings?"
+        "text": "Premium."
       },
       {
         "persona": "en_h3",
-        "text": "Neither, obviously."
+        "text": "Sue gets off with one and phones you with notes on the other."
       },
       {
         "persona": "en_h2",
-        "text": "Box says neither."
+        "text": "Which would you rather."
       },
       {
         "persona": "en_h3",
-        "text": "Oh. Tacos, then."
+        "text": "Pick a side. I'd pick his."
       },
       {
         "persona": "en_h2",
-        "text": "Box says too late."
+        "text": "Why."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] Could I have some of yours?"
+        "text": "He's got the car."
       },
       {
         "persona": "en_h2",
-        "text": "Whatever."
+        "text": "Cold."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] And the better arms. Sorry, Jess. Sue's already in the passenger seat."
       }
     ],
     "targets": {
@@ -864,8 +868,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:booth-food-order-whatever/would_you_rather"
+      "topic:adult_life",
+      "seed:double-date-breakup/would_you_rather"
     ],
     "created_at": "2026-12-03T04:33:51Z",
     "created_by": "routine:station-baseline",
@@ -1206,39 +1210,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Lemme be real. My old dating profile had the fish picture."
+        "text": "Pick your poison. Browser history on a billboard, or your notes app read out at your mama's birthday?"
       },
       {
         "persona": "en_h2",
-        "text": "Big one?"
+        "text": "Billboard."
       },
       {
         "persona": "en_h1",
-        "text": "Biggest. Silver. Little scar on the lip."
+        "text": "Man, your history got «can you smoke a grape» in it."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] That's Gary."
+        "text": "Drivers are busy."
       },
       {
         "persona": "en_h1",
-        "text": "Who Gary?"
+        "text": "And «how long do a hickey last», four times this week."
       },
       {
         "persona": "en_h2",
-        "text": "Dock guy rents him. Ten dollars."
+        "text": "Notes app is worse."
       },
       {
         "persona": "en_h1",
-        "text": "He rent him to you too?"
+        "text": "What's worse than that?"
       },
       {
         "persona": "en_h2",
-        "text": "Tuesdays and Fridays."
+        "text": "Poems."
       },
       {
         "persona": "en_h1",
-        "text": "Man. We been courting with the same fish."
+        "text": "About who, nephew?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Your auntie."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Put me on the billboard. Put me on two of 'em."
       }
     ],
     "targets": {
@@ -1253,7 +1265,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/confession"
+      "seed:browser-history-fame/would_you_rather"
     ],
     "created_at": "2026-12-03T04:33:51Z",
     "created_by": "routine:station-baseline",
@@ -1455,7 +1467,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Best superpower. Invisible, only when nobody's looking. Fight me. No pressure. No villains. Get yours at Houston Powers. Nine ninety-nine. Comes with a certificate. Full refund if you prove it don't work. Nobody has. Can't. I'm using mine right now. It's radio. Y'all can't see me. Working great.",
+    "text": "Too high to checkout? Kiosk Cuddle. Padded wall around the scanner. Soft lights. Machine says «you're doing great». Premium weighs your feelings. Deluxe, it lets one banana go free. Warning. Man fell in love. Visits daily. [pause] Brought flowers. Scanned 'em. It said unexpected item.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1468,8 +1480,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:useless-superpower/hot_take"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/fake_ad"
     ],
     "created_at": "2026-12-03T04:33:51Z",
     "created_by": "routine:station-baseline",
@@ -1484,40 +1496,48 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h3",
+        "text": "Hot take. Two first dates in one night is just efficient."
+      },
+      {
         "persona": "en_h2",
-        "text": "Airport food should cost more."
+        "text": "Same place?"
       },
       {
         "persona": "en_h3",
-        "text": "I paid seven dollars for a bottle of water."
+        "text": "Same sushi bar. One at seven, one at nine."
       },
       {
         "persona": "en_h2",
-        "text": "Shorter line."
+        "text": "Nine showed early."
       },
       {
         "persona": "en_h3",
-        "text": "Eleven for a sandwich with one tomato. It was a very sad tomato."
+        "text": "So I told seven that nine was my brother."
       },
       {
         "persona": "en_h2",
-        "text": "You tip?"
+        "text": "Brother."
       },
       {
         "persona": "en_h3",
-        "text": "The tomato?"
+        "text": "And told nine that seven was my careers adviser."
       },
       {
         "persona": "en_h2",
-        "text": "Cashier."
+        "text": "And."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] Twenty percent. I panicked."
+        "text": "Brother and careers adviser got on terribly well."
       },
       {
         "persona": "en_h2",
-        "text": "That's why it's eleven."
+        "text": "Cold."
+      },
+      {
+        "persona": "en_h3",
+        "text": "They're on their third date. I'm still sat there, with a lot of sushi and my own advice."
       }
     ],
     "targets": {
@@ -1531,8 +1551,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:airport-food-prices/hot_take"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/hot_take"
     ],
     "created_at": "2026-12-03T04:33:51Z",
     "created_by": "routine:station-baseline",

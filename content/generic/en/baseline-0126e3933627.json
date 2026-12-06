@@ -60,7 +60,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "I asked our West Coast man how far away he lives. He said forty-five minutes. I said no, in miles. He said LA retired miles, because they kept upsetting people. So I walked it. [pause] Twelve minutes. He passed me twice in the car, looking terribly stressed, and gave me a little wave.",
+    "text": "Confession. I've been getting into my local club for a month on one stamp. Never washed that hand. Wore a glove to work, ate left-handed, held my boyfriend's face with my knuckles. Last night the bouncer squinted and said, «Love, that's from a petting zoo.» [pause] Let me in anyway. Said I clearly wanted it more than anyone.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -73,8 +73,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:la-freeway-traffic/roast"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/confession"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -149,31 +149,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Same tracksuit."
+        "text": "You walked home in your date's golden retriever hoodie."
       },
       {
         "persona": "en_h1",
-        "text": "Plum velour, nephew. I'm hurt. I got dressed special."
+        "text": "Disguise."
       },
       {
         "persona": "en_h2",
-        "text": "Get Twin Alarm. Sniffs out your fit from a block away."
+        "text": "With a leash. No dog."
       },
       {
         "persona": "en_h1",
-        "text": "Then what, it send the other man home?"
+        "text": "Dog had other plans."
       },
       {
         "persona": "en_h2",
-        "text": "Hands him a poncho."
+        "text": "Neighbor asked where he at. You barked."
       },
       {
         "persona": "en_h1",
-        "text": "And if the poncho man run into another poncho man?"
+        "text": "In character, man."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Bigger poncho."
+        "text": "Twice."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Aight, the second one was for confidence."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Her roommate filmed it."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She tag me?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] As a rescue. Nine people want to adopt."
       }
     ],
     "targets": {
@@ -187,8 +203,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:matching-outfits/fake_ad"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/roast"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -230,31 +246,35 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Ranking people who jump before the drop. Third, the early hop."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Two. The fake-out guy."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Jumps, pretends he was stretching, then does it again."
+        "text": "Hot take. At a festival, the friend who loses the group is having the best weekend."
       },
       {
         "persona": "en_h1",
-        "text": "So who's number one? Gotta be somebody tragic."
-      },
-      {
-        "persona": "en_h3",
-        "text": "You. You jumped at the first little snare, got tired, and had a sit-down for the actual drop."
-      },
-      {
-        "persona": "en_h1",
-        "text": "I was ahead of schedule, cuz."
+        "text": "Oh, nah. That friend is crying behind a porta potty."
       },
       {
         "persona": "en_h2",
-        "text": "Snored on the beat."
+        "text": "Or married."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Last summer I lost you two for nine hours."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Where'd you end up, cuz?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "In a tent with some Dutch physiotherapists. Got a massage and some opinions."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Just a massage?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "And Joost. And Joost's mate. And a very supportive inflatable flamingo."
       }
     ],
     "targets": {
@@ -269,7 +289,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:waiting-for-the-drop/ranking"
+      "seed:festival-survival/hot_take"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -469,43 +489,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Hot take. Password rules are the only thing keeping people humble."
+        "text": "Breaking news from a block of flats in Hackney. A parcel for flat twelve has landed at flat two."
       },
       {
         "persona": "en_h1",
-        "text": "My phone say my password too weak. Girl, my password is my grandma."
+        "text": "What's in it, cuz?"
       },
       {
         "persona": "en_h3",
-        "text": "Needs a capital and a symbol."
+        "text": "Something rechargeable. Very discreet box. It's humming."
       },
       {
         "persona": "en_h1",
-        "text": "Capital G. Exclamation point, 'cause she yell."
+        "text": "Oh, nah. They shipped it with batteries."
       },
       {
         "persona": "en_h3",
-        "text": "And a number."
+        "text": "The building chat has opened an inquiry. Flat nine says it isn't his, then asks what colour."
       },
       {
         "persona": "en_h1",
-        "text": "Her age."
+        "text": "A witness with preferences."
       },
       {
         "persona": "en_h3",
-        "text": "It also can't be any of your last ten."
+        "text": "Flat six posted a photo of hers to rule herself out."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. I done ran through every grandma in the family."
+        "text": "Respect the transparency."
       },
       {
         "persona": "en_h3",
-        "text": "So what did you do?"
-      },
-      {
-        "persona": "en_h1",
-        "text": "Started calling the lady next door Meemaw. She thrilled."
+        "text": "The lady on the ground floor's claimed it. Third one this year. Flat nine can have the old one."
       }
     ],
     "targets": {
@@ -519,8 +535,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:new-password-rules/hot_take"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/mock_news"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -630,40 +646,40 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h1",
+        "text": "Hooking up on a blowup mattress? Get Patch Daddy. He lay under the bed with a pump, working to your rhythm."
+      },
+      {
         "persona": "en_h2",
-        "text": "Elevator too quiet? Get Floor Buddy."
+        "text": "Speed settings."
       },
       {
         "persona": "en_h1",
-        "text": "And what do Floor Buddy do?"
+        "text": "Premium, he keep you level all night."
       },
       {
         "persona": "en_h2",
-        "text": "Rides with you. Says «some weather»."
+        "text": "Quiet."
       },
       {
         "persona": "en_h1",
-        "text": "What if it's a nice day?"
+        "text": "Mostly. He hum when it's going good."
       },
       {
         "persona": "en_h2",
-        "text": "Some weather."
+        "text": "Fine print."
       },
       {
         "persona": "en_h1",
-        "text": "I'm on thirty-two. That's a long ride with this man."
+        "text": "If it's going bad, he stop pumping, and y'all sink to the floor in silence."
       },
       {
         "persona": "en_h2",
-        "text": "Fine print. Buddy don't get off."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, nah. He in my kitchen right now."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Some weather."
+        "text": "[pause] Houston sank in four minutes. Patch Daddy asked for overtime anyway."
       }
     ],
     "targets": {
@@ -677,8 +693,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:elevator-small-talk/fake_ad"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/fake_ad"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -783,43 +799,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Caller. Lorenzo in Fresno circled the mall forty minutes for a spot by the door."
+        "text": "Pick one, nephew. Hand your keys to a stranger, or let your date park your whip?"
       },
       {
         "persona": "en_h2",
-        "text": "Worth it."
+        "text": "Stranger."
       },
       {
         "persona": "en_h1",
-        "text": "Got it. Then walked clean to the other end for a pretzel."
+        "text": "He gon' take it to the next county."
       },
       {
         "persona": "en_h2",
-        "text": "Far end."
+        "text": "She parallel parks?"
       },
       {
         "persona": "en_h1",
-        "text": "He say it was all good till he came out and couldn't find the car."
+        "text": "Never."
       },
       {
         "persona": "en_h2",
-        "text": "Spot was by the door."
+        "text": "Stranger."
       },
       {
         "persona": "en_h1",
-        "text": "Which door, Lorenzo?"
+        "text": "Stranger turns out to be her ex."
       },
       {
         "persona": "en_h2",
-        "text": "Mall's got eleven."
+        "text": "Still stranger."
       },
       {
         "persona": "en_h1",
-        "text": "He say a mattress store been real good to him. This his third night."
+        "text": "He got your car and your aux and he playing their song."
       },
       {
         "persona": "en_h2",
-        "text": "Don't move the car."
+        "text": "Then we all getting back together."
       }
     ],
     "targets": {
@@ -833,8 +849,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:mall-parking-spot/call_in"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/would_you_rather"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -1073,7 +1089,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "My London co-host been paying a gym since January and went twice. Once to sign up, once to borrow the toilet. She call it «supporting local business». So I rang the front desk. They know her. Got her picture up on the wall. Under «Member of the Year». Most profitable woman in the building, cuz, and she never touched a thing.",
+    "text": "I gotta confess. Dude spotting me kept yelling «Beautiful! Beautiful!» So I threw on forty more pounds. He yelling «Easy, easy!» I figured I made it look easy. Added a plate. Now I'm pinned under the bar and he's on his knees begging me to quit flirting with the weight. I said say beautiful one more time. [pause] He said it to the paramedic. She took it way better.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1086,8 +1102,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:gym-membership-twice/roast"
+      "topic:adult_life",
+      "seed:gym-spotter-misread/confession"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -1359,36 +1375,48 @@
     "text": null,
     "turns": [
       {
-        "persona": "en_h2",
-        "text": "Breaking. London woman seizes booth aux."
-      },
-      {
         "persona": "en_h3",
-        "text": "Borrowed. For the afternoon."
+        "text": "My first time sending myself a drink, I was twenty-one and skint."
       },
       {
         "persona": "en_h2",
-        "text": "Two hours of old UK garage. Witnesses tired from bouncing."
+        "text": "Paid how."
       },
       {
         "persona": "en_h3",
-        "text": "Sources say they looked radiant."
+        "text": "I didn't. Which is why I've started Sugar Stranger."
       },
       {
         "persona": "en_h2",
-        "text": "Sponsor. Aux Vault. Cable goes in. Locked with a code."
+        "text": "Pitch."
       },
       {
         "persona": "en_h3",
-        "text": "Is it eight, oh, eight?"
+        "text": "A man in a nice shirt sends you a drink on our account."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Whoa."
+        "text": "Premium."
       },
       {
         "persona": "en_h3",
-        "text": "Back to the studio, and back to me."
+        "text": "He sends it, looks gutted, and tells your ex you turned him down."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Deluxe."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He actually fancies you."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Fine print."
+      },
+      {
+        "persona": "en_h3",
+        "text": "He sends the invoice to your ex. Your ex has paid it twice."
       }
     ],
     "targets": {
@@ -1402,8 +1430,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:aux-cord-control/mock_news"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/nostalgia"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",
@@ -2021,7 +2049,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Caller. Pete from Boise. Fighting the horse-size duck. Wrong. Introducing Duck Loaf. One giant bread. Duck calms right down. Hundred tiny horses want some too? Sold separately. Hundred little loaves. Pete bought the one. Update. Pete's up a tree. Duck's full. Horses brought a tiny ladder.",
+    "text": "Weird stuff in a storage unit. Ranked. Three, wedding dress. Not hers. Two, a pole. Installed. One, a mannequin of me. Wearing my lost hoodie. Premium, it had candles. [pause] Called her. She said it listens better. Can't even argue.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2034,8 +2062,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:horse-sized-duck/call_in"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/ranking"
     ],
     "created_at": "2026-12-03T04:47:10Z",
     "created_by": "routine:station-baseline",

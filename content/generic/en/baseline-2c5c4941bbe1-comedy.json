@@ -1136,43 +1136,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Now hiring on Mars. Chief Window Looker. You stare at red rocks and say «mm»."
+        "text": "Rather. Your debt collector send a heart, or your ex send a invoice?"
       },
       {
         "persona": "en_h2",
-        "text": "Applied."
+        "text": "Heart."
       },
       {
         "persona": "en_h1",
-        "text": "How the interview go?"
+        "text": "Heart from a man named Bruno with a bat."
       },
       {
         "persona": "en_h2",
-        "text": "«Mm.»"
+        "text": "Invoice."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, they gon' love you. We also need a man to knock on the dome and see who answer."
+        "text": "Itemized. «Emotional labor, nine hundred.»"
       },
       {
         "persona": "en_h2",
-        "text": "Yours."
+        "text": "Pay what."
       },
       {
         "persona": "en_h1",
-        "text": "First shift, somebody knocked back."
+        "text": "Line two. «Faking it, six months.»"
       },
       {
         "persona": "en_h2",
-        "text": "Who."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "Real polite little dude. Say he been here a while and our rover on his lawn."
+        "text": "Nephew, you got a discount for enthusiasm."
       },
       {
         "persona": "en_h2",
-        "text": "HOA."
+        "text": "Dispute."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She attached receipts. And Bruno. Bruno's her new man."
       }
     ],
     "targets": {
@@ -1186,8 +1190,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:mars-colony-jobs/fake_ad"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/would_you_rather"
     ],
     "created_at": "2026-12-03T16:11:24Z",
     "created_by": "routine:station-baseline",
@@ -1408,51 +1412,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Look at his feet. One red sock, one grey, and one's definitely a tea cosy."
+        "text": "Caller. Marcus, in Vegas, woke up about an hour ago."
       },
       {
         "persona": "en_h1",
-        "text": "Washer been eating good."
+        "text": "Uh oh."
       },
       {
         "persona": "en_h2",
-        "text": "Feeding it."
+        "text": "Where."
       },
       {
         "persona": "en_h3",
-        "text": "Hang on. You're feeding the washing machine?"
+        "text": "A suite. A resort fee. A club receipt. And a woman who thought the room was comped."
       },
       {
         "persona": "en_h1",
-        "text": "A man gotta keep his appliances happy."
+        "text": "Why she think that?"
       },
       {
         "persona": "en_h2",
-        "text": "Named it."
+        "text": "Lobby."
       },
       {
         "persona": "en_h3",
-        "text": "Dare I ask?"
+        "text": "Because the lobby smelled expensive."
       },
       {
         "persona": "en_h1",
-        "text": "Mister Spin. He turning twelve Sunday. I'm throwing him a little something argyle."
+        "text": "That vanilla pump got folks making choices."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Marcus thought she was paying. She thought he was. Housekeeping thinks they're married."
       },
       {
         "persona": "en_h2",
-        "text": "Which argyle."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Don't start."
+        "text": "Are they."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] I've been looking for my argyle since Monday."
-      },
-      {
-        "persona": "en_h1",
-        "text": "He say it was delicious."
+        "text": "He's just found a receipt. Elvis impersonator, ninety dollars. [sighs] Check your finger, babe."
       }
     ],
     "targets": {
@@ -1466,8 +1466,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:washing-machine-socks/roast"
+      "topic:adult_life",
+      "seed:las-vegas-resort-fee-morning/call_in"
     ],
     "created_at": "2026-12-03T16:11:24Z",
     "created_by": "routine:station-baseline",
@@ -1483,39 +1483,43 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "I've ranked the party questions. Third, «So what is it you actually do?»"
+        "text": "Worst people to still have as your emergency contact, ranked. Third, your ex's mum."
       },
       {
         "persona": "en_h1",
-        "text": "Don't nobody in this booth know that one."
+        "text": "She gon' come with soup."
       },
       {
         "persona": "en_h3",
-        "text": "Second, «You look tired», from a woman who hasn't sat down since two."
+        "text": "Second, the ex who moved to Perth."
       },
       {
         "persona": "en_h1",
-        "text": "Number one gotta hurt."
+        "text": "Long drive."
       },
       {
         "persona": "en_h3",
-        "text": "Number one, my nan doesn't speak. She looks at the empty chair beside me, then at me."
+        "text": "First, the one you ghosted. She picks up on the first ring."
       },
       {
         "persona": "en_h1",
-        "text": "Ooh. How you handle that?"
+        "text": "What she say?"
       },
       {
         "persona": "en_h3",
-        "text": "Put my handbag on it."
+        "text": "«Is he conscious? Brilliant. Tell him he owes me an explanation.»"
       },
       {
         "persona": "en_h1",
-        "text": "That work?"
+        "text": "And you woke up with her there."
       },
       {
         "persona": "en_h3",
-        "text": "She's asked the handbag what its intentions are."
+        "text": "Not me. You, after your wisdom tooth."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] She still got my gauze, huh?"
       }
     ],
     "targets": {
@@ -1529,8 +1533,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:family-party-interrogation/ranking"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/ranking"
     ],
     "created_at": "2026-12-03T16:11:24Z",
     "created_by": "routine:station-baseline",
@@ -1710,7 +1714,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "New numbers on songs too fast to dance to. Thirty percent of folks try every beat. Forty percent do just the shoulders. Twenty-nine percent suddenly gotta go check on the food. [pause] And one percent is my cousin, who been airborne since a wedding in June. The weather people got him on radar.",
+    "text": "Confession. I filmed a whole concert, two hours, never looked up. Got home, hit play. Camera was flipped. Two hours of my own face, lit up, high, crying at the ballad, eating a stranger's pretzel. And a couple behind me going at it in frame all night. [pause] I sent 'em the tape. They paid for it. Now they want me at the anniversary.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1724,7 +1728,7 @@
     "tags": [
       "format:riff",
       "topic:music_talk",
-      "seed:too-fast-to-dance/ranking"
+      "seed:filming-the-whole-concert/confession"
     ],
     "created_at": "2026-12-03T16:11:24Z",
     "created_by": "routine:station-baseline",
@@ -1736,7 +1740,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Voice note from Bernice in Inglewood. Who certified to bring potato salad? Bernice, we got a court for that. A judge, a bailiff, and a three-foot expert witness. Yesterday a grown man walked in with a tub still wearing the gas station sticker. The judge turned to the baby. Baby looked at the tub, looked at him, and asked, «Who raised you?» He had to take a recess.",
+    "text": "Woke up with bottle service on your card? Call Dispute Dave. Dave tells your bank you never authorized that second bottle. Premium, Dave sounds just like you. Deluxe, Dave watches the video of you on the couch in a paper crown yelling it's all on you, and he tears up with you. [pause] Fine print. Dave was one of the people it was on.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1749,8 +1753,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:cookout-potato-salad/call_in"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/fake_ad"
     ],
     "created_at": "2026-12-03T16:11:24Z",
     "created_by": "routine:station-baseline",

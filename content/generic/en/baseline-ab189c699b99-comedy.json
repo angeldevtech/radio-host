@@ -98,47 +98,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Aliens. One song. Need help."
+        "text": "Game night, gummies. Rather. Be banker. Or be the rules guy."
       },
       {
         "persona": "en_h1",
-        "text": "You want Orbit DJ. We pick the one record that explain humans."
+        "text": "Banker. Money don't ask questions."
       },
       {
         "persona": "en_h2",
-        "text": "Picked «Cha Cha Slide»."
+        "text": "Houston banker eats the money."
       },
       {
         "persona": "en_h1",
-        "text": "Smart. Come with instructions and everything."
+        "text": "Aight, rules guy."
       },
       {
         "persona": "en_h2",
-        "text": "They're following."
+        "text": "Booklet's in Portuguese."
       },
       {
         "persona": "en_h1",
-        "text": "All of 'em?"
+        "text": "Since when?"
       },
       {
         "persona": "en_h2",
-        "text": "Whole fleet. Slid left."
+        "text": "Since the gummy."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. How far left?"
+        "text": "Nephew, then I'm just reading vibes."
       },
       {
         "persona": "en_h2",
-        "text": "Past Saturn."
+        "text": "Vibes say you owe."
       },
       {
         "persona": "en_h1",
-        "text": "Then the planet saved, nephew."
+        "text": "Owe who?"
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Till «take it back now»."
+        "text": "Banker. In real dollars. He's very convincing."
       }
     ],
     "targets": {
@@ -152,8 +152,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:alien-asks-for-one-song/fake_ad"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/would_you_rather"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -169,43 +169,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Watching you with chopsticks is genuinely distressing, so I've hired you a Chopstick Chauffeur."
+        "text": "News from an open house in Sheffield. A buyer has noticed a very strong smell of skunk."
       },
       {
         "persona": "en_h2",
-        "text": "Don't need him."
+        "text": "Source."
       },
       {
         "persona": "en_h3",
-        "text": "You chased one soybean for eleven minutes."
+        "text": "Agent blames an actual skunk."
       },
       {
         "persona": "en_h2",
-        "text": "Winning."
+        "text": "In Sheffield."
       },
       {
         "persona": "en_h3",
-        "text": "You stabbed it."
+        "text": "He's brought one in. In a carrier. As evidence."
       },
       {
         "persona": "en_h2",
-        "text": "Got it."
+        "text": "Committed."
       },
       {
         "persona": "en_h3",
-        "text": "It was in the next booth. A woman screamed. The Chauffeur just collects your food and delivers it."
+        "text": "The skunk's calm, glassy and eating crisps."
       },
       {
         "persona": "en_h2",
-        "text": "Does he blow on it?"
+        "text": "High."
       },
       {
         "persona": "en_h3",
-        "text": "Only on the premium."
+        "text": "Off its face. It's put in an offer."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Premium."
+        "text": "Cash."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Under asking. It's holding out till the sellers throw in the bong."
       }
     ],
     "targets": {
@@ -219,8 +223,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:chopsticks-first-time/roast"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/mock_news"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -262,43 +266,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Breaking news. A gym in Houston reports a paying member been sighted on the premises."
+        "text": "Would you rather dry your face on a stranger's gym shirt, or find your towel on him?"
       },
       {
         "persona": "en_h2",
-        "text": "Unconfirmed."
+        "text": "On him where."
       },
       {
         "persona": "en_h1",
-        "text": "Staff say he walked in, looked at a dumbbell and nodded at it."
+        "text": "Everywhere."
       },
       {
         "persona": "en_h2",
-        "text": "Respect."
+        "text": "Shirt."
       },
       {
         "persona": "en_h1",
-        "text": "Trainer came running with a clipboard, and the member took off."
+        "text": "Shirt's still warm. Got a whole leg day in it."
       },
       {
         "persona": "en_h2",
-        "text": "Cardio."
+        "text": "Towel."
       },
       {
         "persona": "en_h1",
-        "text": "Seven miles. Now the gym billing him for the run."
+        "text": "Towel's been places your mouth's gonna be."
       },
       {
         "persona": "en_h2",
-        "text": "Canceling."
+        "text": "Shirt."
       },
       {
         "persona": "en_h1",
-        "text": "Gotta cancel in person, sir."
+        "text": "Last week you did that, then asked the man what cologne it was."
       },
       {
         "persona": "en_h2",
-        "text": "Lifetime member."
+        "text": "Smelled nice."
+      },
+      {
+        "persona": "en_h1",
+        "text": "He said he don't wear none."
+      },
+      {
+        "persona": "en_h2",
+        "text": "[pause] Then it's him. Got his number."
       }
     ],
     "targets": {
@@ -312,8 +324,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:gym-membership-twice/mock_news"
+      "topic:adult_life",
+      "seed:locker-room-towel-mixup/would_you_rather"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -329,43 +341,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Rather. Circle for the front spot. Or park far."
+        "text": "After-hours lot. Worst moments. Rank."
       },
       {
         "persona": "en_h3",
-        "text": "Far. I refuse to creep behind a woman with shopping bags."
-      },
-      {
-        "persona": "en_h1",
-        "text": "I creep. Slow and respectful, blinker on."
+        "text": "Third, phone's dead and every car's black."
       },
       {
         "persona": "en_h2",
-        "text": "How long."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Till she get in. Then she sit there doing her eyebrows."
+        "text": "Two."
       },
       {
         "persona": "en_h3",
-        "text": "And you just wait?"
+        "text": "You find yours and it's rocking."
       },
       {
         "persona": "en_h1",
-        "text": "We committed now. I can't leave her."
+        "text": "Uh oh. With who?"
+      },
+      {
+        "persona": "en_h3",
+        "text": "That's number one."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Spill it, girl."
+      },
+      {
+        "persona": "en_h3",
+        "text": "It's your West Coast man, a lady and your spare blanket."
+      },
+      {
+        "persona": "en_h1",
+        "text": "In my defense, it was unlocked."
       },
       {
         "persona": "en_h2",
-        "text": "Finally pulls out."
+        "text": "It's my car."
       },
       {
         "persona": "en_h1",
-        "text": "Two hours. And a golf cart slid right in that spot."
-      },
-      {
-        "persona": "en_h3",
-        "text": "[sighs] Sorry. I took it from the far lot. It's an awfully long walk."
+        "text": "Then it's a nice car, nephew. We'll get it cleaned."
       }
     ],
     "targets": {
@@ -379,8 +395,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:mall-parking-spot/would_you_rather"
+      "topic:adult_life",
+      "seed:houston-afterhours-parking/ranking"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -485,43 +501,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Terry from Sacramento called asking what I'd play if nobody stopped me. Terry, I'ma be honest. Pan flute."
+        "text": "Line one is Pam in Riverside, at an open house right now."
       },
       {
         "persona": "en_h3",
-        "text": "Pan flute? When have you ever had the chance?"
+        "text": "Is it nice?"
       },
       {
         "persona": "en_h1",
-        "text": "Thursday. When y'all stepped out."
+        "text": "Smells like the inside of my van. Agent says it's the old tenant's incense."
       },
       {
         "persona": "en_h3",
-        "text": "We popped out for six minutes."
+        "text": "Lovely lie."
       },
       {
         "persona": "en_h1",
-        "text": "Y'all was gone three hours. I locked the door."
+        "text": "Whole room nodding like they never smelled it."
       },
       {
         "persona": "en_h3",
-        "text": "We thought it was jammed!"
+        "text": "What's she whispering?"
       },
       {
         "persona": "en_h1",
-        "text": "Flute «Super Mario». Flute «Eye of the Tiger»."
+        "text": "The agent just asked her if she wants to try some incense."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] Was there a flute «Toxic»?"
+        "text": "Oh, he's the old tenant."
       },
       {
         "persona": "en_h1",
-        "text": "Twice."
+        "text": "He ain't old. He ain't moved out."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, go on, then. Lock it."
+        "text": "Get the flat, Pam. Rent includes incense and a man to roll it."
       }
     ],
     "targets": {
@@ -535,8 +551,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:booth_banter",
-      "seed:aux-cord-control/confession"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/call_in"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -577,48 +593,48 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h1",
+        "text": "This man got through a rom-com high and decided the wedding planner was a cop."
+      },
+      {
         "persona": "en_h2",
-        "text": "Pancakes. Overrated."
+        "text": "Suspicious."
       },
       {
         "persona": "en_h1",
-        "text": "Hold up. You going after the circle?"
+        "text": "Paused it. Took notes on your girl's feet."
       },
       {
         "persona": "en_h2",
-        "text": "Waffle's got storage."
+        "text": "Clues."
       },
       {
         "persona": "en_h1",
-        "text": "Storage for what, nephew?"
+        "text": "She wasn't even in the movie."
       },
       {
         "persona": "en_h2",
-        "text": "Syrup. Every square."
+        "text": "She was in the room."
       },
       {
         "persona": "en_h1",
-        "text": "That's a whole lotta planning before noon."
+        "text": "Then you read her rights to her."
       },
       {
         "persona": "en_h2",
-        "text": "Fill each one. Level."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "How long that take?"
+        "text": "She remain silent?"
       },
       {
         "persona": "en_h2",
-        "text": "Till dinner."
+        "text": "She asked for the handcuffs."
       },
       {
         "persona": "en_h1",
-        "text": "And that one empty square in the middle, who that for?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Butter."
+        "text": "[pause] And that's when you called me, nephew? To ask how they work?"
       }
     ],
     "targets": {
@@ -632,8 +648,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:breakfast-debates/hot_take"
+      "topic:adult_life",
+      "seed:edible-movie-plot/roast"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -738,51 +754,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Dating pictures weak? Come down to Cliché Rentals."
+        "text": "Confession. I asked the A.I. should I text my ex."
       },
       {
         "persona": "en_h2",
-        "text": "Options."
+        "text": "Said no."
       },
       {
         "persona": "en_h1",
-        "text": "Fish. Gym mirror. Dude on a mountain looking away."
+        "text": "Gave me a recipe."
       },
       {
         "persona": "en_h2",
-        "text": "Mountain."
+        "text": "For what."
       },
       {
         "persona": "en_h1",
-        "text": "We drop a rock in your driveway and you stare at your own garage."
+        "text": "Lemon chicken. Serves two."
       },
       {
         "persona": "en_h2",
-        "text": "«Partner in crime.»"
+        "text": "Hint."
       },
       {
         "persona": "en_h1",
-        "text": "Premium. Nice lady in a striped shirt, holding a sack with a dollar sign."
+        "text": "So I cooked it and texted her."
       },
       {
         "persona": "en_h2",
-        "text": "Matched."
+        "text": "Came."
       },
       {
         "persona": "en_h1",
-        "text": "With who, nephew?"
+        "text": "Ate. Had a lovely time. Left at nine."
       },
       {
         "persona": "en_h2",
-        "text": "Her."
+        "text": "Then."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, nah. She billing you by the hour."
+        "text": "Asked the A.I. what that meant."
       },
       {
         "persona": "en_h2",
-        "text": "Best date yet."
+        "text": "Dessert recipe."
       }
     ],
     "targets": {
@@ -797,7 +813,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/fake_ad"
+      "seed:ai-chatbot-life-advice/confession"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -920,47 +936,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "This gentleman tried to take a whole jug of lemonade through airport security."
+        "text": "Controversial. Self-checkout should refuse anyone with eyes that red."
       },
       {
         "persona": "en_h1",
-        "text": "That's family lemonade."
+        "text": "That's profiling, girl. These is allergies."
       },
       {
         "persona": "en_h3",
-        "text": "They only let you take the teeny bottles."
+        "text": "You scanned a family bag of crisps nine times."
       },
       {
         "persona": "en_h1",
-        "text": "So I handled it."
+        "text": "I was making sure."
       },
       {
         "persona": "en_h3",
-        "text": "You drank the entire jug at the front of the line."
+        "text": "Then you asked it for a loyalty discount."
       },
       {
         "persona": "en_h1",
-        "text": "Ain't wasted a drop."
+        "text": "I been loyal."
       },
       {
         "persona": "en_h3",
-        "text": "Eleven minutes, with everyone behind you shouting."
+        "text": "To a scale, babes. It's got your face saved."
       },
       {
         "persona": "en_h1",
-        "text": "They was cheering me on."
+        "text": "See, that's a relationship."
       },
       {
         "persona": "en_h3",
-        "text": "They were missing flights."
-      },
-      {
-        "persona": "en_h1",
-        "text": "And when I finished, whole airport on they feet."
-      },
-      {
-        "persona": "en_h3",
-        "text": "It's a queue. They were already stood up."
+        "text": "It printed you a receipt that just said «go home»."
       }
     ],
     "targets": {
@@ -974,8 +982,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:airport-security/roast"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/hot_take"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -1088,51 +1096,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Game Vacations. Three packages, ranked."
+        "text": "Split your shorts at the gym? Rip Kit."
       },
       {
         "persona": "en_h1",
-        "text": "Lay it on me."
+        "text": "What come in it?"
       },
       {
         "persona": "en_h2",
-        "text": "Three. Mario. Lot of pipes."
+        "text": "Tape. Towel. Fake injury."
       },
       {
         "persona": "en_h1",
-        "text": "Two."
+        "text": "Premium?"
       },
       {
         "persona": "en_h2",
-        "text": "GTA. Bring insurance."
+        "text": "Man walks behind you. Matching your steps."
       },
       {
         "persona": "en_h1",
-        "text": "Number one better be paradise."
+        "text": "Real close."
       },
       {
         "persona": "en_h2",
-        "text": "Animal Crossing."
+        "text": "Real close. All the way to the car."
       },
       {
         "persona": "en_h1",
-        "text": "Where you wake up owing a raccoon? That's low-key my real life."
+        "text": "Deluxe."
       },
       {
         "persona": "en_h2",
-        "text": "Premium."
+        "text": "He rips his too. Solidarity."
       },
       {
         "persona": "en_h1",
-        "text": "What premium do?"
+        "text": "Fine print, nephew."
       },
       {
         "persona": "en_h2",
-        "text": "You're the raccoon."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Oh. Then run me my money, nephew."
+        "text": "[pause] Y'all been trending as a couple since leg day."
       }
     ],
     "targets": {
@@ -1146,8 +1150,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:living-in-a-video-game/ranking"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/fake_ad"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",
@@ -1847,43 +1851,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Two percent. Rank the heroes."
+        "text": "Pre-workout hitting. Bathroom's locked. Meet the Squat Pass."
       },
       {
         "persona": "en_h3",
-        "text": "Third, a mate with entirely the wrong cable. Second, a socket behind a bin."
+        "text": "Which is what?"
       },
       {
         "persona": "en_h2",
-        "text": "One."
+        "text": "Laminated key. Trainer can't say no."
       },
       {
         "persona": "en_h3",
-        "text": "Our new service. Hedge Lady. She leaps out holding exactly your charger."
+        "text": "And when he says finish the set?"
       },
       {
         "persona": "en_h2",
-        "text": "Android."
+        "text": "Premium. Squat Pass finishes it. Man in a headband. Grunting."
       },
       {
         "persona": "en_h3",
-        "text": "Got it."
+        "text": "Where do I go?"
       },
       {
         "persona": "en_h2",
-        "text": "Old iPod."
+        "text": "Run."
       },
       {
         "persona": "en_h3",
-        "text": "Blimey, she's got that too."
+        "text": "Any small print?"
       },
       {
         "persona": "en_h2",
-        "text": "Nokia."
+        "text": "Whatever happens in there counts as reps."
       },
       {
         "persona": "en_h3",
-        "text": "She says leave it. It's still on forty percent from two thousand four."
+        "text": "[sighs] Then I've just done a personal best. [pause] I'd like it logged privately."
       }
     ],
     "targets": {
@@ -1897,8 +1901,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:phone-at-two-percent/ranking"
+      "topic:adult_life",
+      "seed:pre-workout-bathroom-queue/fake_ad"
     ],
     "created_at": "2026-12-03T15:59:13Z",
     "created_by": "routine:station-baseline",

@@ -238,43 +238,35 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "News from the living room. A bookshelf done been built with eleven screws left over."
+        "text": "Breaking from a brunch spot. A server still drunk from last night has served a table of eight one single waffle."
       },
       {
         "persona": "en_h3",
-        "text": "Experts say that's a whole second bookshelf."
+        "text": "Did they complain?"
       },
       {
         "persona": "en_h1",
-        "text": "Owner say they spares."
+        "text": "She told 'em it was for sharing, and then ate it."
       },
       {
         "persona": "en_h3",
-        "text": "The shelf's disagreeing. Very slowly, towards the telly."
+        "text": "Is she all right?"
       },
       {
         "persona": "en_h1",
-        "text": "Hold up, we got a specialist on the scene."
+        "text": "She laying in booth six with a bag of ice and the tip jar."
       },
       {
         "persona": "en_h3",
-        "text": "It's the little cartoon man off the instructions."
+        "text": "Management?"
       },
       {
         "persona": "en_h1",
-        "text": "What he say?"
+        "text": "Manager under the table with her."
       },
       {
         "persona": "en_h3",
-        "text": "Nothing, he never does. He pointed at the shelf, drew a big cross through it, then drew a phone."
-      },
-      {
-        "persona": "en_h1",
-        "text": "Man want a professional."
-      },
-      {
-        "persona": "en_h3",
-        "text": "He's drawn the professional laughing."
+        "text": "Both of them? So that's why she had his tie on as a headband."
       }
     ],
     "targets": {
@@ -288,8 +280,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:flat-pack-furniture/mock_news"
+      "topic:adult_life",
+      "seed:hangover-with-a-brunch-shift/mock_news"
     ],
     "created_at": "2026-12-03T16:25:29Z",
     "created_by": "routine:station-baseline",
@@ -305,43 +297,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Carmen in Fresno confesses that whenever the bill comes, she does a telenovela zoom, leaning in and gasping."
+        "text": "Caller. Shaz from Dagenham. She talks to her kettle like it's the confession cam."
       },
       {
         "persona": "en_h2",
-        "text": "Works."
+        "text": "Mm."
       },
       {
         "persona": "en_h3",
-        "text": "Now the waiter does it back."
+        "text": "Dead into the spout. «I came here to find love, yeah?»"
       },
       {
         "persona": "en_h2",
-        "text": "Escalating."
+        "text": "Kettle say."
       },
       {
         "persona": "en_h3",
-        "text": "Last night a violinist appeared, and the manager slapped a menu."
+        "text": "Clicked off. Brutal edit."
       },
       {
         "persona": "en_h2",
-        "text": "Who paid."
+        "text": "Love with who."
       },
       {
         "persona": "en_h3",
-        "text": "Carmen says her evil twin."
+        "text": "Her flatmate's boyfriend. «We've just got a connection.»"
       },
       {
         "persona": "en_h2",
-        "text": "She got one."
+        "text": "Where's the flatmate."
       },
       {
         "persona": "en_h3",
-        "text": "Only since the bill. The waiter's zooming in on the empty chair."
+        "text": "Stood behind her. Waiting to use the kettle."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Twin ordered dessert."
+        "text": "Elimination."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Recoupling, love. The flatmate's taken the kettle and left him."
       }
     ],
     "targets": {
@@ -356,7 +352,7 @@
     "tags": [
       "format:call_in",
       "topic:cinema_tv",
-      "seed:telenovela-twists/confession"
+      "seed:reality-confessional/call_in"
     ],
     "created_at": "2026-12-03T16:25:29Z",
     "created_by": "routine:station-baseline",
@@ -790,47 +786,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Rather. Stuck elevator. Chatty guy. Or silent guy staring."
+        "text": "Hot take. Cramp during sex counts as finishing."
       },
       {
         "persona": "en_h1",
-        "text": "Chatty. I love a talker. We gon' have a time."
+        "text": "You didn't finish. Your calf did."
       },
       {
         "persona": "en_h2",
-        "text": "Six hours."
+        "text": "Calf went hard."
       },
       {
         "persona": "en_h1",
-        "text": "By hour six we done planned a whole cookout."
+        "text": "You was giving directions from the floor. «Third drawer. Blue tube.»"
       },
       {
         "persona": "en_h2",
-        "text": "Silent guy."
+        "text": "Under the socks."
       },
       {
         "persona": "en_h1",
-        "text": "Silent guy creepy. He just stand there, looking."
+        "text": "What if she grabbed the wrong tube?"
       },
       {
         "persona": "en_h2",
-        "text": "Me."
+        "text": "She did."
       },
       {
         "persona": "en_h1",
-        "text": "Oh. Oh, yeah, you did do that in January."
+        "text": "Which tube, nephew."
       },
       {
         "persona": "en_h2",
-        "text": "Whole six hours."
+        "text": "Toothpaste."
       },
       {
         "persona": "en_h1",
-        "text": "What was you even thinking about?"
+        "text": "[pause] Minty."
       },
       {
         "persona": "en_h2",
-        "text": "Your cookout. Still waiting on the invite."
+        "text": "Straight up. Best night of my life."
       }
     ],
     "targets": {
@@ -844,8 +840,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:elevator-small-talk/would_you_rather"
+      "topic:adult_life",
+      "seed:finish-line-cramp/hot_take"
     ],
     "created_at": "2026-12-03T16:25:29Z",
     "created_by": "routine:station-baseline",
@@ -1940,7 +1936,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Derek. At the DMV since it opened. Line moved once. Backward. Derek adapted. Number forty runs snacks. Forty-one cuts hair. Derek got a fade. Nice one. Window finally calls him. Sixty. [pause] Derek waves somebody ahead. Wants his sides cleaned up.",
+    "text": "Caller. Jamal in Dallas. Bouncer says no sneakers. Jamal looks up. It's his intern. The one he made redo the deck nine times. Intern says, «Revise the shoes.» Jamal changed. Came back. «Revise again.» [pause] Nine pairs, three Ubers. He's in socks now. Intern says it's close, send it Monday.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1953,8 +1949,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:everyday",
-      "seed:line-that-never-moves/call_in"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/call_in"
     ],
     "created_at": "2026-12-03T16:25:29Z",
     "created_by": "routine:station-baseline",
@@ -2090,7 +2086,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Houston told the barber «just a little off the top». Barber said, «Top of what?» 'Cause this fool never took his hood down. So the man did what he could. Lined up the hood. Put a fade on the drawstring. Two parts and a little design by the ear. Charged him forty dollars. Houston tipped ten, and says that hoodie ain't looked this sharp since high school.",
+    "text": "Double date going south 'cause the other couple fighting? Call Fifth Wheel Frank. Frank pull up a chair, side with whoever buying dessert, and keep the bread coming. Premium Frank take one of 'em home. Deluxe, he take both, and y'all get the table. [pause] Fine print, cuz. Frank married. His wife the one who ordered him.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2103,8 +2099,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:just-a-little-off-the-top/roast"
+      "topic:adult_life",
+      "seed:double-date-breakup/fake_ad"
     ],
     "created_at": "2026-12-03T16:25:29Z",
     "created_by": "routine:station-baseline",

@@ -679,43 +679,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Back in oh-one you could walk through the airport with a whole cooler."
+        "text": "Back in oh-three, Vegas resort fee was nine dollars and a headache."
       },
       {
         "persona": "en_h2",
-        "text": "Peaceful."
+        "text": "Cheap."
       },
       {
         "persona": "en_h1",
-        "text": "Now nine outta ten sandwiches at gate B ain't never been bought."
+        "text": "Now they bill you for the towel you cried in."
       },
       {
         "persona": "en_h2",
-        "text": "Says who."
+        "text": "You cried."
       },
       {
         "persona": "en_h1",
-        "text": "Me. I been watching 'em."
+        "text": "Man lost his rent on roulette, nephew."
       },
       {
         "persona": "en_h2",
-        "text": "Tenth."
+        "text": "Red."
       },
       {
         "persona": "en_h1",
-        "text": "Tenth one, a man bought in a panic and can't face it."
+        "text": "Black. Then he married the dealer for the discount."
       },
       {
         "persona": "en_h2",
-        "text": "Still wrapped."
+        "text": "Get it?"
       },
       {
         "persona": "en_h1",
-        "text": "He carrying it round like a newborn. Last I heard they both missed the flight."
+        "text": "Fifteen percent off."
       },
       {
         "persona": "en_h2",
-        "text": "Beautiful."
+        "text": "The fee."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Nah, the divorce. She charged a resort fee on that too."
       }
     ],
     "targets": {
@@ -729,8 +733,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:airport-food-prices/nostalgia"
+      "topic:adult_life",
+      "seed:las-vegas-resort-fee-morning/nostalgia"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",
@@ -1198,55 +1202,47 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "News. Man read the whole terms."
+        "text": "Breaking. Robot vacuum stuck under the couch since June."
       },
       {
         "persona": "en_h1",
-        "text": "Impossible. How long that take?"
+        "text": "It's been eating good."
       },
       {
         "persona": "en_h2",
-        "text": "Nine days."
+        "text": "Came out last night."
       },
       {
         "persona": "en_h1",
-        "text": "What he find?"
+        "text": "What it find?"
       },
       {
         "persona": "en_h2",
-        "text": "Page two hundred. «Hi.»"
+        "text": "Two gummies. A condom wrapper. One earring."
       },
       {
         "persona": "en_h1",
-        "text": "Somebody wrote hi in there?"
+        "text": "Whose earring?"
       },
       {
         "persona": "en_h2",
-        "text": "«Nobody ever gets this far.»"
+        "text": "Not the girlfriend's."
       },
       {
         "persona": "en_h1",
-        "text": "That's low-key lonely."
+        "text": "Oh, nah. Push it back under."
       },
       {
         "persona": "en_h2",
-        "text": "Wrote back. She's the lawyer."
+        "text": "Too late. It dropped the earring at her feet."
       },
       {
         "persona": "en_h1",
-        "text": "Oh, they a couple now?"
+        "text": "Where she at now?"
       },
       {
         "persona": "en_h2",
-        "text": "Wedding's June. Page two hundred one, prenup."
-      },
-      {
-        "persona": "en_h1",
-        "text": "And he read that?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Scrolled."
+        "text": "Following it. Taking notes."
       }
     ],
     "targets": {
@@ -1261,7 +1257,7 @@
     "tags": [
       "format:skit",
       "topic:tech_internet",
-      "seed:terms-and-conditions/mock_news"
+      "seed:robot-vacuum-stuck/mock_news"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",
@@ -1277,39 +1273,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Gemma in Manchester says her uncle owns the wedding floor, and her cousin's now filming him with a drone."
+        "text": "Joanne in Croydon's rung about her boyfriend."
       },
       {
         "persona": "en_h2",
-        "text": "Upgrade."
+        "text": "Mm."
       },
       {
         "persona": "en_h3",
-        "text": "So the uncle's started choreographing for the sky."
+        "text": "They've been rowing about storage. Turns out he's paying for a locker."
       },
       {
         "persona": "en_h2",
-        "text": "Floor work."
+        "text": "What's in it."
       },
       {
         "persona": "en_h3",
-        "text": "Eight solid minutes flat on his back doing a snow angel."
+        "text": "Three boxes and an armchair with one arm."
       },
       {
         "persona": "en_h2",
-        "text": "Bride."
+        "text": "Good chair?"
       },
       {
         "persona": "en_h3",
-        "text": "Stood over him in the dress, while he waves past her at the drone."
+        "text": "He says it's where the best night of his life happened. Last April."
       },
       {
         "persona": "en_h2",
-        "text": "Battery."
+        "text": "Romantic."
       },
       {
         "persona": "en_h3",
-        "text": "It died. He's asked for a second take, so they're doing the vows again."
+        "text": "They got together in twenty nineteen."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Oh."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She's taken the chair home. She wants to see who comes round asking for it."
       }
     ],
     "targets": {
@@ -1323,8 +1327,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:wedding-dance-floor-uncle/mock_news"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/call_in"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",
@@ -1340,39 +1344,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "You asked a club DJ to play «something with a beat»."
+        "text": "Would you rather date a whole boy band, or be managed by the Spice Girls?"
       },
       {
         "persona": "en_h1",
-        "text": "Reasonable request."
+        "text": "Whole band at once?"
       },
       {
         "persona": "en_h3",
-        "text": "During a beat."
+        "text": "There's a rota."
       },
       {
         "persona": "en_h1",
-        "text": "I wanted a different one."
+        "text": "Which one's the quiet one?"
       },
       {
         "persona": "en_h3",
-        "text": "Then you asked him to turn it down so he could hear what you meant."
+        "text": "The one you end up crying on at four in the morning."
       },
       {
         "persona": "en_h1",
-        "text": "Says the lady who requested a song and then asked to skip to the quiet part."
+        "text": "And the girls?"
       },
       {
         "persona": "en_h3",
-        "text": "The quiet part is the best part."
+        "text": "Brutal. One of them asks what you paid for that jacket and you never recover."
       },
       {
         "persona": "en_h1",
-        "text": "Girl, you had a whole club shushing each other for a flute."
+        "text": "I'll take the managers. I'd be Chill Spice."
       },
       {
         "persona": "en_h3",
-        "text": "And all four of them said it was lovely."
+        "text": "[pause] You'd be Sacked Spice. By lunch. For eating the catering and napping in the wig box."
       }
     ],
     "targets": {
@@ -1387,7 +1391,7 @@
     "tags": [
       "format:exchange",
       "topic:music_talk",
-      "seed:dj-request-hell/roast"
+      "seed:boy-bands-vs-girl-groups/would_you_rather"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",
@@ -1792,7 +1796,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "I've never kept a resolution. Twenty eighteen, write a diary. One page. Twenty twenty, learn the piano. Learnt where it is. Twenty twenty-three, stop apologising. I lasted nine minutes, until I walked into a coat stand. This year I resolved to make no resolutions at all, which I've now broken by making that one. Sorry. Sorry to the coat stand as well.",
+    "text": "Confession. A couple invited us on a double date and broke up in the car park. They still wanted the tasting menu for two. So I ate his half and hers, heard both sides between courses, and by the cheese I had her number and his. [pause] I arrived with one boyfriend. I left with a family plan.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1805,8 +1809,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:booth_banter",
-      "seed:resolutions-already-broken/nostalgia"
+      "topic:adult_life",
+      "seed:double-date-breakup/confession"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",
@@ -1818,7 +1822,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Omar's rung from departures. For a one-hour flight, his nan packed him rice, stew and most of a lamb. Security said no. So Nan rang the airline, bought the lamb its own seat and gave it the window. Omar's in the middle. On his other side, a stranger's already tucking his napkin in.",
+    "text": "Message from Jo in Bristol. Estate agent. Bored. Before a viewing she had a cheeky spliff in the master en-suite, then the couple arrived early. So she blamed the vendor, who was stood right behind her. [pause] He said, «Fair enough, got any left?» They've all been sat in the bath since lunch, and Jo's accepted an offer of twelve crisps.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1831,8 +1835,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:grandma-leftovers/fake_ad"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/confession"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",
@@ -2026,7 +2030,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Seven alarms. Waste. Hired a rooster. One bird. Five a.m. He screams. I snooze him. He waits. Nine minutes. Screams. Snooze. Day four. He looks tired. Day six. Rooster's on the pillow. Eye mask. Day eight. I'm up at five, making breakfast. He says five more minutes.",
+    "text": "Cheap apartment. Wanna see it. Viewing fee, forty dollars. Premium listing. Photos got a furniture catalog stamp. Kitchen, page nine. Bedroom, page twelve, bed's on sale. Deluxe, agent walks you to a real house and yells you the tour through the fence. Fine print. A man comes out. [pause] He wants a viewing fee too.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2039,8 +2043,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:seven-alarms/hot_take"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/fake_ad"
     ],
     "created_at": "2026-12-03T16:16:40Z",
     "created_by": "routine:station-baseline",

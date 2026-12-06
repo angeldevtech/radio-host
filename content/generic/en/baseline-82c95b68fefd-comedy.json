@@ -8,48 +8,48 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h1",
+        "text": "Breaking. A man's disputing a bottle charge on grounds of possession."
+      },
+      {
         "persona": "en_h2",
-        "text": "Ninth grade. Ramen only. Whole month. Wager."
+        "text": "Demon."
       },
       {
         "persona": "en_h1",
-        "text": "Wager for what?"
+        "text": "Tequila."
       },
       {
         "persona": "en_h2",
-        "text": "Five dollars."
+        "text": "Evidence."
       },
       {
         "persona": "en_h1",
-        "text": "A month, for five dollars?"
+        "text": "Video of him speaking in a voice nobody knows."
       },
       {
         "persona": "en_h2",
-        "text": "Chicken flavor."
+        "text": "Saying."
       },
       {
         "persona": "en_h1",
-        "text": "You make it?"
+        "text": "«Bring two more, and put it on me.»"
       },
       {
         "persona": "en_h2",
-        "text": "Day thirty. Drank the last broth."
+        "text": "Bank."
       },
       {
         "persona": "en_h1",
-        "text": "Your homeboy pay up?"
+        "text": "Bank sent an investigator to the club."
       },
       {
         "persona": "en_h2",
-        "text": "Ain't had five."
+        "text": "Findings."
       },
       {
         "persona": "en_h1",
-        "text": "What he give you?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "[pause] Ramen."
+        "text": "Investigator done put three bottles on his own card. Now it's a class action."
       }
     ],
     "targets": {
@@ -63,8 +63,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:one-food-forever/nostalgia"
+      "topic:adult_life",
+      "seed:chargeback-for-bottle-service/mock_news"
     ],
     "created_at": "2026-12-03T21:15:10Z",
     "created_by": "routine:station-baseline",
@@ -1031,7 +1031,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Voice note beats text. Text ain't got no weather. In my note you get the kettle, a dog, a ice cream truck and me forgetting why I called. That's cinema, cuz. Text just say «k». If you gon' send «k», I need to hear it, and I need it to take seven minutes.",
+    "text": "Hot take. Liking a twenty fifteen picture at two a.m. is the most honest thing a man can do. Flirting got rules. This got no rules. It say, I went all the way down, I seen the side part, and I'm still here. Tried it on a lady Friday. She liked one of mine back. Twenty oh nine. [pause] Cornrows and a visor, cuz. She said wear that Saturday.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1045,7 +1045,7 @@
     "tags": [
       "format:skit",
       "topic:tech_internet",
-      "seed:seven-minute-voice-notes/hot_take"
+      "seed:liked-an-old-photo/hot_take"
     ],
     "created_at": "2026-12-03T21:15:10Z",
     "created_by": "routine:station-baseline",
@@ -1234,43 +1234,51 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Rather. Legend on the plastic guitar and can't play a lick, or just okay on both."
+        "text": "Confession. I made a Sim of your ex."
       },
       {
         "persona": "en_h2",
-        "text": "Plastic."
+        "text": "Why."
       },
       {
         "persona": "en_h1",
-        "text": "Man at the cookout hand you a real acoustic."
+        "text": "Research. Put him in a pool."
       },
       {
         "persona": "en_h2",
-        "text": "Ask for buttons."
+        "text": "Ladder."
       },
       {
         "persona": "en_h1",
-        "text": "He ain't got buttons."
+        "text": "Gone. Then I got to feeling bad and gave him a hot tub."
       },
       {
         "persona": "en_h2",
-        "text": "Brought stickers."
+        "text": "Soft."
       },
       {
         "persona": "en_h1",
-        "text": "On that man's guitar?"
+        "text": "He met somebody in it."
       },
       {
         "persona": "en_h2",
-        "text": "Five colors."
+        "text": "Who."
       },
       {
         "persona": "en_h1",
-        "text": "How you sound?"
+        "text": "The Sim of you."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Five stars."
+        "text": "..."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Nephew, they went at it all weekend. Little hearts."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Take the tub's ladder."
       }
     ],
     "targets": {
@@ -1285,7 +1293,7 @@
     "tags": [
       "format:skit",
       "topic:anime_games",
-      "seed:guitar-hero-plastic-legends/would_you_rather"
+      "seed:the-sims-pool-ladder/confession"
     ],
     "created_at": "2026-12-03T21:15:10Z",
     "created_by": "routine:station-baseline",

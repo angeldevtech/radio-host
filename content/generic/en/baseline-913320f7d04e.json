@@ -80,7 +80,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "My ex texted «hey» at two in the morning, a year to the day. I didn't reply. I'm very strong. I did draft a few, in a spreadsheet, with tabs for casual, breezy and devastating, all colour-coded. Took till sunrise. [pause] Then he wrote, «Sorry, that was meant for the gas people.» So I've sent him tab three.",
+    "text": "Popped to the corner shop for condoms, and on the till is the neighbour whose parcels I sign for. So I bought bread. Milk. A birthday card. Twenty quid of camouflage. He scans the box, looks up and goes, «Big night?» I said they're for balloon animals. His whole face lit up. [pause] He teaches balloon animals. Thursdays. I've now got to attend, and he wants me to bring my own.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -93,8 +93,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:ex-texts-hey/confession"
+      "topic:adult_life",
+      "seed:condoms-in-the-corner-shop/confession"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -424,7 +424,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "My man in the booth answers his family chat like an uncle. Thumbs up. Everything. Cousin had twins. One thumb. So I bought him Thumb Plus. Gives you a whole second reaction. He's thrilled. Grandma sent a new recipe. Two thumbs. Both the same. Says one's for the casserole.",
+    "text": "Your boy owe you? Keeps hearting the request? Get Heart Tax. Every little heart, five dollars. Fire emoji, ten. «Got you Friday,» double. Premium sends a man to his crib to heart him in person. Just stands there. Smiling. Holding a sign. Fine print. Our man owes us money too. [pause] He sent a heart. Not even mad. It was a real nice heart.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -437,8 +437,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:family-group-chat/roast"
+      "topic:adult_life",
+      "seed:debt-reminder-with-emoji/fake_ad"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -517,23 +517,13 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Kev in Tulsa's sent his own news report. «Breaking. A local woman has watched Mariah's “It's time” video and gone straight up to the attic for the tree. Neighbours can hear the song through two walls. Her husband has been located in the car.» [pause] That's Kev. He'd like to know how long you can run a heater.",
+    "text": "Voice note from Jodie in Wigan. Her boyfriend recreated a two-thousands video for their anniversary. White suit, pouring rain, slow turn. Only it's their shower, the suit's rented, and it's gone completely see-through. Jodie says it's the sexiest thing he's ever done. Then the rental bloke turned up early to collect. [pause] He's booked the same performance for next Friday, and Jodie's not invited.",
     "turns": null,
     "targets": {
       "tracks": [],
       "slot": null
     },
-    "facts": [
-      {
-        "claim": "Mariah Carey's yearly \"It's Time\" announcement marks the start of her holiday season.",
-        "category": "event",
-        "volatile": false,
-        "sources": [
-          "https://www.billboard.com/music/pop/mariah-carey-christmas-season-its-time-1235460616/"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": "2026-12-27T00:00:00Z",
@@ -541,7 +531,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:mariah-defrosting/mock_news"
+      "seed:two-thousands-music-videos/call_in"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -976,47 +966,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Cheryl in Reno left a voice note. Say back in the day the pizza man just knew her house."
+        "text": "Line one. Keisha, Oakland. Her new gym just rang her ex."
       },
       {
         "persona": "en_h3",
-        "text": "No map?"
+        "text": "Oh, don't."
       },
       {
         "persona": "en_h1",
-        "text": "You told him, «the one with the busted fence»."
+        "text": "She forgot he's still her emergency contact. Left her keys in the shower."
       },
       {
         "persona": "en_h3",
-        "text": "And now she watches a little car go round her block for twenty minutes."
+        "text": "Did he come?"
       },
       {
         "persona": "en_h1",
-        "text": "She say she miss that fence."
+        "text": "Came running with flowers. Thought she was in the hospital."
       },
       {
         "persona": "en_h3",
-        "text": "Did she ever mend it?"
+        "text": "That's rather sweet."
       },
       {
         "persona": "en_h1",
-        "text": "Last night she went out there and kicked it back over."
+        "text": "Then the front desk held up the ring, and he said, «Why's my car key on there?»"
       },
       {
         "persona": "en_h3",
-        "text": "And?"
+        "text": "[pause] Why is it?"
       },
       {
         "persona": "en_h1",
-        "text": "Pizza in two minutes. Same dude from ninety-eight."
+        "text": "And his front door. And his new girl's front door."
       },
       {
         "persona": "en_h3",
-        "text": "Oh, lovely."
-      },
-      {
-        "persona": "en_h1",
-        "text": "He asked where the fence been."
+        "text": "[sighs] Keisha. Love. That isn't a key ring. That's a burglary kit."
       }
     ],
     "targets": {
@@ -1030,8 +1016,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:everyday",
-      "seed:delivery-driver-circles/nostalgia"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/call_in"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -1043,7 +1029,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Would you rather get caught doing air drums by the car next to you, or air guitar by your boss? Drums. Please. I've done the boss one. Full solo, eyes shut, at a red light, and when I opened them he was in the next lane. We held eye contact. Then he came in on air bass. Neither of us has mentioned it, but on Mondays he nods at me in time.",
+    "text": "There's one song that makes me lift like a lorry driver, and it's the one my ex attached to the breakup text. Said it explained things. So now I deadlift to being dumped. Up fifteen kilos. Absolutely hench. Saw him last week and he asked, all gentle, if I'd been crying. I picked up the bench he was sat on. [pause] Put it down outside. He's still there. It's started raining.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1057,7 +1043,7 @@
     "tags": [
       "format:skit",
       "topic:music_talk",
-      "seed:air-guitar-in-traffic/would_you_rather"
+      "seed:gym-playlist-power/confession"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -1140,43 +1126,51 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Remember when work calls first moved onto laptops? Smart shirt on top, pyjamas below."
+        "text": "Confession. I'm still on my ex's streaming password."
       },
       {
         "persona": "en_h2",
-        "text": "Saw yours."
+        "text": "From when."
       },
       {
         "persona": "en_h3",
-        "text": "I stood up once, for a charger."
+        "text": "Two exes ago. His new girlfriend's on it now. And her mum."
       },
       {
         "persona": "en_h2",
-        "text": "Little frogs."
+        "text": "Her mum."
       },
       {
         "persona": "en_h3",
-        "text": "The entire marketing department saw the frogs."
+        "text": "Her mum watches very explicit things on my profile."
       },
       {
         "persona": "en_h2",
-        "text": "Big one on the back."
+        "text": "Report it."
       },
       {
         "persona": "en_h3",
-        "text": "I've kept my camera off out of shame ever since."
+        "text": "Can't. Now it recommends them to me. By name."
       },
       {
         "persona": "en_h2",
-        "text": "Mic's been on."
+        "text": "Change the password."
       },
       {
         "persona": "en_h3",
-        "text": "For how long?"
+        "text": "Then they'd know I'm on there."
       },
       {
         "persona": "en_h2",
-        "text": "Since the frogs."
+        "text": "They know."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] How?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Her mum made you a watchlist."
       }
     ],
     "targets": {
@@ -1191,7 +1185,7 @@
     "tags": [
       "format:exchange",
       "topic:tech_internet",
-      "seed:youre-on-mute/nostalgia"
+      "seed:password-sharing-chain/confession"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -1233,43 +1227,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "This man reheat cold fries with a hair dryer."
+        "text": "This man ripped his shorts squatting and kept filming."
       },
       {
         "persona": "en_h2",
-        "text": "Works."
+        "text": "Content."
       },
       {
         "persona": "en_h1",
-        "text": "It's pink. It got a diffuser."
+        "text": "You had drawers on with the days of the week."
       },
       {
         "persona": "en_h2",
-        "text": "Borrowed."
+        "text": "Organized."
       },
       {
         "persona": "en_h1",
-        "text": "From our London girl."
+        "text": "It was Friday. The drawers said Tuesday."
       },
       {
         "persona": "en_h2",
-        "text": "She knows."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "She do not know. She been asking all week why her curls smell like salt."
+        "text": "Nephew, the comments ain't about your form."
       },
       {
         "persona": "en_h2",
-        "text": "Compliment."
+        "text": "Got views."
       },
       {
         "persona": "en_h1",
-        "text": "She said a seagull followed her to the bus."
+        "text": "Nine hundred thousand. Your dentist commented."
       },
       {
         "persona": "en_h2",
-        "text": "Quality seagull."
+        "text": "Said."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Floss. And he ain't talking about your teeth."
       }
     ],
     "targets": {
@@ -1283,8 +1281,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:cold-delivery-fries/roast"
+      "topic:adult_life",
+      "seed:gym-shorts-rip-on-camera/roast"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -1717,47 +1715,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "That friend who shoot every plate? Hero. Without him you forget what you ate."
+        "text": "Ways to handle two dates at one spot. Third, run."
       },
       {
         "persona": "en_h2",
-        "text": "Disagree."
+        "text": "Rookie."
       },
       {
         "persona": "en_h1",
-        "text": "Name one time it hurt you."
+        "text": "Second, say you're the waiter at table two."
       },
       {
         "persona": "en_h2",
-        "text": "Soup."
+        "text": "Apron."
       },
       {
         "persona": "en_h1",
-        "text": "Respect the soup."
+        "text": "Man brought an apron?"
       },
       {
         "persona": "en_h2",
-        "text": "Forty angles. Got a skin on it."
+        "text": "Always."
       },
       {
         "persona": "en_h1",
-        "text": "Skin is texture."
+        "text": "Then what's first, nephew?"
       },
       {
         "persona": "en_h2",
-        "text": "London ate yours."
+        "text": "Seat 'em together."
       },
       {
         "persona": "en_h1",
-        "text": "While I was lighting it?"
+        "text": "They gon' kill you."
       },
       {
         "persona": "en_h2",
-        "text": "Whole bowl."
+        "text": "Split the bill three ways."
       },
       {
         "persona": "en_h1",
-        "text": "But I still got the picture, so who really ate?"
+        "text": "You been doing this. That's why you got a loyalty card here."
       }
     ],
     "targets": {
@@ -1771,8 +1769,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:photographing-every-plate/hot_take"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/ranking"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -1784,7 +1782,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "News. Houston man asked his five-year plan at a job interview. Answer. «Sit.» Hired. Brought to you by Interview Coach. Teaches the pause. Teaches the nod. Premium says «great question» for you. Update. Man's now the boss. Doing interviews. [pause] Hired a beanbag.",
+    "text": "News. Man toured a luxury loft. Paid viewing fee. Loft was a furniture store. Salesman didn't blink. Showed the bedroom. Man laid down. Woke up at closing with a lamp, a sectional and a Brenda from lighting. [pause] Update. They're splitting the rent. Store wants a deposit.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1797,8 +1795,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:job-interview-classics/mock_news"
+      "topic:adult_life",
+      "seed:fake-rental-viewing/mock_news"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -1952,7 +1950,7 @@
     "station": "en",
     "persona": "en_h3",
     "lang": "en-US",
-    "text": "Message from Rosa in Albuquerque. Her boyfriend listens to everything except reggaeton. So we sent her Perreo Proof, a discreet little monitor for his hips. Week one, nothing. Week two, his knee went at a petrol station. Week three, she came home early. [pause] Curtains shut, a playlist called «Work Emails», and he says he was stretching.",
+    "text": "Voice note from Gaz in Doncaster. His guilty pleasure is «Barbie Girl», but only in bed. It came on shuffle once and now nothing works without it. His girlfriend hums it at brunch to wind him up. [pause] Gaz says he's had to leave two meetings this month because it's his boss's ringtone. HR wants a word. Gaz wants a minute.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1966,7 +1964,7 @@
     "tags": [
       "format:call_in",
       "topic:music_talk",
-      "seed:everything-except/fake_ad"
+      "seed:guilty-pleasure-songs/confession"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",
@@ -2152,7 +2150,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "Forever food, ranked. Three, tacos. Two, ramen. One, cereal. Breakfast, lunch, dinner. London says that's tragic. Brings me a roast. Gravy and all. «That's real food.» Aight. Took the gravy. Poured it on the cereal. She had to step outside.",
+    "text": "Scared to open the tab? Hire Receipt Reader. Woman in glasses. Reads it soft. Candle lit. «Forty dollars. Karaoke bribe.» Premium holds your hand at the strip club line. Warning. She gasped. [pause] Page two. Wedding deposit. She asked who the lucky girl is. Neither one of us knows.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2165,8 +2163,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:one-food-forever/ranking"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/fake_ad"
     ],
     "created_at": "2026-12-03T04:51:57Z",
     "created_by": "routine:station-baseline",

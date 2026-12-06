@@ -330,51 +330,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Nephew. You get my voice note?"
+        "text": "Your GPS lady done stopped being polite with you."
       },
       {
         "persona": "en_h2",
-        "text": "Seven minutes. Hired somebody."
+        "text": "She recalculates."
       },
       {
         "persona": "en_h1",
-        "text": "To do what?"
+        "text": "She sighs. I heard it. «Recalculating,» like a tired ex."
       },
       {
         "persona": "en_h2",
-        "text": "Historian."
+        "text": "Missed one exit."
       },
       {
         "persona": "en_h1",
-        "text": "For one little message?"
+        "text": "Eleven. You ended up at your old girl's job."
       },
       {
         "persona": "en_h2",
-        "text": "Minute two. The sandwich period."
+        "text": "Scenic."
       },
       {
         "persona": "en_h1",
-        "text": "I was setting the scene."
+        "text": "Then the box asked, «Are you doing this on purpose?»"
       },
       {
         "persona": "en_h2",
-        "text": "Minute four. Long silence."
+        "text": "New voice pack."
       },
       {
         "persona": "en_h1",
-        "text": "I was chewing."
+        "text": "Whose voice?"
       },
       {
         "persona": "en_h2",
-        "text": "He called it sacred."
-      },
-      {
-        "persona": "en_h1",
-        "text": "So did the man find my point?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Still digging. Found a second sandwich underneath."
+        "text": "Hers. Half off."
       }
     ],
     "targets": {
@@ -389,7 +381,7 @@
     "tags": [
       "format:skit",
       "topic:tech_internet",
-      "seed:seven-minute-voice-notes/ranking"
+      "seed:gps-recalculating/roast"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -747,31 +739,39 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Nico in Reno's rung. Hundred percent on «Through the Fire and Flames», on Guitar Hero, expert."
+        "text": "You tried to go Super Saiyan so you'd last longer in bed."
       },
       {
         "persona": "en_h1",
-        "text": "Man got fingers like a spider."
+        "text": "It's a technique."
       },
       {
         "persona": "en_h3",
-        "text": "So his mate's band lost their guitarist and asked him in."
+        "text": "Forty seconds of screaming with your hair up."
       },
       {
         "persona": "en_h1",
-        "text": "Uh oh. He tell 'em he ain't never held a real one?"
+        "text": "Power level was climbing."
       },
       {
         "persona": "en_h3",
-        "text": "He told them he only does five buttons."
+        "text": "The downstairs neighbour banged on the ceiling."
       },
       {
         "persona": "en_h1",
-        "text": "How they take that?"
+        "text": "Man was powering me up."
       },
       {
         "persona": "en_h3",
-        "text": "They put coloured stickers on a real guitar."
+        "text": "Your girl got her book out."
+      },
+      {
+        "persona": "en_h1",
+        "text": "She was supporting."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Finished a whole chapter. Then you went Super."
       },
       {
         "persona": "en_h1",
@@ -779,24 +779,14 @@
       },
       {
         "persona": "en_h3",
-        "text": "He's marvellous at the green one. They've written the whole album around it."
+        "text": "Nine seconds, love. The scream was longer than the form."
       }
     ],
     "targets": {
       "tracks": [],
       "slot": "dialogue"
     },
-    "facts": [
-      {
-        "claim": "\"Through the Fire and Flames\" is a song in Guitar Hero III: Legends of Rock, noted as the most difficult song in the game.",
-        "category": "anecdote",
-        "volatile": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Guitar_Hero_III:_Legends_of_Rock"
-        ],
-        "checked_at": "2026-12-03"
-      }
-    ],
+    "facts": [],
     "confidence": "high",
     "status": "draft",
     "expires_at": null,
@@ -804,7 +794,7 @@
     "tags": [
       "format:skit",
       "topic:anime_games",
-      "seed:guitar-hero-plastic-legends/call_in"
+      "seed:dragon-ball-transformations-for-daily-problems/roast"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -820,39 +810,55 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "This just in. Naruto run now officially acceptable in three places."
-      },
-      {
-        "persona": "en_h3",
-        "text": "One, the sprint for the bus. Two, an airport travelator."
+        "text": "Caller. Paulie in Reno. Lost a Street Fighter set to his date."
       },
       {
         "persona": "en_h2",
-        "text": "Three."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Three, the corridor to the loo after a very long film."
+        "text": "She mash?"
       },
       {
         "persona": "en_h1",
-        "text": "Experts say it's real aerodynamic with a large drink behind you."
+        "text": "Every button. Eyes closed."
       },
       {
         "persona": "en_h3",
-        "text": "Update. A fourth location's been requested."
+        "text": "And she won?"
+      },
+      {
+        "persona": "en_h1",
+        "text": "Twelve straight. Calls it skill."
       },
       {
         "persona": "en_h2",
-        "text": "Where."
+        "text": "Cold."
       },
       {
         "persona": "en_h3",
-        "text": "[sighs] The walk back from the mic, after I've said something embarrassing."
+        "text": "What was the bet?"
       },
       {
         "persona": "en_h1",
-        "text": "Approved. Unanimous. We seen you go."
+        "text": "Winner picks the bedroom playlist."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Oh, don't."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Character select music. On loop."
+      },
+      {
+        "persona": "en_h2",
+        "text": "How long."
+      },
+      {
+        "persona": "en_h1",
+        "text": "All night. When things peak she yells «Perfect!»"
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] And now he can't hear «Fight!» at work without taking his socks off."
       }
     ],
     "targets": {
@@ -867,7 +873,7 @@
     "tags": [
       "format:call_in",
       "topic:anime_games",
-      "seed:naruto-run-when-late/mock_news"
+      "seed:street-fighter-button-mashing/call_in"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -883,51 +889,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Hot take. A diet should start right after the pizza. Respect the timing."
+        "text": "Breaking from a living room. Gummy hit fifty minutes into a thriller."
       },
       {
         "persona": "en_h2",
-        "text": "Started noon."
+        "text": "Roommate went for popcorn."
       },
       {
         "persona": "en_h1",
-        "text": "Pizza pulled up at twelve oh two."
+        "text": "Came back to a whiteboard."
       },
       {
         "persona": "en_h2",
-        "text": "Technically before."
+        "text": "Theory."
       },
       {
         "persona": "en_h1",
-        "text": "Before what, nephew?"
+        "text": "The coat on the chair is the killer. It's been watching the whole movie."
       },
       {
         "persona": "en_h2",
-        "text": "Lunch."
+        "text": "That's my coat."
       },
       {
         "persona": "en_h1",
-        "text": "You a doctor now?"
+        "text": "So you admit it."
       },
       {
         "persona": "en_h2",
-        "text": "Asked one."
+        "text": "I'm in the movie?"
       },
       {
         "persona": "en_h1",
-        "text": "Which doctor?"
+        "text": "You're in the chair."
       },
       {
         "persona": "en_h2",
-        "text": "Delivery guy. Premed. Says carbs don't count in the box."
+        "text": "[pause] Then why's your man feeding it popcorn."
       },
       {
         "persona": "en_h1",
-        "text": "Did he sign anything?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Receipt."
+        "text": "Developing. He's asking the coat for a lawyer."
       }
     ],
     "targets": {
@@ -941,8 +943,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:booth_banter",
-      "seed:diet-day-pizza/hot_take"
+      "topic:adult_life",
+      "seed:edible-movie-plot/mock_news"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -958,43 +960,43 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "This just in. A penguin done moved into the booth."
+        "text": "Air mattress problems, ranked. Third, the squeak."
       },
       {
         "persona": "en_h2",
-        "text": "Confirmed."
+        "text": "Percussion."
       },
       {
         "persona": "en_h1",
-        "text": "Say he heard about the thermostat from friends."
+        "text": "Second, one end stays puffy and rolls y'all into the wall."
       },
       {
         "persona": "en_h2",
-        "text": "Respect."
+        "text": "Gravity."
       },
       {
         "persona": "en_h1",
-        "text": "He been here three days. Ate the intern's fish sticks."
+        "text": "First, slow leak, and both adults pretending you still level with the nightstand."
       },
       {
         "persona": "en_h2",
-        "text": "Earned."
+        "text": "Eye contact."
       },
       {
         "persona": "en_h1",
-        "text": "Update. Penguin filed a complaint."
+        "text": "From the floorboards."
       },
       {
         "persona": "en_h2",
-        "text": "Which way."
+        "text": "Lamp's real tall now."
       },
       {
         "persona": "en_h1",
-        "text": "Too cold. Man wearing our London girl's spare hoodie."
+        "text": "Nobody stopped?"
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Turning it up."
+        "text": "Nobody stopped. Somebody kept pumping with their foot. Team effort."
       }
     ],
     "targets": {
@@ -1008,8 +1010,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:air-conditioning-war/mock_news"
+      "topic:adult_life",
+      "seed:bedroom-inflatable-mattress/ranking"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -1368,43 +1370,43 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Fridge case. Confession. Me."
-      },
-      {
-        "persona": "en_h3",
-        "text": "Which item?"
-      },
-      {
-        "persona": "en_h2",
-        "text": "Items."
+        "text": "Hot take. Afterparty host can go to bed."
       },
       {
         "persona": "en_h1",
-        "text": "My enchiladas?"
+        "text": "He begged us. «My crib. Unlimited vibes.»"
       },
       {
         "persona": "en_h3",
-        "text": "My trifle?"
+        "text": "He was asleep by half two in a silk eye mask."
       },
       {
         "persona": "en_h2",
-        "text": "Intern's yogurt. Label too."
-      },
-      {
-        "persona": "en_h3",
-        "text": "You ate the label? It said «do not eat»."
-      },
-      {
-        "persona": "en_h2",
-        "text": "Ate that part first."
+        "text": "Self care."
       },
       {
         "persona": "en_h1",
-        "text": "Man, you destroying evidence."
+        "text": "Nobody knows where the glasses at. I'm drinking gin out a vase."
       },
       {
         "persona": "en_h2",
-        "text": "[pause] Needed salt."
+        "text": "Resourceful."
+      },
+      {
+        "persona": "en_h3",
+        "text": "Someone found the airing cupboard and now there's a whole toga situation."
+      },
+      {
+        "persona": "en_h1",
+        "text": "Who ordered forty dollars of wings on his phone?"
+      },
+      {
+        "persona": "en_h2",
+        "text": "Face ID."
+      },
+      {
+        "persona": "en_h3",
+        "text": "With his sleeping face? You absolute menace. Get me a dozen."
       }
     ],
     "targets": {
@@ -1418,8 +1420,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:booth_banter",
-      "seed:fridge-food-thief/confession"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/hot_take"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -1957,7 +1959,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Hot take. Twelve grapes at midnight is a trap if you bought the big grapes. I got them fat ones from the farmers market. Clock start ringing, I'm still chewing number one. Everybody else done wished for love and money. By my twelfth grape it was lunch, and the only wish I had left was no more grapes.",
+    "text": "Man, I gotta tell on myself. Took a gummy before game night and played Twister like it was a court hearing. Left hand red, I objected. Right foot blue, I asked for a lawyer. Then I got tangled with a lady I ain't met and held that pose two hours. [pause] We been dating since. She still won't let me move my left foot.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1970,8 +1972,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:everyday",
-      "seed:new-years-eve-rituals/hot_take"
+      "topic:adult_life",
+      "seed:gummy-at-board-game-night/confession"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -1983,7 +1985,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Remember when waiters sang birthdays like they meant it? We bringing it back. Rent-A-Crooner. Retired wedding singer, whole restaurant, key change for every year you been alive. If your family clap off beat, he start over. I booked him for my homeboy turning fifty. We on year thirty-one. Kitchen closed. Then it hit midnight, he turned fifty-one, and the man added a verse.",
+    "text": "Bouncer won't let your office loafers in? Try Night Soles. They snap right over. Pre-sticky from a real club floor. Premium comes with a bouncer who remembers approving your expense report and gets real nervous. Deluxe, you approve his. [pause] Fine print. That man expensed three bottles and a fog machine, and now your signature's on all of it.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1996,8 +1998,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:restaurant-birthday-song/nostalgia"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/fake_ad"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",
@@ -2061,7 +2063,7 @@
     "station": "en",
     "persona": "en_h1",
     "lang": "en-US",
-    "text": "Which reality show you surviving? We got a quiz, three results. One, you outlast the island. Two, you get a rose and a villa. Three, you get voted out your own living room. I took it. Got three. Took it again, lied on every question. Three. Third time it ain't even give a result. A man just showed up and carried out my chair.",
+    "text": "Tre called from a stairwell in Oakland. He borrowed his date's dog so the walk home look innocent. Little pug. Dog knew a different route. Took him to three other buildings, scratched at every door, and a woman answered each one calling the dog by name. [pause] Tre say the pug got a better dating life than him, and now he's carrying its overnight bag.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -2074,8 +2076,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:reality-show-survival/fake_ad"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/call_in"
     ],
     "created_at": "2026-12-03T16:14:04Z",
     "created_by": "routine:station-baseline",

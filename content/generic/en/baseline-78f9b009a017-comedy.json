@@ -64,7 +64,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "He Googled one sneeze. By midnight, something rare. By one, a documentary. So. Doctor Blanket. Comes with tea. Phone goes in the freezer. He Googled «cold phone». Now they both got it.",
+    "text": "Cramp mid stroke? Charley Horse Hotline. Operator talks you down. «Breathe. Flex the toe. Don't stop.» Premium operator stays on to finish. Moral support. Deluxe, she counts. Warning. We recorded all calls for training. [pause] Mine's in the training video. They play it slow.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -77,8 +77,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:googling-symptoms/roast"
+      "topic:adult_life",
+      "seed:finish-line-cramp/fake_ad"
     ],
     "created_at": "2026-12-03T21:17:29Z",
     "created_by": "routine:station-baseline",
@@ -643,39 +643,47 @@
     "turns": [
       {
         "persona": "en_h1",
-        "text": "Dude with your exact charger is the most powerful man on earth."
+        "text": "Confession. Woke up with a three hundred dollar tab and no story."
       },
       {
         "persona": "en_h2",
-        "text": "Say more."
+        "text": "Receipt."
       },
       {
         "persona": "en_h1",
-        "text": "He can ask for anything. My seat, my fries, a opinion on his demo."
+        "text": "Fourteen mozzarella sticks and one «emotional support round»."
       },
       {
         "persona": "en_h2",
-        "text": "You listen?"
+        "text": "For who."
       },
       {
         "persona": "en_h1",
-        "text": "Twice. On two percent."
+        "text": "A man in the bathroom whose girl just left."
       },
       {
         "persona": "en_h2",
-        "text": "Verdict."
+        "text": "Kind."
       },
       {
         "persona": "en_h1",
-        "text": "Phone died at the hook. Best thing that coulda happened."
+        "text": "Round two says «for the girl»."
       },
       {
         "persona": "en_h2",
-        "text": "He offered the cable."
+        "text": "..."
       },
       {
         "persona": "en_h1",
-        "text": "[pause] Nephew, I told him I'm good."
+        "text": "Round three, «for the new man». Nephew, I bankrolled the whole breakup."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Round four."
+      },
+      {
+        "persona": "en_h1",
+        "text": "[pause] Engagement champagne. They got back together on my card. I'm the best man."
       }
     ],
     "targets": {
@@ -689,8 +697,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:phone-at-two-percent/hot_take"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/confession"
     ],
     "created_at": "2026-12-03T21:17:29Z",
     "created_by": "routine:station-baseline",
@@ -997,40 +1005,44 @@
     "text": null,
     "turns": [
       {
+        "persona": "en_h2",
+        "text": "Worst things to say to a self-checkout high. Rank."
+      },
+      {
         "persona": "en_h1",
-        "text": "«Unexpected item.» It's your elbow."
+        "text": "Third, «I love you, though»."
       },
       {
         "persona": "en_h2",
-        "text": "Checkout Whisperer."
+        "text": "Common."
       },
       {
         "persona": "en_h1",
-        "text": "Real man who stand by the machine and talk it down."
+        "text": "Second, «we should talk about us»."
       },
       {
         "persona": "en_h2",
-        "text": "How."
+        "text": "With the machine."
       },
       {
         "persona": "en_h1",
-        "text": "Real soft. «It's just a avocado, baby»."
+        "text": "It said «please wait for assistance». I felt that."
       },
       {
         "persona": "en_h2",
-        "text": "Work."
+        "text": "And one."
       },
       {
         "persona": "en_h1",
-        "text": "Too good. Now the machine won't scan nothing unless he's there."
+        "text": "«Do you take Venmo, baby?»"
       },
       {
         "persona": "en_h2",
-        "text": "Hours."
+        "text": "Did it?"
       },
       {
         "persona": "en_h1",
-        "text": "[pause] Man ain't been home since Sunday."
+        "text": "Nah. But the lady at the next one did. She been charging me since."
       }
     ],
     "targets": {
@@ -1044,8 +1056,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:everyday",
-      "seed:self-checkout/fake_ad"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/ranking"
     ],
     "created_at": "2026-12-03T21:17:29Z",
     "created_by": "routine:station-baseline",
@@ -1057,7 +1069,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "«Oh-seven-seven-three-four.» Man kept one app. Calculator. Sent that to his girl. She flipped the phone. «Hello.» Now she thinks he's deep.",
+    "text": "Ex still your emergency contact? Upgrade to Emergency Stranger. Big man. Shows up. Cries like he missed you. Premium whispers «I never stopped.» In front of the nurse. Deluxe fights your ex in the lobby. Fine print. He meant it. [pause] He's been in my bed since Sunday. Says it's still an emergency.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1070,8 +1082,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:one-app-forever/call_in"
+      "topic:adult_life",
+      "seed:ex-emergency-contact/fake_ad"
     ],
     "created_at": "2026-12-03T21:17:29Z",
     "created_by": "routine:station-baseline",

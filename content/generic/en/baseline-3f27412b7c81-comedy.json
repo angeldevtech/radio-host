@@ -198,39 +198,47 @@
     "turns": [
       {
         "persona": "en_h3",
-        "text": "Tonight, the fish from four thousand dating photos has finally spoken."
+        "text": "Our Houston man thought he was on mute on the Monday call."
       },
       {
         "persona": "en_h2",
-        "text": "Same fish?"
+        "text": "Allegedly."
       },
       {
         "persona": "en_h3",
-        "text": "One carp. Every man in the county has held him."
+        "text": "He rang a woman. With the camera on his ceiling."
       },
       {
         "persona": "en_h2",
-        "text": "Statement."
+        "text": "Private."
       },
       {
         "persona": "en_h3",
-        "text": "He's exhausted, and sick of being the most interesting thing in the picture."
+        "text": "«Baby, say it again.» Thirty-two colleagues said nothing."
       },
       {
         "persona": "en_h2",
-        "text": "Next move."
+        "text": "Respectful."
       },
       {
         "persona": "en_h3",
-        "text": "He's made his own profile. Looking for a partner in crime."
+        "text": "HR unmuted just to ask him to stop."
       },
       {
         "persona": "en_h2",
-        "text": "Photo."
+        "text": "Lies."
       },
       {
         "persona": "en_h3",
-        "text": "[pause] Him, holding a man."
+        "text": "Your manager put a hand up. The emoji one."
+      },
+      {
+        "persona": "en_h2",
+        "text": "Question."
+      },
+      {
+        "persona": "en_h3",
+        "text": "She wanted to know who Baby is, because it's her wife."
       }
     ],
     "targets": {
@@ -245,7 +253,7 @@
     "tags": [
       "format:skit",
       "topic:tech_internet",
-      "seed:dating-profile-cliches/mock_news"
+      "seed:youre-on-mute/roast"
     ],
     "created_at": "2026-12-03T21:13:03Z",
     "created_by": "routine:station-baseline",
@@ -702,47 +710,51 @@
     "turns": [
       {
         "persona": "en_h2",
-        "text": "Worst roommate. Famous. Third."
+        "text": "Caller. Ranking surprise guests her roomie booked. Three."
       },
       {
         "persona": "en_h3",
-        "text": "A magician. Your keys are never where you left them."
+        "text": "Go on."
       },
       {
         "persona": "en_h2",
-        "text": "Two."
+        "text": "Magician. Kept her toothbrush."
       },
       {
         "persona": "en_h3",
-        "text": "A weather presenter, who keeps gesturing at your damp wall."
+        "text": "Two?"
       },
       {
         "persona": "en_h2",
-        "text": "One."
+        "text": "Divorced dad. Cries in her robe."
       },
       {
         "persona": "en_h3",
-        "text": "A chess grandmaster, who winces every time you pick up a spoon."
+        "text": "And the winner?"
       },
       {
         "persona": "en_h2",
-        "text": "Caller lives with one."
+        "text": "Polyamorous couple. Reviewed her mattress."
       },
       {
         "persona": "en_h3",
-        "text": "Oh. How bad is it?"
+        "text": "What'd they give it?"
       },
       {
         "persona": "en_h2",
-        "text": "Listening."
+        "text": "Five stars."
       },
       {
         "persona": "en_h3",
-        "text": "[whispers] Is he there now?"
+        "text": "Well, that's nice, isn't it?"
       },
       {
         "persona": "en_h2",
-        "text": "Says bad spoon."
+        "text": "Five stars, room for three."
+      },
+      {
+        "persona": "en_h3",
+        "text": "[pause] She's been invited. And she's checking her calendar, isn't she?"
       }
     ],
     "targets": {
@@ -756,8 +768,8 @@
     "max_plays": null,
     "tags": [
       "format:call_in",
-      "topic:hypothetical",
-      "seed:celebrity-roommate/ranking"
+      "topic:adult_life",
+      "seed:roommate-airbnb-overlap/ranking"
     ],
     "created_at": "2026-12-03T21:13:03Z",
     "created_by": "routine:station-baseline",
@@ -1756,7 +1768,7 @@
     "station": "en",
     "persona": "en_h2",
     "lang": "en-US",
-    "text": "«Play rain.» «Playing Ray.» Ray's my neighbor. Sings. Introducing Mumble Mute. Clip it on. Talk clear. Speaker still picks Ray. Ray got a deal.",
+    "text": "Caller. Ordered silk sheets. Cheap app. Showed up as a tarp. Blue. Crinkly. Used it anyway. Date night. Added baby oil. Slid off the bed. Through the door. Down the stairs. Landlord says nice entrance. [pause] Five stars. Reordering the king.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1770,7 +1782,7 @@
     "tags": [
       "format:fake_ad",
       "topic:tech_internet",
-      "seed:smart-speaker-misheard/call_in"
+      "seed:ordered-vs-arrived/call_in"
     ],
     "created_at": "2026-12-03T21:13:03Z",
     "created_by": "routine:station-baseline",
