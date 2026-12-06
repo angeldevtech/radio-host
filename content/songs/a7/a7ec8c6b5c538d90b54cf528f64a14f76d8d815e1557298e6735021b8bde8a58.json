@@ -64,7 +64,7 @@
       "station": "es",
       "persona": "es_h2",
       "lang": "es-419",
-      "text": "Buscá «Virtual Insanity» en «Travelling Without Moving», del noventa y seis. Con ese swing te comprás el disco antes de darte cuenta de que el tipo te está hablando del fin del mundo.",
+      "text": "Poné «Travelling Without Moving» desde arriba. Jamiroquai abrió ese disco del noventa y seis con «Virtual Insanity». Entrás por el piano y recién después te cae lo raro que es el futuro que canta.",
       "turns": null,
       "targets": {
         "tracks": [
@@ -125,6 +125,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CJ1QPAQJQ4FM2EKJ6JXBJ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Jay Kay sacó parte de «Virtual Insanity» de andar por un paso subterráneo en Japón. Yo cuando por fin doy con la salida lo único que escribo es «estoy afuera, ¿y tú?».",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Jay Kay described walking through an underground passage in Japan as inspiration for Virtual Insanity.",
+          "category": "meaning",
+          "sources": [
+            "https://www.billboard-japan.com/d%20_news/detail/164958/2",
+            "https://radiox.cms.socastsrm.com/2026/08/27/jamiroquais-jay-kay-on-30-years-of-virtual-insanity-forthcoming-new-album-featuring-thundercat/"
+          ],
+          "volatile": false,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:37:43Z",
       "created_by": "writer:songs-batch-18",
       "supersedes": null
     },
@@ -243,6 +278,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94CJ1QPEAKSPVWPCEDWK4P2",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Jay Kay got part of the idea for «Virtual Insanity» walking underground in Japan. I'd have been so busy checking which way the exit was I'd have missed the whole damn song.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Jay Kay described walking through an underground passage in Japan as inspiration for Virtual Insanity.",
+          "category": "meaning",
+          "sources": [
+            "https://www.billboard-japan.com/d%20_news/detail/164958/2",
+            "https://radiox.cms.socastsrm.com/2026/08/27/jamiroquais-jay-kay-on-30-years-of-virtual-insanity-forthcoming-new-album-featuring-thundercat/"
+          ],
+          "volatile": false,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:37:43Z",
       "created_by": "writer:songs-batch-18",
       "supersedes": null
     }
