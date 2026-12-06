@@ -1,5 +1,6 @@
 {
   "track": {
+    "key": "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902",
     "artists": [
       "Daddy Yankee",
       "Randy"
@@ -7,7 +8,7 @@
     "title": "Salgo Pa' la Calle",
     "album": "Talento de Barrio",
     "year": 2025,
-    "key": "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+    "recording_mbid": null
   },
   "segments": [
     {
@@ -292,6 +293,214 @@
       "tags": [],
       "created_at": "2026-12-06T00:29:15Z",
       "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAX9HMCSHXERY1JTVQ8",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Luny Tunes y Tainy produjeron «Salgo Pa' la Calle». Dos productores."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Dos cocineros en la misma cocina."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Sale un guiso o sale una pelea."
+        },
+        {
+          "persona": "es_h3",
+          "text": "En mi casa, las dos. En ese orden."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VHMEX1H69XTFNE4FF",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXQ9JC1YTNJG3Z2S2Z",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Salgo Pa' la Calle», con Randy, de la banda sonora de «Talento de Barrio». Dos mil ocho. Yo digo \"salgo\" y tardo cuarenta minutos."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Porque hay que buscar la gorra."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Y las llaves."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Y volver a entrar a buscar la gorra."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VMS1YMBGK42B0ECC5",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAX9GBRJWW3SRXRAH9P",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Salgo Pa' la Calle», with Randy, is on the «Talento de Barrio» soundtrack. Twenty oh eight."
+        },
+        {
+          "persona": "en_h3",
+          "text": "A film soundtrack."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I buy the soundtrack and make up the film in the car."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Which film?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Different every night, cuz. Tonight I'm the lead."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VNEFPX7K790V6FYPQ",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXMTY5YH9BPYH01QPC",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Luny Tunes and Tainy produced it."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Tainy. Sounds like Tiny. My nephew's named Tiny."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Small guy?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Six-five. Two-eighty. Tiny."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VH826BX2QY7MFNZA9",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
       "supersedes": null
     }
   ]

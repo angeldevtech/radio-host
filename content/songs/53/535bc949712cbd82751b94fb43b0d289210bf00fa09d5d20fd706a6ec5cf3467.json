@@ -1,12 +1,13 @@
 {
   "track": {
+    "key": "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467",
     "artists": [
       "Rakim & Ken-y"
     ],
     "title": "Me Matas",
     "album": "Masterpiece: Nuestra Obra Maestra",
     "year": null,
-    "key": "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+    "recording_mbid": null
   },
   "segments": [
     {
@@ -243,6 +244,226 @@
       "tags": [],
       "created_at": "2026-12-06T00:25:52Z",
       "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAX6KMJX73AWH42GHT7",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Me Matas», de Rakim y Ken-Y, está en «Masterpiece: Nuestra Obra Maestra», dos mil seis."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Obra maestra. Qué confianza."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Cuando un tipo me dice \"me matas\", reviso si tiene seguro."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿De vida?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "De los dos."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo reviso si tiene saldo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VEHKYNTEVS2PEKWGJ",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAX5W33GK3MCNGF25B6",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Daddy Yankee entró en el remix de «Me Matas», el de la edición conmemorativa de «Masterpiece»."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Un remix con Daddy Yankee. Eso es subir de categoría."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Es meter al mejor jugador de dominó en la mesa. Nadie lo invitó y nadie le dice que no."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Y se queda con la mesa."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Y con la ronda de cerveza."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3V9AF8G10Q1RAZ3YA8",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXHJRA26THJ3HN104J",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "The commemorative «Masterpiece» edition has a «Me Matas» remix with Daddy Yankee on it."
+        },
+        {
+          "persona": "en_h1",
+          "text": "A guest verse. That's the one who walks in and the whole party reorganizes."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Furniture moves."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Somebody gets the good couch."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VQTTCPDETF0C0VTP7",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94W1TAXYEEGXV9DRG86K0YW",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "The album's called «Masterpiece». Two thousand six. They said it before anyone else could."
+        },
+        {
+          "persona": "en_h1",
+          "text": "That's confidence."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I named a school project \"Masterpiece.\""
+        },
+        {
+          "persona": "en_h1",
+          "text": "Grade?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "B minus. Teacher said the title was optimistic."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BWB3VJHKGDJSQ2KFRKX6E",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T05:08:29.1453137Z",
+      "created_by": "writer:song-dialogues-b17",
       "supersedes": null
     }
   ]
