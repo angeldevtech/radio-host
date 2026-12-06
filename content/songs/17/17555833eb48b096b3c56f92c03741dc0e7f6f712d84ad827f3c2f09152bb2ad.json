@@ -317,6 +317,321 @@
       "created_at": "2026-12-06T00:17:23Z",
       "created_by": "writer:songs-batch-16",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94C759HFVZAADMYA9HFHV4R",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "Viene el remix de «Goteo»: al tema de Duki se suman Ronny J, Pablo Chill-E, Capo Plaza y C.R.O."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Cinco tipos. ¿Cómo se turnan el espejo?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo me turno re bien."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú entras al espejo y no se sabe de ti hasta el lunes."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93VMTK80BDSNGTCBEZ0CFHZ",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:31:46.9935036Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C759HNRG0DFD8YQFW3EPR",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "La versión original de «Goteo» es la que cierra «Súper Sangre Joven», el disco de Duki del diecinueve."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Súper sangre joven. Yo fui a donar de la mía."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y te la aceptaron?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "La mandaron al laboratorio. Salió sesenta por ciento ron."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BCSHR5H20S1K6FQPBSKHA",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:statistic"
+      ],
+      "created_at": "2026-12-06T00:31:46.9935036Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C759HTP1KG0QTV1F04SSF",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "El remix de «Goteo» salió de sencillo en enero del veinte. Enero. To' me goteaba: la cuenta, el techo."
+        },
+        {
+          "persona": "es_h2",
+          "text": "A vos en enero te goteaba otra cosa."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Eso fue un catarro."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Te vi pidiendo penicilina con gorra y lentes oscuros."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93VMTK8CVY64YJ1XQN3CS9Z",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-06T00:31:46.9935036Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C759HJJAA1Y7WAK0HZDKS",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "The original «Goteo» is the closer on Duki's twenty nineteen album «Súper Sangre Joven». Here's the remix."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Closing track coming back with four friends. That's a last call that didn't take."
+        },
+        {
+          "persona": "en_h2",
+          "text": "That's you at four a.m."
+        },
+        {
+          "persona": "en_h1",
+          "text": "At four a.m. I got a plug, a mariachi and a goat on the way."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BCSHRNGE2ZB3X245VBXZ1",
+          "fact": 1,
+          "checked_at": "2026-12-06"
+        },
+        {
+          "segment_id": "seg_01M93VMTK8JQP64K4APFRA9V1R",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T00:31:46.9935036Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C759HY3ESKT0EWB8GPQW6",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "That remix added Ronny J, Pablo Chill-E, Capo Plaza and C.R.O to Duki's tune. Deep bench."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Sounds like my last hen do."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Who did what?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "One planned it, one paid, one got arrested and one... sorry, that was also me."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93VMTK8JQP64K4APFRA9V1R",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-06T00:31:46.9935036Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94C759HR084Y3WR1VCT5QFD",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "That «Goteo» remix dropped as a single, January twenty twenty. Drip. Name a man with more than me."
+        },
+        {
+          "persona": "en_h2",
+          "text": "That shirt still got the tag on."
+        },
+        {
+          "persona": "en_h1",
+          "text": "That's a style."
+        },
+        {
+          "persona": "en_h2",
+          "text": "It's going back Monday."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Then keep your wing sauce away from it, Houston."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93VMTK8T8H4EQG9V1468788",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:31:46.9935036Z",
+      "created_by": "writer:song-dialogues-b16",
+      "supersedes": null
     }
   ]
 }

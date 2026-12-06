@@ -1,0 +1,250 @@
+{
+  "track": {
+    "key": "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb",
+    "artists": [
+      "Pharrell Williams"
+    ],
+    "title": "Happy (From \"Despicable Me 2\")",
+    "album": "G I R L",
+    "year": 2014,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M94BX6ZH00MBG2ANCYRZGK5K",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Pharrell, «Happy». Yo aplaudo, claro. Pero si es lunes, no me grabes la cara hasta el segundo coro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHZYKPZNV9C9KEBT2Z",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Ese fue Pharrell con «Happy». Yo voy a poner eso cuando me suban el alquiler. El casero se va a tener que reír conmigo o buscarse otro payaso.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHY81CVXK3PX8REW3H",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Si la tenés del disco de Pharrell, probá buscarla en «Mi villano favorito dos». «Happy» ya estaba en la banda sonora en el trece. Te ganaron de mano los Minions.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Happy appeared on the 2013 Despicable Me 2 soundtrack before Pharrell's 2014 album G I R L.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=i0A3-wc0rpw",
+            "https://time.com/4167639/justin-timberlake-music-soundtrack/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHKS0CVFAGTH2Y0Z7A",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Pharrell hizo un video de veinticuatro horas pa' «Happy». Yo llego a la mitad y ya estoy aplaudiendo porque por fin me toca el break.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Pharrell Williams released a 24-hour music video for Happy.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=i0A3-wc0rpw",
+            "https://www.fastcompany.com/3037310/inside-the-making-of-pharrells-happy"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZH3ET8RMJ37BA5BCPZ",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Pharrell, «Happy». If the boss catches you clapping, tell him lunch finally got approved.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHKQ2SGSE6NERPNDEF",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Happy». I really thought I was above clapping along. Very upsetting evidence to the contrary.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHHT8E0JW2FSJ0MNQA",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "You know «Happy» off Pharrell's «Girl»? «Despicable Me Two» had it first, in twenty thirteen. The Minions got the early copy.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Happy appeared on the 2013 Despicable Me 2 soundtrack before Pharrell's 2014 album G I R L.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=i0A3-wc0rpw",
+            "https://time.com/4167639/justin-timberlake-music-soundtrack/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZH5DCZ8HAF6221ESSA",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "Pharrell made a twenty-four-hour video for «Happy». Whole day. My face would've clocked out at six even if my feet kept showing up.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Pharrell Williams released a 24-hour music video for Happy.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=i0A3-wc0rpw",
+            "https://www.fastcompany.com/3037310/inside-the-making-of-pharrells-happy"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    }
+  ]
+}
