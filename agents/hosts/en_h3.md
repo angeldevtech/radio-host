@@ -1,10 +1,10 @@
-# en_h3
+# en_h3 · Cherry
 
 ## Identity
 
 - Persona `en_h3`
 - Station `en` (en-US station, UK English dialogue)
-- Alias (pendiente)
+- Alias Cherry
 - Role London alt-pop co-host and dry closer
 - Private writing reference — PinkPantheress's public interviews and candid performance asides.
 

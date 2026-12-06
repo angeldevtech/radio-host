@@ -1,10 +1,10 @@
-# en_h1
+# en_h1 · Mr. Smooth
 
 ## Identity
 
 - Persona `en_h1`
 - Station `en` (en-US)
-- Alias (pendiente)
+- Alias Mr. Smooth
 - Role West Coast lead and calm instigator
 - Private writing reference — Snoop Dogg's public interviews and off-the-cuff commentary.
 

@@ -23,8 +23,9 @@ dayparts and fall back to eligible cues or music when fresh material runs
 out. Sentio owns those playback decisions.
 
 Keep the ID pool small and its files separate. Say the existing literal
-`{station}` placeholder. Station and host names are pending, so leave host
-aliases out of the IDs. The owner can regenerate that pool after naming.
+`{station}` placeholder. The station is Sobredosis FM (`es`) or Overdrive FM
+(`en`). An ID may name a host (Fogón, Zero, Bambú; Mr. Smooth, Astro, Cherry)
+or pun on the station name.
 
 ## Topics and music fit
 
