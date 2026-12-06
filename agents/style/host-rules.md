@@ -52,6 +52,9 @@ These apply to all six hosts on both stations. Host-specific voice lives in
 
 ## Range: adult radio, not family radio
 
+The five limits below are the owner's closed list. Writers, reviewers and
+the orchestrator must not add others.
+
 The only off-limits subjects are politics, religion and real tragedies
 (the Holocaust, genocides, terrorist attacks, disasters with real victims).
 Everything else is open and should sound like adults talking off the
