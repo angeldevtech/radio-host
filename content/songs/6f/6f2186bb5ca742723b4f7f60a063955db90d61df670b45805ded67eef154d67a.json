@@ -311,6 +311,320 @@
       "created_at": "2026-12-05T19:26:21Z",
       "created_by": "writer:songs-batch-14",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94BPAESXEEZ8Y7PN8RYBGB7",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«MONACO» samplea «Hier encore», de Charles Aznavour. Suena un francés y ya me siento con deudas en euros."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú ya debes en tres monedas."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Cuatro. Hay un pana que me cobra en fichas de dominó."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Y vas perdiendo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TQWVBV53S5ES6KRB1Y42C",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:22:35.225299Z",
+      "created_by": "writer:song-dialogues-b14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BPAESWGQYB4XJDDDWBPNT",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "En el video, Al Pacino comparte una escena de restaurante con Bad Bunny."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Yo en una mesa con Pacino no voy al baño."
+        },
+        {
+          "persona": "es_h1",
+          "text": "¿Por qué?"
+        },
+        {
+          "persona": "es_h3",
+          "text": "Porque he visto cine. Detrás de ese inodoro puede haber cualquier cosa."
+        },
+        {
+          "persona": "es_h2",
+          "text": "La cuenta. Pegada con cinta."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TQWVBDER4SCV1NKVWXFCJ",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-06T00:22:35.225299Z",
+      "created_by": "writer:song-dialogues-b14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BPAES9ZVREECGVWC7SN8G",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«MONACO» es la segunda pista de «nadie sabe lo que va a pasar mañana», del veintitrés. Mónaco, mi gente. Lujo, casino, yate."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo una vez rompí la banca."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿En qué casino?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "No, en el parque. Me senté y se partió."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TQWVBAHVVBEZ1TY1AHQTG",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T00:22:35.225299Z",
+      "created_by": "writer:song-dialogues-b14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BPAESPH3GMACBAWEBCXKS",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Heads up, the video for «MONACO» got Al Pacino in a restaurant scene with Bad Bunny."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I did that Pacino voice askin' for my check. \"Say hello to my little tab.\""
+        },
+        {
+          "persona": "en_h3",
+          "text": "Did they laugh?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "They called the manager."
+        },
+        {
+          "persona": "en_h1",
+          "text": "And he did it better."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TQWVBT81CR9XWP96HH59Y",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T00:22:35.225299Z",
+      "created_by": "writer:song-dialogues-b14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BPAES4SAVECR4TMFB1JTG",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "That sample's «Hier encore», by Charles Aznavour. French. I went a bit warm."
+        },
+        {
+          "persona": "en_h2",
+          "text": "You don't speak French."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Exactly. In my head he's saying lovely things about my collarbones."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Could be a parkin' ticket."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Then it's the nicest one I've ever had."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TQWVB21D5SBZPF1F4AD0X",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T00:22:35.225299Z",
+      "created_by": "writer:song-dialogues-b14",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BPAESEXN4RJX8ARJ4Q1E4",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«MONACO» is track two on «nadie sabe lo que va a pasar mañana», twenty twenty-three. Track two is the couch."
+        },
+        {
+          "persona": "en_h2",
+          "text": "What's track one?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "The doorbell."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:6f2186bb5ca742723b4f7f60a063955db90d61df670b45805ded67eef154d67a"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M93TQWVBHR136Z2HP357D505",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T00:22:35.225299Z",
+      "created_by": "writer:song-dialogues-b14",
+      "supersedes": null
     }
   ]
 }
