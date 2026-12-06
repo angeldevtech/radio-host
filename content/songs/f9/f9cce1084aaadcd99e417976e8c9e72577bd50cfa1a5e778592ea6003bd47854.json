@@ -1,0 +1,252 @@
+{
+  "track": {
+    "key": "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854",
+    "artists": [
+      "Major Lazer",
+      "Anitta",
+      "Pabllo Vittar"
+    ],
+    "title": "Sua Cara",
+    "album": "Know No Better",
+    "year": 2018,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M94B20TGZEY435CT69H7GJPE",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Anitta y Pabllo Vittar con Major Lazer, «Sua Cara». Tú puedes hacerte el difícil hasta que te bailen así de cerca. Después quiero ver.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TGX6AGF8ZWE1VES37K",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Sua Cara». Qué lindo cuando alguien puede tirar todo ese chamuyo y además bailártelo en la cara. A mí me sale una cosa por vez.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TGZ6F8XG3CDB57NAKJ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "En «Know No Better», del diecisiete, Major Lazer puso a Anitta y Pabllo en «Sua Cara». Tú llegabas por el disco y salías buscando dónde iba a seguir el perreo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Sua Cara con Anitta y Pabllo Vittar salió en Know No Better, el EP de Major Lazer de 2017.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/know-no-better-ep/1692861542",
+            "https://music.apple.com/us/music-video/sua-cara-feat-anitta-pabllo-vittar/1707076967"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TGWSJB1PZ2A9EZSCHY",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "En el video de «Sua Cara», Anitta y Pabllo bailan en el desierto de Marruecos y Diplo anda en cuatro ruedas. Es que pa' qué vas a bailar si puedes llevar carro.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de Sua Cara se rodó en el desierto en Marruecos y muestra a Diplo en un vehículo de cuatro ruedas mientras bailan Anitta y Pabllo Vittar.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://djmag.com/news/major-lazer-drops-sizzling-music-video-sua-cara",
+            "https://music.apple.com/us/music-video/sua-cara-feat-anitta-pabllo-vittar/1707076967"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TGV4NNSQHHH0SV8V24",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Major Lazer. Anitta. Pabllo Vittar. «Sua Cara». That beat walks right up to you. Moving back only gives it more room.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TG7S6DZ93RRFJRRKQA",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "That was «Sua Cara». I was going to look cool and disinterested. Unfortunately my entire waist gave me away.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TGM5X8T372YK6N183X",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Sua Cara» was on Major Lazer's «Know No Better» in twenty seventeen. You put Pabllo and Anitta on one track and I'm giving that one the whole floor.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Sua Cara con Anitta y Pabllo Vittar salió en Know No Better, el EP de Major Lazer de 2017.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/know-no-better-ep/1692861542",
+            "https://music.apple.com/us/music-video/sua-cara-feat-anitta-pabllo-vittar/1707076967"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94B20TGM024BVSDPZJ9XQ7A",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "They shot «Sua Cara» in the Moroccan desert. Anitta and Pabllo danced and Diplo got a quad bike. I would also ask for a vehicle if those were my options.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:f9cce1084aaadcd99e417976e8c9e72577bd50cfa1a5e778592ea6003bd47854"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "El video de Sua Cara se rodó en el desierto en Marruecos y muestra a Diplo en un vehículo de cuatro ruedas mientras bailan Anitta y Pabllo Vittar.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://djmag.com/news/major-lazer-drops-sizzling-music-video-sua-cara",
+            "https://music.apple.com/us/music-video/sua-cara-feat-anitta-pabllo-vittar/1707076967"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:11:30Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    }
+  ]
+}
