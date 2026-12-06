@@ -245,6 +245,206 @@
       "created_at": "2026-12-06T00:26:21Z",
       "created_by": "writer:songs-batch-18",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAX796V8Y6VJQWA4QVFAM",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Happy», de Pharrell Williams. Hizo un video de veinticuatro horas."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Veinticuatro horas feliz. Yo ni en Navidad."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo aguanté nueve minutos, hasta que me llegó el aviso del pago del carro."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Eso es una hora de felicidad por cada mil dólares de deuda."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHKS0CVFAGTH2Y0Z7A",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:statistic"
+      ],
+      "created_at": "2026-12-06T05:30:55.5929086Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAX79E0S5GYN060MYTJQ4",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Happy» salió primero en la banda sonora de «Mi Villano Favorito 2», en el trece. Después en «G I R L»."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Una canción feliz en una película de villanos."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Los malos siempre tienen la mejor música, pana."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Y los mejores edificios. Y nadie pregunta cómo los pagan."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHY81CVXK3PX8REW3H",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T05:30:55.5929086Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAXX0QTM642N6KD4APZ4B",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "«Happy» showed up on the «Despicable Me 2» soundtrack in twenty thirteen, before Pharrell's «G I R L»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Kids' movie. Grown man writes a song so happy it needs a rating."
+        },
+        {
+          "persona": "en_h3",
+          "text": "A rating?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Warning. May cause clapping."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHHT8E0JW2FSJ0MNQA",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T05:30:56.2885112Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAXX0TA38DR0PZWNKEYMM",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Pharrell put out a twenty-four hour video for «Happy»."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Somebody had to watch all twenty-four hours."
+        },
+        {
+          "persona": "en_h1",
+          "text": "That's the intern. He's on hour nineteen and still smiling. That's the scary part."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d064d80a046d0a46667378e1b7d06a7310415f980b6da751c7cbbc62dcec65fb"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZH5DCZ8HAF6221ESSA",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T05:30:56.2885112Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
     }
   ]
 }
