@@ -332,11 +332,15 @@
         },
         {
           "persona": "es_h3",
-          "text": "Mucho hombre pa' una gotera."
+          "text": "Cinco tipos. ¿Cómo se turnan el espejo?"
         },
         {
           "persona": "es_h2",
-          "text": "Así se arregla en mi casa: uno mira, dos opinan, uno pide birra y el quinto... el quinto soy yo, cobrando entrada."
+          "text": "Yo me turno re bien."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú entras al espejo y no se sabe de ti hasta el lunes."
         }
       ],
       "targets": {
@@ -359,7 +363,7 @@
       "expires_at": null,
       "max_plays": null,
       "tags": [
-        "payoff:broken_list"
+        "payoff:counter_roast"
       ],
       "created_at": "2026-12-06T00:31:46.9935036Z",
       "created_by": "writer:song-dialogues-b16",
@@ -481,15 +485,15 @@
         },
         {
           "persona": "en_h1",
-          "text": "Super young blood. My knees did not get that memo."
+          "text": "Closing track coming back with four friends. That's a last call that didn't take."
         },
         {
           "persona": "en_h2",
-          "text": "Your knees got a pension."
+          "text": "That's you at four a.m."
         },
         {
           "persona": "en_h1",
-          "text": "My knees got a lawyer, a handicap placard and separate mailing addresses."
+          "text": "At four a.m. I got a plug, a mariachi and a goat on the way."
         }
       ],
       "targets": {
@@ -504,6 +508,11 @@
           "segment_id": "seg_01M94BCSHRNGE2ZB3X245VBXZ1",
           "fact": 1,
           "checked_at": "2026-12-06"
+        },
+        {
+          "segment_id": "seg_01M93VMTK8JQP64K4APFRA9V1R",
+          "fact": 1,
+          "checked_at": "2026-12-05"
         }
       ],
       "facts": [],
@@ -583,19 +592,19 @@
         },
         {
           "persona": "en_h2",
-          "text": "Your nose."
+          "text": "That shirt still got the tag on."
         },
         {
           "persona": "en_h1",
-          "text": "That's allergies."
+          "text": "That's a style."
         },
         {
           "persona": "en_h2",
-          "text": "In January."
+          "text": "It's going back Monday."
         },
         {
           "persona": "en_h1",
-          "text": "You wearing shades in a radio booth. Don't start diagnosing."
+          "text": "Then keep your wing sauce away from it, Houston."
         }
       ],
       "targets": {
