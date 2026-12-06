@@ -132,6 +132,41 @@
       "supersedes": null
     },
     {
+      "id": "seg_01M94BCSHR5H20S1K6FQPBSKHA",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Pa' oír a Duki solo en «Goteo», vete a la última de «Súper Sangre Joven», del diecinueve. Son dos minutos y pico y él ya está brillando como si entrara el corillo entero.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "La versión original de Goteo cierra Súper Sangre Joven, el álbum de Duki de 2019.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/s%C3%BAper-sangre-joven/1484570235",
+            "https://vulpecamusic.com/bands/duki/albums/super-sangre-joven/"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:17:23Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
       "id": "seg_01M93VMTK88XX6A6NA9N7R0QXM",
       "kind": "intro",
       "station": "en",
@@ -245,6 +280,41 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-05T19:42:09Z",
+      "created_by": "writer:songs-batch-16",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BCSHRNGE2ZB3X245VBXZ1",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Solo Duki closes «Súper Sangre Joven» with the original «Goteo». I listened back after the remix. Forgot how much noise one man could make about his jewellery.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:17555833eb48b096b3c56f92c03741dc0e7f6f712d84ad827f3c2f09152bb2ad"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "La versión original de Goteo cierra Súper Sangre Joven, el álbum de Duki de 2019.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/album/s%C3%BAper-sangre-joven/1484570235",
+            "https://vulpecamusic.com/bands/duki/albums/super-sangre-joven/"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:17:23Z",
       "created_by": "writer:songs-batch-16",
       "supersedes": null
     }
