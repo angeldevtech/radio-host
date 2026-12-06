@@ -260,7 +260,7 @@ shows the complete format with synthetic data.
 | --- | --- |
 | `youtube_id` | The 11-character, case-sensitive video ID that SHINO uses to target the recording. |
 | `track_key` | The Radio `meta-v1:` key at research time, or `yt-v1:<youtube_id>` for a provisional track. The key records provenance. SHINO locates the file by its video ID. |
-| `set` | One or more tag names mapped to arrays of non-blank strings. Use one value for `ALBUM`, `ALBUMARTIST` and `VERSION`. For `ARTIST`, use one value per credited artist in release order. Supply the release year as one four-digit string under `DATE` or `YEAR`. The latter is an alias for SHINO's `DATE`. |
+| `set` | One or more tag names mapped to arrays of non-blank strings. Use one value for `TITLE`, `ALBUM`, `ALBUMARTIST` and `VERSION`. For `ARTIST`, use one value per credited artist in release order. Supply the release year as one four-digit string under `DATE` or `YEAR`. The latter is an alias for SHINO's `DATE`. |
 | `sources` | One or more HTTP(S) URLs supporting the corrections. |
 | `checked_at` | The date the sources were checked, in `YYYY-MM-DD`. |
 | `confidence` | `high` to propose a write or `low` to record an uncertain finding. |

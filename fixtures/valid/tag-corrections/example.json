@@ -3,11 +3,23 @@
     "youtube_id": "example0001",
     "track_key": "yt-v1:example0001",
     "set": {
-      "ALBUM": ["Example Album"],
-      "ARTIST": ["Example Artist", "Example Guest"],
-      "YEAR": ["2025"]
+      "ALBUM": [
+        "Example Album"
+      ],
+      "ARTIST": [
+        "Example Artist",
+        "Example Guest"
+      ],
+      "YEAR": [
+        "2025"
+      ],
+      "TITLE": [
+        "Example Title"
+      ]
     },
-    "sources": ["https://example.com/release"],
+    "sources": [
+      "https://example.com/release"
+    ],
     "checked_at": "2026-12-02",
     "confidence": "high",
     "note": "Synthetic example of album and guest credits."
