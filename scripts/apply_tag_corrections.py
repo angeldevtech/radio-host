@@ -242,7 +242,7 @@ def apply(args, work, root, report):
             "--write",
         ]
         for track in patches:
-            command.extend(("--id", track["youtube_id"]))
+            command.append(f"--id={track['youtube_id']}")
         check_jobs(work, DEFAULT_WORK.resolve())
         result = subprocess.run(command, stdout=sys.stderr)
         for review in report["tracks"].values():
