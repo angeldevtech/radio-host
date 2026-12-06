@@ -1,0 +1,250 @@
+{
+  "track": {
+    "key": "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58",
+    "artists": [
+      "Jamiroquai"
+    ],
+    "title": "Virtual Insanity",
+    "album": "Pop Music: The Modern Era 1976-1999",
+    "year": 2006,
+    "recording_mbid": null
+  },
+  "segments": [
+    {
+      "id": "seg_01M94BX6ZHJWGKZKS46GVWG65T",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Jamiroquai, «Virtual Insanity». Ese piano entra con una calma de tipo que leyó to' los términos y aceptó comoquiera.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHY72VNE9WGFFKQA6C",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "«Virtual Insanity». Yo quiero moverme como Jay Kay. Lo que me sale es la parte en que el sofá casi se lo lleva.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHA7DJ98PY11580ND1",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "Buscá «Virtual Insanity» en «Travelling Without Moving», del noventa y seis. Con ese swing te comprás el disco antes de darte cuenta de que el tipo te está hablando del fin del mundo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Virtual Insanity opens Travelling Without Moving (1996).",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Travelling_Without_Moving",
+            "https://en.wikipedia.org/wiki/Virtual_Insanity"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHE9VMYWC9JN4ZQ3DB",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "En el video de «Virtual Insanity» las paredes eran las que rodaban. El piso quietecito. Yo llevo años echándole la culpa al piso cuando bailo mal, así que por mí déjalo ahí.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The walls of the Virtual Insanity video set moved on wheels while the floor remained still.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.vogue.com/article/short-form-academy-films-mack-books-music-videos",
+            "https://www.onepointfour.co/2022/02/08/keeping-the-virtual-insanity-party-alive/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZH58QG4JB97RD10T69",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Jamiroquai, «Virtual Insanity». I hear the piano and think I've got it. Then Jay Kay starts moving and I remember I've got quite ordinary knees.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZH5SCF604CEPN58REK",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "That was «Virtual Insanity». If my sofa ever did that, I'd sit down and let it take me to the kitchen.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHVXNQX9MTQJZQCAXJ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Virtual Insanity» opens «Travelling Without Moving», from ninety-six. Quite a sly way to get you worrying about the future. You catch yourself humming along to it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Virtual Insanity opens Travelling Without Moving (1996).",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Travelling_Without_Moving",
+            "https://en.wikipedia.org/wiki/Virtual_Insanity"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BX6ZHK328S8V4085C9Q8C",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "In the «Virtual Insanity» video, the crew rolled the walls. Floor stayed put. Whole room messed with you and Jay Kay never missed a step.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The walls of the Virtual Insanity video set moved on wheels while the floor remained still.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://www.vogue.com/article/short-form-academy-films-mack-books-music-videos",
+            "https://www.onepointfour.co/2022/02/08/keeping-the-virtual-insanity-party-alive/"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:26:21Z",
+      "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    }
+  ]
+}
