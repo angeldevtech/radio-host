@@ -146,11 +146,11 @@
         {
           "claim": "Jay Kay described walking through an underground passage in Japan as inspiration for Virtual Insanity.",
           "category": "meaning",
+          "volatile": false,
           "sources": [
             "https://www.billboard-japan.com/d%20_news/detail/164958/2",
             "https://radiox.cms.socastsrm.com/2026/08/27/jamiroquais-jay-kay-on-30-years-of-virtual-insanity-forthcoming-new-album-featuring-thundercat/"
           ],
-          "volatile": false,
           "checked_at": "2026-12-05"
         }
       ],
@@ -299,11 +299,11 @@
         {
           "claim": "Jay Kay described walking through an underground passage in Japan as inspiration for Virtual Insanity.",
           "category": "meaning",
+          "volatile": false,
           "sources": [
             "https://www.billboard-japan.com/d%20_news/detail/164958/2",
             "https://radiox.cms.socastsrm.com/2026/08/27/jamiroquais-jay-kay-on-30-years-of-virtual-insanity-forthcoming-new-album-featuring-thundercat/"
           ],
-          "volatile": false,
           "checked_at": "2026-12-05"
         }
       ],
@@ -314,6 +314,308 @@
       "tags": [],
       "created_at": "2026-12-06T00:37:43Z",
       "created_by": "writer:songs-batch-18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAX79JVQA88F41K0HR4HX",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "«Virtual Insanity», de Jamiroquai. En el video las paredes se mueven sobre ruedas y el piso se queda quieto."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Eso es un sábado a las cuatro de la mañana, pana."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Cómo?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Tú estás parado firme. El resto del local decidió mudarse."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHE9VMYWC9JN4ZQ3DB",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:expert"
+      ],
+      "created_at": "2026-12-06T05:30:55.5929086Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAX792GQC3RFF1W60AJ3W",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Jay Kay contó que la idea le llegó caminando por un pasaje subterráneo en Japón."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Un pasillo. A mí las ideas me llegan en el pasillo de un hotel a las seis de la mañana, con los zapatos en la mano."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y qué canción sale de ahí?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "«Sin Llave, Sin Zapatos». Cuatro versos y un recibo del minibar."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Ese disco lo compro. Con el recibo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CJ1QPAQJQ4FM2EKJ6JXBJ",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T05:30:55.5929086Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAX79ZQRBV935CGZJ30ZW",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Virtual Insanity» abre «Travelling Without Moving», del noventa y seis. Viajar sin moverse, ¿sabes?"
+        },
+        {
+          "persona": "es_h1",
+          "text": "Ese es mi plan de vacaciones desde que miré el saldo."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Tu tarjeta sí viaja, loco. Anoche estaba en Dubái."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHA7DJ98PY11580ND1",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T05:30:55.5929086Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAXX0J86KJ5EZD5CJQG2B",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "The walls on the «Virtual Insanity» video set moved on wheels while the floor stayed still."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Wheels. For walls."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Cheaper than moving the dancer. Ask any landlord."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Mine moved the wall in and kept the rent."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHK328S8V4085C9Q8C",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T05:30:56.2885112Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAXX068X31D2SM5M18W0T",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Jay Kay said an underground passage in Japan gave him the idea for «Virtual Insanity»."
+        },
+        {
+          "persona": "en_h1",
+          "text": "You ever get a tune like that, from a hallway?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "On the Piccadilly line once. A man sneezing in G minor."
+        },
+        {
+          "persona": "en_h1",
+          "text": "That's a hit in my house."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94CJ1QPEAKSPVWPCEDWK4P2",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:reversal"
+      ],
+      "created_at": "2026-12-06T05:30:56.2885112Z",
+      "created_by": "sonnet-b18",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94XAXX0NC7SHXQT6KDDG134",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "«Virtual Insanity» opens «Travelling Without Moving». Ninety-six."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Travelling without moving. That's my treadmill, cuz. Three miles and I'm still in the garage."
+        },
+        {
+          "persona": "en_h3",
+          "text": "That's also my career, but with worse snacks."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:a7ec8c6b5c538d90b54cf528f64a14f76d8d815e1557298e6735021b8bde8a58"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M94BX6ZHVXNQX9MTQJZQCAXJ",
+          "fact": 1,
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "facts": [],
+      "confidence": "medium",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T05:30:56.2885112Z",
+      "created_by": "sonnet-b18",
       "supersedes": null
     }
   ]
