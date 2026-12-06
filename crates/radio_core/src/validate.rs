@@ -572,6 +572,7 @@ fn validate_segment(
         }
         vec![segment.text.as_deref().unwrap_or_default()]
     };
+    validate_speakable_text(segment, at, output);
     let spoken = validate_delivery(parts, segment.kind, at, output);
     validate_targets(segment, at, output);
     validate_facts(segment, at, output);
@@ -604,6 +605,156 @@ fn validate_segment(
         );
     }
     spoken
+}
+
+fn validate_speakable_text(segment: &Segment, at: Location<'_>, output: &mut Vec<Diagnostic>) {
+    if matches!(segment.status, Status::Rejected | Status::Superseded) {
+        return;
+    }
+
+    let fields = segment.text.as_deref().map(|text| (None, text)).into_iter();
+    let turns = segment.turns.as_deref().unwrap_or_default();
+    let mut fields = fields.chain(
+        turns
+            .iter()
+            .enumerate()
+            .map(|(index, turn)| (Some(index + 1), turn.text.as_str())),
+    );
+    if let Some((turn, snippet)) =
+        fields.find_map(|(turn, text)| unspeakable_snippet(text).map(|snippet| (turn, snippet)))
+    {
+        let field = turn.map_or_else(|| "text".to_owned(), |turn| format!("turn {turn} text"));
+        at.emit(
+            output,
+            "unspeakable_text",
+            format!("{field} contains {snippet:?}; write it as the host should say it"),
+            Severity::Warning,
+        );
+    }
+}
+
+fn unspeakable_snippet(text: &str) -> Option<&str> {
+    let is_word = |c: char| c.is_alphanumeric() || c == '_';
+    // Delivery tags and {station} contain no matching symbols. Scanning the
+    // original text keeps their boundaries from joining unrelated punctuation.
+    let mut previous = None;
+    for (index, ch) in text.char_indices() {
+        let end = index + ch.len_utf8();
+        let after = &text[end..];
+        match ch {
+            '/' if after.starts_with('/') => return Some(&text[index..end + 1]),
+            '.' if let Some((start, word)) = previous
+                && is_word(word)
+                && after.starts_with('.')
+                && !after.starts_with("..") =>
+            {
+                return Some(&text[start..end + 1]);
+            }
+            '?' if let Some((start, word)) = previous
+                && is_word(word)
+                && let Some(next) = after.chars().next().filter(|c| is_word(*c)) =>
+            {
+                return Some(&text[start..end + next.len_utf8()]);
+            }
+            '\\' | '|' | '#' | '*' | '_' | '~' | '^' | '<' | '>' | '@' | '$' | '%' => {
+                return Some(&text[index..end]);
+            }
+            _ => {}
+        }
+        previous = Some((index, ch));
+    }
+    None
+}
+
+#[cfg(test)]
+mod speakable_text_tests {
+    use super::*;
+
+    #[test]
+    fn flags_unspeakable_patterns() {
+        for (text, snippet) in [
+            ("Moss // Stone", "//"),
+            ("Stay again..", "n.."),
+            ("Stay again.. next", "n.."),
+            ("m?x", "m?x"),
+            ("é?ñ", "é?ñ"),
+            ("é..", "é.."),
+        ] {
+            assert_eq!(unspeakable_snippet(text), Some(snippet), "{text}");
+        }
+        for symbol in r"\|#*_~^<>@$%".chars() {
+            let text = format!("Write {symbol} out loud.");
+            assert_eq!(
+                unspeakable_snippet(&text),
+                Some(symbol.to_string().as_str())
+            );
+        }
+    }
+
+    #[test]
+    fn allows_delivery_tags_station_placeholder_and_spoken_punctuation() {
+        for tag in DELIVERY_TAGS {
+            assert_eq!(
+                unspeakable_snippet(&format!("{tag} You're on {{station}}.")),
+                None
+            );
+        }
+        for text in [
+            "Stay again...",
+            "Wait....",
+            "¿Qué? Sí.",
+            "Wait…",
+            "A/B",
+            "a ..",
+            "a[pause]..",
+        ] {
+            assert_eq!(unspeakable_snippet(text), None, "{text}");
+        }
+    }
+
+    #[test]
+    fn warns_on_text_and_dialogue_turns_only_for_active_statuses() {
+        let mut segments: Vec<Segment> = serde_json::from_str(include_str!(
+            "../../../fixtures/valid/generic/en/dialogue.json"
+        ))
+        .unwrap();
+        let mut segment = segments.pop().unwrap();
+        segment.turns.as_mut().unwrap()[1].text = "Put on m?x.".into();
+        let at = Location {
+            file: "generic/en/dialogue.json",
+            segment: Some(&segment.id),
+        };
+        for status in [
+            Status::Approved,
+            Status::Draft,
+            Status::Rejected,
+            Status::Superseded,
+        ] {
+            segment.status = status;
+            let mut output = Vec::new();
+            validate_speakable_text(&segment, at, &mut output);
+            if matches!(status, Status::Approved | Status::Draft) {
+                assert_eq!(output.len(), 1);
+                let warning = &output[0];
+                assert_eq!(warning.severity, Severity::Warning);
+                assert_eq!(warning.code, "unspeakable_text");
+                assert_eq!(warning.file, at.file);
+                assert_eq!(warning.segment_id.as_deref(), at.segment);
+                assert!(warning.message.contains("turn 2 text"));
+                assert!(warning.message.contains("m?x"));
+            } else {
+                assert!(output.is_empty());
+            }
+        }
+
+        segment.status = Status::Approved;
+        segment.turns = None;
+        segment.text = Some("That was Moss // Stone.".into());
+        let mut output = Vec::new();
+        validate_speakable_text(&segment, at, &mut output);
+        assert_eq!(output.len(), 1);
+        assert!(output[0].message.contains("//"));
+    }
 }
 
 fn validate_vetoes(
