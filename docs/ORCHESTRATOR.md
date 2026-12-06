@@ -8,6 +8,23 @@ chat can take the role by reading this file, `docs/PLAN.md`, `docs/STATUS.md`
 and the backlog below. The owner writes in Spanish. Answer in Spanish, briefly,
 with numbers, and say what is still unverified.
 
+### Content limits (owner's rule, closed list)
+
+Host text has exactly five content limits:
+
+1. No politics.
+2. No religion.
+3. No jokes about real tragedies (the Holocaust, genocides, terrorist
+   attacks, disasters with real victims).
+4. No made-up claims about real people stated as fact.
+5. No sexual content involving minors.
+
+The list is closed. The orchestrator is **not authorized** to add, extend or
+reinterpret content limits: no "sensitive songs", no softening of drugs, sex,
+swearing, bodies or dark humour, no extra rules for specific genres, artists
+or characters. Copy these five into every writing brief word for word and add
+nothing. Only the owner can change this list.
+
 ### Delegating
 
 - Default implementer: Codex `gpt-6.2-sol`, reasoning `medium` (`high` for
