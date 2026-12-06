@@ -549,31 +549,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Atención: acabo de romper el récord mundial de más gorras puestas un jueves, en esta silla, por un hombre de mi nombre."
+        "text": "Escoge: muestras un apartamento que huele a mota, o uno que huele a que alguien acaba de tener sexo."
       },
       {
         "persona": "es_h2",
-        "text": "Ese récord no existe."
+        "text": "Mota. Es más fácil de explicar."
       },
       {
         "persona": "es_h1",
-        "text": "Existe desde que le pagué a Récord Casero. Te inventan la categoría a la medida."
+        "text": "Los interesados son dos abuelitos."
       },
       {
         "persona": "es_h2",
-        "text": "A ver la mía."
+        "text": "Entonces la otra, que ellos no se acuerdan."
       },
       {
         "persona": "es_h1",
-        "text": "Argentino que más tiempo habla sin decir «re»."
+        "text": "La señora olfatea y mira al marido."
       },
       {
         "persona": "es_h2",
-        "text": "Re fácil."
+        "text": "Uh."
       },
       {
         "persona": "es_h1",
-        "text": "Dos décimas de segundo. Igual te mandan la copa: es la marca más baja de la historia."
+        "text": "Preguntan si el cuarto tiene pestillo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y vos qué hacés?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Les doy media hora y me voy a comprar hielo. Firmaron por dos años."
       }
     ],
     "targets": {
@@ -587,8 +595,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:world-record-attempt/fake_ad"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/would_you_rather"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",
@@ -1076,39 +1084,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Confieso: en el monoambiente tengo un Charmander de peluche."
+        "text": "Confieso: alquilo una baulera para esconder las zapatillas que le juré a mi pareja que no compraba."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, qué ternura."
+        "text": "¿Cuántas?"
       },
       {
         "persona": "es_h2",
-        "text": "Con camita, nombre y una velita atrás, para la cola."
+        "text": "Treinta y ocho pares."
       },
       {
         "persona": "es_h3",
-        "text": "¿Prendida?"
+        "text": "Habla claro, eso es otro apartamento."
       },
       {
         "persona": "es_h2",
-        "text": "Si no, se siente menos que los otros."
+        "text": "Tiene sillón, ventilador y una heladerita."
       },
       {
         "persona": "es_h3",
-        "text": "¿Cuáles otros? ¿Y qué pasó?"
+        "text": "¿Tú duermes ahí?"
       },
       {
         "persona": "es_h2",
-        "text": "Anoche la cortina quedó media chamuscada y vino el casero a preguntar."
+        "text": "Los martes, cuando digo que voy al estudio."
       },
       {
         "persona": "es_h3",
-        "text": "¿Qué le dijiste?"
+        "text": "Pues yo confieso: mi baulera es la de al lado."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Que ya está por evolucionar y que con Charizard conviene sacar los muebles."
+        "text": "Pará. ¿Y los ronquidos que escucho?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] No son ronquidos, mi vida. Pero gracias por no tocar nunca."
       }
     ],
     "targets": {
@@ -1122,8 +1134,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:dragon-in-an-apartment/confession"
+      "topic:adult_life",
+      "seed:confession-secret-storage-unit/confession"
     ],
     "created_at": "2026-12-03T15:50:51Z",
     "created_by": "routine:station-baseline",

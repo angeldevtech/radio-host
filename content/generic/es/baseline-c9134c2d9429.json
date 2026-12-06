@@ -1080,39 +1080,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Che, ¿querés sonar como tu compañero sin viajar? Probá el parche Acento Prestado."
+        "text": "Escoge: la pareja de la cita doble rompe en la mesa, o se reconcilia ahí mismo."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y a ti qué te pasó?"
+        "text": "Que rompan. Sobran camarones."
       },
       {
         "persona": "es_h3",
-        "text": "Me puse el parche argentino. Mirá cómo muevo las manitos. Re práctico."
+        "text": "Rompen, y ella se pone a llorar en tu hombro."
       },
       {
         "persona": "es_h1",
-        "text": "Pégame el boricua."
+        "text": "Soy un caballero."
       },
       {
         "persona": "es_h3",
-        "text": "Tú ya eres boricua."
+        "text": "Tu pareja te está mirando."
       },
       {
         "persona": "es_h1",
-        "text": "Pues quiero ser boricua doble."
+        "text": "Soy un caballero mirando pa'l techo."
       },
       {
         "persona": "es_h3",
-        "text": "Pará, que no está testeado."
+        "text": "Pues la reconciliación: se besan encima del flan."
       },
       {
         "persona": "es_h1",
-        "text": "[excited] ¡Acho, wepa, acho, brutal, acho, acho, ach, ach!"
+        "text": "¿Del mío?"
       },
       {
         "persona": "es_h3",
-        "text": "Se trabó. Eso no lo cubre la garantía."
+        "text": "Del tuyo, con lengua."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Que rompan to's. Yo me llevo el flan a otra mesa y a mi pareja si cabe."
       }
     ],
     "targets": {
@@ -1126,8 +1130,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:accent-swap/fake_ad"
+      "topic:adult_life",
+      "seed:double-date-breakup/would_you_rather"
     ],
     "created_at": "2026-12-03T15:57:49Z",
     "created_by": "routine:station-baseline",

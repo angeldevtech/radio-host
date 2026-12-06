@@ -86,27 +86,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Confieso mi superpoder inútil: sé qué canción viene cuando ya empezó."
+        "text": "Cuenta lo del jueves, que reservaste dos citas en la misma pizzería."
       },
       {
         "persona": "es_h2",
-        "text": "El mío es peor. Encuentro cualquier cosa perdida, pero justo después de comprar la nueva."
+        "text": "Fue un error de calendario."
       },
       {
         "persona": "es_h3",
-        "text": "Eso te pasó una vez."
+        "text": "Les dijiste lo mismo a las dos: «Pedí lo que quieras, bombón»."
       },
       {
         "persona": "es_h2",
-        "text": "Lo anoté. Cien por ciento de efectividad. Tengo nueve controles remotos."
+        "text": "Soy coherente."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y las llaves de tu casa?"
+        "text": "Y pediste una pizza mitad y mitad, pa' llevarla de mesa en mesa."
       },
       {
         "persona": "es_h2",
-        "text": "Aparecieron ayer. [pause] Diez minutos después de que se fue el cerrajero."
+        "text": "Optimización."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Se te cayó la mitad de ella en la falda de la otra."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y a vos quién te contó todo?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Yo era la mesera. Y me debes la propina de dos mesas y el quitamanchas."
       }
     ],
     "targets": {
@@ -120,8 +132,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:useless-superpower/confession"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/roast"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",
@@ -1800,7 +1812,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Mi postura: el único invitado famoso que sirve pa' una cena familiar es uno de la NBA. No pa' la foto. Pa' bajar el caldero grande que está arriba del gabinete desde el dos mil doce. Lo reciben, lo miden, le dan un beso, y a la media hora está cambiando bombillas, limpiando el abanico de techo y colgando cortinas. Se fue sin comer, con una lista pa'l sábado.",
+    "text": "Pa' mí, el portero que te conoce del trabajo debería dejarte entrar gratis y con trago. Es compañerismo. El mío me vio en chancletas, me reconoció del banco y me soltó: «Caballero, con esas fachas no se aprueba na'». Mi propia frase, broder, la de cuando él pidió el préstamo. [pause] Me hizo esperar tres horas. Le ofrecí mejorar los intereses y me dejó entrar con una sola chancleta.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1813,8 +1825,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:famous-guest-at-family-dinner/hot_take"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/hot_take"
     ],
     "created_at": "2026-12-03T16:16:01Z",
     "created_by": "routine:station-baseline",

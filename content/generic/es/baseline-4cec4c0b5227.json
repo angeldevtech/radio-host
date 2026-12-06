@@ -90,31 +90,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "De chamaquito fui a un todo incluido en Rincón. La pulsera no me la quité en to' el año."
+        "text": "Me acuerdo de lamer el sello de un pana pa' pasármelo a la mano y entrar gratis."
       },
       {
         "persona": "es_h2",
-        "text": "¿Para qué, loco? Si ya te habías ido."
+        "text": "Qué asco, boricua. ¿Funcionaba?"
       },
       {
         "persona": "es_h1",
-        "text": "Pa' que la gente supiera que yo era de comida ilimitada."
+        "text": "Salía al revés, pero de noche nadie lee."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y alguien se lo creyó?"
+        "text": "¿Y el pana?"
       },
       {
         "persona": "es_h1",
-        "text": "Todavía me la pongo. Ayer fui a la panadería y levanté la muñeca bien orgulloso."
+        "text": "Sudado, mano salada, sabor a ron y llavero."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y te dieron algo?"
+        "text": "¿Cuántos fines?"
       },
       {
         "persona": "es_h1",
-        "text": "Un señor pensó que me había escapado del hospital y me llevó de vuelta. [pause] Comí gelatina brutal."
+        "text": "Un verano entero. El pana ya me la ofrecía solo."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Pará, eso ya es una relación."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Me escribió ayer. Que abrieron una disco nueva y que él tiene la mano lista."
       }
     ],
     "targets": {
@@ -128,8 +136,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:all-inclusive-buffet/nostalgia"
+      "topic:adult_life",
+      "seed:washed-hand-stamp/nostalgia"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",

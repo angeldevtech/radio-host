@@ -9,23 +9,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Audio de Wilnelia, de Caguas. Dice que nació en la década equivocada, que lo de ella eran los ochenta: casete, maquinitas y teléfono con cordón."
+        "text": "Audio de Wilnelia, de Caguas: estaba perreando y sonó la canción que le dedicó el ex. Él apareció al lado, con el novio nuevo de ella."
       },
       {
         "persona": "es_h1",
-        "text": "La apoyo. Antes tú llamabas a una casa y te contestaba el papá. Eso formaba carácter."
+        "text": "¿Cómo que con?"
       },
       {
         "persona": "es_h3",
-        "text": "Ella quiere sentarse al lado del radio, con el dedo puesto en «grabar», esperando su canción."
+        "text": "Son panas del gimnasio."
       },
       {
         "persona": "es_h1",
-        "text": "Tres horas ahí. Y cuando por fin sale, el locutor hablando encima. Pura cultura."
+        "text": "Eso es una emboscada."
       },
       {
         "persona": "es_h3",
-        "text": "Y se despide: «Porfa, avísenme por WhatsApp a qué hora la van a poner, que yo no estoy pa' esperar»."
+        "text": "Los dos la querían bailar. Wilnelia propuso un turno cada coro."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Justo."
+      },
+      {
+        "persona": "es_h3",
+        "text": "En el segundo coro ya estaban bailando ellos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "¿Juntitos?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Pegaditos, y ella aguantando las carteras."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Wilnelia, esa canción ya no es tuya. Pide regalías y vete pa' casa."
       }
     ],
     "targets": {
@@ -39,8 +59,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:hypothetical",
-      "seed:born-in-another-decade/call_in"
+      "topic:adult_life",
+      "seed:reggaeton-song-and-the-ex/call_in"
     ],
     "created_at": "2026-12-03T04:20:45Z",
     "created_by": "routine:station-baseline",

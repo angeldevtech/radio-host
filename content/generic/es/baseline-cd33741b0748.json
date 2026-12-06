@@ -1051,31 +1051,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Si los dinosaurios siguieran vivos, ranking de quién sufre más en el servicarro. Tercero, el T. rex, que con esos bracitos no alcanza la ventanilla."
+        "text": "El boricua le dio copia de la llave a to' sus ex."
       },
       {
         "persona": "es_h2",
-        "text": "Segundo, el cuellilargo: pide desde la otra cuadra y no oye el total."
+        "text": "¿A todas?"
       },
       {
         "persona": "es_h3",
-        "text": "Y primero, el que va atrás en la fila."
+        "text": "Tiene más llaveros en la calle que una ferretería."
       },
       {
         "persona": "es_h2",
-        "text": "Pobre gente."
+        "text": "¿Y vos cómo sabés?"
       },
       {
         "persona": "es_h3",
-        "text": "El sábado hubo uno que se puso a pitarle al T. rex porque tardaba escogiendo salsa."
+        "text": "El sábado llegaron tres a la vez y se pusieron de acuerdo."
       },
       {
         "persona": "es_h2",
-        "text": "Un impaciente."
+        "text": "¿Para matarlo?"
       },
       {
         "persona": "es_h3",
-        "text": "El T. rex se viró con toditos los dientes y tú le pediste disculpas en voseo, en inglés y en señas."
+        "text": "Pa' hacer horario. Lunes una, jueves otra."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y él?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Contento, hasta que vio que le dejaron los viernes pa' limpiar."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Pasame el calendario, que quedó libre el domingo y yo banco un horario."
       }
     ],
     "targets": {
@@ -1089,8 +1101,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:dinosaurs-never-died/ranking"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/roast"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",

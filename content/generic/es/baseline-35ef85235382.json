@@ -60,7 +60,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Último momento desde la granja: los cien caballitos se rindieron antes de pelear. Vieron venir al boricua con zapatos de charol y exigieron árbitro, descanso, merienda y una rampa pequeña. A esta hora siguen negociando el tema de las sillitas. El pato gigante, que esperaba turno desde la mañana, miró el reloj, agarró sus cosas y se fue, porque mañana madruga.",
+    "text": "Urgente desde un parque en Palermo: un caniche abandona a su dueño al ver a la ex. El perro cruzó cuarenta metros, ignoró una salchicha y se tiró panza arriba a los pies de ella. El dueño asegura que no le molesta, llorando abrazado a la correa. La nueva pareja de la señora declaró que el caniche también la busca a las tres de la mañana. [pause] El dueño pidió que le den la misma atención.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -73,8 +73,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:horse-sized-duck/mock_news"
+      "topic:adult_life",
+      "seed:ex-at-the-dog-park/mock_news"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",
@@ -1157,35 +1157,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¿Tú te acuerdas de retratar la comida con rollo? La foto salía una semana después."
+        "text": "¿Te acuerdas de poner un CD quemado pa' ponerse romántico?"
       },
       {
         "persona": "es_h2",
-        "text": "Y la mitad era el dedo del que la sacó."
+        "text": "Con marcador: «pa' la noche, volumen tres»."
       },
       {
         "persona": "es_h3",
-        "text": "Una pensaba bien antes de gastar una en un flan."
+        "text": "Y en la pista siete siempre había una sorpresa."
       },
       {
         "persona": "es_h2",
-        "text": "Yo revelé un rollo viejo ayer. Apareció la pizza de mi cumpleaños de ocho."
+        "text": "El mío tenía el opening de Dragon Ball."
       },
       {
         "persona": "es_h3",
-        "text": "Ay, qué lindo recuerdo."
+        "text": "Ay, no. ¿En qué momento entró?"
       },
       {
         "persona": "es_h2",
-        "text": "Me dio tanta hambre que le mandé la foto a la pizzería: «Quiero esta»."
+        "text": "En el mejor. La piba gritó «¡cha-la, head-cha-la!»."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué te llegó?"
+        "text": "¿Y pararon?"
       },
       {
         "persona": "es_h2",
-        "text": "El repartidor, con el dedo adelante, preguntando si así estaba bien."
+        "text": "Cantamos los dos, en bolas, con el puño arriba."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Eso no es una traición. Eso es pa' casarse."
       }
     ],
     "targets": {
@@ -1199,8 +1203,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:photographing-every-plate/nostalgia"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/nostalgia"
     ],
     "created_at": "2026-12-04T01:59:47.2997037Z",
     "created_by": "routine:station-baseline",

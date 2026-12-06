@@ -1648,35 +1648,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Vive una semana dentro de un videojuego, con tutorial incluido."
+        "text": "Escoge: te mandas un trago a ti misma y te descubren, o te lo manda tu mai por pena."
       },
       {
         "persona": "es_h3",
-        "text": "Yo fui. Un señor en la entrada me repetía lo mismo."
+        "text": "Que me descubran. Con la cabeza en alto."
       },
       {
         "persona": "es_h1",
-        "text": "Es el vendedor. Muy atento."
+        "text": "Te descubre el que te gusta."
       },
       {
         "persona": "es_h3",
-        "text": "«Bienvenida, viajera». Cuarenta veces."
+        "text": "Le digo que es pa' calentar."
       },
       {
         "persona": "es_h1",
-        "text": "¿Le compraste algo?"
+        "text": "Tu mai te lo manda con servilleta: «Péinate»."
       },
       {
         "persona": "es_h3",
-        "text": "Una espada y dos pociones. Y salí con la costumbre: ahora entro así a la panadería."
+        "text": "¿Mi mai está en la disco?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Y la panadera qué hace?"
+        "text": "En la barra, con un muchacho de veinticinco que le paga a ella."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Me contesta «bienvenida, viajera». Ella fue la semana pasada y todavía no se le quita."
+        "text": "[excited] ¿Y a ella sí le pagan?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Cuatro tragos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Pues que me mande uno de esos, pero con número de teléfono."
       }
     ],
     "targets": {
@@ -1690,8 +1698,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:living-in-a-video-game/fake_ad"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/would_you_rather"
     ],
     "created_at": "2026-12-03T16:23:28Z",
     "created_by": "routine:station-baseline",

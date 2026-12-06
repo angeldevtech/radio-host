@@ -86,35 +86,47 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Yo me acuerdo del Coyote pintando un túnel en la piedra, y el Correcaminos pasaba pa'l otro lado como si na'."
+        "text": "El argentino vio a su ex en el parque con el nuevo y se puso a hacer lagartijas."
       },
       {
         "persona": "es_h2",
-        "text": "Y el Coyote iba atrás y se estampaba. De pibe me pareció re injusto."
+        "text": "Era mi rutina."
       },
       {
         "persona": "es_h3",
-        "text": "Es que el que pinta la mentira no la puede usar."
+        "text": "Sin camisa, al lado del bebedero de los perros."
       },
       {
         "persona": "es_h2",
-        "text": "Yo probé. Pinté una puerta en la pared de mi pieza con témpera."
+        "text": "Hidratación cerca."
       },
       {
         "persona": "es_h3",
-        "text": "¿Pa' qué?"
+        "text": "Un labrador se te montó en la espalda."
       },
       {
         "persona": "es_h2",
-        "text": "Pa' salir sin pasar por el living."
+        "text": "Sumaba peso."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y pasaste?"
+        "text": "Y se puso romántico."
       },
       {
         "persona": "es_h2",
-        "text": "Yo no. [pause] Pero de madrugada salió por ahí el Correcaminos, me hizo «bip, bip» en la cara y me vació la heladera."
+        "text": "Eso lo editamos."
+      },
+      {
+        "persona": "es_h3",
+        "text": "Tu ex lo grabó completo y el nuevo le puso música de Feid."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y quedó bien, por lo menos?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] El perro, brutal. Ya tiene página. Tú sales de colchón."
       }
     ],
     "targets": {
@@ -128,8 +140,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:cartoon-physics/nostalgia"
+      "topic:adult_life",
+      "seed:ex-at-the-dog-park/roast"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",
@@ -1598,7 +1610,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "De chamaquito, pa' ir a Orlando, en casa metían pernil en aluminio en el bulto. To' el avión olía a Navidad y yo me tapaba la cara. Ayer pagué diecinueve pesos por un sándwich frío en el aeropuerto. Lo miré, lo envolví en aluminio, lo metí en el bulto y me paseé por la fila oliéndolo. No huele a na'. Estoy reclamando reembolso por falta de infancia.",
+    "text": "Informamos desde Plaza Las Américas: empleado de tienda de gorras cobra su quincena en gorras. El joven alega que el descuento era demasiado bueno. Su casero declara que no acepta viseras. La novia asegura que ya van dos veces que él se deja una puesta en plena intimidad, con la etiqueta, pa' devolverla. [pause] Gerencia confirma que no admite el cambio. Está sudada.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1611,8 +1623,8 @@
     "max_plays": null,
     "tags": [
       "format:skit",
-      "topic:food_travel",
-      "seed:airport-food-prices/nostalgia"
+      "topic:adult_life",
+      "seed:employee-discount-paycheck/mock_news"
     ],
     "created_at": "2026-12-03T05:01:57Z",
     "created_by": "routine:station-baseline",

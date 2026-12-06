@@ -445,43 +445,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Elegí en el todo incluido: cinco platos chiquitos o uno solo, pero gigante."
+        "text": "Elegí: la cuenta del bar dice cien tequilas, o dice una sola cosa: «pony»."
       },
       {
         "persona": "es_h1",
-        "text": "Cinco. Uno en cada mano, dos en los antebrazos y el quinto en la cabeza."
+        "text": "Los tequilas. Eso tiene explicación."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y la bebida?"
+        "text": "La explicación es que invitaste a todo el local."
       },
       {
         "persona": "es_h1",
-        "text": "La amarro a la pulsera."
+        "text": "¿Y el pony cuánto?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo caminás así?"
+        "text": "Dos horas de alquiler."
       },
       {
         "persona": "es_h1",
-        "text": "Despacito, haciendo equilibrio, saludando con las cejas."
+        "text": "Está barato."
       },
       {
         "persona": "es_h2",
-        "text": "Re circense."
+        "text": "¿Elegís el pony?"
       },
       {
         "persona": "es_h1",
-        "text": "El hotel me vio y me puso en el show de las nueve."
+        "text": "Quiero saber si lo monté."
       },
       {
         "persona": "es_h2",
-        "text": "¿Ya cobrás?"
+        "text": "El video muestra al pony llevándote a casa de tu ex."
       },
       {
         "persona": "es_h1",
-        "text": "Me pagan en postres. Tengo que equilibrarlos también."
+        "text": "[pause] Ese animal sabe cosas. Págale la propina antes de que hable."
       }
     ],
     "targets": {
@@ -495,8 +495,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:all-inclusive-buffet/would_you_rather"
+      "topic:adult_life",
+      "seed:drunk-tab-mystery/would_you_rather"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",
@@ -974,31 +974,35 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Mi teoría: si un marciano pide una canción de los humanos, no le mandes la mejor. Mándale la que lo haga irse."
+        "text": "Opinión: un paquete íntimo con nombre falso es de cobardes. Yo pongo el mío y completo."
       },
       {
         "persona": "es_h2",
-        "text": "Una estrategia re militar. ¿Cuál?"
+        "text": "Re valiente. El cartero ya te saluda con sonrisa."
       },
       {
         "persona": "es_h1",
-        "text": "Ya la probé: le puse mi alarma del lunes."
+        "text": "Yo pido a nombre del argentino."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Perdón?"
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué hizo el visitante?"
-      },
-      {
-        "persona": "es_h1",
-        "text": "Estiró un tentáculo, apretó «posponer» y se acomodó."
+        "text": "Por eso te llegó una cosa de tres motores."
       },
       {
         "persona": "es_h2",
-        "text": "Es de los nuestros, che."
+        "text": "Creí que era un regalo."
       },
       {
         "persona": "es_h1",
-        "text": "Lleva siete posposiciones. La nave llega tarde a la invasión."
+        "text": "¿Y la devolviste?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Primero quería asegurarme de que funcionaba. Llevo un mes asegurándome."
       }
     ],
     "targets": {
@@ -1012,8 +1016,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:alien-asks-for-one-song/hot_take"
+      "topic:adult_life",
+      "seed:sex-toy-delivery-mazes/hot_take"
     ],
     "created_at": "2026-12-04T02:08:40.9472044Z",
     "created_by": "routine:station-baseline",

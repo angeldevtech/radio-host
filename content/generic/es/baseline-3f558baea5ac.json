@@ -576,39 +576,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Si ella tuviera que comer una sola cosa pa’ siempre, escoge mantecado."
+        "text": "Escoge: tu anfitrión se acuesta a las dos, o se queda despierto enseñando fotos de sus vacaciones."
       },
       {
         "persona": "es_h3",
-        "text": "De parcha. Sin pensarlo."
+        "text": "Que se acueste. Yo me hago dueña de la casa."
       },
       {
         "persona": "es_h2",
-        "text": "A la semana estás re harta."
-      },
-      {
-        "persona": "es_h3",
-        "text": "Mira quién habla. Escogiste alfajor y llevas to’ el día mirando mi pizza."
+        "text": "Las fotos. Capaz hay alguna en bolas."
       },
       {
         "persona": "es_h1",
-        "text": "Yo sí escogí bien: bufé."
+        "text": "Son cuatrocientas, todas de pies en la arena."
       },
       {
         "persona": "es_h2",
-        "text": "Un bufé no es una comida."
-      },
-      {
-        "persona": "es_h1",
-        "text": "Es una comida con opciones."
+        "text": "Igual me quedo."
       },
       {
         "persona": "es_h3",
-        "text": "Tú, con bufé y to’, ibas a estar velando el plato del lado."
+        "text": "Mientras tanto yo le uso el jacuzzi."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y tú piensas terminarte esa pizza?"
+        "text": "No tiene jacuzzi."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y dónde me metí?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "En la nevera de playa grande, con las cervezas."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] El anfitrión soy yo. Mañana esas cervezas las pagan los dos."
       }
     ],
     "targets": {
@@ -622,8 +626,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:one-food-forever/roast"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/would_you_rather"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -635,7 +639,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Ranking de miedos de hotel. Tercero: que la llave no abra. Segundo: la toalla en forma de cisne, que no sé si se usa o se alimenta. Y primero: la neverita con sensor. Levanté unas almendras pa' ver el precio y cayó el cargo. Las puse. Otro cargo. Les pedí perdón, las acomodé bonito. Salí del hotel debiendo catorce bolsas y con un hambre que no te cuento.",
+    "text": "Confieso: pa' disimular la vuelta a casa, le cogí el perro a un muchacho sin avisarle. Iba yo en tacones, con la pantalla del celular rota y un gran danés que pesa más que mi dignidad. Me arrastró por to' Miramar, delante de mi ex, mi dentista y la fila del brunch. [pause] El muchacho me puso denuncia por robo. La retiró cuando le ofrecí devolverle el perro el sábado en la noche, con desayuno.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -648,8 +652,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:food_travel",
-      "seed:hotel-minibar/ranking"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/confession"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1121,35 +1125,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Tu familia deja intacta la ensalada de coditos? Presentamos el Comensal Fantasma, una cuchara que deja huella para que parezca que gustó."
+        "text": "Boricua, tu lista para la cama se llama «bellaqueo premium»."
       },
       {
         "persona": "es_h1",
-        "text": "La estrené en casa de titi."
+        "text": "Curada con amor."
       },
       {
         "persona": "es_h2",
-        "text": "Incluye grabación de «mmm, qué cosa»."
+        "text": "La segunda canción es el himno de tu escuela."
       },
       {
         "persona": "es_h1",
-        "text": "Puse la grabación en repetición."
+        "text": "Se coló."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y se sintió feliz la señora?"
+        "text": "La quinta, una clase de inglés. «Repeat after me»."
       },
       {
         "persona": "es_h1",
-        "text": "Felicísima. Lloró de la emoción."
+        "text": "Ella repitió."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Cliente satisfecho."
+        "text": "La octava sos vos, grabado, diciéndote que sos un tigre."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Este año hizo tres bandejas y nos puso nombre en cada una."
+        "text": "Afirmaciones."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿Y la piba qué hizo?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Rugió. Y luego me pidió que le pase la octava, que ella también quiere sentirse así."
       }
     ],
     "targets": {
@@ -1163,8 +1175,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:food_travel",
-      "seed:dish-nobody-eats/fake_ad"
+      "topic:adult_life",
+      "seed:bedroom-shuffle-betrayal/roast"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",
@@ -1593,39 +1605,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Noticia de convivencia: un pibe de Rosario alquiló una pieza con un chef famoso de la tele."
+        "text": "Escándalo en la puerta de un boliche: patovica reconoce a su jefe de oficina en la fila."
       },
       {
         "persona": "es_h1",
-        "text": "Comida brutal gratis."
+        "text": "¿Lo dejó pasar?"
       },
       {
         "persona": "es_h2",
-        "text": "El chef le puso nota a su huevo frito."
+        "text": "Le pidió documento tres veces."
       },
       {
         "persona": "es_h1",
-        "text": "¿Cuánto sacó?"
+        "text": "Eso es rencor."
       },
       {
         "persona": "es_h2",
-        "text": "Dos. Y lo anunció delante de las visitas."
+        "text": "Después, aumento de sueldo."
       },
       {
         "persona": "es_h1",
-        "text": "Qué bochorno."
+        "text": "¿Ahí, en la fila?"
       },
       {
         "persona": "es_h2",
-        "text": "Fuentes aseguran que el pibe practicó tres meses de madrugada."
+        "text": "Testigos vieron al jefe firmando en la espalda de una piba."
       },
       {
         "persona": "es_h1",
-        "text": "¿Mejoró?"
+        "text": "¿Y la piba?"
       },
       {
         "persona": "es_h2",
-        "text": "Tanto que ahora él le pone nota al chef. El famoso se mudó con la sartén y sin despedirse."
+        "text": "Pidió su porcentaje."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Fin del boletín. La piba ya es la gerente de los dos."
       }
     ],
     "targets": {
@@ -1639,8 +1655,8 @@
     "max_plays": null,
     "tags": [
       "format:exchange",
-      "topic:hypothetical",
-      "seed:celebrity-roommate/mock_news"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/mock_news"
     ],
     "created_at": "2026-12-03T16:00:37Z",
     "created_by": "routine:station-baseline",

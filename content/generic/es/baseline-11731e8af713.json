@@ -75,7 +75,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Reporte animal desde la cabina: ya cada cual tiene compañero. El boricua pidió una cotorra, que repite todo el día «una canción más y me voy». El argentino adoptó un mapache que le registra la mochila. Yo escogí una gata que juzga en silencio. Testigos aseguran que anoche los tres se reunieron. [pause] La cotorra ya confesó: vienen por el control de la música.",
+    "text": "Confieso: fumé antes de mostrar el apartamento de mi tía. Pa' tapar el olor prendí cinco velas de vainilla, rocié perfume y freí ajo. Llegó una pareja y dijo que olía a heladería italiana quemada. Les dio un hambre brutal. Terminamos los tres en el piso comiendo galletas con salsa de pizza. [pause] Mi tía llegó a las dos horas. La pareja ya no quiere alquilar. Quiere adoptarme.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -88,8 +88,8 @@
     "max_plays": null,
     "tags": [
       "format:riff",
-      "topic:hypothetical",
-      "seed:animal-sidekick/mock_news"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/confession"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",
