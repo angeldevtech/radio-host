@@ -315,6 +315,312 @@
       "created_at": "2026-12-04T12:30:49Z",
       "created_by": "writer:songs-batch-12",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JWHEE6M1B01FFP5AN",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "«Gee» estuvo nueve semanas seguidas en el número uno de Music Bank, en el dos mil nueve."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Nueve semanas. Mi relación más larga duró tres."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Y dos las pasó ella de viaje. Real, real, fue una."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEVKFNJQV0Y4ME4YV9F",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:statistic"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JKJH9JBN3SEFK4WM9",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "A «Gee» la escribió el equipo E-Tribe. Un equipo entero pa' una canción."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo pego una así y me retiro."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú escribiste un jingle pa' una gomera."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Y todavía me pagan. En gomas."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEV3A4F3W506DYP18WG",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JHJ3C44MDY0KDR687",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Esa salió en enero del dos mil nueve, en el primer EP coreano de Girls' Generation. Yo ni la conozco."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿No?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Para nada. Yo soy de otra cosa, rock, trap."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Pues llevas to' el rato haciendo la coreografía debajo de la mesa."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEV0Y51WM3CWC5SRSDJ",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:caught"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JN58B9RGFZ9HDVKGP",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "«Gee» sat at number one on KBS's Music Bank nine straight weeks, oh nine."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Nine title defenses. That's a heavyweight run."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I defended a seat on the Victoria line for nine stops. Pregnant-looking coat and everything."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEVJ1RNYXYDJ98G5C7K",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JPS1BKKX1QFP862E3",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "A team called E-Tribe wrote «Gee» and now it lives in me."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Earworm."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I hummed it all through a smear test."
+        },
+        {
+          "persona": "en_h1",
+          "text": "What the nurse say?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Nothing. She did the harmony. We've booked a rehearsal."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEV6G65RJ2W9X8BAR5Z",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JWXXKGRYVFPBBD3MC",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Gee», January oh nine, off the first Korean EP from Girls' Generation. Where your phone was then?"
+        },
+        {
+          "persona": "en_h2",
+          "text": "Flip phone."
+        },
+        {
+          "persona": "en_h1",
+          "text": "Mine rode in a belt clip. Never lost it once."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Lose anythin'?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Every date that saw the clip."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:0ebaf993a733290c334fae0c57a203ca810a140aabf697585126fd58021dc508"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEVVKTYH6NKGCYN68FF",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:self_own"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
     }
   ]
 }

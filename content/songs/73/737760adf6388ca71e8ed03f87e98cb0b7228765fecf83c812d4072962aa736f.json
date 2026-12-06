@@ -311,6 +311,312 @@
       "created_at": "2026-12-04T02:20:52Z",
       "created_by": "writer:songs-batch-12",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3Z6EEHHD759QB7MG9G",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h1",
+          "text": "En el video de «One More Night», Adam Levine hace de boxeador, y lo dirigió Peter Berg."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Yo me fui a las piñas una vez con un cajero automático."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿Y quién ganó?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "Él. Se tragó la tarjeta. Me dejó sin guantes y sin efectivo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7J48D0C1MPEFKC5ZP",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:literal"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3Z5X28ZZ1QA74264HP",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Eso está en «Overexposed», de Maroon 5, dos mil doce. «Sobreexpuesto»."
+        },
+        {
+          "persona": "es_h1",
+          "text": "En el doce yo también estaba sobreexpuesto."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Tú no eras famoso."
+        },
+        {
+          "persona": "es_h1",
+          "text": "En el bar sí. Mi foto estaba al lado de la caja, debajo de «no fiar»."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM75SQ6MXY3DDFF0M60",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZHVT41C4H8GSF3JVY",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Max Martin y Shellback figuran como productores. Ese coro no se quita ni con antibiótico."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Posta. Yo lo venía cantando en el urólogo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "¿En plena consulta?"
+        },
+        {
+          "persona": "es_h2",
+          "text": "En pleno tacto. Me pidió que dejara de llevar el ritmo."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7K483BT9BWHFGKC4T",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZR34V1VWK1N313R3D",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Adam Levine plays a boxer in the «One More Night» video, Peter Berg directing. I'd be in his corner."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Cutman."
+        },
+        {
+          "persona": "en_h3",
+          "text": "Crying with the little stool."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Yellin' what?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "«You look lovely, now please stop, we've got a taxi at ten.»"
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7C78CNR66VPDKQJCY",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZFT7FWXKKB4RM68BQ",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "That's off «Overexposed», Maroon 5, twenty twelve. I overexposed myself in a cab that year. Told him my whole childhood."
+        },
+        {
+          "persona": "en_h1",
+          "text": "What the driver say?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Turned the meter off. Then the radio up. Then he got out and walked."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM7J1TFJ5Y7ZFH51Y4P",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:escalation"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M93WET3ZGT9DC1E5EAMWGPDG",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h2",
+          "text": "Max Martin and Shellback on production. That hook won't leave."
+        },
+        {
+          "persona": "en_h1",
+          "text": "«One more night». Said that in Vegas."
+        },
+        {
+          "persona": "en_h2",
+          "text": "How'd it go?"
+        },
+        {
+          "persona": "en_h1",
+          "text": "Lost a Tuesday, a Wednesday, my left shoe and the right to enter one buffet."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:737760adf6388ca71e8ed03f87e98cb0b7228765fecf83c812d4072962aa736f"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M8ZDNFM78MVWQVMZ1DE0AY3F",
+          "fact": 1,
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:broken_list"
+      ],
+      "created_at": "2026-12-05T19:56:20.4789381Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
     }
   ]
 }

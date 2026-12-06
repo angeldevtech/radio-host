@@ -311,6 +311,316 @@
       "created_at": "2026-12-04T12:30:49Z",
       "created_by": "writer:songs-batch-12",
       "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JD23GD8EY8G0QCNF3",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "«Locked Out of Heaven», el primer sencillo de «Unorthodox Jukebox». A ti te han dejao afuera de sitios peores."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Me sacaron de un karaoke una vez. Injustamente."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Injustamente no. Cantabas esta y ya iba por la sexta."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEVK38RACDRD9TY9S8Z",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JTBX477XSR0NFPWH1",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h3",
+          "text": "Bruno dijo que le halagaba que compararan esta con The Police, que la escuchaba de chiquito."
+        },
+        {
+          "persona": "es_h2",
+          "text": "¿Halagado? A mí la policía me compara con una foto y salgo corriendo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "The Police, la banda."
+        },
+        {
+          "persona": "es_h2",
+          "text": "Ah. Entonces tengo que ir a buscar la bici que dejé tirada."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEVCDMF1PHTB0Q73P2D",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:misunderstanding"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JPYYNCKWS8C7413GX",
+      "kind": "dialogue",
+      "station": "es",
+      "persona": null,
+      "lang": "es-419",
+      "text": null,
+      "turns": [
+        {
+          "persona": "es_h2",
+          "text": "Bruno Mars figura en guitarra y voz principal en los créditos. Las dos cosas, loco."
+        },
+        {
+          "persona": "es_h1",
+          "text": "Yo también. Saco la guitarra en la playa y cae to' el mundo."
+        },
+        {
+          "persona": "es_h3",
+          "text": "Cae en cuenta. Tocas un solo acorde y la gente muda la toalla."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEV1FNFQQBE4VX339RZ",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:counter_roast"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JMJEGZ1NKR5NA1SRG",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "«Locked Out of Heaven», first single off «Unorthodox Jukebox». First one out gotta hit."
+        },
+        {
+          "persona": "en_h3",
+          "text": "I send nudes in a running order."
+        },
+        {
+          "persona": "en_h1",
+          "text": "What's the single?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "Left shoulder. Very radio friendly."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Album cuts?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "You couldn't afford the deluxe."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "placement": "intro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEV6CMA5NS0C2DD4J85",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:topper"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JY660PJEDX5W42JF6",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h1",
+          "text": "Bruno's credited on guitar and lead vocal there. Two jobs at once."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Multitaskin'."
+        },
+        {
+          "persona": "en_h3",
+          "text": "You can't walk and answer a question."
+        },
+        {
+          "persona": "en_h1",
+          "text": "I can smoke and agree with you. That's the same muscle."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "placement": "outro",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEV7VMK1YZEA5B9AC9W",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:deadpan"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94ADA8JJYEW1M6NHGN79FMP",
+      "kind": "dialogue",
+      "station": "en",
+      "persona": null,
+      "lang": "en-US",
+      "text": null,
+      "turns": [
+        {
+          "persona": "en_h3",
+          "text": "Bruno said he was flattered people compared that to The Police, a band he grew up listening to."
+        },
+        {
+          "persona": "en_h2",
+          "text": "Good comparison to get."
+        },
+        {
+          "persona": "en_h3",
+          "text": "People compare my singing to things. A wet balloon, mostly."
+        },
+        {
+          "persona": "en_h2",
+          "text": "That hurt?"
+        },
+        {
+          "persona": "en_h3",
+          "text": "I've put it on the merch. We're nearly sold out."
+        }
+      ],
+      "targets": {
+        "tracks": [
+          "meta-v1:d1ca009e2cb29f5f09e4f9126c1f1092bb167f398171cda030297a5cca6c6e8f"
+        ],
+        "slot": null
+      },
+      "placement": "any",
+      "uses_facts": [
+        {
+          "segment_id": "seg_01M90GJAEVRGJK89DW41NSD6CR",
+          "fact": 1,
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "facts": [],
+      "confidence": "high",
+      "status": "draft",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [
+        "payoff:pride"
+      ],
+      "created_at": "2026-12-06T00:00:11.5385599Z",
+      "created_by": "writer:song-dialogues-b12",
+      "supersedes": null
     }
   ]
 }
