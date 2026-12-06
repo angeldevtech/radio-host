@@ -1,0 +1,250 @@
+{
+  "track": {
+    "artists": [
+      "Daddy Yankee",
+      "Randy"
+    ],
+    "title": "Salgo Pa' la Calle",
+    "album": "Talento de Barrio",
+    "year": 2025,
+    "key": "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+  },
+  "segments": [
+    {
+      "id": "seg_01M94BWB3VK4WK8PB0B9J2KPGG",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Yankee con Randy, «Salgo Pa' la Calle». ¿La excusa de hoy? Que estaba lista desde antes que pusieran el tema.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VZVMTSN8FGTVDTVTM",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Eso fue «Salgo Pa' la Calle». Tú te oyes a Randy y te crees que el plan se hizo solo. El que pidió el taxi sabe cuánto costó.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VMS1YMBGK42B0ECC5",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "¿Vas a buscar «Salgo Pa' la Calle»? Abrí la banda sonora de «Talento de Barrio», del ocho. Que la subida se vea nueva no le cambia la edad al perreo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Salgo Pa’ la Calle con Randy pertenece a la banda sonora de Talento de Barrio, de 2008.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=aXdfSK3seLM",
+            "https://music.apple.com/us/album/talento-de-barrio-original-motion-picture-soundtrack/287837891"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VHMEX1H69XTFNE4FF",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "A Randy y Yankee los oyes al momento en «Salgo Pa' la Calle». Chequéate quién hizo la base. Luny Tunes y Tainy. Con razón tú te acuerdas hasta del beat sin los dos cantando.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Luny Tunes y Tainy figuran como productores de Salgo Pa’ la Calle.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=aXdfSK3seLM",
+            "https://music.apple.com/hu/song/1786000560"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3V8WZ76GX4XWG6CWQF",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Daddy Yankee and Randy. «Salgo Pa' la Calle». You said you were staying in. That's cool. Leave the good shirt out.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VBCRS95QRA91MFNSV",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "«Salgo Pa' la Calle». Randy makes stepping out sound like an excellent idea. Thank goodness nobody's asked me about the morning.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VNEFPX7K790V6FYPQ",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Salgo Pa' la Calle» goes back to the «Talento de Barrio» soundtrack in oh-eight. If that YouTube upload got you thinking it's new, man, good for you. You get to hear it fresh.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Salgo Pa’ la Calle con Randy pertenece a la banda sonora de Talento de Barrio, de 2008.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=aXdfSK3seLM",
+            "https://music.apple.com/us/album/talento-de-barrio-original-motion-picture-soundtrack/287837891"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VH826BX2QY7MFNZA9",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "Luny Tunes and Tainy produced «Salgo Pa' la Calle». That little pocket under Randy is what does it for me. Take the voices out, I'd still run it.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:dfe66877b932c83e89777fa26e276124770c16c2bd1275f9df4faa52e5aa2902"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Luny Tunes y Tainy figuran como productores de Salgo Pa’ la Calle.",
+          "category": "recording",
+          "volatile": false,
+          "sources": [
+            "https://www.youtube.com/watch?v=aXdfSK3seLM",
+            "https://music.apple.com/hu/song/1786000560"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    }
+  ]
+}

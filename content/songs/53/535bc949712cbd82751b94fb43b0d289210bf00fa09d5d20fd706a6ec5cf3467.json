@@ -1,0 +1,249 @@
+{
+  "track": {
+    "artists": [
+      "Rakim & Ken-y"
+    ],
+    "title": "Me Matas",
+    "album": "Masterpiece: Nuestra Obra Maestra",
+    "year": null,
+    "key": "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+  },
+  "segments": [
+    {
+      "id": "seg_01M94BWB3VA2C5YZPBEM4GX3S1",
+      "kind": "intro",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "R K M y Ken-Y, «Me Matas». Si vas a poner cara de que no te importa, espérate a que cante Ken-Y.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VX0MY4VVQ3AG9F8S2",
+      "kind": "outro",
+      "station": "es",
+      "persona": "es_h2",
+      "lang": "es-419",
+      "text": "«Me Matas». Con ese estribillo cualquiera se hace el romántico. Ahora tratá de decir lo mismo sin que te ayuden los acordes.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VEHKYNTEVS2PEKWGJ",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Tú buscas «Me Matas» y terminas en «Masterpiece», el disco de R K M y Ken-Y del seis. Da la vuelta completa si quieres. De aquí a que superes a alguien hay tiempo.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Me Matas está en Masterpiece: Nuestra Obra Maestra, de 2006.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/song/1172992077",
+            "https://www.allmusic.com/album/masterpiece-mw0000353346/credits"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3V9AF8G10Q1RAZ3YA8",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h3",
+      "lang": "es-419",
+      "text": "Si jurabas que en «Me Matas» entraba Yankee, tú estabas esperando el remix de la edición conmemorativa. Yo me sé esa entrada y todavía me sale cantarla donde no va.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Daddy Yankee entró en el remix de Me Matas, incluido en la edición conmemorativa de Masterpiece.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://musicbrainz.org/release/415567aa-16b1-470b-8e6c-4f77010da910",
+            "https://music.apple.com/us/song/1343476377"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VQ0M8SQ6BTVGFKJPK",
+      "kind": "intro",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "R K M and Ken-Y, «Me Matas». Before you decide you've got over it, I'd let Ken-Y have a word.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VRSZ71NP9RVWFC6R4",
+      "kind": "outro",
+      "station": "en",
+      "persona": "en_h1",
+      "lang": "en-US",
+      "text": "«Me Matas». They make it sound like you're doing the hurting and the begging at the same time. That's a tiring little arrangement.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VJHKGDJSQ2KFRKX6E",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h2",
+      "lang": "en-US",
+      "text": "The original «Me Matas» is on «Masterpiece». R K M and Ken-Y put that album out in oh-six. Go ahead and leave the record on.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Me Matas está en Masterpiece: Nuestra Obra Maestra, de 2006.",
+          "category": "release",
+          "volatile": false,
+          "sources": [
+            "https://music.apple.com/us/song/1172992077",
+            "https://www.allmusic.com/album/masterpiece-mw0000353346/credits"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94BWB3VQTTCPDETF0C0VTP7",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "If you had a whole Daddy Yankee entrance ready on «Me Matas», that's from the remix on the commemorative edition. Yes, I mouthed it too.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:535bc949712cbd82751b94fb43b0d289210bf00fa09d5d20fd706a6ec5cf3467"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "Daddy Yankee entró en el remix de Me Matas, incluido en la edición conmemorativa de Masterpiece.",
+          "category": "collaboration",
+          "volatile": false,
+          "sources": [
+            "https://musicbrainz.org/release/415567aa-16b1-470b-8e6c-4f77010da910",
+            "https://music.apple.com/us/song/1343476377"
+          ],
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T00:25:52Z",
+      "created_by": "writer:songs-batch-17",
+      "supersedes": null
+    }
+  ]
+}
