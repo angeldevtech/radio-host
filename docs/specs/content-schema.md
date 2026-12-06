@@ -163,6 +163,16 @@ for whole words and phrases, folding case and ignoring delivery tags and
 paired title quotes. The [veto entry format](../../agents/hosts/README.md#veto-entries)
 defines accent handling, positional rules and adjacent-word exceptions.
 
+`radio validate` emits an `unspeakable_text` warning for a draft or approved
+segment when its `text` or a dialogue turn's `text` contains `//`, a word
+character followed by exactly two dots (`..`), a `?` between two word
+characters, or any of `\`, `|`, `#`, `*`, `_`, `~`, `^`, `<`, `>`, `@`, `$`, `%`.
+Word characters here are Unicode letters and numbers and `_`. The warning
+includes the file, segment ID, and first matching snippet. Write those parts
+as the host should say them. The delivery tags listed above and the `{station}`
+placeholder are allowed. Ellipses (`...` or `…`) and ordinary question marks
+at the end of a question are allowed.
+
 Use `release` for release dates, albums, and release context. Other song
 fact categories include `recording`, `chart`, `award`, `sample`, `cover`,
 `collaboration`, `film-tv`, `meaning`, and `anecdote`. News categories
