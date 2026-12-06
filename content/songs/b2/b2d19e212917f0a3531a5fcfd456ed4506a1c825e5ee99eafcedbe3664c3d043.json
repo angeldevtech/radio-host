@@ -129,6 +129,40 @@
       "supersedes": null
     },
     {
+      "id": "seg_01M94WVXNRAW6BDYY2SWNKKFB2",
+      "kind": "trivia",
+      "station": "es",
+      "persona": "es_h1",
+      "lang": "es-419",
+      "text": "Busca el video de «Is This Love». Sale Naomi Campbell de chamaquita. Imagínate que te pidan una foto de cuando eras chiquito y tú puedes mandar un video de Bob Marley.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official Is This Love video includes a childhood appearance by Naomi Campbell.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://artsandculture.google.com/asset/bob-marley-is-this-love-official-music-video/WAESl7AT3AuYGw?hl=en"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:22:44Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
       "id": "seg_01M94W8M1MJSW5562B8WQ164AQ",
       "kind": "intro",
       "station": "en",
@@ -243,6 +277,40 @@
       "max_plays": null,
       "tags": [],
       "created_at": "2026-12-06T05:12:12Z",
+      "created_by": "writer:songs-batch-20",
+      "supersedes": null
+    },
+    {
+      "id": "seg_01M94WVXNRC57SVFK4Z2C30B99",
+      "kind": "trivia",
+      "station": "en",
+      "persona": "en_h3",
+      "lang": "en-US",
+      "text": "Naomi Campbell turns up as a child in the «Is This Love» video. Imagine being asked for a childhood photo and being able to send people straight to Bob Marley.",
+      "turns": null,
+      "targets": {
+        "tracks": [
+          "meta-v1:b2d19e212917f0a3531a5fcfd456ed4506a1c825e5ee99eafcedbe3664c3d043"
+        ],
+        "slot": null
+      },
+      "facts": [
+        {
+          "claim": "The official Is This Love video includes a childhood appearance by Naomi Campbell.",
+          "category": "film-tv",
+          "volatile": false,
+          "sources": [
+            "https://artsandculture.google.com/asset/bob-marley-is-this-love-official-music-video/WAESl7AT3AuYGw?hl=en"
+          ],
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "confidence": "high",
+      "status": "approved",
+      "expires_at": null,
+      "max_plays": null,
+      "tags": [],
+      "created_at": "2026-12-06T05:22:44Z",
       "created_by": "writer:songs-batch-20",
       "supersedes": null
     }
