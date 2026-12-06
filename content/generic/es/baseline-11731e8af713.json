@@ -168,35 +168,39 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "No hay engaño más grande que abrir el envase de mantecado en casa de abuela y encontrar habichuelas."
+        "text": "Anuncio pa' la oficina: el Cubículo con Cortina. Pones la app de citas a quinientos metros y, si te sale un compañero, la cortina baja sola."
       },
       {
         "persona": "es_h3",
-        "text": "Pa' eso llegó Pote Honesto: una tapa que anuncia lo que hay adentro."
+        "text": "¿Y si es del cubículo de al lado?"
       },
       {
         "persona": "es_h1",
-        "text": "No, eso mata la emoción."
+        "text": "La cortina se pone negra y toca musiquita."
       },
       {
         "persona": "es_h3",
-        "text": "«¡Sofrito!» «¡Arroz del martes!» «¡Hilo y agujas!»"
+        "text": "Mi prima la compró. Le salió el de contabilidad."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y cuando de verdad hay mantecado?"
+        "text": "¿Funcionó?"
       },
       {
         "persona": "es_h3",
-        "text": "Se queda calladito, pa' que tú no te enteres."
+        "text": "Bajó la cortina con los dos adentro."
       },
       {
         "persona": "es_h1",
-        "text": "Abuela es una bandida."
+        "text": "Eso no es un defecto, es un extra."
       },
       {
         "persona": "es_h3",
-        "text": "[pause] Ella compró seis. Y les grabó que, si el que abre eres tú, digan «habichuelas»."
+        "text": "Pues salieron a las seis y media sudados, con la factura sin hacer."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Ahí lo ves: horas extra de verdad."
       }
     ],
     "targets": {
@@ -210,8 +214,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:ice-cream-tub-surprise/hot_take"
+      "topic:adult_life",
+      "seed:dating-app-radius-at-work/fake_ad"
     ],
     "created_at": "2026-12-03T04:36:52Z",
     "created_by": "routine:station-baseline",

@@ -1446,35 +1446,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¡Subasta de objetos perdidos! Lote uno: una chancleta izquierda, talla once."
+        "text": "¿Tu ex te debe una llave y sigue entrando a «buscar un cargador»?"
       },
       {
         "persona": "es_h1",
-        "text": "Ideal pa' el que nada más tiene frío en un pie."
+        "text": "Cerradura Con Memoria: reconoce a tu ex y le pone un bolero a todo volumen."
       },
       {
         "persona": "es_h3",
-        "text": "Lote dos: pulsera de festival, válida para absolutamente nada desde hace dos años."
+        "text": "La instalé."
       },
       {
         "persona": "es_h1",
-        "text": "Se la lleva alguien con muchos recuerdos y poca vergüenza."
+        "text": "¿Funcionó?"
       },
       {
         "persona": "es_h3",
-        "text": "Lote tres: una gorra negra, sudada, con una pelusa histórica."
+        "text": "Entró, oyó el bolero, lloró en la sala y se quedó a dormir."
       },
       {
         "persona": "es_h1",
-        "text": "Doy cinco pesos."
+        "text": "Pues cámbiale la canción a algo agresivo."
       },
       {
         "persona": "es_h3",
-        "text": "Esa es la tuya."
+        "text": "Le puse metal."
       },
       {
         "persona": "es_h1",
-        "text": "Pues doy cincuenta, y que nadie me la toque."
+        "text": "¿Y?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "Entró bailando y trajo amigos."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Letra pequeña: si tu ex tiene mejor gusto que tú, el seguro no cubre."
       }
     ],
     "targets": {
@@ -1488,8 +1496,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:lost-and-found-box/fake_ad"
+      "topic:adult_life",
+      "seed:ex-keeps-the-spare-key/fake_ad"
     ],
     "created_at": "2026-12-03T16:32:22Z",
     "created_by": "routine:station-baseline",

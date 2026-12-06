@@ -1111,39 +1111,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Opinión: los cien caballitos son facilísimos. Por eso vendo Pastito Portátil: tiras un puñado y hacen fila."
+        "text": "¿El portero de la disco es tu cliente del banco y te quiere devolver el favor?"
       },
       {
         "persona": "es_h1",
-        "text": "Yo compré dos bolsas."
+        "text": "Antifaz Corporativo: te cubre la cara y te deja puesta la corbata, pa' que no sospeche."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y qué tal?"
+        "text": "Lo probé. Me tapaba la cara entera."
       },
       {
         "persona": "es_h1",
-        "text": "Vinieron los cien. Después vinieron los primos."
+        "text": "Perfecto."
       },
       {
         "persona": "es_h3",
-        "text": "Pa’ eso va el modelo familiar, con puentecito pa’ que crucen al patio ajeno."
+        "text": "La corbata tenía mi nombre del gafete."
       },
       {
         "persona": "es_h1",
-        "text": "¿Y pa’l pato gigante qué tienes?"
+        "text": "Un detallito."
       },
       {
         "persona": "es_h3",
-        "text": "Una silla, pa’ que te sientes a hablar con él."
+        "text": "El portero me gritó «¡gerente!» y no me dejó pasar."
       },
       {
         "persona": "es_h1",
-        "text": "¿Hablando se calma?"
+        "text": "¿Porque le negaste el préstamo?"
       },
       {
         "persona": "es_h3",
-        "text": "No se sabe. Empezó a contar lo del divorcio el martes y no ha soltado al cliente."
+        "text": "Dos veces."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Entonces el antifaz no era el problema. Devuelvan la lista de intereses."
       }
     ],
     "targets": {
@@ -1157,8 +1161,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:horse-sized-duck/hot_take"
+      "topic:adult_life",
+      "seed:bouncer-recognizes-work-badge/fake_ad"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",
@@ -1816,47 +1820,39 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "Pa’l argentino, que busca hasta un estornudo en internet, llegó Doctor Pausa."
+        "text": "¿El asiento de tu pareja tiene memorias que no puedes explicar?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Qué hace?"
+        "text": "Llegó Detective de Butaca: un perito huele el cuero y te dice quién se sentó."
       },
       {
         "persona": "es_h3",
-        "text": "A la segunda búsqueda te quita el celular y te da un vaso de agua."
+        "text": "Lo contraté. Olió el asiento y dijo «perfume de vainilla»."
       },
       {
         "persona": "es_h2",
-        "text": "Yo ayer tenía algo rarísimo en el codo. Salía en una serie."
+        "text": "Ahí hay caso."
       },
       {
         "persona": "es_h3",
-        "text": "Dormiste encima del control."
+        "text": "«Cabello rubio, largo, con puntas abiertas»."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y las rayas?"
+        "text": "Uh. ¿Nombre?"
       },
       {
         "persona": "es_h3",
-        "text": "Los botones."
+        "text": "Bruno."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y si un día es grave?"
+        "text": "Pará, ¿Bruno es una piba?"
       },
       {
         "persona": "es_h3",
-        "text": "El modelo premium llama a un médico de verdad."
-      },
-      {
-        "persona": "es_h2",
-        "text": "¿Lo puedo probar?"
-      },
-      {
-        "persona": "es_h3",
-        "text": "[pause] Ya lo probaste. El médico cambió de número y pidió que no le demos el nuevo a nadie."
+        "text": "[pause] Es un golden retriever. Mi pareja lo pasea a escondidas porque sabe que soy alérgica. Preferiría que fuera una rubia, mi vida: de la rubia no estornudo."
       }
     ],
     "targets": {
@@ -1870,8 +1866,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:googling-symptoms/roast"
+      "topic:adult_life",
+      "seed:jealous-of-the-seat-memory/fake_ad"
     ],
     "created_at": "2026-12-03T15:54:21Z",
     "created_by": "routine:station-baseline",

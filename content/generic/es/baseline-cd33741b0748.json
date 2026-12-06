@@ -887,35 +887,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Tu lavadora se come una media de cada par? Llegó el Trío Seguro: te vendemos las medias de tres en tres."
+        "text": "Si tu levante y tu mejor pana se conocen, te presentamos el Bloqueo Social."
       },
       {
         "persona": "es_h3",
-        "text": "Llama Zulma, de Aguas Buenas, que compró el paquete."
+        "text": "¿Y qué bloquea?"
       },
       {
         "persona": "es_h1",
-        "text": "Una clienta feliz."
+        "text": "Toda foto, toda historia, toda llamada en que salgan los dos."
       },
       {
         "persona": "es_h3",
-        "text": "Dice que ahora se come dos y le deja la más fea."
+        "text": "Lo instalé. Se me desaparecieron cuatro amigos."
       },
       {
         "persona": "es_h1",
-        "text": "Pues va el premium: un rastreador escondido en el talón."
+        "text": "Eso es un buen filtro."
       },
       {
         "persona": "es_h3",
-        "text": "Lo puso. Marca que las medias están en casa del vecino."
+        "text": "Y mi muchacho. Resulta que conoce a to' el mundo."
       },
       {
         "persona": "es_h1",
-        "text": "Diablo. ¿Y cómo llegaron?"
+        "text": "¿A to'?"
       },
       {
         "persona": "es_h3",
-        "text": "En los pies. El vecino lleva un mes usándole la lavadora por la ventana."
+        "text": "Al carnicero, a la dentista, a mi ex y a tu mamá."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Un momento. ¿Cómo que a mi mami?"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] De pilates. Dice que hace unas planchas brutales."
       }
     ],
     "targets": {
@@ -929,8 +937,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:washing-machine-socks/call_in"
+      "topic:adult_life",
+      "seed:mutual-friend-on-a-hookup/fake_ad"
     ],
     "created_at": "2026-12-03T04:47:50Z",
     "created_by": "routine:station-baseline",

@@ -1629,35 +1629,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "¿Extrañas el cereal de sábado frente a los muñequitos? Llegó Sábado Retro: pijama, plato hondo y tele cuadrada."
+        "text": "¿Comiste gomita y ahora crees que la película te está hablando a ti?"
       },
       {
         "persona": "es_h3",
-        "text": "Con la cajita pa' leerle la parte de atrás veinte veces."
+        "text": "Presentamos Subtítulos de Rescate: abajo de la pantalla dice «no eres tú, es el actor»."
       },
       {
         "persona": "es_h1",
-        "text": "Y el juguete en el fondo, que hay que meter la mano completa."
+        "text": "Lo probé. El actor dijo «sé lo que hiciste»."
       },
       {
         "persona": "es_h3",
-        "text": "Yo lo contraté. La mano, hasta el codo, sin pena."
+        "text": "¿Y el subtítulo?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Qué te salió?"
+        "text": "«No eres tú, es el actor»."
       },
       {
         "persona": "es_h3",
-        "text": "Un papelito."
+        "text": "¿Te calmaste?"
       },
       {
         "persona": "es_h1",
-        "text": "¿Premio?"
+        "text": "Hasta que añadió: «Pero lo del jueves sí fuiste tú»."
       },
       {
         "persona": "es_h3",
-        "text": "La factura. A mi nombre, mi vida, con interés desde el dos mil tres."
+        "text": "Ay, no. ¿Qué pasó el jueves?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[excited] ¡Yo qué sé!"
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] Los subtítulos premium los escribe tu ex, mi amor. Revisa la letra pequeña."
       }
     ],
     "targets": {
@@ -1671,8 +1679,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:breakfast-debates/nostalgia"
+      "topic:adult_life",
+      "seed:edible-movie-plot/fake_ad"
     ],
     "created_at": "2026-12-04T02:06:08.7939929Z",
     "created_by": "routine:station-baseline",

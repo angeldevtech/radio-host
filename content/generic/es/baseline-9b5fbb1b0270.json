@@ -775,7 +775,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "El botón de «responder a todos» debería pedir documento. Por eso inventé Mouse Mordedor: si vas a mandar «mi jefe es insoportable» a trescientas personas, te muerde el dedo. Lo probamos en la cabina y anduvo joya. [pause] Falló una sola vez. Boricua, perdoname por lo de ayer. Tu audio roncando llegó a toda la emisora. Tu mamá respondió con un corazón.",
+    "text": "¿Cansado de mandarte tragos solo en el boliche? Ahora existe Admiradora de Alquiler: una piba que te manda la copa, te guiña un ojo y se va. Yo la probé. Me mandó fernet, guiñó dos ojos y se quedó mirando a mi amigo. La factura vino a mi nombre, con taxi incluido para los dos. Che, el servicio premium te garantiza que no se vaya con tu amigo. Sale el doble y tampoco funciona.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -788,8 +788,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:reply-all-disaster/hot_take"
+      "topic:adult_life",
+      "seed:confession-bought-own-drink/fake_ad"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",
@@ -1806,39 +1806,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Tu horóscopo siempre te tira malas noticias? Llegó Horóscopo a Pedido: vos escribís lo que querés que diga."
+        "text": "¿Querés impresionar tirando las llaves como un capo?"
       },
       {
         "persona": "es_h1",
-        "text": "Yo pagué el premium."
+        "text": "Llegó Valet de Bolsillo: un chaleco inflable que convierte a cualquiera en parqueador."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y qué le pusiste?"
+        "text": "Se lo puse a un señor que pasaba."
       },
       {
         "persona": "es_h1",
-        "text": "«Hoy to' el mundo te va a dar la razón»."
+        "text": "¿Y estacionó?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y? ¿Se te dio?"
+        "text": "Estacionó mi auto en la casa de él."
       },
       {
         "persona": "es_h1",
-        "text": "Ni una vez. Y me salió que hoy invito el almuerzo."
+        "text": "El chaleco da mucha confianza."
       },
       {
         "persona": "es_h2",
-        "text": "Qué raro, ¿no? Los astros."
+        "text": "La piba aplaudió. Creyó que él era el dueño."
       },
       {
         "persona": "es_h1",
-        "text": "Yo no escribí eso."
+        "text": "¿Y tú?"
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Compartiste la contraseña, capo. Pedí milanesa."
+        "text": "Me pidieron que le abra la puerta."
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] Y la abriste. Te vieron, broder. Hasta propina cobraste, bien contento."
       }
     ],
     "targets": {
@@ -1852,8 +1856,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:booth_banter",
-      "seed:booth-horoscopes/confession"
+      "topic:adult_life",
+      "seed:date-mistakes-the-valet/fake_ad"
     ],
     "created_at": "2026-12-03T04:30:55Z",
     "created_by": "routine:station-baseline",

@@ -631,35 +631,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Noticia en desarrollo: se fue la luz en el bloque y un hombre lleva una hora abriendo la nevera, a ver si volvió."
+        "text": "¿Te llegaron dos citas la misma noche y al mismo sitio?"
       },
       {
         "persona": "es_h2",
-        "text": "Tenemos la solución: Heladera Mentirosa. Una lucecita a pilas adentro, así creés que hay corriente."
+        "text": "Presentamos Hermano Falso: un tipo con tu misma ropa que atiende la segunda mesa."
       },
       {
         "persona": "es_h1",
-        "text": "Yo la compré. Abro, veo luz, celebro."
+        "text": "¿Se parece?"
       },
       {
         "persona": "es_h2",
-        "text": "¿Y el helado?"
+        "text": "En la gorra. Lo demás, a la luz de vela."
       },
       {
         "persona": "es_h1",
-        "text": "Sopa."
+        "text": "Yo lo probé. La muchacha de la mesa dos se enamoró."
       },
       {
         "persona": "es_h2",
-        "text": "Incluye, además, un parlante con el grito «¡Volvió la luz!»."
+        "text": "Éxito total."
       },
       {
         "persona": "es_h1",
-        "text": "Ese lo puso alguien a las tres de la mañana y salimos to's a la calle en calzoncillos."
+        "text": "La de la mesa uno también quería al gemelo."
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Era una demostración gratis."
+        "text": "Che, ¿y vos?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "Yo pagué las dos cuentas, solo, en la barra."
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Letra chica: el hermano falso cobra en propinas. Y esa noche te dejó sin ninguna."
       }
     ],
     "targets": {
@@ -673,8 +681,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:power-goes-out/mock_news"
+      "topic:adult_life",
+      "seed:two-first-dates-one-venue/fake_ad"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",
@@ -1015,7 +1023,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "¿Extrañas cuando en tu calle se conocía to' el mundo? Llegó Marte Marquesina. Una colonia pa' tres: el argentino cuida el agua, ella manda y yo pongo la música. Sin señal, sin tapón, sin vecinos, y una silla plástica por persona, como donde abuela. [pause] Hasta que tocan la puerta. Es doña Luisa, la de la esquina, que se pagó el cohete pa' saber quién más se había mudado.",
+    "text": "Estás terminando con tu pareja y el casero llega con inquilinos. Llegó Pelea Amueblada: un actor con corbata convierte tus gritos en recorrido. «¡Y noten cómo resuena la sala!», «¡el clóset aguanta portazos!». Yo lo contraté. La pareja visitante quedó enamorada, firmó el mismo día y el casero me subió la renta por «ambiente dramático». Ahora vienen los viernes a vernos pelear.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1028,8 +1036,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:mars-colony-jobs/nostalgia"
+      "topic:adult_life",
+      "seed:landlord-showing-during-breakup/fake_ad"
     ],
     "created_at": "2026-12-03T04:28:01Z",
     "created_by": "routine:station-baseline",

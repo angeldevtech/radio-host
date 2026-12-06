@@ -722,43 +722,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "Instituto Pinza Fina: tres niveles para no volver a pedir tenedor."
+        "text": "¿Tu reloj inteligente te felicita en el momento menos indicado?"
       },
       {
         "persona": "es_h1",
-        "text": "Uno, el rollito. Dos, un granito de arroz solito."
+        "text": "Llega Pulsera Discreta: reemplaza el «¡meta alcanzada!» por un aplauso suave."
       },
       {
         "persona": "es_h2",
-        "text": "Tres, el examen final: gelatina en movimiento."
+        "text": "La usé el viernes."
       },
       {
         "persona": "es_h1",
-        "text": "Yo me gradué con honores, y lo digo con humildad."
+        "text": "¿Cuántos aplausos?"
       },
       {
         "persona": "es_h2",
-        "text": "Se le subió el diploma a la cabeza, che."
+        "text": "Ninguno. Hubo silencio."
       },
       {
         "persona": "es_h1",
-        "text": "Ahora to' con palitos. El mofongo, las llaves, el control de la tele."
+        "text": "Eso es que no llegaste a la meta."
       },
       {
         "persona": "es_h2",
-        "text": "¿Y la sopa del mediodía?"
+        "text": "La pulsera pidió disculpas en mi nombre."
       },
       {
         "persona": "es_h1",
-        "text": "Ahí está, progresando."
+        "text": "Ay, bendito. ¿Y ella?"
       },
       {
         "persona": "es_h2",
-        "text": "Son las seis de la tarde."
+        "text": "Ella tenía su propio reloj. Sonaba como cancha llena."
       },
       {
         "persona": "es_h1",
-        "text": "[sighs] Está fría, broder. Pero con una elegancia que no te explico."
+        "text": "¿En plena acción?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] No. Cuando yo me dormí, loco. Metas alcanzadas, tres seguidas."
       }
     ],
     "targets": {
@@ -772,8 +776,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:chopsticks-first-time/ranking"
+      "topic:adult_life",
+      "seed:bedroom-smart-watch/fake_ad"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",
@@ -1480,7 +1484,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Voy a decir la verdad: yo fabrico las imágenes de «buenos días» con rosas que brillan. Paquete Rocío: veinte flores, un gatito con lazo y una taza que echa corazones. Empecé pa' reírme del chat de la familia. Me levanto a las cinco, escojo la rosa según el ánimo y le doy a enviar con el corazón en la boca. Si a las seis nadie contestó «bendecido lunes», no desayuno.",
+    "text": "«¿Lo mismo que con la del jueves?». Si tu bartender dijo eso con tu cita al lado, necesitas Bar Sin Memoria: le ponemos al tipo una cara de que te ve por primera vez. Yo lo contraté. Ni me saludó. Me cobró entrada, me sentó junto al baño y a mi cita le dio un trago con su número. El sábado ella volvió por él. Y él, sin memoria ninguna, le preguntó qué me había visto.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -1493,8 +1497,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:everyday",
-      "seed:family-group-chat/confession"
+      "topic:adult_life",
+      "seed:date-at-the-usual-bar/fake_ad"
     ],
     "created_at": "2026-12-03T21:27:01Z",
     "created_by": "routine:station-baseline",

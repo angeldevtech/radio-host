@@ -90,35 +90,43 @@
     "turns": [
       {
         "persona": "es_h1",
-        "text": "Mañana se habla cantando, por ley. ¿Qué prefieres: pelear con tu mamá cantando o pedir en el servicarro cantando?"
+        "text": "¿Montaste el after y a las dos te quieres acostar?"
       },
       {
         "persona": "es_h3",
-        "text": "Depende. ¿Quién pone la pista?"
+        "text": "Llegó Anfitrión Inflable: se parece a ti, brinda solo y no abre el cuarto."
       },
       {
         "persona": "es_h1",
-        "text": "Pista Express, el parlante que te acompaña: balada pa' pedir perdón, salsa pa' reclamar y redoble pa' pedir papitas."
+        "text": "Yo lo estrené el sábado."
       },
       {
         "persona": "es_h3",
-        "text": "Pues peleo. Con coro y segunda voz. ¿Tú?"
+        "text": "Cuéntalo."
       },
       {
         "persona": "es_h1",
-        "text": "El servicarro. Ahí yo me luzco."
+        "text": "Dormí como un angelito. A las ocho salí y el inflable estaba rodeado."
       },
       {
         "persona": "es_h3",
-        "text": "Ya te luciste. Anoche le cantaste un bolero al muchacho pa' que te regalara salsa de ajo."
+        "text": "¿Rodeado de qué?"
       },
       {
         "persona": "es_h1",
-        "text": "Y me la dio."
+        "text": "De gente que lo quería más que a mí."
       },
       {
         "persona": "es_h3",
-        "text": "Te dio cinco potecitos. Pa' que arrancaras."
+        "text": "Ay, qué fuerte."
+      },
+      {
+        "persona": "es_h1",
+        "text": "Mi pana le pidió consejos. Mi crush le dio un beso."
+      },
+      {
+        "persona": "es_h3",
+        "text": "[pause] A mí también, mi amor. Besa brutal. Y no ronca."
       }
     ],
     "targets": {
@@ -132,8 +140,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:musical-theater-rules/would_you_rather"
+      "topic:adult_life",
+      "seed:afterparty-host-goes-to-bed/fake_ad"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",
@@ -622,35 +630,43 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "¿Le tenés pánico al minibar del hotel? Llegó Patovica de Heladerita: se sienta encima y no te deja tocar nada."
+        "text": "¿Vas arrebatado a hacer las compras? Probá Escolta de Pasillo."
       },
       {
         "persona": "es_h1",
-        "text": "Llama Yadira, de Naguabo, que lo contrató en Orlando."
+        "text": "Llama Yadira, que ya lo contrató."
       },
       {
         "persona": "es_h2",
-        "text": "¿Cómo le fue?"
+        "text": "Che, Yadira, ¿qué tal salió?"
       },
       {
         "persona": "es_h1",
-        "text": "Durmió tranquila. No tocó ni un maní."
+        "text": "Dice que el escolta le quitó dieciocho bolsas de papitas."
       },
       {
         "persona": "es_h2",
-        "text": "Joya. Producto impecable."
+        "text": "Buen trabajo."
       },
       {
         "persona": "es_h1",
-        "text": "Al otro día el sensor marcó que el señor pesa lo mismo que toa la mercancía. Le cobraron el minibar completo."
+        "text": "Y la sacó del pasillo de helados cuando se acostó a abrazar uno."
       },
       {
         "persona": "es_h2",
-        "text": "Pará. ¿Y lo pagó?"
+        "text": "Re profesional."
       },
       {
         "persona": "es_h1",
-        "text": "[pause] Lo pagó y se llevó al señor. Ahora lo tiene sentado encima de la nevera en Naguabo."
+        "text": "El problema fue en la caja."
+      },
+      {
+        "persona": "es_h2",
+        "text": "¿La caja automática?"
+      },
+      {
+        "persona": "es_h1",
+        "text": "[pause] El escolta escaneó a Yadira por error. Salió como pechuga en oferta y se la llevó un señor."
       }
     ],
     "targets": {
@@ -664,8 +680,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:hotel-minibar/call_in"
+      "topic:adult_life",
+      "seed:high-at-self-checkout/fake_ad"
     ],
     "created_at": "2026-12-03T04:44:35Z",
     "created_by": "routine:station-baseline",

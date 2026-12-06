@@ -597,35 +597,43 @@
     "turns": [
       {
         "persona": "es_h3",
-        "text": "¡Atención, nostálgicos! Teletransporte Sobremesa: te comes un antojito y te devuelve al último sitio donde lo probaste."
+        "text": "Para el regreso de las siete en lentejuelas: Perrito Coartada, se alquila por hora."
       },
       {
         "persona": "es_h2",
-        "text": "Yo me comí una galletita de animalitos, de las de la escuela."
+        "text": "¿Camina rápido?"
       },
       {
         "persona": "es_h3",
-        "text": "Ay, qué ternura. ¿Y dónde caíste?"
+        "text": "Camina lento, huele cada poste y tarda lo que tarda una reputación."
       },
       {
         "persona": "es_h2",
-        "text": "En un pupitre de segundo grado, con las rodillas en el mentón."
+        "text": "Lo alquilé."
       },
       {
         "persona": "es_h3",
-        "text": "¿Estaba la maestra?"
+        "text": "¿Cómo te fue?"
       },
       {
         "persona": "es_h2",
-        "text": "Igualita. Me miró, ni preguntó nada, y me pidió la tarea."
+        "text": "Joya hasta el semáforo."
       },
       {
         "persona": "es_h3",
-        "text": "¿Se la diste?"
+        "text": "¿Y qué pasó ahí?"
       },
       {
         "persona": "es_h2",
-        "text": "No la hice en su momento y no la iba a hacer hoy, che. Quedé castigado hasta las cinco."
+        "text": "Se sentó frente al boliche de donde venía y empezó a aullar tu nombre."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Mi nombre?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Es que anoche estuviste vos adentro con él, boluda. El perro tiene memoria y poca discreción."
       }
     ],
     "targets": {
@@ -639,8 +647,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:hypothetical",
-      "seed:teleport-to-last-meal/nostalgia"
+      "topic:adult_life",
+      "seed:walk-of-shame-dog-disguise/fake_ad"
     ],
     "created_at": "2026-12-04T01:56:53.1395823Z",
     "created_by": "routine:station-baseline",

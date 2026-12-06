@@ -607,31 +607,47 @@
     "turns": [
       {
         "persona": "es_h2",
-        "text": "«¡Señor, lleva cuarenta minutos mirando las papitas!». Si te gritan eso, ¿qué preferís: seguir sufriendo o llamar a Pana Express?"
+        "text": "Si vas a mostrar tu departamento y huele a faso hasta en el timbre, llegó Incienso Inocente."
       },
       {
         "persona": "es_h3",
-        "text": "Pana Express entra corriendo, agarra tres bolsas sin mirar y te saca cargado hasta el carro."
+        "text": "¿Huele a qué?"
       },
       {
         "persona": "es_h2",
-        "text": "Lo probé. Me sacó con pistachos."
+        "text": "A abuelita horneando galletas."
       },
       {
         "persona": "es_h3",
-        "text": "¿Y te gustaron?"
+        "text": "Suena bien."
       },
       {
         "persona": "es_h2",
-        "text": "Odio los pistachos. Pero qué libertad, che. Cero decisiones, cero angustia, kilómetros por delante."
+        "text": "Lo usé. Los visitantes entraron y pidieron galletas."
       },
       {
         "persona": "es_h3",
-        "text": "Mira qué maduro. Te felicito."
+        "text": "¿Tenías?"
       },
       {
         "persona": "es_h2",
-        "text": "[pause] Pegá la vuelta. Había unas de limón y no las estoy superando."
+        "text": "De las especiales, en la mesa."
+      },
+      {
+        "persona": "es_h3",
+        "text": "No me digas que se las comieron."
+      },
+      {
+        "persona": "es_h2",
+        "text": "Los tres. Y el corredor."
+      },
+      {
+        "persona": "es_h3",
+        "text": "¿Y alquilaron?"
+      },
+      {
+        "persona": "es_h2",
+        "text": "[pause] Llevan dos días adentro mirando el techo y no quieren firmar por no moverse."
       }
     ],
     "targets": {
@@ -645,8 +661,8 @@
     "max_plays": null,
     "tags": [
       "format:fake_ad",
-      "topic:food_travel",
-      "seed:gas-station-stop/would_you_rather"
+      "topic:adult_life",
+      "seed:weed-smell-at-open-house/fake_ad"
     ],
     "created_at": "2026-12-03T21:19:33Z",
     "created_by": "routine:station-baseline",
