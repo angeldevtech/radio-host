@@ -80,7 +80,9 @@ pwsh -NoProfile -File .\scripts\radio\render-status.ps1
 pwsh -NoProfile -File .\scripts\radio\render-schedule.ps1 -Status
 ```
 
-The default is a 55-minute render budget. The renderer finishes the clip
+The default is a 48-minute render budget, so render, QC, ASR and packaging
+finish inside the hour (with 55 the batches ran 60–62 min and the next hourly
+trigger was skipped). The renderer finishes the clip
 and its retakes in flight at the deadline, reports `stopped: "budget"`,
 and exits 0. Each batch builds the release CLI, takes the shared GPU lock
 for rendering, audits the cache, and updates `out/bundle-p016/`. The scope
