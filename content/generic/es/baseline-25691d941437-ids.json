@@ -49,7 +49,7 @@
     "station": "es",
     "persona": "es_h1",
     "lang": "es-419",
-    "text": "Cuando pregunten quién tiene el aux, tú di {station}. Que me llamen.",
+    "text": "Cuando pregunten quién tiene el aux, di «Fogón». Y que lo busquen en {station}.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -71,7 +71,7 @@
     "station": "es",
     "persona": "es_h2",
     "lang": "es-419",
-    "text": "Probá decir que te aburrís acá. En {station} te cambiamos de tema al toque.",
+    "text": "Probá decir que te aburrís en {station}. Zero te cambia de tema al toque.",
     "turns": null,
     "targets": {
       "tracks": [],
@@ -159,7 +159,7 @@
     "station": "es",
     "persona": "es_h3",
     "lang": "es-419",
-    "text": "Guárdate esa sonrisita. En {station} todavía me quedan canciones.",
+    "text": "Guárdate esa sonrisita. En {station} a Bambú todavía le quedan canciones.",
     "turns": null,
     "targets": {
       "tracks": [],
