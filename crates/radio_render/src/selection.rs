@@ -2,7 +2,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use radio_core::model::{Confidence, LibraryManifest, Segment};
+use radio_core::model::{Confidence, Kind, LibraryManifest, Segment};
 use radio_core::validate::Content;
 use serde::Deserialize;
 
@@ -197,6 +197,15 @@ pub(crate) struct Turn<'a> {
     pub parts: Vec<String>,
 }
 
+pub(crate) fn station_turns<'a>(segment: &'a Segment, content: &Content) -> Result<Vec<Turn<'a>>> {
+    let station = content
+        .stations
+        .iter()
+        .find(|source| source.data.id == segment.station)
+        .ok_or_else(|| format!("{}: unknown station {}", segment.id, segment.station))?;
+    turns(segment, &station.data.name)
+}
+
 pub(crate) fn turns<'a>(segment: &'a Segment, station_name: &str) -> Result<Vec<Turn<'a>>> {
     let lines: Vec<_> = match (&segment.turns, &segment.persona, &segment.text) {
         (Some(turns), None, None) if !turns.is_empty() => turns
@@ -215,7 +224,7 @@ pub(crate) fn turns<'a>(segment: &'a Segment, station_name: &str) -> Result<Vec<
     lines
         .into_iter()
         .map(|(persona, text)| {
-            let expanded = text.replace("{station}", station_name);
+            let expanded = expand(text, station_name)?;
             let clean = ["[laughs]", "[whispers]", "[excited]", "[sighs]"]
                 .iter()
                 .fold(expanded.clone(), |text, tag| text.replace(tag, ""));
@@ -232,6 +241,54 @@ pub(crate) fn turns<'a>(segment: &'a Segment, station_name: &str) -> Result<Vec<
         .collect()
 }
 
+fn expand(text: &str, station_name: &str) -> Result<String> {
+    let expanded = text.replace("{station}", station_name);
+    if let Some((_, rest)) = expanded.split_once('{')
+        && let Some((placeholder, _)) = rest.split_once('}')
+    {
+        return Err(format!("unresolved placeholder {{{placeholder}}}").into());
+    }
+    Ok(expanded)
+}
+
+pub(crate) fn priority(segment: &Segment) -> u8 {
+    match (segment.kind, segment.targets.tracks.is_empty()) {
+        (Kind::Generic | Kind::StationId, true) => 1,
+        (Kind::Intro | Kind::Outro, false) => 2,
+        (Kind::Trivia, false) => 3,
+        (Kind::Dialogue, false) => 4,
+        (Kind::Bit, true) => 5,
+        (Kind::Dialogue, true) => 6,
+        _ => 7,
+    }
+}
+
+pub(crate) fn prioritize(segments: &mut [&Segment]) {
+    let mut ranks = BTreeMap::new();
+    let mut ranked: Vec<_> = segments
+        .iter()
+        .copied()
+        .map(|segment| {
+            let tier = priority(segment);
+            let rank = ranks.entry((tier, segment.station.as_str())).or_insert(0);
+            *rank += 1;
+            (
+                (
+                    tier,
+                    *rank,
+                    segment.station != "es",
+                    segment.station.as_str(),
+                ),
+                segment,
+            )
+        })
+        .collect();
+    ranked.sort_unstable_by_key(|(key, _)| *key);
+    for (target, (_, segment)) in segments.iter_mut().zip(ranked) {
+        *target = segment;
+    }
+}
+
 pub(crate) fn normalize(text: &str) -> String {
     text.split_whitespace().collect::<Vec<_>>().join(" ")
 }
@@ -241,6 +298,35 @@ mod tests {
     use super::*;
     use radio_core::model::{SongFile, Status};
     use radio_core::validate::Source;
+
+    #[test]
+    fn expands_station_for_the_spoken_text_and_cache_key() {
+        let mut segments: Vec<Segment> = serde_json::from_str(include_str!(
+            "../../../fixtures/valid/generic/es/station_id.json"
+        ))
+        .unwrap();
+        let script = &mut segments[0];
+        script.text = Some("Esto es {station}.".into());
+        let prepared = turns(script, "Sobredosis FM").unwrap();
+        assert_eq!(prepared[0].text, "Esto es Sobredosis FM.");
+        assert_eq!(prepared[0].parts, ["Esto es Sobredosis FM."]);
+        let voices = BTreeMap::from([(
+            "es_h1",
+            Voice {
+                wav_b64: String::new(),
+                wav_hash: "fixture".into(),
+                text: String::new(),
+                continuation: false,
+            },
+        )]);
+        let different_station = turns(script, "Otra FM").unwrap();
+        assert_ne!(
+            crate::render_key(&prepared, &voices, false, "test").unwrap(),
+            crate::render_key(&different_station, &voices, false, "test").unwrap()
+        );
+        script.text = Some("Esto es {station}, {unknown}.".into());
+        assert!(turns(script, "Sobredosis FM").is_err());
+    }
 
     #[test]
     fn demo_render_selects_non_low_song_and_news_drafts_with_a_track_filter() {

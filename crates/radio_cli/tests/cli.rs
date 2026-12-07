@@ -86,6 +86,14 @@ fn packages_verified_clips_and_scopes_by_station_and_playlist() {
         catalog.aliases["yt-v1:cR2XilcGYOo"],
         track_key(&["Skrillex", "Sirah"], "Bangarang")
     );
+    assert_eq!(catalog.stations[0].name, "Overdrive FM");
+    assert_eq!(catalog.stations[0].slogans, ["Keep it in Overdrive."]);
+    let host = catalog
+        .personas
+        .iter()
+        .find(|host| host.id == "en_h1")
+        .unwrap();
+    assert_eq!(host.alias.as_deref(), Some("Mr. Smooth"));
     assert_eq!(catalog.stations[0].talk_every_songs, [3, 5]);
     assert_eq!(catalog.stations[0].station_id_every_min, 20);
     assert_eq!(catalog.segments[0].placement, Placement::Before);
@@ -103,6 +111,15 @@ fn packages_verified_clips_and_scopes_by_station_and_playlist() {
         );
     }
 
+    let explicit_playlist = [
+        "--tracks-from",
+        "library/demo.json",
+        "--playlist",
+        "Playlist 001",
+        "--station",
+        "en",
+    ];
+    assert_eq!(package(&explicit_playlist, 0)["segments"], 1);
     let filters = ["--tracks-from", "Playlists/Playlist 001", "--station", "en"];
     assert_eq!(package(&filters, 0)["segments"], 1);
     let previous = fs::read(&catalog_path).unwrap();

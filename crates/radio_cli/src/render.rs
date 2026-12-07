@@ -7,6 +7,12 @@ use radio_render::{MossOptions, Options, Selection, SilenceOptions};
 
 use crate::{app::Result, input};
 
+#[derive(clap::ValueEnum, Clone, Copy)]
+enum Order {
+    Id,
+    Priority,
+}
+
 #[derive(Args)]
 pub struct RenderArgs {
     #[arg(long, default_value = "content")]
@@ -40,6 +46,20 @@ pub struct RenderArgs {
     weights: PathBuf,
     #[arg(long)]
     gpu_lock: Option<PathBuf>,
+    /// The invoking batch script already holds --gpu-lock.
+    #[arg(long, requires = "gpu_lock", hide = true)]
+    external_gpu_lock: bool,
+    /// Stop starting new clips after this many minutes.
+    #[arg(long, value_parser = clap::value_parser!(u64).range(1..=1440))]
+    budget_minutes: Option<u64>,
+    #[arg(long, value_enum, default_value = "id")]
+    order: Order,
+    /// Number of additional takes after a synthesis or QC failure.
+    #[arg(long, default_value_t = 2, value_parser = clap::value_parser!(u8).range(0..=2))]
+    retakes: u8,
+    /// Attempt segments already recorded in the failure ledger.
+    #[arg(long)]
+    retry_failed: bool,
     #[arg(long, default_value_t = 1800, value_parser = clap::value_parser!(u64).range(0..=86_400))]
     gpu_wait_secs: u64,
     /// Run MOSS audio embeddings and codec on CPU to reduce VRAM use.
@@ -111,10 +131,17 @@ pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
             },
             gpu_wait: Duration::from_secs(args.gpu_wait_secs),
             aux_cpu: args.aux_cpu,
+            external_gpu_lock: args.external_gpu_lock,
         },
         clip_timeout: Duration::from_secs(args.clip_timeout_secs),
         legacy_takes: args.legacy_takes,
         silence: args.silence.into(),
+        budget: args
+            .budget_minutes
+            .map(|minutes| Duration::from_secs(minutes * 60)),
+        priority: matches!(args.order, Order::Priority),
+        retakes: args.retakes as usize,
+        retry_failed: args.retry_failed,
     };
     let report = radio_render::run(&options, &content)?;
     if json {
@@ -146,8 +173,11 @@ pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
             report.clips.len(),
             report.elapsed_s
         );
+        if report.stopped.is_some() {
+            println!("Stopped at the render budget.");
+        }
     }
-    Ok(u8::from(!report.ok))
+    Ok(u8::from(!report.ok && report.stopped.is_none()))
 }
 
 pub fn default_gpu_lock() -> Result<PathBuf> {

@@ -36,13 +36,14 @@ impl Take {
         }
     }
 
-    fn sampling(self, limit: u32) -> serde_json::Value {
+    fn sampling(self, limit: u32, previous_attempts: u64) -> serde_json::Value {
         let seed = match self {
             Self::Standard => 4101,
             Self::Cooler => 4103,
             Self::WavOnly => 4105,
         };
-        let mut sampling = json!({ "seed": seed, "max_audio_frames": limit });
+        let mut sampling =
+            json!({ "seed": seed + 2 * previous_attempts, "max_audio_frames": limit });
         if self != Self::Standard {
             sampling["text_temperature"] = json!(0.65);
             sampling["audio_temperature"] = json!(1.3);
@@ -64,6 +65,7 @@ pub struct MossOptions {
     pub gpu_lock: PathBuf,
     pub gpu_wait: Duration,
     pub aux_cpu: bool,
+    pub external_gpu_lock: bool,
 }
 
 /// Whether a running `radio render` holds the GPU lock. It keeps an OS lock on
@@ -146,10 +148,12 @@ fn wait_until(deadline: Instant, reason: &str) -> Result<()> {
     Ok(())
 }
 
-fn wait_for_memory(aux_cpu: bool, deadline: Instant, lock: &GpuLock) -> Result<()> {
+fn wait_for_memory(aux_cpu: bool, deadline: Instant, lock: Option<&GpuLock>) -> Result<()> {
     let minimum_mib = if aux_cpu { 10_000 } else { 14_500 };
     loop {
-        lock.refresh()?;
+        if let Some(lock) = lock {
+            lock.refresh()?;
+        }
         let output = Command::new("nvidia-smi")
             .args(["--query-gpu=memory.free", "--format=csv,noheader,nounits"])
             .output()?;
@@ -205,10 +209,10 @@ impl<'a> Moss<'a> {
         let weights = fs::canonicalize(&self.options.weights)
             .map_err(|error| format!("{}: {error}", self.options.weights.display()))?;
         let deadline = Instant::now() + self.options.gpu_wait;
-        if self.lock.is_none() {
+        if !self.options.external_gpu_lock && self.lock.is_none() {
             self.lock = Some(GpuLock::acquire(&self.options.gpu_lock, deadline)?);
         }
-        wait_for_memory(self.options.aux_cpu, deadline, self.lock.as_ref().unwrap())?;
+        wait_for_memory(self.options.aux_cpu, deadline, self.lock.as_ref())?;
         self.server = Some(Server::start(
             &server,
             &weights,
@@ -219,7 +223,10 @@ impl<'a> Moss<'a> {
     }
 
     fn refresh(&self) -> Result<()> {
-        self.lock.as_ref().ok_or("no GPU lock")?.refresh()
+        if let Some(lock) = &self.lock {
+            lock.refresh()?;
+        }
+        Ok(())
     }
 
     pub fn generate(
@@ -227,6 +234,7 @@ impl<'a> Moss<'a> {
         line: &str,
         voice: &Voice,
         take: Take,
+        previous_attempts: u64,
         timeout: Duration,
     ) -> Result<Vec<f32>> {
         let server = self.server.as_ref().ok_or("MOSS server is not ready")?;
@@ -244,7 +252,7 @@ impl<'a> Moss<'a> {
             "reference_wav_b64": voice.wav_b64,
             "continuation_prefix": continuation,
             "max_new_tokens": FRAME_BUDGET,
-            "sampling": take.sampling(limit),
+            "sampling": take.sampling(limit, previous_attempts),
         });
         let agent = agent(timeout);
         let mut response = agent

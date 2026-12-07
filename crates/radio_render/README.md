@@ -55,7 +55,8 @@ allocations. The lock expires after 60 minutes when abandoned.
 
 ## Audio and cache
 
-The CLI expands `{station}`, strips unsupported delivery tags, inserts 300 ms of
+The CLI expands `{station}`, rejects unresolved placeholders, strips
+unsupported delivery tags, inserts 300 ms of
 silence for `[pause]`, and adds 320 ms between dialogue turns. MOSS has one
 request per spoken piece. Each request caps generated frames according to the
 script length and allows up to six seconds of additional dead air. Duration
@@ -75,7 +76,11 @@ f32 and resamples it with rubato. FFmpeg runs two-pass
 libopus and FFmpeg's pre-skip and granule handling. The JSON report measures
 LUFS and true peak on the decoded Opus. An overshoot triggers re-encoding with
 additional attenuation to keep the decoded peak at or below −1 dBTP.
-Peak-limited clips can land below the integrated target.
+Before indexing new clips, inline QC checks the encoded result against the
+text and the audio limits in [Hourly render batches](../../docs/WORKFLOW.md#hourly-render-batches).
+A failed QC check also triggers a new take. `radio qc` checks cached clips
+independently. With `--quarantine`, it removes failing mappings and their
+source WAVs while keeping the Opus files and a log for inspection.
 
 The renderer publishes the hashed Ogg before atomically updating each segment's
 entry in `out/cache/index.json`. It also keeps the synthesized 24 kHz audio in
@@ -109,7 +114,7 @@ consonants and breaths. The 300 ms `[pause]` and 320 ms turn gaps are under the
 limit. When the takes around such a gap add enough silence to pass 600 ms, the
 whole silence becomes 350 ms.
 
-The pipeline version (`PIPELINE_VERSION`, now 2) is part of the engine ID and so
+The pipeline version (`PIPELINE_VERSION`, now 3) is part of the engine ID and so
 of the render key. Non-default settings are added to the engine ID. The render
 report lists leading, trailing and longest internal silence before and after for
 each clip it processes.

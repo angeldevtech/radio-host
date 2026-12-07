@@ -5,6 +5,7 @@ mod content_edit;
 mod import_script;
 mod input;
 mod package;
+mod qc;
 mod render;
 mod retouch;
 mod scan;

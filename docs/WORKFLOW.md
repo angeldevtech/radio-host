@@ -69,6 +69,121 @@ Remove-Item $lock                                                               
 
 A lock older than 60 minutes is stale and may be removed. Always release it.
 
+
+## Hourly render batches
+
+Run one batch or inspect the latest snapshot from the integrated checkout.
+
+```powershell
+pwsh -NoProfile -File .\scripts\radio\render-batch.ps1
+pwsh -NoProfile -File .\scripts\radio\render-status.ps1
+pwsh -NoProfile -File .\scripts\radio\render-schedule.ps1 -Status
+```
+
+The default is a 55-minute render budget. The renderer finishes the clip
+and its retakes in flight at the deadline, reports `stopped: "budget"`,
+and exits 0. Each batch builds the release CLI, takes the shared GPU lock
+for rendering, audits the cache, and updates `out/bundle-p016/`. The scope
+is approved generic content and approved song content from Playlist 016 in
+`library/dev_windows_main.json`. Within each tier, the runner alternates
+Spanish and English while both have work.
+
+| Tier | Clips |
+| --- | --- |
+| 1 | Station IDs and short generic lines, including morning and late night |
+| 2 | Song intros and outros |
+| 3 | Song trivia |
+| 4 | Song dialogue |
+| 5 | Generic bits |
+| 6 | Generic dialogue |
+
+Use the same output directory for successive batches. From a worktree,
+set `-OutRoot` to retain the cache and bundle in the main checkout.
+
+```powershell
+pwsh -NoProfile -File .\scripts\radio\render-batch.ps1 -BudgetMinutes 30 `
+    -OutRoot .\out -AsrSeconds 0
+pwsh -NoProfile -File .\scripts\radio\render-status.ps1 -OutRoot .\out
+```
+
+`-RepoRoot` defaults to the checkout containing the script. `-OutRoot`
+defaults to that checkout's `out`. It must contain `voices.json` with paths
+to the six reference WAVs. The batch uses the pinned MOSS server and weights
+in `..\radio-worktrees\.bench-envs\moss`. On the RTX 5060 Ti,
+a six-voice pilot used 14,955 MiB peak board memory and measured 0.55
+synthesis RTF with GPU audio embeddings and codec. `--aux-cpu` used 9,618
+MiB and measured 1.79 RTF on the same scripts. The batch uses GPU audio.
+A held GPU lock or another batch on the same output directory logs a skip
+and exits 0.
+
+The decoded clip passes QC when its measured duration is 0.50–2.20 times
+the estimate (15 Unicode characters per second, at least 1 s per spoken
+piece, plus authored pauses and dialogue gaps). The six GPU pilot clips
+ran 0.93–1.92 times their estimates. The bounds allow for short reads and
+deliberate pacing. QC also checks for audible speech, both silence edges
+(60 ms by default, plus 20 ms for the RMS windows and Opus), internal
+pauses (up to 1,200 ms for one speaker, and up to 320 ms plus a 300 ms
+margin for dialogue), −17.5 to −14.5 LUFS and at most −1 dBTP. Render runs
+these checks before indexing any new clip. The batch reuses a passing
+acoustic check only when the script, digest, QC version and settings
+match the previous report.
+
+Optional ASR uses the multilingual Whisper `small` model on CPU with an
+INT8 compute type. Set up `out/asr` once if that environment does not exist.
+
+```powershell
+uv venv --python 3.13 out/asr
+uv pip install --python out/asr/Scripts/python.exe 'faster-whisper==1.2.1' 'av==16.0.1' 'num2words==0.5.14'
+$env:HF_HUB_CACHE = Join-Path (Resolve-Path out) 'asr-models'
+& out/asr/Scripts/python.exe -c "from faster_whisper import WhisperModel; WhisperModel('small', device='cpu', compute_type='int8')"
+```
+
+By default, allow 180 seconds to start ASR transcriptions of newly cached
+clips. `-AsrSeconds 0` checks the entire set of new clips, and `-NoAsr`
+omits ASR. The worker normalizes case, accents, punctuation and integer
+spellings, then compares word counts with the script. Review recall
+scores below 0.70 in the ASR report. Names, slang and accent recognition
+can lower the score even when the audio is usable.
+
+To audit the whole cache independently or check specific clips, run
+
+```powershell
+& target/release/radio.exe qc --cache out/cache --json
+$env:HF_HUB_CACHE = Join-Path (Resolve-Path out) 'asr-models'
+$ids = 'out/render-batches/replace-with-timestamp.asr-ids.txt'
+& target/release/radio.exe qc --cache out/cache --segments-file $ids `
+    --asr --asr-python out/asr/Scripts/python.exe --json
+```
+
+QC exits 1 when any clip fails. The batch uses `--quarantine`. Failing
+entries and their aliases leave the index, their source WAVs are evicted,
+and the Ogg files stay available for review.
+`out/cache/qc-quarantine.jsonl` records the path, reason and measurements.
+The next render retries those clips with new seeds. When inline QC or
+synthesis exhausts its three takes, `out/render-failures.json` records the
+segment ID, station, kind, reason, attempts and script excerpt. Inspect
+the failures, then rerun the batch with `-RetryFailed` to attempt them
+again. Audio rejected by inline QC is available under `out/cache/rejected/`.
+
+Each completed batch appends a row to `out/render-batches/ledger.jsonl`.
+Use `render-status.ps1` for the latest done and remaining counts and a
+weighted ETA. The per-batch rate is new audio in the finished bundle per
+wall minute, including build, QC and packaging. RTF is wall time spent
+producing successful new renders, including in-clip retakes, divided by
+those clips' audio duration. The ETA counts all remaining segments,
+including ones pending review in the failure ledger. For details, open
+the timestamped `.log`, `.render.json`, `.qc.json`, `.asr.json`,
+`.package.json` and `.vram.csv` next to the ledger.
+
+From the integrated checkout, the owner can register or remove the
+hourly task. Task Scheduler runs as the current interactive user and
+skips a trigger while the previous run is active.
+
+```powershell
+pwsh -NoProfile -File .\scripts\radio\render-schedule.ps1 -Enable
+pwsh -NoProfile -File .\scripts\radio\render-schedule.ps1 -Disable
+```
+
 ## Reports
 
 When you finish, report the branch, commits, checks run with their results,
