@@ -1,6 +1,8 @@
 mod audio;
 mod cache;
+mod failure;
 mod moss;
+mod qc;
 mod retouch;
 mod selection;
 mod silence;
@@ -21,6 +23,7 @@ use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
 pub use moss::MossOptions;
+pub use qc::{AsrOptions, QcOptions, QcReport, quality_check};
 pub use radio_core::render_cache::RenderCacheEntry as Entry;
 pub use retouch::{RetouchClip, RetouchOptions, RetouchReport, Totals, retouch};
 pub use selection::Selection;
@@ -31,7 +34,7 @@ use selection::{Turn, Voice, VoiceConfig, normalize};
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 const MODEL_ENGINE: &str = "moss-tts-8b-v1.5-q8_0-openmoss-v0.3.0";
 /// Version of the post-processing. Bump it when the audio it produces changes.
-pub const PIPELINE_VERSION: u32 = 2;
+pub const PIPELINE_VERSION: u32 = 3;
 const MODEL_REVISION: &str = "56eb386ffa40eff94265c1e00f4eabc80f9ca9bd";
 const PAUSE_MS: usize = 300;
 const TURN_GAP_MS: usize = 320;
@@ -50,12 +53,18 @@ pub struct Options {
     pub clip_timeout: Duration,
     pub legacy_takes: Option<PathBuf>,
     pub silence: SilenceOptions,
+    pub budget: Option<Duration>,
+    pub priority: bool,
+    pub retakes: usize,
+    pub retry_failed: bool,
 }
 
 #[derive(Serialize)]
 pub struct Report {
     pub ok: bool,
     pub elapsed_s: f64,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub stopped: Option<&'static str>,
     pub clips: Vec<ClipReport>,
 }
 
@@ -65,6 +74,8 @@ pub struct ClipReport {
     pub station: String,
     pub kind: radio_core::model::Kind,
     pub personas: Vec<String>,
+    pub tier: u8,
+    pub attempts: usize,
     pub source: &'static str,
     pub elapsed_s: f64,
     /// Rough script duration at 15 characters/s, including planned gaps.
@@ -119,25 +130,23 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
     // Synthesized audio keeps the ID of the first pipeline, so that changes to
     // the post-processing never invalidate it.
     let source_engine = format!("{MODEL_ENGINE}-p1");
-    let segments = options.selection.select(&options.content, content)?;
+    let mut segments = options.selection.select(&options.content, content)?;
+    if options.priority {
+        selection::prioritize(&mut segments);
+    }
     if segments.is_empty() {
         return Ok(Report {
             ok: true,
             elapsed_s: started.elapsed().as_secs_f64(),
             clips: Vec::new(),
+            stopped: None,
         });
     }
     let prepared: Vec<_> = segments
         .into_iter()
-        .map(|segment| {
-            let station = content
-                .stations
-                .iter()
-                .find(|source| source.data.id == segment.station)
-                .ok_or_else(|| format!("{}: unknown station {}", segment.id, segment.station))?;
-            Ok((segment, selection::turns(segment, &station.data.name)?))
-        })
-        .collect::<Result<_>>()?;
+        .map(|segment| (segment, selection::station_turns(segment, content)))
+        .collect();
+    audio::verify_ffmpeg(&options.ffmpeg)?;
     let base = options.voices.parent().unwrap_or(Path::new("."));
     let configs: BTreeMap<String, VoiceConfig> = serde_json::from_slice(
         &fs::read(&options.voices)
@@ -146,7 +155,7 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
     .map_err(|error| format!("{}: {error}", options.voices.display()))?;
     let mut voices = BTreeMap::new();
     for (_, turns) in &prepared {
-        for turn in turns {
+        for turn in turns.iter().flatten() {
             if let std::collections::btree_map::Entry::Vacant(entry) = voices.entry(turn.persona) {
                 let config = configs
                     .get(turn.persona)
@@ -163,149 +172,211 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
     let mut cache = cache::Cache::open(&options.cache)?;
     let mut moss = moss::Moss::new(&options.moss, options.cache.join("moss.log"));
     let work = tempfile::tempdir_in(&options.cache)?;
+    let mut failures = failure::Ledger::open(&options.cache)?;
+    let quarantines = qc::QuarantineHistory::open(&options.cache)?;
+    let mut stopped = None;
     let mut clips = Vec::with_capacity(prepared.len());
     for (segment, turns) in prepared {
-        let dialogue = segment.turns.is_some();
-        let keys = cache::Keys {
-            render: render_key(&turns, &voices, dialogue, &engine)?,
-            source: render_key(&turns, &voices, dialogue, &source_engine)?,
-            engine: engine.clone(),
-        };
         let mut report = ClipReport {
             id: segment.id.clone(),
             station: segment.station.clone(),
             kind: segment.kind,
-            personas: turns.iter().map(|turn| turn.persona.to_owned()).collect(),
-            source: "cache",
+            personas: Vec::new(),
+            tier: selection::priority(segment),
+            attempts: 0,
+            source: "failed",
             elapsed_s: 0.0,
-            expected_duration_s: expected_clip_seconds(&turns),
+            expected_duration_s: turns
+                .as_ref()
+                .map_or(0.0, |turns| expected_clip_seconds(turns)),
             rtf: None,
             entry: None,
             silence: None,
             notes: Vec::new(),
         };
+        if !options.retry_failed && failures.contains(&segment.id) {
+            report.source = "skipped_failed";
+            clips.push(report);
+            continue;
+        }
         let start = Instant::now();
+        let budget_reached = options
+            .budget
+            .is_some_and(|budget| start.duration_since(started) >= budget);
         let draft = segment.status == Status::Draft;
-        let existing = cache.find(&keys.source, &engine);
-        let source_path = cache.source_path(&keys.source);
-        if let Some(entry) = existing
-            .as_ref()
-            .filter(|entry| cache.is_current(entry, &engine))
-        {
-            let mut entry = entry.clone();
-            entry.source_key = Some(keys.source);
-            entry.draft = draft;
-            if entry.engine == engine {
-                entry.render_key = keys.render;
-            }
-            cache.associate(&segment.id, &entry)?;
-            report.entry = Some(entry);
-        } else {
-            let mut samples = None;
-            let mut synthesis_time = None;
-            if source_path.exists() {
-                match read_source(&source_path) {
-                    Ok(audio) => {
-                        report.source = "source";
-                        samples = Some(audio);
-                    }
-                    Err(error) => report.notes.push(format!("cached source skipped: {error}")),
-                }
-            }
-            // A clip from an earlier pipeline is post-processed again, not
-            // synthesized again.
-            if samples.is_none()
-                && let Some(entry) = &existing
+        if let Ok(turns) = turns {
+            report.personas = turns.iter().map(|turn| turn.persona.to_owned()).collect();
+            let dialogue = segment.turns.is_some();
+            let keys = cache::Keys {
+                render: render_key(&turns, &voices, dialogue, &engine)?,
+                source: render_key(&turns, &voices, dialogue, &source_engine)?,
+                engine: engine.clone(),
+            };
+            let existing = cache
+                .find(&segment.id, &keys.source, &engine)
+                .filter(|entry| !quarantines.contains(&entry.sha256));
+            if let Some(mut entry) = existing
+                .clone()
+                .filter(|entry| entry.engine == engine && entry.qc_passed)
             {
-                match cache
-                    .clip_path(entry)
-                    .and_then(|path| audio::decode(&options.ffmpeg, &path))
-                {
-                    Ok(audio) => {
-                        report.source = "retouch";
-                        samples = Some(audio);
-                    }
-                    Err(error) => report.notes.push(format!("cached clip skipped: {error}")),
-                }
-            }
-            if samples.is_none() {
+                entry.source_key = Some(keys.source);
+                entry.render_key = keys.render;
+                entry.draft = draft;
+                cache.associate(&segment.id, &entry)?;
+                report.source = "cache";
+                report.entry = Some(entry);
+            } else if budget_reached {
+                stopped = Some("budget");
+                report.source = "pending";
                 cache.invalidate(&segment.id)?;
-                if let Some(legacy) = &legacy
-                    && let Some(path) = legacy.find(segment, &turns, &voices)
-                {
-                    match read_source(&path)
-                        .and_then(|audio| check_take(audio, &turns[0].parts[0], options.silence))
-                    {
-                        Ok(audio) => {
-                            report.source = "legacy";
-                            samples = Some(audio);
-                        }
-                        Err(error) => report.notes.push(format!("legacy take skipped: {error}")),
+            } else {
+                let source_path = cache.source_path(&keys.source);
+                cache.invalidate(&segment.id)?;
+                let candidates = [
+                    (
+                        "source",
+                        (quarantines.count(&segment.id) == 0 && source_path.exists())
+                            .then_some(source_path),
+                    ),
+                    (
+                        "retouch",
+                        existing
+                            .as_ref()
+                            .and_then(|entry| cache.clip_path(entry).ok()),
+                    ),
+                    (
+                        "legacy",
+                        legacy
+                            .as_ref()
+                            .and_then(|legacy| legacy.find(segment, &turns, &voices)),
+                    ),
+                ];
+                let assess = |samples: &[f32]| {
+                    let (mut clip, change) =
+                        post_process(samples, options.silence, &options.ffmpeg, work.path())?;
+                    if quarantines.contains(&sha256(&clip.bytes)) {
+                        return Err("QC: audio digest was previously quarantined".into());
                     }
-                }
-            }
-            if samples.is_none() {
-                report.source = "moss";
-                for attempt in moss::Take::ALL {
-                    moss.ready()?;
-                    let synthesis = Instant::now();
-                    match synthesize(&mut moss, &turns, &voices, attempt, options) {
-                        Ok(audio) => {
-                            synthesis_time = Some(synthesis.elapsed());
-                            if attempt != moss::Take::Standard {
-                                report
-                                    .notes
-                                    .push(format!("accepted MOSS {} take", attempt.label()));
+                    let stats = qc::check_encoded(
+                        &options.ffmpeg,
+                        &work.path().join("clip.ogg"),
+                        &clip,
+                        &turns,
+                        options.silence,
+                    )
+                    .map_err(|error| {
+                        let evidence = cache.save_rejected(&clip);
+                        match evidence {
+                            Ok(path) => format!("{error} ({})", path.display()),
+                            Err(save_error) => {
+                                format!("{error} (could not save rejected audio: {save_error})")
                             }
-                            samples = Some(audio);
+                        }
+                    })?;
+                    clip.duration_ms = stats.duration_ms as u64;
+                    Ok::<_, Box<dyn Error>>((
+                        clip,
+                        SilenceChange {
+                            after: stats,
+                            ..change
+                        },
+                    ))
+                };
+                let mut accepted = None;
+                for (source, path) in candidates {
+                    let Some(path) = path else { continue };
+                    let candidate = if source == "retouch" {
+                        audio::decode(&options.ffmpeg, &path)
+                    } else {
+                        read_source(&path)
+                    };
+                    match candidate.and_then(|samples| {
+                        let (clip, change) = assess(&samples)?;
+                        Ok((samples, clip, change))
+                    }) {
+                        Ok(result) => {
+                            report.source = source;
+                            accepted = Some(result);
                             break;
                         }
-                        Err(error) => {
-                            let note = format!("{} take: {error}", attempt.label());
-                            eprintln!("{}: {note}", segment.id);
-                            report.notes.push(note);
-                            if error.is::<ureq::Error>() {
-                                moss.reset();
+                        Err(error) => report.notes.push(format!("{source}: {error}")),
+                    }
+                }
+                if accepted.is_none() {
+                    let previous_attempts = failures.attempts_for(&segment.id)
+                        + moss::Take::ALL.len() * quarantines.count(&segment.id);
+                    for attempt in moss::Take::ALL
+                        .into_iter()
+                        .take(options.retakes.saturating_add(1))
+                    {
+                        moss.ready()?;
+                        report.attempts += 1;
+                        let synthesis = Instant::now();
+                        let result = synthesize(
+                            &mut moss,
+                            &turns,
+                            &voices,
+                            attempt,
+                            previous_attempts as u64,
+                            options,
+                        )
+                        .and_then(|samples| {
+                            let synthesis_s = synthesis.elapsed().as_secs_f64();
+                            let (clip, change) = assess(&samples)?;
+                            Ok((samples, clip, change, synthesis_s))
+                        });
+                        match result {
+                            Ok((samples, clip, change, synthesis_s)) => {
+                                report.source = "moss";
+                                report.rtf = Some(synthesis_s * 1_000.0 / clip.duration_ms as f64);
+                                accepted = Some((samples, clip, change));
+                                break;
+                            }
+                            Err(error) => {
+                                let note = format!("{} take: {error}", attempt.label());
+                                eprintln!("{}: {note}", segment.id);
+                                report.notes.push(note);
+                                if error.is::<ureq::Error>() {
+                                    moss.reset();
+                                }
                             }
                         }
                     }
                 }
-            }
-            if let Some(samples) = samples {
-                // A decoded clip is not a source: it is already lossy.
-                if matches!(report.source, "moss" | "legacy") {
-                    cache.save_source(&keys.source, &samples)?;
-                }
-                match post_process(&samples, options.silence, &options.ffmpeg, work.path()) {
-                    Ok((clip, change)) => {
-                        report.rtf = synthesis_time
-                            .map(|time| time.as_secs_f64() * 1_000.0 / clip.duration_ms as f64);
-                        report.silence = Some(change);
-                        report.entry = Some(cache.store(&segment.id, keys, clip, draft)?);
+                if let Some((samples, clip, change)) = accepted {
+                    if matches!(report.source, "moss" | "legacy") {
+                        cache.save_source(&keys.source, &samples)?;
                     }
-                    Err(error) => {
-                        // A take that cannot be processed must not be reused.
-                        if matches!(report.source, "moss" | "legacy") {
-                            fs::remove_file(&source_path)?;
-                        }
-                        report.notes.push(format!("post-processing: {error}"));
-                    }
+                    report.silence = Some(change);
+                    report.entry = Some(cache.store(&segment.id, keys, clip, draft)?);
                 }
             }
-            if let Some(entry) = &report.entry {
+        } else if budget_reached {
+            stopped = Some("budget");
+            report.source = "pending";
+            cache.invalidate(&segment.id)?;
+        } else if let Err(error) = turns {
+            cache.invalidate(&segment.id)?;
+            report.notes.push(error.to_string());
+        }
+        if report.source == "failed" {
+            failures.record(segment, &report)?;
+            eprintln!("{}: failed", segment.id);
+        } else if let Some(entry) = &report.entry {
+            failures.clear(&segment.id)?;
+            if report.source != "cache" {
                 eprintln!(
                     "{}: {} completed ({} ms)",
                     segment.id, report.source, entry.duration_ms
                 );
-            } else {
-                eprintln!("{}: failed ({})", segment.id, report.notes.join("; "));
             }
         }
         report.elapsed_s = start.elapsed().as_secs_f64();
         clips.push(report);
     }
     Ok(Report {
-        ok: clips.iter().all(|clip| clip.entry.is_some()),
+        ok: clips.iter().all(|clip| clip.source != "failed"),
+        stopped,
         elapsed_s: started.elapsed().as_secs_f64(),
         clips,
     })
@@ -369,6 +440,7 @@ fn synthesize(
     turns: &[Turn<'_>],
     voices: &BTreeMap<&str, Voice>,
     attempt: moss::Take,
+    previous_attempts: u64,
     options: &Options,
 ) -> Result<Vec<f32>> {
     let deadline = Instant::now() + options.clip_timeout;
@@ -385,7 +457,13 @@ fn synthesize(
                 let remaining = deadline
                     .checked_duration_since(Instant::now())
                     .ok_or("clip synthesis timed out")?;
-                let speech = moss.generate(line, &voices[turn.persona], attempt, remaining)?;
+                let speech = moss.generate(
+                    line,
+                    &voices[turn.persona],
+                    attempt,
+                    previous_attempts,
+                    remaining,
+                )?;
                 samples.extend(check_take(speech, line, options.silence)?);
             }
         }

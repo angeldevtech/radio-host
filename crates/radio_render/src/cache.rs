@@ -70,20 +70,25 @@ impl<'a> Cache<'a> {
     }
 
     /// A usable clip of this synthesis, preferring one that is current.
-    pub fn find(&self, source_key: &str, engine: &str) -> Option<Entry> {
-        let mut usable: Vec<_> = self
-            .index
+    pub fn find(&self, id: &str, source_key: &str, engine: &str) -> Option<Entry> {
+        let usable = |entry: &&Entry| {
+            entry.source_key() == source_key
+                && entry.loudness_lufs.is_finite()
+                && entry.true_peak_dbtp.is_finite()
+                && entry.true_peak_dbtp <= -1.0
+                && self.clip_path(entry).is_ok()
+        };
+        if let Some(entry) = self.index.get(id).filter(usable)
+            && entry.engine == engine
+            && entry.qc_passed
+        {
+            return Some(entry.clone());
+        }
+        self.index
             .values()
-            .filter(|entry| {
-                entry.source_key() == source_key
-                    && entry.loudness_lufs.is_finite()
-                    && entry.true_peak_dbtp.is_finite()
-                    && entry.true_peak_dbtp <= -1.0
-                    && self.clip_path(entry).is_ok()
-            })
-            .collect();
-        usable.sort_by_key(|entry| !self.is_current(entry, engine));
-        usable.first().map(|entry| (*entry).clone())
+            .filter(usable)
+            .max_by_key(|entry| (entry.engine == engine, entry.qc_passed))
+            .cloned()
     }
 
     pub fn associate(&mut self, id: &str, entry: &Entry) -> Result<()> {
@@ -91,6 +96,7 @@ impl<'a> Cache<'a> {
             current.render_key == entry.render_key
                 && current.sha256 == entry.sha256
                 && current.draft == entry.draft
+                && current.qc_passed == entry.qc_passed
         }) {
             return Ok(());
         }
@@ -108,6 +114,11 @@ impl<'a> Cache<'a> {
             self.save_index()?;
         }
         Ok(())
+    }
+
+    pub fn invalidate_many(&mut self, ids: &[String]) -> Result<()> {
+        self.index.retain(|id, _| ids.binary_search(id).is_err());
+        self.save_index()
     }
 
     /// Keep the first copy of the index from before clips were rewritten.
@@ -156,18 +167,30 @@ impl<'a> Cache<'a> {
             loudness_lufs: clip.loudness_lufs,
             true_peak_dbtp: clip.true_peak_dbtp,
             draft: false,
+            qc_passed: false,
         })
+    }
+
+    pub fn save_rejected(&self, clip: &Encoded) -> Result<PathBuf> {
+        let dir = self.root.join("rejected");
+        fs::create_dir_all(&dir)?;
+        let path = dir.join(format!("{}.ogg", sha256(&clip.bytes)));
+        let mut temp = tempfile::NamedTempFile::new_in(dir)?;
+        temp.write_all(&clip.bytes)?;
+        publish(temp, &path)?;
+        Ok(path)
     }
 
     pub fn store(&mut self, id: &str, keys: Keys, clip: Encoded, draft: bool) -> Result<Entry> {
         let mut entry = self.publish_clip(keys, clip)?;
         entry.draft = draft;
+        entry.qc_passed = true;
         self.associate(id, &entry)?;
         Ok(entry)
     }
 }
 
-fn publish(temp: tempfile::NamedTempFile, destination: &Path) -> Result<()> {
+pub(crate) fn publish(temp: tempfile::NamedTempFile, destination: &Path) -> Result<()> {
     temp.as_file().sync_all()?;
     temp.persist(destination)
         .map_err(|error| format!("{}: {}", destination.display(), error.error))?;

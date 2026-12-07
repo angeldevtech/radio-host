@@ -13,6 +13,22 @@ const OUTPUT_RATE: usize = 48_000;
 const TARGET: &str = "loudnorm=I=-16:TP=-1.3:LRA=11";
 const PEAK_CEILING: f64 = -1.0;
 
+pub(crate) fn verify_ffmpeg(ffmpeg: &Path) -> Result<()> {
+    let output = Command::new(ffmpeg)
+        .arg("-version")
+        .output()
+        .map_err(|error| format!("{}: {error}", ffmpeg.display()))?;
+    if !output.status.success() {
+        return Err(format!(
+            "{} exited {} during preflight",
+            ffmpeg.display(),
+            output.status
+        )
+        .into());
+    }
+    Ok(())
+}
+
 pub(crate) fn read_wav(reader: impl Read) -> Result<Vec<f32>> {
     let mut wav = WavReader::new(reader)?;
     let spec = wav.spec();
@@ -184,10 +200,7 @@ fn encode_wav(
             .arg(clip);
         })?;
         let stats = measure(ffmpeg, clip)?;
-        let (loudness_lufs, true_peak_dbtp) = (
-            stats.input_i.parse::<f64>()?,
-            stats.input_tp.parse::<f64>()?,
-        );
+        let (loudness_lufs, true_peak_dbtp) = stats.decoded_levels()?;
         if !loudness_lufs.is_finite() || !true_peak_dbtp.is_finite() {
             return Err("decoded Opus has no measurable loudness or true peak".into());
         }
@@ -202,6 +215,16 @@ fn encode_wav(
         gain_db -= true_peak_dbtp - PEAK_CEILING + 0.2;
     }
     Err("decoded Opus exceeded the true-peak ceiling after re-encoding".into())
+}
+
+impl Loudness {
+    fn decoded_levels(&self) -> Result<(f64, f64)> {
+        Ok((self.input_i.parse()?, self.input_tp.parse()?))
+    }
+}
+
+pub(crate) fn measure_levels(ffmpeg: &Path, clip: &Path) -> Result<(f64, f64)> {
+    measure(ffmpeg, clip)?.decoded_levels()
 }
 
 fn measure(ffmpeg: &Path, input: &Path) -> Result<Loudness> {

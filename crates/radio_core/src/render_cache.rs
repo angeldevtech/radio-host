@@ -30,6 +30,9 @@ pub struct RenderCacheEntry {
     /// Whether the segment was a draft when this cache mapping was last rendered.
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub draft: bool,
+    /// The decoded render passed the current inline checks before publication.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub qc_passed: bool,
 }
 
 impl RenderCacheEntry {

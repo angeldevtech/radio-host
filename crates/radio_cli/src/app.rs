@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{approve, baseline, import_script, input, package, render, retouch, scan, writer};
+use crate::{approve, baseline, import_script, input, package, qc, render, retouch, scan, writer};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -71,6 +71,8 @@ enum Command {
     Render(Box<render::RenderArgs>),
     /// Remove dead air from clips already in the render cache. Uses no GPU.
     Retouch(retouch::RetouchArgs),
+    /// Check cached audio against its script and optionally quarantine failures.
+    Qc(qc::Options),
     /// Import plain text or JSON scripts as validated drafts.
     ImportScript(import_script::Options),
     /// List a song's verified facts and their script references.
@@ -120,6 +122,7 @@ pub fn run() -> ExitCode {
             scan::run(&music_dirs, library_id, &out, args.json)
         }
         Command::Render(options) => render::run(*options, args.json),
+        Command::Qc(options) => qc::run(options, args.json),
         Command::Retouch(options) => retouch::run(options, args.json),
         Command::ImportScript(options) => import_script::run(options, args.json),
         Command::Facts(options) => writer::facts(options, args.json),

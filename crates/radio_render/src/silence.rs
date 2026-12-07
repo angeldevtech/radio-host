@@ -2,7 +2,7 @@
 
 use std::ops::Range;
 
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 
 use crate::{Result, audio::SOURCE_RATE};
 
@@ -15,7 +15,7 @@ const SPEECH_PERCENTILE: usize = 95;
 const CLICK_MS: usize = 30;
 const CLICK_ISOLATION_MS: usize = 150;
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Deserialize, Serialize)]
 pub struct SilenceOptions {
     /// A 10 ms window is silent when its RMS is this far from the speech level
     /// (the 95th percentile of the windows above -60 dBFS).
@@ -52,7 +52,7 @@ impl SilenceOptions {
     }
 }
 
-#[derive(Clone, Copy, Debug, Default, Serialize)]
+#[derive(Clone, Copy, Debug, Default, Deserialize, Serialize)]
 pub struct SilenceStats {
     pub duration_ms: usize,
     pub leading_ms: usize,

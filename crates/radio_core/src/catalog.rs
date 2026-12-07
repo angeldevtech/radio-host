@@ -150,6 +150,8 @@ pub fn build(
             let [min, max] = station.hints.station_id_every_min;
             CatalogStation {
                 id: station.id.clone(),
+                name: station.name.clone(),
+                slogans: station.slogans.clone(),
                 lang: station.lang.clone(),
                 talk_every_songs: station.hints.talk_every_songs,
                 station_id_every_min: u32::midpoint(min, max),
@@ -164,6 +166,7 @@ pub fn build(
         .map(|persona| CatalogPersona {
             id: persona.id.clone(),
             name: persona.name.clone(),
+            alias: persona.alias.clone(),
             role: persona.role,
             station: persona.station.clone(),
         })

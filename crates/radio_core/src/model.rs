@@ -431,6 +431,10 @@ pub struct CatalogTrackFit {
 #[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct CatalogStation {
     pub id: String,
+    #[serde(default)]
+    pub name: String,
+    #[serde(default)]
+    pub slogans: Vec<String>,
     pub lang: String,
     pub talk_every_songs: [u32; 2],
     pub station_id_every_min: u32,
@@ -440,6 +444,8 @@ pub struct CatalogStation {
 pub struct CatalogPersona {
     pub id: String,
     pub name: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub alias: Option<String>,
     pub role: Role,
     pub station: String,
 }

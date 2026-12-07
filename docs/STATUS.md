@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06 (full-library content approved; Sentio handoff in `docs/handoff/sentio-radio-v3.md`)
+Last updated: 2026-12-06 (Playlist 016 and generic render batches)
 
 | Phase | State | Notes |
 | --- | --- | --- |
@@ -23,7 +23,11 @@ Last updated: 2026-12-06 (full-library content approved; Sentio handoff in `docs
   duplicates. Of those tracks, 16 have complete tags and 910 await identity.
   There are 176 tracks with video IDs. The identity routine can work through
   the queue as the owner adds tags.
-- Full library (871 tracks): every song has approved segments on both stations; all generic scripts approved. Next: render with the chosen TTS engine and package for Sentio.
+- Full library (871 tracks): every song has approved segments on both stations.
+  The [hourly batch](WORKFLOW.md#hourly-render-batches) renders the generic
+  baseline and Playlist 016 with MOSS, checks audio and publishes the
+  partial bundle while the cache grows. Five hosts still use synthetic
+  reference voices. The owner controls the hourly Task Scheduler task.
 - Station names: Sobredosis FM (`es`), Overdrive FM (`en`).
 - Measurements pending for Qwen 0.6B Base with original synthetic references vs ElevenLabs (ES/EN, blind A/B), quantized CPU RTF and RSS on the 2 vCPU Actions runner, and real Opus sizes.
 - Not verified: Claude Pro daily scheduled-run quota; unattended Codex cloud schedules on Plus.

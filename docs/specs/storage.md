@@ -33,6 +33,9 @@ file size and `duration_ms` is the positive rendered duration in milliseconds.
 Loudness and true peak are numeric measurements. A mapping last rendered
 from draft content carries `draft: true`. Missing `draft` defaults to false.
 Packaging reads the current content status, which can change after render.
+`qc_passed: true` records that the decoded clip passed inline audio QC at
+render time. Missing `qc_passed` defaults to false. The batch bundle uses the
+latest QC report to match each published ID and digest to a passing result.
 
 ```json
 {
@@ -42,12 +45,13 @@ Packaging reads the current content status, which can change after render.
     "duration_ms": 8120,
     "bytes": 34012,
     "sha256": "<sha256 hex>",
-    "engine": "moss-tts-p2",
+    "engine": "moss-tts-p3",
     "source_key": "<blake3 hex>",
-    "pipeline_version": 2,
+    "pipeline_version": 3,
     "loudness_lufs": -16.0,
     "true_peak_dbtp": -1.0,
-    "draft": true
+    "draft": true,
+    "qc_passed": true
   }
 }
 ```

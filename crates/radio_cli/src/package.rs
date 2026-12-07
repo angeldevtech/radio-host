@@ -4,6 +4,7 @@ use std::io::{self, Write};
 use std::path::{Path, PathBuf};
 
 use radio_core::catalog::{self, Clip, Scope};
+use radio_core::model::Kind;
 use radio_core::render_cache::RenderCacheIndex;
 use radio_core::validate::validate;
 
@@ -23,6 +24,15 @@ pub(crate) struct Options {
     /// Limit song segments to a manifest file or a playlist folder name in library/.
     #[arg(long)]
     tracks_from: Option<PathBuf>,
+    /// Restrict the manifest supplied in --tracks-from to this playlist.
+    #[arg(long, requires = "tracks_from")]
+    playlist: Option<String>,
+    /// Include only ID and digest pairs that passed this QC report.
+    #[arg(long)]
+    qc_report: Option<PathBuf>,
+    /// Omit news from a bundle of station and song segments.
+    #[arg(long)]
+    exclude_news: bool,
     #[arg(long, default_value = "content")]
     content: PathBuf,
     #[arg(long, default_value = "out/cache")]
@@ -33,7 +43,7 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
     let (content, mut diagnostics) = input::read_content(&options.content)?;
     diagnostics.extend(validate(&content));
     let mut manifest_path = Path::new("library");
-    let mut playlist = None;
+    let mut playlist = options.playlist.as_deref();
     if let Some(filter) = &options.tracks_from {
         if filter.is_file()
             || filter
@@ -42,6 +52,9 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
         {
             manifest_path = filter;
         } else {
+            if playlist.is_some() {
+                return Err("--playlist requires a manifest file in --tracks-from".into());
+            }
             playlist = Some(
                 filter
                     .file_name()
@@ -87,16 +100,54 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
         Err(error) if error.kind() == io::ErrorKind::NotFound => BTreeMap::new(),
         Err(error) => return Err(format!("{}: {error}", index_path.display()).into()),
     };
+    let qc_passed = options
+        .qc_report
+        .as_ref()
+        .map(|path| {
+            #[derive(serde::Deserialize)]
+            struct Report {
+                clips: Vec<Checked>,
+            }
+
+            #[derive(serde::Deserialize)]
+            struct Checked {
+                id: String,
+                sha256: String,
+                reasons: Vec<String>,
+            }
+
+            let report: Report = serde_json::from_slice(&fs::read(path)?)?;
+            Ok::<BTreeMap<_, _>, Box<dyn std::error::Error>>(
+                report
+                    .clips
+                    .into_iter()
+                    .filter(|clip| clip.reasons.is_empty())
+                    .map(|clip| (clip.id, clip.sha256))
+                    .collect(),
+            )
+        })
+        .transpose()?;
     let clip_dir = options.out.join("clips");
     fs::create_dir_all(&clip_dir)?;
     let mut missing = Vec::new();
     let mut clips = BTreeMap::new();
     let mut written = BTreeSet::new();
+    let mut clip_bytes = 0;
     for segment in selection.segments() {
+        if options.exclude_news && segment.kind == Kind::News {
+            continue;
+        }
         let Some(entry) = index.get(&segment.id) else {
             missing.push(segment.id.as_str());
             continue;
         };
+        if qc_passed
+            .as_ref()
+            .is_some_and(|passed| passed.get(&segment.id) != Some(&entry.sha256))
+        {
+            missing.push(segment.id.as_str());
+            continue;
+        }
         let path = entry
             .clip_file(&options.cache)
             .ok_or_else(|| format!("{}: invalid cache clip path", segment.id))?;
@@ -116,10 +167,14 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
         })?;
         let hash = format!("sha256:{digest}");
         if written.insert(digest.clone()) {
-            let mut temp = tempfile::NamedTempFile::new_in(&clip_dir)?;
-            temp.write_all(&audio)?;
-            temp.as_file().sync_all()?;
-            temp.persist(clip_dir.join(format!("{digest}.ogg")))?;
+            clip_bytes += entry.bytes;
+            let path = clip_dir.join(format!("{digest}.ogg"));
+            if !fs::read(&path).is_ok_and(|bytes| bytes == audio) {
+                let mut temp = tempfile::NamedTempFile::new_in(&clip_dir)?;
+                temp.write_all(&audio)?;
+                temp.as_file().sync_all()?;
+                temp.persist(path)?;
+            }
         }
         clips.insert(
             segment.id.clone(),
@@ -136,6 +191,21 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
     let catalog = catalog::build(generated_at.clone(), generated_at, selection, &clips);
     let output = options.out.join("catalog.json");
     write_json(&output, &catalog)?;
+    if qc_passed.is_some() {
+        for file in fs::read_dir(&clip_dir)? {
+            let file = file?;
+            let name = file.file_name();
+            if let Some(digest) = name.to_str().and_then(|name| name.strip_suffix(".ogg"))
+                && digest.len() == 64
+                && digest.bytes().all(|byte| byte.is_ascii_hexdigit())
+                && !written.contains(digest)
+                && file.file_type()?.is_file()
+            {
+                fs::remove_file(file.path())?;
+            }
+        }
+    }
+    let bundle_bytes = clip_bytes + fs::metadata(&output)?.len();
 
     if json {
         println!(
@@ -145,6 +215,7 @@ pub(crate) fn run(options: &Options, json: bool) -> Result<u8> {
                 "catalog": output,
                 "segments": catalog.segments.len(),
                 "clips": written.len(),
+                "bundle_bytes": bundle_bytes,
                 "missing_clips": missing,
                 "diagnostics": diagnostics,
             }))?

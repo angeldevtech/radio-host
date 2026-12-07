@@ -37,9 +37,16 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
   "revision": "2026-11-29T12:00:00Z",
   "generated_at": "2026-11-29T12:00:00Z",
   "stations": [
-    {"id": "es", "lang": "es-419", "talk_every_songs": [3, 5], "station_id_every_min": 20}
+    {
+      "id": "es",
+      "name": "Sobredosis FM",
+      "slogans": ["En tu frecuencia."],
+      "lang": "es-419",
+      "talk_every_songs": [3, 5],
+      "station_id_every_min": 20
+    }
   ],
-  "personas": [{"id": "es_h1", "name": "El Martillo", "role": "host", "station": "es"}],
+  "personas": [{"id": "es_h1", "name": "es_h1", "alias": "Fogón", "role": "host", "station": "es"}],
   "aliases": {"yt-v1:dQw4w9WgXcQ": "meta-v1:3f9a..."},
   "track_fits": {"meta-v1:3f9a...": {"energy": 4, "moods": ["playful"]}},
   "segments": [
@@ -65,6 +72,8 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
 ```
 
 - Readers ignore unknown fields. Empty `tracks` identifies a generic entry.
+- Station `name` and `slogans` come from the station config. The optional
+  persona `alias` is its on-air name. Older catalogs may omit these fields.
 - Station hints come from `content/station/<id>/station.json`. The scalar
   station-ID interval is the midpoint of the configured range, rounded down.
 - Aliases map provisional `yt-v1` and `file-v1` keys to `meta-v1` keys.
@@ -96,7 +105,7 @@ for matching against adjacent track metadata. The embedded pack uses the same fi
 | `outro`, `generic` with slot `just_played` | `after` | `true` (over the outgoing track's instrumental ending only) |
 | `trivia` | `any` | `true` |
 | Track-targeted `dialogue` | `intro` maps to `before`, `outro` to `after`, omitted or `any` to `any` | `false` |
-| `station_id`, `bit`, untargeted `dialogue`, `bridge`, `news`, other generic slots (including `back_to_music`) | `any` | `false` |
+| `station_id`, `bit`, untargeted `dialogue`, `bridge`, `news`, other generic slots (`back_to_music`, `morning`, `late_night`) | `any` | `false` |
 
 Readers default a missing catalog `placement` to `any`. Track-targeted
 dialogue competes in the existing track-specific pools, with any `fits`
@@ -110,19 +119,25 @@ start is unknown or the clip plus 600 ms exceeds the available intro.
 ## Offline bundles
 
 ```powershell
-radio package --out out/bundle-p001 --station es --station en --tracks-from "Playlist 001" --json
+radio package --out out/bundle-p016 --station es --station en `
+    --tracks-from library/dev_windows_main.json --playlist "Playlist 016" `
+    --exclude-news --qc-report out/render-batches/<timestamp>.qc.json --json
 ```
 
 The command reads `content/` and `out/cache/` by default. `--content` and
 `--cache` override these paths. The bundle contains `catalog.json` and
 `clips/<sha256>.ogg`, with one copy per digest. The catalog's `clip` field
 has the `sha256:` prefix. Repackaging replaces the catalog after writing the
-referenced clips. Existing unreferenced clips are left in place.
+referenced clips. Use `--qc-report` to require a passing QC result for each segment ID and
+digest. In that mode packaging also cleans up unreferenced digest-named
+files after writing the catalog. It reuses identical clip files already in
+the bundle.
 
 With no track filter, the bundle includes eligible content for all tracks
 and uses manifests in `library/` for aliases when available.
 `--tracks-from` accepts a manifest file or a folder name (the final path
-component, matched against playlist membership in `library/`). Untargeted
+component, matched against playlist membership in `library/`). Combine a
+manifest file with `--playlist` to scope membership to that file. Untargeted
 entries remain eligible, and all targets of a multi-track segment must be in
 scope. `--include-drafts` adds non-low-confidence drafts with `draft: true`
 for demo bundles only. Rejected and superseded entries are excluded.
