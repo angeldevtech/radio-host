@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-29 (station cast and song coverage)
+Last updated: 2026-12-06 (full-library content approved; Sentio handoff in `docs/handoff/sentio-radio-v3.md`)
 
 | Phase | State | Notes |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Last updated: 2026-11-29 (station cast and song coverage)
 | Library identity | in review | Multi-root scan, provisional keys, identity overrides, and a prioritized queue. The private Windows manifest and coverage snapshot are checked in. |
 | Station cast and song coverage | in review | Three hosts per station read news. Coverage now tracks intros, outros, release trivia, and distinct trivia. |
 | R2 voices + render | in progress | Local Qwen voice preview runner compares VoiceDesign and both Base models for the six hosts. Voice cloning benchmark on the local GPU: VoxCPM2, Ming 0.5B, dots.tts SOAR, Fish Drama 3, MOSS-TTS 8B Q8 and LongCat 3.5B rendered the fixed set from the v1 references (`workers/bench/`). The blind listening page awaits owner scores. See the [local TTS shortlist and benchmark plan](research/sota-tts.md). |
-| R3 generic pack | | |
+| R3 generic pack | approved | 48 h baseline per station (1,710 `es`, 1,728 `en`), owner review 2026-12-06. |
 | R4 trivia routine | in review | Tone-v2 approved in direction by the owner. All 50 demo tracks (Library/Playlist 001) have at least 4 segments per station (47 new tracks: 500 segments, 470 approved; 3 from the tone sample). Review sheets in `docs/review/`. |
 | R5 storage + sync | | |
 | R6 studio | | |
@@ -23,6 +23,7 @@ Last updated: 2026-11-29 (station cast and song coverage)
   duplicates. Of those tracks, 16 have complete tags and 910 await identity.
   There are 176 tracks with video IDs. The identity routine can work through
   the queue as the owner adds tags.
-- Owner: news interests, station and host names (`docs/PLAN.md` §9).
+- Full library (871 tracks): every song has approved segments on both stations; all generic scripts approved. Next: render with the chosen TTS engine and package for Sentio.
+- Station names: Sobredosis FM (`es`), Overdrive FM (`en`).
 - Measurements pending for Qwen 0.6B Base with original synthetic references vs ElevenLabs (ES/EN, blind A/B), quantized CPU RTF and RSS on the 2 vCPU Actions runner, and real Opus sizes.
 - Not verified: Claude Pro daily scheduled-run quota; unattended Codex cloud schedules on Plus.
