@@ -40,3 +40,11 @@ Hard caps: `budget.max_per_day` and `budget.max_per_week` (count
 7. Optional: one `bit` linking a light story to music, from a host.
 
 File: `content/news/<station>/<yyyy>/<mm>/<yyyymmdd>.json`.
+
+## Reference examples
+
+Two expired briefs from November 2026 show the expected length, structure
+and host voice: `content/news/es/2026/11/`. Match their shape (one hook,
+what happened, the key detail, where to find it, a short host aside), not
+their topics. A host aside is a reaction from the host; it never puts words
+or feelings in a real person's mouth.
