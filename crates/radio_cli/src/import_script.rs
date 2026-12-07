@@ -1,7 +1,5 @@
 use std::collections::BTreeSet;
-use std::fs::{self, File};
-use std::hash::{DefaultHasher, Hash, Hasher};
-use std::io;
+use std::fs;
 use std::path::{Path, PathBuf};
 
 use radio_core::model::{Segment, SongFile, SongTrack, Station, Turn};
@@ -9,11 +7,11 @@ use radio_core::track_key::track_key;
 use radio_core::validate::{Content, Diagnostic, Severity, Source, validate};
 use radio_core::writer::{ScriptTrack, TextScript, parse_text_scripts};
 use serde_json::{Value, json};
-use tempfile::NamedTempFile;
 
 use crate::app::{
     Result, has_errors, new_segment_id, report_diagnostics, stage_json, timestamp, write_json,
 };
+use crate::content_edit::{self, Batch};
 use crate::{input, writer};
 
 #[derive(clap::Args)]
@@ -55,7 +53,7 @@ pub(crate) struct Options {
 
 pub(crate) fn run(options: Options, json_output: bool) -> Result<u8> {
     let root = options.content.canonicalize()?;
-    let _lock = lock_import(&root)?;
+    let _lock = content_edit::lock(&root)?;
     let (mut content, mut diagnostics) = input::read_content(&root)?;
     if has_errors(&diagnostics) {
         return report_diagnostics(&mut diagnostics, json_output, None);
@@ -310,46 +308,12 @@ fn report_import(
 }
 
 fn save_batch(songs: &[&Source<SongFile>]) -> Result<()> {
-    let mut staged = Vec::new();
+    let mut batch = Batch::new();
     for song in songs {
         let path = Path::new(&song.file);
-        let updated = stage_json(path, &song.data)?;
-        let mut original = NamedTempFile::new_in(path.parent().ok_or("song file needs a parent")?)?;
-        io::copy(&mut File::open(path)?, original.as_file_mut())?;
-        original.as_file().sync_all()?;
-        staged.push((path, updated, original));
+        batch.stage(path, stage_json(path, &song.data)?)?;
     }
-    let mut replaced: Vec<(&Path, NamedTempFile)> = Vec::new();
-    for (path, updated, original) in staged {
-        if let Err(error) = updated.persist(path) {
-            let mut message = format!("{}: {}", path.display(), error.error);
-            for (path, original) in replaced.into_iter().rev() {
-                if let Err(error) = original.persist(path) {
-                    let backup = error
-                        .file
-                        .keep()
-                        .map(|(_, path)| path)
-                        .map_err(|error| error.error);
-                    message.push_str(&format!(
-                        "; could not restore {}: {}",
-                        path.display(),
-                        error.error
-                    ));
-                    match backup {
-                        Ok(backup) => {
-                            message.push_str(&format!(" (original at {})", backup.display()))
-                        }
-                        Err(error) => {
-                            message.push_str(&format!(" (could not keep backup: {error})"))
-                        }
-                    }
-                }
-            }
-            return Err(message.into());
-        }
-        replaced.push((path, original));
-    }
-    Ok(())
+    batch.persist()
 }
 
 enum Destination {
@@ -367,21 +331,6 @@ fn check_new_file(path: &Path) -> Result<()> {
         return Err(format!("{} already exists", path.display()).into());
     }
     Ok(())
-}
-
-// Keep the OS lock through validation and the atomic write so simultaneous
-// imports cannot overwrite one another. Closing the file releases the lock.
-fn lock_import(root: &Path) -> Result<File> {
-    let mut hash = DefaultHasher::new();
-    root.hash(&mut hash);
-    let lock = File::options()
-        .write(true)
-        .create(true)
-        .truncate(false)
-        .open(std::env::temp_dir().join(format!("radio-import-{:016x}.lock", hash.finish())))?;
-    lock.try_lock()
-        .map_err(|error| format!("{}: import lock: {error}", root.display()))?;
-    Ok(lock)
 }
 
 fn parse_scripts(

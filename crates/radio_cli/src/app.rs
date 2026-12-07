@@ -10,7 +10,7 @@ use radio_core::validate::{Diagnostic, Severity, validate};
 use serde::Serialize;
 use time::{OffsetDateTime, format_description::well_known::Rfc3339};
 
-use crate::{baseline, import_script, input, package, render, retouch, scan, writer};
+use crate::{approve, baseline, import_script, input, package, render, retouch, scan, writer};
 
 pub type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -35,6 +35,8 @@ enum Command {
         #[arg(default_value = "content")]
         path: PathBuf,
     },
+    /// Approve reviewed drafts in bulk.
+    Approve(approve::Options),
     /// Write the library union's coverage report.
     Ingest {
         #[arg(long, default_value = "library")]
@@ -96,6 +98,7 @@ pub fn run() -> ExitCode {
     let result = match args.command {
         Command::Baseline { command } => baseline::run(command, args.json),
         Command::Validate { path } => validate_command(&path, args.json),
+        Command::Approve(options) => approve::run(options, args.json),
         Command::Ingest { library, content } => ingest(&library, &content, None, args.json),
         Command::IdentifyQueue {
             library,
@@ -253,6 +256,17 @@ pub fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
 }
 
 pub(crate) fn stage_json(path: &Path, data: &impl Serialize) -> Result<tempfile::NamedTempFile> {
+    stage_write(path, |writer| {
+        serde_json::to_writer_pretty(&mut *writer, data)?;
+        writeln!(writer)?;
+        Ok(())
+    })
+}
+
+pub(crate) fn stage_write(
+    path: &Path,
+    write: impl FnOnce(&mut BufWriter<&mut File>) -> Result<()>,
+) -> Result<tempfile::NamedTempFile> {
     let parent = path
         .parent()
         .filter(|path| !path.as_os_str().is_empty())
@@ -261,8 +275,7 @@ pub(crate) fn stage_json(path: &Path, data: &impl Serialize) -> Result<tempfile:
     let mut temp = tempfile::NamedTempFile::new_in(parent)
         .map_err(|error| format!("{}: {error}", parent.display()))?;
     let mut writer = BufWriter::new(temp.as_file_mut());
-    serde_json::to_writer_pretty(&mut writer, data)?;
-    writeln!(writer)?;
+    write(&mut writer)?;
     writer.flush()?;
     drop(writer);
     File::sync_all(temp.as_file())?;
