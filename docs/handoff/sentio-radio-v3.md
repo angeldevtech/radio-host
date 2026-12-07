@@ -22,7 +22,9 @@ lives and what the pacing research says. Playback decisions stay in Sentio.
 
   `content/station/<id>/station.json` has `name` and `slogans`;
   `content/personas/<id>.json` has `alias`. Scripts may contain the literal
-  `{station}` placeholder, which the renderer replaces with the station name.
+  `{station}` placeholder (241 scripts). The renderer must replace it with the
+  station name before TTS; that substitution is not implemented yet and is
+  part of the render phase here. Sentio never sees the placeholder in audio.
 - **No audio yet for the new text.** Rendering is the next phase in this repo
   (the TTS engine choice waits on the owner's blind-test scores). Existing
   bundles are older and partial: `out/bundle-p001` (Playlist 001, 608 clips)
