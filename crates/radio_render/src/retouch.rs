@@ -166,7 +166,7 @@ fn process(
     } else {
         (old, "retouched")
     };
-    let (encoded, _) = post_process(&samples, options.silence, &options.ffmpeg, scratch)?;
+    let (encoded, _) = post_process(&samples, options.silence, &options.ffmpeg, scratch, None)?;
     // The index keeps the old render key: only `radio render`, which has the
     // script and the voice, can compute the new one.
     let new = cache.publish_clip(

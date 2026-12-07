@@ -126,9 +126,13 @@ deliberate pacing. QC also checks for audible speech, both silence edges
 (60 ms by default, plus 20 ms for the RMS windows and Opus), internal
 pauses (up to 1,200 ms for one speaker, and up to 320 ms plus a 300 ms
 margin for dialogue), −17.5 to −14.5 LUFS and at most −1 dBTP. Render runs
-these checks before indexing any new clip. The batch reuses a passing
-acoustic check only when the script, digest, QC version and settings
-match the previous report.
+these checks before indexing any new clip. If encoding exposes a long pause
+or excessive edge silence, render uses the decoded timing to trim the PCM
+again and checks the new Opus. Render splits over-budget single-voice scripts
+into shorter requests with the same voice and joins them with a short pause.
+A frame-limit or runaway error can trigger smaller requests in the same take.
+The batch reuses a passing acoustic check only when the script, digest, QC
+version and settings match the previous report.
 
 Optional ASR uses the multilingual Whisper `small` model on CPU with an
 INT8 compute type. Set up `out/asr` once if that environment does not exist.
@@ -164,8 +168,14 @@ and the Ogg files stay available for review.
 The next render retries those clips with new seeds. When inline QC or
 synthesis exhausts its three takes, `out/render-failures.json` records the
 segment ID, station, kind, reason, attempts and script excerpt. Inspect
-the failures, then rerun the batch with `-RetryFailed` to attempt them
-again. Audio rejected by inline QC is available under `out/cache/rejected/`.
+the failures. Run one batch from `develop` after integrating the long-script
+and silence fixes to retry the existing ledger.
+
+```powershell
+pwsh -NoProfile -File .\scripts\radio\render-batch.ps1 -RetryFailed
+```
+
+Audio rejected by inline QC is available under `out/cache/rejected/`.
 
 Each completed batch appends a row to `out/render-batches/ledger.jsonl`.
 Use `render-status.ps1` for the latest done and remaining counts and a

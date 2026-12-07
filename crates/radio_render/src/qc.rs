@@ -83,6 +83,28 @@ struct AsrJob {
     lang: String,
 }
 
+fn silence_limits(dialogue: bool, settings: SilenceOptions) -> (usize, usize) {
+    let edge = settings.edge_ms + EDGE_MARGIN_MS;
+    let pause = if dialogue {
+        TURN_GAP_MS + DIALOGUE_MARGIN_MS
+    } else {
+        1_200
+    };
+    (edge, pause)
+}
+
+pub(crate) fn can_trim_failure(
+    stats: SilenceStats,
+    turns: &[Turn<'_>],
+    settings: SilenceOptions,
+) -> bool {
+    let (edge, pause) = silence_limits(turns.len() > 1, settings);
+    stats.leading_ms != stats.duration_ms
+        && (stats.leading_ms.max(stats.trailing_ms) > edge
+            || stats.max_internal_ms > pause
+            || stats.duration_ms as f64 / 1_000.0 > expected_clip_seconds(turns) * QC_MAX_FACTOR)
+}
+
 fn checks(
     stats: SilenceStats,
     levels: (f64, f64),
@@ -102,18 +124,13 @@ fn checks(
     if stats.leading_ms == stats.duration_ms {
         reasons.push("no audible speech".into());
     }
-    let edge = settings.edge_ms + EDGE_MARGIN_MS;
+    let (edge, pause) = silence_limits(dialogue, settings);
     if stats.leading_ms.max(stats.trailing_ms) > edge {
         reasons.push(format!(
             "silence at edges {}/{} ms exceeds {edge} ms",
             stats.leading_ms, stats.trailing_ms
         ));
     }
-    let pause = if dialogue {
-        TURN_GAP_MS + DIALOGUE_MARGIN_MS
-    } else {
-        1_200
-    };
     if stats.max_internal_ms > pause {
         reasons.push(format!(
             "internal pause {} ms exceeds {pause} ms",
@@ -131,14 +148,11 @@ fn checks(
 }
 
 pub(crate) fn check_encoded(
-    ffmpeg: &Path,
-    path: &Path,
     clip: &audio::Encoded,
+    stats: SilenceStats,
     turns: &[Turn<'_>],
     settings: SilenceOptions,
-) -> Result<SilenceStats> {
-    let samples = audio::decode(ffmpeg, path)?;
-    let stats = silence::stats(&samples, settings);
+) -> Result<()> {
     let reasons = checks(
         stats,
         (clip.loudness_lufs, clip.true_peak_dbtp),
@@ -149,7 +163,7 @@ pub(crate) fn check_encoded(
     if !reasons.is_empty() {
         return Err(format!("QC: {}", reasons.join(", ")).into());
     }
-    Ok(stats)
+    Ok(())
 }
 
 pub fn quality_check(options: &QcOptions, content: &Content) -> Result<QcReport> {

@@ -1,5 +1,6 @@
 mod audio;
 mod cache;
+mod chunks;
 mod failure;
 mod moss;
 mod qc;
@@ -36,12 +37,26 @@ const MODEL_ENGINE: &str = "moss-tts-8b-v1.5-q8_0-openmoss-v0.3.0";
 /// Version of the post-processing. Bump it when the audio it produces changes.
 pub const PIPELINE_VERSION: u32 = 3;
 const MODEL_REVISION: &str = "56eb386ffa40eff94265c1e00f4eabc80f9ca9bd";
+const SCRIPT_CHARS_PER_SECOND: f64 = 15.0;
 const PAUSE_MS: usize = 300;
+const CHUNK_EDGE_MS: usize = 30;
+const CHUNK_GAP_MS: usize = 250;
 const TURN_GAP_MS: usize = 320;
 const MIN_DURATION_FACTOR: f64 = 0.35;
 const MAX_DURATION_FACTOR: f64 = 2.5;
 // Some MOSS pauses have an audible noise floor that trim v2 normally preserves.
 const RUNAWAY_SILENCE_DB: i32 = -30;
+
+#[derive(Debug)]
+struct ScriptTooLong(String);
+
+impl std::fmt::Display for ScriptTooLong {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str(&self.0)
+    }
+}
+
+impl Error for ScriptTooLong {}
 
 pub struct Options {
     pub content: PathBuf,
@@ -114,13 +129,35 @@ fn post_process(
     silence: SilenceOptions,
     ffmpeg: &Path,
     scratch: &Path,
+    qc_turns: Option<&[Turn<'_>]>,
 ) -> Result<(audio::Encoded, SilenceChange)> {
     let trimmed = silence::trim(samples, silence);
-    let change = SilenceChange {
-        before: silence::stats(samples, silence),
-        after: silence::stats(&trimmed, silence),
+    let mut clip = audio::encode(&trimmed, ffmpeg, scratch)?;
+    let after = if let Some(turns) = qc_turns {
+        let path = scratch.join("clip.ogg");
+        let decoded = audio::decode(ffmpeg, &path)?;
+        let measured = silence::stats(&decoded, silence);
+        // Encoding and normalization can change quiet windows enough to join
+        // separate gaps or move an edge. Use the decoded timing for one more
+        // cut on the PCM and measure the new encoded clip before accepting it.
+        if qc::can_trim_failure(measured, turns, silence)
+            && let Some(repaired) = silence::trim_measured(&trimmed, &decoded, silence)
+        {
+            clip = audio::encode(&repaired, ffmpeg, scratch)?;
+            silence::stats(&audio::decode(ffmpeg, &path)?, silence)
+        } else {
+            measured
+        }
+    } else {
+        silence::stats(&trimmed, silence)
     };
-    Ok((audio::encode(&trimmed, ffmpeg, scratch)?, change))
+    Ok((
+        clip,
+        SilenceChange {
+            before: silence::stats(samples, silence),
+            after,
+        },
+    ))
 }
 
 pub fn run(options: &Options, content: &Content) -> Result<Report> {
@@ -207,6 +244,8 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
         if let Ok(turns) = turns {
             report.personas = turns.iter().map(|turn| turn.persona.to_owned()).collect();
             let dialogue = segment.turns.is_some();
+            // Chunking is a synthesis strategy for the same script and voice.
+            // Prefer a passing cached take regardless of how it was generated.
             let keys = cache::Keys {
                 render: render_key(&turns, &voices, dialogue, &engine)?,
                 source: render_key(&turns, &voices, dialogue, &source_engine)?,
@@ -252,35 +291,29 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                     ),
                 ];
                 let assess = |samples: &[f32]| {
-                    let (mut clip, change) =
-                        post_process(samples, options.silence, &options.ffmpeg, work.path())?;
+                    let (mut clip, change) = post_process(
+                        samples,
+                        options.silence,
+                        &options.ffmpeg,
+                        work.path(),
+                        Some(&turns),
+                    )?;
                     if quarantines.contains(&sha256(&clip.bytes)) {
                         return Err("QC: audio digest was previously quarantined".into());
                     }
-                    let stats = qc::check_encoded(
-                        &options.ffmpeg,
-                        &work.path().join("clip.ogg"),
-                        &clip,
-                        &turns,
-                        options.silence,
-                    )
-                    .map_err(|error| {
-                        let evidence = cache.save_rejected(&clip);
-                        match evidence {
-                            Ok(path) => format!("{error} ({})", path.display()),
-                            Err(save_error) => {
-                                format!("{error} (could not save rejected audio: {save_error})")
+                    qc::check_encoded(&clip, change.after, &turns, options.silence).map_err(
+                        |error| {
+                            let evidence = cache.save_rejected(&clip);
+                            match evidence {
+                                Ok(path) => format!("{error} ({})", path.display()),
+                                Err(save_error) => {
+                                    format!("{error} (could not save rejected audio: {save_error})")
+                                }
                             }
-                        }
-                    })?;
-                    clip.duration_ms = stats.duration_ms as u64;
-                    Ok::<_, Box<dyn Error>>((
-                        clip,
-                        SilenceChange {
-                            after: stats,
-                            ..change
                         },
-                    ))
+                    )?;
+                    clip.duration_ms = change.after.duration_ms as u64;
+                    Ok::<_, Box<dyn Error>>((clip, change))
                 };
                 let mut accepted = None;
                 for (source, path) in candidates {
@@ -316,6 +349,7 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                             &mut moss,
                             &turns,
                             &voices,
+                            !dialogue,
                             attempt,
                             previous_attempts as u64,
                             options,
@@ -439,6 +473,7 @@ fn synthesize(
     moss: &mut moss::Moss<'_>,
     turns: &[Turn<'_>],
     voices: &BTreeMap<&str, Voice>,
+    single_voice: bool,
     attempt: moss::Take,
     previous_attempts: u64,
     options: &Options,
@@ -454,21 +489,75 @@ fn synthesize(
                 append_gap(&mut samples, PAUSE_MS);
             }
             if !line.is_empty() {
-                let remaining = deadline
-                    .checked_duration_since(Instant::now())
-                    .ok_or("clip synthesis timed out")?;
-                let speech = moss.generate(
-                    line,
-                    &voices[turn.persona],
-                    attempt,
-                    previous_attempts,
-                    remaining,
-                )?;
-                samples.extend(check_take(speech, line, options.silence)?);
+                let mut generate = |part: &str| {
+                    let remaining = deadline
+                        .checked_duration_since(Instant::now())
+                        .ok_or("clip synthesis timed out")?;
+                    let speech = moss.generate(
+                        part,
+                        &voices[turn.persona],
+                        attempt,
+                        previous_attempts,
+                        remaining,
+                    )?;
+                    check_take(speech, part, options.silence)
+                };
+                let speech = if single_voice {
+                    synthesize_chunks(line, options.silence, generate)?
+                } else {
+                    generate(line)?
+                };
+                samples.extend(speech);
             }
         }
     }
     Ok(samples)
+}
+
+// A smaller request can recover a frame-limited part within the same take and
+// deadline. The outer retake loop still handles a failed chunk or clip QC.
+fn synthesize_chunks(
+    line: &str,
+    settings: SilenceOptions,
+    mut generate: impl FnMut(&str) -> Result<Vec<f32>>,
+) -> Result<Vec<f32>> {
+    let budget = moss::chunk_char_budget();
+    let plan = if moss::exceeds_frame_budget(line) {
+        chunks::split(line, budget)
+    } else {
+        vec![line]
+    };
+    let mut samples = Vec::new();
+    for part in &plan {
+        match generate(part) {
+            Ok(speech) if plan.len() == 1 => return Ok(speech),
+            Ok(speech) => append_chunk(&mut samples, &speech, settings),
+            Err(error) if error.is::<ScriptTooLong>() => {
+                let smaller = chunks::split(part, budget.min(part.chars().count().div_ceil(2)));
+                if smaller.len() == 1 {
+                    return Err(error);
+                }
+                for piece in smaller {
+                    append_chunk(&mut samples, &generate(piece)?, settings);
+                }
+            }
+            Err(error) => return Err(error),
+        }
+    }
+    Ok(samples)
+}
+
+fn append_chunk(samples: &mut Vec<f32>, speech: &[f32], settings: SilenceOptions) {
+    if !samples.is_empty() {
+        append_gap(samples, CHUNK_GAP_MS);
+    }
+    samples.extend(silence::trim_edges(
+        speech,
+        SilenceOptions {
+            edge_ms: settings.edge_ms.min(CHUNK_EDGE_MS),
+            ..settings
+        },
+    ));
 }
 
 fn append_gap(samples: &mut Vec<f32>, ms: usize) {
@@ -488,7 +577,7 @@ fn expected_clip_seconds(turns: &[Turn<'_>]) -> f64 {
 }
 
 fn expected_seconds(text: &str) -> f64 {
-    (text.chars().count() as f64 / 15.0).max(1.0)
+    (text.chars().count() as f64 / SCRIPT_CHARS_PER_SECOND).max(1.0)
 }
 
 fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result<Vec<f32>> {
@@ -515,9 +604,9 @@ fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result
                 return Ok(rescued);
             }
         }
-        return Err(format!(
+        return Err(ScriptTooLong(format!(
             "runaway duration {seconds:.2}s after silence trim ({raw:.2}s raw, expected ~{expected:.2}s)"
-        )
+        ))
         .into());
     }
     if seconds < minimum {
@@ -533,6 +622,70 @@ fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result
 mod tests {
     use super::*;
     use crate::silence::tests::{silence as quiet, tone};
+
+    #[test]
+    fn preserves_the_existing_key_for_a_short_cached_script() {
+        let script = "Yeah. Got the next pick right here. Tap in.".to_owned();
+        let turns = [Turn {
+            persona: "en_h2",
+            text: script.clone(),
+            parts: vec![script],
+        }];
+        let voices = BTreeMap::from([(
+            "en_h2",
+            Voice {
+                wav_b64: String::new(),
+                wav_hash: "500a34df7f86b3440f5944123dad680fdb4605aac2f3ab92ada51ddb9e9fcd2f".into(),
+                text: "Yeah. I'm in the booth getting the next record ready. Put the windows down a little. Let that bass come through. We got time. Keep it right there. Let it ride.".into(),
+                continuation: true,
+            },
+        )]);
+        let engine = engine_id(SilenceOptions::default());
+        assert_eq!(
+            render_key(&turns, &voices, false, &engine).unwrap(),
+            "d966b27a31304f6ecd55b1211bd8e26ca51cc278f65a945414d403f0ce91c7ad"
+        );
+    }
+
+    #[test]
+    fn splits_a_script_over_the_frame_budget_before_synthesis() {
+        let line = "Ranked. Three, wedding dress. Not hers. Two, a pole. ".repeat(5);
+        let mut calls = Vec::new();
+        synthesize_chunks(&line, SilenceOptions::default(), |piece| {
+            calls.push(piece.to_owned());
+            Ok(tone(400, 0.4))
+        })
+        .unwrap();
+        assert!(calls.len() > 1);
+        assert!(
+            calls
+                .iter()
+                .all(|piece| piece.chars().count() <= moss::chunk_char_budget())
+        );
+        assert_eq!(calls.join(" "), line.trim());
+    }
+
+    #[test]
+    fn retries_a_length_failure_in_smaller_requests_and_leaves_a_short_join() {
+        let line = "First fragment. Next fragment.";
+        let mut calls = Vec::new();
+        let settings = SilenceOptions::default();
+        let joined = synthesize_chunks(line, settings, |piece| {
+            calls.push(piece.to_owned());
+            if piece == line {
+                return Err(ScriptTooLong("MOSS reached the frame limit".into()).into());
+            }
+            Ok([quiet(180), tone(400, 0.4), quiet(650)].concat())
+        })
+        .unwrap();
+
+        assert_eq!(calls, [line, "First fragment.", "Next fragment."]);
+        let measured = silence::stats(&joined, settings);
+        assert_eq!(measured.leading_ms, 30);
+        assert_eq!(measured.trailing_ms, 30);
+        assert_eq!(measured.max_internal_ms, 310);
+        assert_eq!(measured.duration_ms, 1_170);
+    }
 
     #[test]
     fn measures_duration_after_silence_cuts() {
