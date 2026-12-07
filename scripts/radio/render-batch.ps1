@@ -1,7 +1,7 @@
 #Requires -Version 7.0
 [CmdletBinding()]
 param(
-    [ValidateRange(1, 1440)][int]$BudgetMinutes = 55,
+    [ValidateRange(1, 1440)][int]$BudgetMinutes = 48,
     [string]$RepoRoot = (Split-Path (Split-Path $PSScriptRoot)),
     [string]$OutRoot,
     [ValidateRange(0, 3600)][int]$AsrSeconds = 180,
