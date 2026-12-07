@@ -113,13 +113,13 @@ try {
         )
         if ($RetryFailed) { $renderArguments += '--retry-failed' }
         # The owner may be using the PC: never squeeze MOSS into a busy GPU.
-        # GPU-only needs 14,500 MiB free; --aux-cpu (about 3x slower) needs 10,000 MiB.
+        # GPU-only gets 15,000 MiB free (500 MiB margin over the renderer check); --aux-cpu (about 3x slower) needs 10,000 MiB.
         $freeMib = [int](& nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits | Select-Object -First 1)
         if ($freeMib -lt 10000) {
             Write-BatchLog "Skipped: only $freeMib MiB GPU memory free (need 10000 even with --aux-cpu)."
             exit 0
         }
-        if ($freeMib -lt 14500) {
+        if ($freeMib -lt 15000) {
             Write-BatchLog "Only $freeMib MiB GPU memory free; rendering with --aux-cpu."
             $renderArguments += '--aux-cpu'
         }
