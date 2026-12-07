@@ -1,3 +1,4 @@
+pub mod approval;
 pub mod baseline;
 pub mod catalog;
 pub mod coverage;

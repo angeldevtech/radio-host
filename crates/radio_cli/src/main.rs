@@ -1,5 +1,7 @@
 mod app;
+mod approve;
 mod baseline;
+mod content_edit;
 mod import_script;
 mod input;
 mod package;

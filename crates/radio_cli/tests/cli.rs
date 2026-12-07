@@ -144,6 +144,116 @@ fn report(output: Output, expected: i32) -> Value {
 }
 
 #[test]
+fn approves_filtered_drafts_and_preserves_other_content_bytes() {
+    const APPROVED: &str = r#""status": "approved""#;
+    const DRAFT: &str = r#""status": "draft""#;
+    const LOW_ID: &str = "seg_00000000000000000000000106";
+    const INTRO_ID: &str = "seg_00000000000000000000000001";
+    const NEWS_ID: &str = "seg_00000000000000000000000108";
+
+    let scratch = tempdir().unwrap();
+    let content = scratch.path().join("content");
+    let valid = fixture("valid");
+    for entry in walkdir::WalkDir::new(&valid) {
+        let entry = entry.unwrap();
+        let destination = content.join(entry.path().strip_prefix(&valid).unwrap());
+        if entry.file_type().is_dir() {
+            fs::create_dir_all(destination).unwrap();
+        } else {
+            fs::copy(entry.path(), destination).unwrap();
+        }
+    }
+    let song = content
+        .join("songs/c1/c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json");
+    let generic = content.join("generic/es/bit.json");
+    let news = content.join("news/es/2026/11/20261129.json");
+    let song_original = fs::read_to_string(&song).unwrap();
+    // Exercise untouched CRLF, whitespace, and preexisting approved segments.
+    let song_original = format!(
+        " \r\n{}",
+        song_original.replace("\r\n", "\n").replace('\n', "\r\n")
+    );
+    let song_draft = song_original.replacen(APPROVED, DRAFT, 1);
+    let low_draft = fs::read_to_string(&generic)
+        .unwrap()
+        .replace(APPROVED, DRAFT)
+        .replace(r#""confidence": "high""#, r#""confidence": "low""#);
+    let news_original = fs::read_to_string(&news).unwrap();
+    let news_draft = news_original.replace(APPROVED, DRAFT);
+    for (file, bytes) in [
+        (&song, &song_draft),
+        (&generic, &low_draft),
+        (&news, &news_draft),
+    ] {
+        fs::write(file, bytes).unwrap();
+    }
+    let approve = |args: &[&str], code| {
+        report(
+            radio()
+                .args(["approve", "--json", "--content"])
+                .arg(&content)
+                .args(args)
+                .output()
+                .unwrap(),
+            code,
+        )
+    };
+    let exclude = scratch.path().join("exclude.txt");
+    fs::write(&exclude, "").unwrap();
+    approve(&[], 2);
+    approve(&["--exclude-ids-file", exclude.to_str().unwrap()], 2);
+    let preview = approve(&["--all", "--dry-run"], 0);
+    assert_eq!(preview["approved"], 2);
+    assert_eq!(
+        preview["by_scope"],
+        serde_json::json!({"songs": 1, "news": 1})
+    );
+    assert_eq!(preview["by_station"], serde_json::json!({"en": 1, "es": 1}));
+    assert_eq!(
+        preview["by_kind"],
+        serde_json::json!({"intro": 1, "news": 1})
+    );
+    assert_eq!(preview["skipped_ids"], serde_json::json!([LOW_ID]));
+    assert_eq!(fs::read_to_string(&song).unwrap(), song_draft);
+    assert_eq!(fs::read_to_string(&news).unwrap(), news_draft);
+
+    let include = scratch.path().join("include.txt");
+    fs::write(&include, format!(" {INTRO_ID} \r\n{NEWS_ID}\r\n")).unwrap();
+    fs::write(&exclude, format!("{NEWS_ID}\n")).unwrap();
+    let applied = approve(
+        &[
+            "--ids-file",
+            include.to_str().unwrap(),
+            "--exclude-ids-file",
+            exclude.to_str().unwrap(),
+        ],
+        0,
+    );
+    assert_eq!(applied["approved"], 1);
+    assert_eq!(fs::read_to_string(&song).unwrap(), song_original);
+    assert_eq!(fs::read_to_string(&news).unwrap(), news_draft);
+    let generic_only = approve(&["--scope", "generic"], 0);
+    assert_eq!(generic_only["approved"], 0);
+    assert_eq!(generic_only["skipped_ids"], serde_json::json!([LOW_ID]));
+    assert_eq!(fs::read_to_string(&news).unwrap(), news_draft);
+    assert_eq!(
+        approve(&["--kind", "news", "--created-by", "fix"], 0)["approved"],
+        1
+    );
+    assert_eq!(fs::read_to_string(&news).unwrap(), news_original);
+    assert_eq!(fs::read_to_string(&generic).unwrap(), low_draft);
+    assert_eq!(approve(&["--all"], 0)["approved"], 0);
+    report(
+        radio()
+            .args(["validate", "--json"])
+            .arg(&content)
+            .output()
+            .unwrap(),
+        0,
+    );
+}
+
+#[test]
 fn imports_and_packages_dialogue_and_flags_fact_changes() {
     let scratch = tempdir().unwrap();
     let content = scratch.path().join("content");
