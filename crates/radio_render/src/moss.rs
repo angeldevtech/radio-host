@@ -9,7 +9,9 @@ use std::time::{Duration, Instant, SystemTime};
 use serde_json::json;
 
 use crate::selection::Voice;
-use crate::{MAX_DURATION_FACTOR, Result, audio, expected_seconds};
+use crate::{
+    MAX_DURATION_FACTOR, Result, SCRIPT_CHARS_PER_SECOND, ScriptTooLong, audio, expected_seconds,
+};
 
 const STALE_AFTER: Duration = Duration::from_secs(60 * 60);
 const STARTUP_TIMEOUT: Duration = Duration::from_secs(600);
@@ -17,6 +19,9 @@ const FRAME_BUDGET: u32 = 512;
 const SAMPLES_PER_FRAME: usize = 1_920;
 // The pinned MOSS-TTS Delay decoder spends 32 steps on its codebook delay.
 const DELAY_STEPS: u32 = 32;
+const MAX_AUDIO_FRAMES: u32 = FRAME_BUDGET - DELAY_STEPS;
+const FRAMES_PER_SECOND: f64 = audio::SOURCE_RATE as f64 / SAMPLES_PER_FRAME as f64;
+const EXTRA_SILENCE_SECONDS: f64 = 6.0;
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 pub(crate) enum Take {
@@ -52,11 +57,24 @@ impl Take {
     }
 }
 
+fn estimated_audio_frames(line: &str) -> u32 {
+    // Leave room for removable dead air beyond the duration guard.
+    let seconds = MAX_DURATION_FACTOR * expected_seconds(line) + EXTRA_SILENCE_SECONDS;
+    (seconds * FRAMES_PER_SECOND).ceil() as u32
+}
+
 fn audio_frame_limit(line: &str) -> u32 {
-    // Leave room for 6 seconds of removable dead air beyond the duration guard.
-    let seconds = MAX_DURATION_FACTOR * expected_seconds(line) + 6.0;
-    let frames = (seconds * audio::SOURCE_RATE as f64 / SAMPLES_PER_FRAME as f64).ceil() as u32;
-    frames.min(FRAME_BUDGET - DELAY_STEPS)
+    estimated_audio_frames(line).min(MAX_AUDIO_FRAMES)
+}
+
+pub(crate) fn exceeds_frame_budget(line: &str) -> bool {
+    estimated_audio_frames(line) > MAX_AUDIO_FRAMES
+}
+
+pub(crate) fn chunk_char_budget() -> usize {
+    // Target two thirds of the maximum so a slow delivery still has room.
+    let seconds = f64::from(MAX_AUDIO_FRAMES * 2 / 3) / FRAMES_PER_SECOND - EXTRA_SILENCE_SECONDS;
+    (seconds * SCRIPT_CHARS_PER_SECOND / MAX_DURATION_FACTOR) as usize
 }
 
 pub struct MossOptions {
@@ -287,9 +305,9 @@ impl<'a> Moss<'a> {
             frames
         };
         if generated >= limit {
-            return Err(format!(
+            return Err(ScriptTooLong(format!(
                 "MOSS reached the frame limit ({generated} generated frames, cap {limit})"
-            )
+            ))
             .into());
         }
         Ok(samples)

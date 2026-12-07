@@ -147,6 +147,32 @@ pub(crate) fn trim(samples: &[f32], options: SilenceOptions) -> Vec<f32> {
     let Some(found) = activity(samples, options) else {
         return samples.to_vec();
     };
+    cut(samples, found, options)
+}
+
+pub(crate) fn trim_edges(samples: &[f32], options: SilenceOptions) -> Vec<f32> {
+    let Some(mut found) = activity(samples, options) else {
+        return samples.to_vec();
+    };
+    found.gaps.clear();
+    cut(samples, found, options)
+}
+
+/// Detect gaps in the decoded Opus and cut the corresponding lossless PCM.
+pub(crate) fn trim_measured(
+    samples: &[f32],
+    decoded: &[f32],
+    options: SilenceOptions,
+) -> Option<Vec<f32>> {
+    if samples.len() != decoded.len() {
+        return None;
+    }
+    let found = activity(decoded, options)?;
+    let trimmed = cut(samples, found, options);
+    (trimmed.len() < samples.len()).then_some(trimmed)
+}
+
+fn cut(samples: &[f32], found: Activity, options: SilenceOptions) -> Vec<f32> {
     let edge = frames(options.edge_ms);
     let fade = frames(FADE_MS);
     let start = found.start.saturating_sub(edge);
@@ -261,6 +287,19 @@ pub(crate) mod tests {
         assert_eq!(trimmed.len(), frames(560));
         let click = [silence(700), tone(10, 0.5), silence(700), tone(400, 0.5)].concat();
         assert_eq!(stats(&click, SilenceOptions::default()).leading_ms, 1_410);
+    }
+
+    #[test]
+    fn cuts_source_pcm_where_decoded_audio_exposes_a_pause() {
+        let speech = tone(400, 0.5);
+        let source = [speech.clone(), tone(1_400, 0.008), speech.clone()].concat();
+        let decoded = [speech.clone(), silence(1_400), speech.clone()].concat();
+        let settings = SilenceOptions::default();
+        assert_eq!(trim(&source, settings), source);
+        let repaired = trim_measured(&source, &decoded, settings).unwrap();
+        assert_eq!(repaired.len(), frames(400 + 350 + 400));
+        assert!(repaired.starts_with(&speech) && repaired.ends_with(&speech));
+        assert!(trim_measured(&source[..source.len() - 1], &decoded, settings).is_none());
     }
 
     #[test]
