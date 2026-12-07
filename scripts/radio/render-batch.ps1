@@ -112,6 +112,17 @@ try {
             '--gpu-lock', $gpuLock, '--external-gpu-lock', '--gpu-wait-secs', '30'
         )
         if ($RetryFailed) { $renderArguments += '--retry-failed' }
+        # The owner may be using the PC: never squeeze MOSS into a busy GPU.
+        # GPU-only needs 14,500 MiB free; --aux-cpu (about 3x slower) needs 10,000 MiB.
+        $freeMib = [int](& nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits | Select-Object -First 1)
+        if ($freeMib -lt 10000) {
+            Write-BatchLog "Skipped: only $freeMib MiB GPU memory free (need 10000 even with --aux-cpu)."
+            exit 0
+        }
+        if ($freeMib -lt 14500) {
+            Write-BatchLog "Only $freeMib MiB GPU memory free; rendering with --aux-cpu."
+            $renderArguments += '--aux-cpu'
+        }
         $render = Invoke-Radio (Join-Path $batches "$stamp.render.json") $renderArguments
     } finally {
         try {

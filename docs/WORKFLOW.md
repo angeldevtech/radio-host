@@ -114,7 +114,10 @@ to the six reference WAVs. The batch uses the pinned MOSS server and weights
 in `..\radio-worktrees\.bench-envs\moss`. On the RTX 5060 Ti,
 a six-voice pilot used 14,955 MiB peak board memory and measured 0.55
 synthesis RTF with GPU audio embeddings and codec. `--aux-cpu` used 9,618
-MiB and measured 1.79 RTF on the same scripts. The batch uses GPU audio.
+MiB and measured 1.79 RTF on the same scripts. The batch uses GPU audio
+when at least 14,500 MiB are free, falls back to `--aux-cpu` with 10,000 to
+14,499 MiB free (for example while the owner uses the PC), and logs a skip
+and exits 0 below that.
 A held GPU lock or another batch on the same output directory logs a skip
 and exits 0.
 
