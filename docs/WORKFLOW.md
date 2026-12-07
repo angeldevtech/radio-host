@@ -115,8 +115,8 @@ in `..\radio-worktrees\.bench-envs\moss`. On the RTX 5060 Ti,
 a six-voice pilot used 14,955 MiB peak board memory and measured 0.55
 synthesis RTF with GPU audio embeddings and codec. `--aux-cpu` used 9,618
 MiB and measured 1.79 RTF on the same scripts. The batch uses GPU audio
-when at least 15,000 MiB are free (a 500 MiB margin), falls back to `--aux-cpu` with 10,000 to
-14,999 MiB free (for example while the owner uses the PC), and logs a skip
+when at least 14,350 MiB are free (MOSS peaks at about 14,100 MiB), falls back to `--aux-cpu` with 10,000 to
+14,349 MiB free (for example when idle apps hold more GPU memory), and logs a skip
 and exits 0 below that.
 A held GPU lock or another batch on the same output directory logs a skip
 and exits 0.

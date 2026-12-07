@@ -167,7 +167,7 @@ fn wait_until(deadline: Instant, reason: &str) -> Result<()> {
 }
 
 fn wait_for_memory(aux_cpu: bool, deadline: Instant, lock: Option<&GpuLock>) -> Result<()> {
-    let minimum_mib = if aux_cpu { 10_000 } else { 14_500 };
+    let minimum_mib = if aux_cpu { 10_000 } else { 14_350 };
     loop {
         if let Some(lock) = lock {
             lock.refresh()?;

@@ -47,7 +47,7 @@ non-low song drafts and station-wide news, matching the demo package scope.
 Use `--segments` with a comma-separated list of IDs to limit what is rendered.
 
 The command waits up to `--gpu-wait-secs` for the shared GPU lock and memory
-headroom. It checks for 14,500 MiB free by default. When other compute jobs are
+headroom. It checks for 14,350 MiB free by default (MOSS peaks at about 14,100 MiB). When other compute jobs are
 idle and desktop VRAM use leaves less headroom, use `--aux-cpu` to run the codec
 and audio embeddings on CPU. This requires 10,000 MiB free and can be slower.
 The worker uses a Windows job object so an abrupt CLI exit releases its GPU
