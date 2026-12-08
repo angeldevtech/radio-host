@@ -158,6 +158,22 @@ pub(crate) fn trim_edges(samples: &[f32], options: SilenceOptions) -> Vec<f32> {
     cut(samples, found, options)
 }
 
+/// A short read must be near the start and separated from later sound by a
+/// clear gap. The caller verifies the returned block against the script.
+pub(crate) fn first_block(samples: &[f32], options: SilenceOptions) -> Option<Vec<f32>> {
+    let mut found = activity(samples, options)?;
+    if found.start > frames(700) {
+        return None;
+    }
+    found.end = found
+        .gaps
+        .iter()
+        .find(|gap| gap.len() >= frames(220))?
+        .start;
+    found.gaps.clear();
+    Some(cut(samples, found, options))
+}
+
 /// Detect gaps in the decoded Opus and cut the corresponding lossless PCM.
 pub(crate) fn trim_measured(
     samples: &[f32],

@@ -49,10 +49,21 @@ pub(crate) fn read_wav(reader: impl Read) -> Result<Vec<f32>> {
         }
     };
     if samples.iter().any(|s| !s.is_finite()) || samples.iter().all(|s| s.abs() < 0.006) {
-        return Err("WAV has invalid samples or no audible speech".into());
+        return Err(InaudibleWav.into());
     }
     Ok(samples)
 }
+
+#[derive(Debug)]
+pub(crate) struct InaudibleWav;
+
+impl std::fmt::Display for InaudibleWav {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str("WAV has invalid samples or no audible speech")
+    }
+}
+
+impl std::error::Error for InaudibleWav {}
 
 pub(crate) fn write_source(
     writer: impl std::io::Write + std::io::Seek,

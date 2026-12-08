@@ -172,11 +172,19 @@ impl<'a> Cache<'a> {
     }
 
     pub fn save_rejected(&self, clip: &Encoded) -> Result<PathBuf> {
+        self.save_rejected_audio(&clip.bytes, "ogg")
+    }
+
+    pub fn save_rejected_wav(&self, bytes: &[u8]) -> Result<PathBuf> {
+        self.save_rejected_audio(bytes, "wav")
+    }
+
+    fn save_rejected_audio(&self, bytes: &[u8], extension: &str) -> Result<PathBuf> {
         let dir = self.root.join("rejected");
         fs::create_dir_all(&dir)?;
-        let path = dir.join(format!("{}.ogg", sha256(&clip.bytes)));
+        let path = dir.join(format!("{}.{extension}", sha256(bytes)));
         let mut temp = tempfile::NamedTempFile::new_in(dir)?;
-        temp.write_all(&clip.bytes)?;
+        temp.write_all(bytes)?;
         publish(temp, &path)?;
         Ok(path)
     }

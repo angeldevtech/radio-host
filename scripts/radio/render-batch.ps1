@@ -123,7 +123,16 @@ try {
             Write-BatchLog "Only $freeMib MiB GPU memory free; rendering with --aux-cpu."
             $renderArguments += '--aux-cpu'
         }
-        $render = Invoke-Radio (Join-Path $batches "$stamp.render.json") $renderArguments
+        $previousModelCache = $env:HF_HUB_CACHE
+        try {
+            if (!$NoAsr -and (Test-Path -LiteralPath $asrPython -PathType Leaf)) {
+                $env:HF_HUB_CACHE = Join-Path $OutRoot 'asr-models'
+                $renderArguments += @('--asr-python', $asrPython)
+            }
+            $render = Invoke-Radio (Join-Path $batches "$stamp.render.json") $renderArguments
+        } finally {
+            $env:HF_HUB_CACHE = $previousModelCache
+        }
     } finally {
         try {
             if ($monitor -and !$monitor.HasExited) {

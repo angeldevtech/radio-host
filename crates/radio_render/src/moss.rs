@@ -9,9 +9,7 @@ use std::time::{Duration, Instant, SystemTime};
 use serde_json::json;
 
 use crate::selection::Voice;
-use crate::{
-    MAX_DURATION_FACTOR, Result, SCRIPT_CHARS_PER_SECOND, ScriptTooLong, audio, expected_seconds,
-};
+use crate::{MAX_DURATION_FACTOR, Result, SCRIPT_CHARS_PER_SECOND, audio, expected_seconds};
 
 const STALE_AFTER: Duration = Duration::from_secs(60 * 60);
 const STARTUP_TIMEOUT: Duration = Duration::from_secs(600);
@@ -30,6 +28,24 @@ pub(crate) enum Take {
     WavOnly,
 }
 
+#[derive(Debug)]
+pub(crate) struct FrameLimit {
+    generated: u32,
+    limit: u32,
+}
+
+impl std::fmt::Display for FrameLimit {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(
+            f,
+            "MOSS reached the frame limit ({} generated frames, cap {})",
+            self.generated, self.limit
+        )
+    }
+}
+
+impl std::error::Error for FrameLimit {}
+
 impl Take {
     pub const ALL: [Self; 3] = [Self::Standard, Self::Cooler, Self::WavOnly];
 
@@ -41,14 +57,24 @@ impl Take {
         }
     }
 
-    fn sampling(self, limit: u32, previous_attempts: u64) -> serde_json::Value {
+    pub fn alternate(self) -> Self {
+        match self {
+            Self::Standard => Self::WavOnly,
+            Self::Cooler | Self::WavOnly => Self::Standard,
+        }
+    }
+
+    fn sampling(self, limits: FrameLimits, previous_attempts: u64) -> serde_json::Value {
         let seed = match self {
             Self::Standard => 4101,
             Self::Cooler => 4103,
             Self::WavOnly => 4105,
         };
-        let mut sampling =
-            json!({ "seed": seed + 2 * previous_attempts, "max_audio_frames": limit });
+        let mut sampling = json!({
+            "seed": seed + 2 * previous_attempts,
+            "min_audio_frames": limits.minimum,
+            "max_audio_frames": limits.maximum,
+        });
         if self != Self::Standard {
             sampling["text_temperature"] = json!(0.65);
             sampling["audio_temperature"] = json!(1.3);
@@ -63,8 +89,31 @@ fn estimated_audio_frames(line: &str) -> u32 {
     (seconds * FRAMES_PER_SECOND).ceil() as u32
 }
 
-fn audio_frame_limit(line: &str) -> u32 {
+pub(crate) fn audio_frame_limit(line: &str) -> u32 {
     estimated_audio_frames(line).min(MAX_AUDIO_FRAMES)
+}
+
+#[derive(Clone, Copy)]
+pub(crate) struct FrameLimits {
+    pub minimum: u32,
+    pub maximum: u32,
+}
+
+pub(crate) fn with_larger_caps<T>(
+    initial: FrameLimits,
+    mut generate: impl FnMut(FrameLimits) -> Result<T>,
+) -> Result<T> {
+    let mut result = generate(initial);
+    let mut maximum = initial.maximum;
+    for cap in [(maximum * 3).div_ceil(2), maximum * 2] {
+        let cap = cap.min(MAX_AUDIO_FRAMES);
+        if cap == maximum || !result.as_ref().is_err_and(|error| error.is::<FrameLimit>()) {
+            break;
+        }
+        maximum = cap;
+        result = generate(FrameLimits { maximum, ..initial });
+    }
+    result
 }
 
 pub(crate) fn exceeds_frame_budget(line: &str) -> bool {
@@ -199,6 +248,7 @@ pub(crate) struct Moss<'a> {
     server: Option<Server>,
     lock: Option<GpuLock>,
     log: PathBuf,
+    last_wav: Vec<u8>,
 }
 
 impl<'a> Moss<'a> {
@@ -208,11 +258,16 @@ impl<'a> Moss<'a> {
             server: None,
             lock: None,
             log,
+            last_wav: Vec::new(),
         }
     }
 
     pub fn reset(&mut self) {
         self.server = None;
+    }
+
+    pub fn last_wav(&self) -> &[u8] {
+        &self.last_wav
     }
 
     pub fn ready(&mut self) -> Result<()> {
@@ -254,7 +309,9 @@ impl<'a> Moss<'a> {
         take: Take,
         previous_attempts: u64,
         timeout: Duration,
+        limits: FrameLimits,
     ) -> Result<Vec<f32>> {
+        self.last_wav.clear();
         let server = self.server.as_ref().ok_or("MOSS server is not ready")?;
         // Continuation can repeat the transcript. The final attempt still
         // conditions on the same voice WAV but omits the transcript prefix.
@@ -264,13 +321,12 @@ impl<'a> Moss<'a> {
         } else {
             line.to_owned()
         };
-        let limit = audio_frame_limit(line);
         let request = json!({
             "text": text,
             "reference_wav_b64": voice.wav_b64,
             "continuation_prefix": continuation,
             "max_new_tokens": FRAME_BUDGET,
-            "sampling": take.sampling(limit, previous_attempts),
+            "sampling": take.sampling(limits, previous_attempts),
         });
         let agent = agent(timeout);
         let mut response = agent
@@ -291,12 +347,12 @@ impl<'a> Moss<'a> {
             .ok_or("MOSS response is missing the audio-frame count")?
             .to_str()?
             .parse()?;
-        let bytes = response
+        self.last_wav = response
             .body_mut()
             .with_config()
             .limit(4_000_000)
             .read_to_vec()?;
-        let samples = audio::read_wav(std::io::Cursor::new(bytes))?;
+        let samples = audio::read_wav(std::io::Cursor::new(&self.last_wav))?;
         // The server's frame count includes the reference in continuation
         // mode, but its WAV has already had the reference trimmed.
         let generated = if continuation {
@@ -304,10 +360,11 @@ impl<'a> Moss<'a> {
         } else {
             frames
         };
-        if generated >= limit {
-            return Err(ScriptTooLong(format!(
-                "MOSS reached the frame limit ({generated} generated frames, cap {limit})"
-            ))
+        if generated >= limits.maximum {
+            return Err(FrameLimit {
+                generated,
+                limit: limits.maximum,
+            }
             .into());
         }
         Ok(samples)
@@ -327,6 +384,69 @@ mod tests {
             audio_frame_limit(&"a".repeat(600)),
             FRAME_BUDGET - DELAY_STEPS
         );
+    }
+
+    #[test]
+    fn retries_frame_limit_with_wider_caps_and_stops_on_success() {
+        let mut used = Vec::new();
+        let result = with_larger_caps(
+            FrameLimits {
+                minimum: 4,
+                maximum: 107,
+            },
+            |limits| {
+                assert_eq!(limits.minimum, 4);
+                used.push(limits.maximum);
+                if limits.maximum >= 200 {
+                    Ok("read")
+                } else {
+                    Err(FrameLimit {
+                        generated: limits.maximum + 1,
+                        limit: limits.maximum,
+                    }
+                    .into())
+                }
+            },
+        );
+        assert_eq!(result.unwrap(), "read");
+        assert_eq!(used, [107, 161, 214]);
+    }
+
+    #[test]
+    fn never_repeats_the_ceiling_or_retries_unrelated_errors() {
+        let mut used = Vec::new();
+        let result = with_larger_caps(
+            FrameLimits {
+                minimum: 0,
+                maximum: 400,
+            },
+            |limits| {
+                used.push(limits.maximum);
+                Err::<(), _>(
+                    FrameLimit {
+                        generated: limits.maximum,
+                        limit: limits.maximum,
+                    }
+                    .into(),
+                )
+            },
+        );
+        assert!(result.unwrap_err().is::<FrameLimit>());
+        assert_eq!(used, [400, MAX_AUDIO_FRAMES]);
+
+        used.clear();
+        let result = with_larger_caps(
+            FrameLimits {
+                minimum: 0,
+                maximum: 107,
+            },
+            |limits| {
+                used.push(limits.maximum);
+                Err::<(), _>(audio::InaudibleWav.into())
+            },
+        );
+        assert!(result.unwrap_err().is::<audio::InaudibleWav>());
+        assert_eq!(used, [107]);
     }
 }
 

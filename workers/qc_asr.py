@@ -21,7 +21,7 @@ def tokens(text, lang):
     text = unicodedata.normalize("NFKD", text)
     text = "".join(char for char in text if not unicodedata.combining(char))
     text = text.replace("'", "").replace("\u2019", "")
-    return Counter(re.findall(r"[^\W_]+", text))
+    return re.findall(r"[^\W_]+", text)
 
 
 def main():
@@ -39,12 +39,15 @@ def main():
             job["path"], language=lang, beam_size=3, condition_on_previous_text=False
         )
         text = " ".join(segment.text.strip() for segment in segments)
-        expected = tokens(job["text"], lang or "en")
-        actual = tokens(text, lang or "en")
+        expected_words = tokens(job["text"], lang or "en")
+        actual_words = tokens(text, lang or "en")
+        expected, actual = Counter(expected_words), Counter(actual_words)
         results[job["id"]] = {
             "text": text,
             "recall": sum((expected & actual).values()) / max(1, sum(expected.values())),
         }
+        if job.get("exact"):
+            results[job["id"]]["exact"] = bool(expected_words) and expected_words == actual_words
     json.dump(results, sys.stdout, ensure_ascii=False)
 
 
