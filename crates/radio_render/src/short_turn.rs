@@ -32,9 +32,9 @@ pub(crate) fn synthesize(
         match check_take(samples.clone(), line, settings, true) {
             Err(error) if error.is::<ScriptTooLong>() => {
                 if let Some(verify) = verify.as_mut()
-                    && let Some(prefix) = verified_block(&samples, line, settings, verify)?
+                    && let Some(prefix) = verified_cut(&samples, line, settings, verify)?
                 {
-                    eprintln!("MOSS short turn {line:?}: kept verified first speech block");
+                    eprintln!("MOSS short turn {line:?}: kept verified read after trimming");
                     return Ok(prefix);
                 }
                 Err(error)
@@ -53,11 +53,11 @@ pub(crate) fn synthesize(
 
     if let (Some(verify), Some(carrier)) = (verify.as_mut(), carrier_prompt(line, lang)) {
         let samples = generate(&carrier, alternate, RETRY_MIN_FRAMES)?;
-        if let Some(prefix) = verified_block(&samples, line, settings, verify)? {
+        if let Some(prefix) = verified_cut(&samples, line, settings, verify)? {
             eprintln!("MOSS short turn {line:?}: kept verified read from carrier prompt");
             return Ok(prefix);
         }
-        return Err(format!("{error}. Carrier prompt had no verified first speech block").into());
+        return Err(format!("{error}. Carrier prompt had no verified cut").into());
     }
     Err(error)
 }
@@ -69,7 +69,7 @@ fn retryable(error: &(dyn std::error::Error + 'static)) -> bool {
         || error.is::<moss::FrameLimit>()
 }
 
-fn verified_block(
+fn verified_cut(
     samples: &[f32],
     line: &str,
     settings: SilenceOptions,
@@ -79,13 +79,19 @@ fn verified_block(
         relative_db: settings.relative_db.max(-30),
         ..settings
     };
-    let Some(block) = silence::first_block(samples, detection) else {
-        return Ok(None);
-    };
-    let Ok(block) = check_take(block, line, settings, true) else {
-        return Ok(None);
-    };
-    Ok(verify(&block)?.then_some(block))
+    let first = silence::first_block(samples, detection);
+    // A short read can contain more than one speech block. The carrier may
+    // also be silent. Try the whole read with only its quiet gaps removed.
+    let trimmed = silence::trim(samples, detection);
+    let shortened = (trimmed.len() < samples.len()).then_some(trimmed);
+    for cut in first.into_iter().chain(shortened) {
+        if let Ok(read) = check_take(cut, line, settings, true)
+            && verify(&read)?
+        {
+            return Ok(Some(read));
+        }
+    }
+    Ok(None)
 }
 
 fn carrier_prompt(line: &str, lang: &str) -> Option<String> {
@@ -180,17 +186,36 @@ mod tests {
         assert_eq!(silence::stats(&result, settings).duration_ms, 460);
 
         assert!(
-            verified_block(&runaway, "Wait—", settings, &mut |_| Ok(false))
+            verified_cut(&runaway, "Wait—", settings, &mut |_| Ok(false))
                 .unwrap()
                 .is_none()
         );
         assert!(
-            verified_block(&tone(4_000, 0.3), "Wait—", settings, &mut |_| {
+            verified_cut(&tone(4_000, 0.3), "Wait—", settings, &mut |_| {
                 panic!("a continuous take has no safe cut")
             })
             .unwrap()
             .is_none()
         );
+    }
+
+    #[test]
+    fn verifies_all_words_after_trimming_a_short_read_with_two_blocks() {
+        let samples = [
+            tone(850, 0.006),
+            tone(500, 0.3),
+            tone(1_000, 0.006),
+            tone(700, 0.3),
+            tone(900, 0.006),
+        ]
+        .concat();
+        let settings = SilenceOptions::default();
+        let read = verified_cut(&samples, "Rent. Whole year.", settings, &mut |cut| {
+            Ok(silence::stats(cut, settings).duration_ms == 1_670)
+        })
+        .unwrap()
+        .unwrap();
+        assert_eq!(silence::stats(&read, settings).duration_ms, 1_670);
     }
 
     #[test]

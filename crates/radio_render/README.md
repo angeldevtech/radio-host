@@ -74,8 +74,10 @@ within 700 ms and ends at a quiet gap of at least 220 ms. With
 exact normalized script words in order in CPU Whisper. If both direct reads
 fail, English and Spanish short reads can use a neutral sentence appended to
 the request with the same voice. The renderer applies the same gap and
-transcript checks before keeping the target words. The batch enables cut
-verification when its ASR environment is available.
+transcript checks before keeping the target words. For a phrase with multiple
+speech blocks, the renderer can also trim quiet edges and compress quiet gaps
+at 30 dB below speech, then verify the entire shortened read. The batch enables
+cut verification when its ASR environment is available.
 
 Longer reads may use the silence trimmer at 30 dB below speech to remove noisy
 dead air. The renderer checks the duration bounds before assembling the audio.
