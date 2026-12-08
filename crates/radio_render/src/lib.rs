@@ -6,6 +6,7 @@ mod moss;
 mod qc;
 mod retouch;
 mod selection;
+mod short_turn;
 mod silence;
 
 use std::collections::BTreeMap;
@@ -42,6 +43,7 @@ const PAUSE_MS: usize = 300;
 const CHUNK_EDGE_MS: usize = 30;
 const CHUNK_GAP_MS: usize = 250;
 const TURN_GAP_MS: usize = 320;
+const ELLIPSIS_EDGE_GAP_MS: usize = 250;
 const MIN_DURATION_FACTOR: f64 = 0.35;
 const MAX_DURATION_FACTOR: f64 = 2.5;
 // Some MOSS pauses have an audible noise floor that trim v2 normally preserves.
@@ -58,6 +60,17 @@ impl std::fmt::Display for ScriptTooLong {
 
 impl Error for ScriptTooLong {}
 
+#[derive(Debug)]
+struct TruncatedTake(String);
+
+impl std::fmt::Display for TruncatedTake {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str(&self.0)
+    }
+}
+
+impl Error for TruncatedTake {}
+
 pub struct Options {
     pub content: PathBuf,
     pub selection: Selection,
@@ -72,6 +85,7 @@ pub struct Options {
     pub priority: bool,
     pub retakes: usize,
     pub retry_failed: bool,
+    pub repair_asr: Option<AsrOptions>,
 }
 
 #[derive(Serialize)]
@@ -338,10 +352,8 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                 if accepted.is_none() {
                     let previous_attempts = failures.attempts_for(&segment.id)
                         + moss::Take::ALL.len() * quarantines.count(&segment.id);
-                    for attempt in moss::Take::ALL
-                        .into_iter()
-                        .take(options.retakes.saturating_add(1))
-                    {
+                    let takes = options.retakes.saturating_add(1).min(moss::Take::ALL.len());
+                    for attempt in moss::Take::ALL.into_iter().take(takes) {
                         moss.ready()?;
                         report.attempts += 1;
                         let synthesis = Instant::now();
@@ -349,11 +361,24 @@ pub fn run(options: &Options, content: &Content) -> Result<Report> {
                             &mut moss,
                             &turns,
                             &voices,
-                            !dialogue,
+                            segment,
                             attempt,
                             previous_attempts as u64,
                             options,
                         )
+                        .inspect_err(|_| {
+                            if report.attempts == takes && !moss.last_wav().is_empty() {
+                                match cache.save_rejected_wav(moss.last_wav()) {
+                                    Ok(path) => report.notes.push(format!(
+                                        "Last rejected MOSS response: {}",
+                                        path.display()
+                                    )),
+                                    Err(error) => report.notes.push(format!(
+                                        "Could not save rejected MOSS response: {error}"
+                                    )),
+                                }
+                            }
+                        })
                         .and_then(|samples| {
                             let synthesis_s = synthesis.elapsed().as_secs_f64();
                             let (clip, change) = assess(&samples)?;
@@ -473,40 +498,78 @@ fn synthesize(
     moss: &mut moss::Moss<'_>,
     turns: &[Turn<'_>],
     voices: &BTreeMap<&str, Voice>,
-    single_voice: bool,
+    segment: &Segment,
     attempt: moss::Take,
     previous_attempts: u64,
     options: &Options,
 ) -> Result<Vec<f32>> {
     let deadline = Instant::now() + options.clip_timeout;
+    let dialogue = segment.turns.is_some();
+    let lang = qc::base_language(&segment.lang);
     let mut samples = Vec::new();
+    let mut previous_pause = false;
     for (i, turn) in turns.iter().enumerate() {
+        let pause = dialogue && short_turn::is_pause(&turn.parts);
         if i > 0 {
-            append_gap(&mut samples, TURN_GAP_MS);
+            let gap = if pause || previous_pause {
+                ELLIPSIS_EDGE_GAP_MS
+            } else {
+                TURN_GAP_MS
+            };
+            append_gap(&mut samples, gap);
+        }
+        previous_pause = pause;
+        if pause {
+            continue;
         }
         for (j, line) in turn.parts.iter().enumerate() {
             if j > 0 {
                 append_gap(&mut samples, PAUSE_MS);
             }
             if !line.is_empty() {
-                let mut generate = |part: &str| {
-                    let remaining = deadline
-                        .checked_duration_since(Instant::now())
-                        .ok_or("clip synthesis timed out")?;
-                    let speech = moss.generate(
-                        part,
-                        &voices[turn.persona],
-                        attempt,
-                        previous_attempts,
-                        remaining,
-                    )?;
-                    check_take(speech, part, options.silence)
+                let mut generate = |part: &str, take, minimum| {
+                    let limits = moss::FrameLimits {
+                        minimum,
+                        maximum: moss::audio_frame_limit(part),
+                    };
+                    let mut request = |limits| {
+                        let remaining = deadline
+                            .checked_duration_since(Instant::now())
+                            .ok_or("clip synthesis timed out")?;
+                        moss.generate(
+                            part,
+                            &voices[turn.persona],
+                            take,
+                            previous_attempts,
+                            remaining,
+                            limits,
+                        )
+                    };
+                    if dialogue {
+                        moss::with_larger_caps(limits, request)
+                    } else {
+                        request(limits)
+                    }
                 };
-                let speech = if single_voice {
-                    synthesize_chunks(line, options.silence, generate)?
+                let result = if dialogue && short_turn::is_short(line) {
+                    let verify = options.repair_asr.as_ref().map(|asr| {
+                        |samples: &[f32]| {
+                            qc::verify_short_read(asr, samples, line, lang, &options.cache)
+                        }
+                    });
+                    short_turn::synthesize(line, lang, attempt, options.silence, generate, verify)
                 } else {
-                    generate(line)?
+                    synthesize_chunks(line, options.silence, |part| {
+                        check_take(generate(part, attempt, 0)?, part, options.silence, false)
+                    })
                 };
+                let speech = result.map_err(|error| {
+                    if error.is::<ureq::Error>() {
+                        return error;
+                    }
+                    let excerpt: String = line.chars().take(48).collect();
+                    format!("turn {} ({}), {excerpt:?}: {error}", i + 1, turn.persona).into()
+                })?;
                 samples.extend(speech);
             }
         }
@@ -532,7 +595,7 @@ fn synthesize_chunks(
         match generate(part) {
             Ok(speech) if plan.len() == 1 => return Ok(speech),
             Ok(speech) => append_chunk(&mut samples, &speech, settings),
-            Err(error) if error.is::<ScriptTooLong>() => {
+            Err(error) if error.is::<ScriptTooLong>() || error.is::<moss::FrameLimit>() => {
                 let smaller = chunks::split(part, budget.min(part.chars().count().div_ceil(2)));
                 if smaller.len() == 1 {
                     return Err(error);
@@ -580,17 +643,34 @@ fn expected_seconds(text: &str) -> f64 {
     (text.chars().count() as f64 / SCRIPT_CHARS_PER_SECOND).max(1.0)
 }
 
-fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result<Vec<f32>> {
+fn check_take(
+    samples: Vec<f32>,
+    text: &str,
+    settings: SilenceOptions,
+    short: bool,
+) -> Result<Vec<f32>> {
     let expected = expected_seconds(text);
-    let minimum = MIN_DURATION_FACTOR * expected;
-    let maximum = MAX_DURATION_FACTOR * expected;
+    let (minimum, maximum) = if short {
+        (short_turn::MIN_SECONDS, short_turn::MAX_SECONDS)
+    } else {
+        (
+            MIN_DURATION_FACTOR * expected,
+            MAX_DURATION_FACTOR * expected,
+        )
+    };
     let duration = |audio: &[f32]| audio.len() as f64 / audio::SOURCE_RATE as f64;
     let raw = duration(&samples);
     // Apply the same silence cuts used for the output when assessing duration.
     // Keep the original samples for assembly and a single post-processing pass.
     let seconds = duration(&silence::trim(&samples, settings));
+    if short {
+        let stats = silence::stats(&samples, settings);
+        if stats.leading_ms == stats.duration_ms {
+            return Err(audio::InaudibleWav.into());
+        }
+    }
     if seconds > maximum {
-        if settings.relative_db < RUNAWAY_SILENCE_DB {
+        if !short && settings.relative_db < RUNAWAY_SILENCE_DB {
             let rescued = silence::trim(
                 &samples,
                 SilenceOptions {
@@ -610,9 +690,9 @@ fn check_take(samples: Vec<f32>, text: &str, settings: SilenceOptions) -> Result
         .into());
     }
     if seconds < minimum {
-        return Err(format!(
+        return Err(TruncatedTake(format!(
             "possible truncation at {seconds:.2}s after silence trim ({raw:.2}s raw, expected ~{expected:.2}s)"
-        )
+        ))
         .into());
     }
     Ok(samples)
@@ -699,21 +779,24 @@ mod tests {
             quiet(800),
         ]
         .concat();
-        assert_eq!(check_take(padded.clone(), text, settings).unwrap(), padded);
+        assert_eq!(
+            check_take(padded.clone(), text, settings, false).unwrap(),
+            padded
+        );
         let noisy = [tone(950, 0.3), tone(5_000, 0.0045), tone(950, 0.3)].concat();
         assert_eq!(silence::trim(&noisy, settings).len(), noisy.len());
-        let rescued = check_take(noisy, text, settings).unwrap();
+        let rescued = check_take(noisy, text, settings, false).unwrap();
         assert_eq!(rescued.len(), 2_250 * audio::SOURCE_RATE / 1_000);
         let runaway = [tone(4_000, 0.3), quiet(1_500), tone(4_000, 0.3)].concat();
         assert!(
-            check_take(runaway, text, settings)
+            check_take(runaway, text, settings, false)
                 .unwrap_err()
                 .to_string()
                 .contains("runaway")
         );
         let truncated = [tone(300, 0.3), quiet(3_000)].concat();
         assert!(
-            check_take(truncated, text, settings)
+            check_take(truncated, text, settings, false)
                 .unwrap_err()
                 .to_string()
                 .contains("truncation")

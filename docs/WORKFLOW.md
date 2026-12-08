@@ -134,6 +134,11 @@ or excessive edge silence, render uses the decoded timing to trim the PCM
 again and checks the new Opus. Render splits over-budget single-voice scripts
 into shorter requests with the same voice and joins them with a short pause.
 A frame-limit or runaway error can trigger smaller requests in the same take.
+Dialogue parts hitting the frame limit first retry with wider caps. Short
+dialogue parts use a 0.24–3.0 s synthesis window, and the batch can verify
+cuts of overruns or carrier reads with the CPU ASR environment. The
+[renderer guide](../crates/radio_render/README.md#audio-and-cache) describes
+the guards for those cuts.
 The batch reuses a passing acoustic check only when the script, digest, QC
 version and settings match the previous report.
 
@@ -178,7 +183,8 @@ and silence fixes to retry the existing ledger.
 pwsh -NoProfile -File .\scripts\radio\render-batch.ps1 -RetryFailed
 ```
 
-Audio rejected by inline QC is available under `out/cache/rejected/`.
+Audio rejected by inline QC and the last WAV from failed synthesis, when
+available, are linked from render notes under `out/cache/rejected/`.
 
 Each completed batch appends a row to `out/render-batches/ledger.jsonl`.
 Use `render-status.ps1` for the latest done and remaining counts and a

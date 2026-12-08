@@ -73,6 +73,8 @@ pub struct QcClip {
 pub struct Transcript {
     recall: f64,
     text: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    exact: Option<bool>,
 }
 
 #[derive(Serialize)]
@@ -81,6 +83,7 @@ struct AsrJob {
     path: PathBuf,
     text: String,
     lang: String,
+    exact: bool,
 }
 
 fn silence_limits(dialogue: bool, settings: SilenceOptions) -> (usize, usize) {
@@ -304,13 +307,35 @@ fn inspect(
             .flat_map(|turn| turn.parts)
             .collect::<Vec<_>>()
             .join(" "),
-        lang: script
-            .lang
-            .split('-')
-            .next()
-            .unwrap_or(&script.lang)
-            .to_owned(),
+        lang: base_language(&script.lang).to_owned(),
+        exact: false,
     }))
+}
+
+pub(crate) fn base_language(lang: &str) -> &str {
+    lang.split('-').next().unwrap_or(lang)
+}
+
+pub(crate) fn verify_short_read(
+    asr: &AsrOptions,
+    samples: &[f32],
+    text: &str,
+    lang: &str,
+    scratch: &Path,
+) -> Result<bool> {
+    let mut wav = tempfile::Builder::new()
+        .suffix(".wav")
+        .tempfile_in(scratch)?;
+    audio::write_source(wav.as_file_mut(), samples)?;
+    let job = AsrJob {
+        id: "turn".into(),
+        path: wav.path().to_owned(),
+        text: text.to_owned(),
+        lang: base_language(lang).to_owned(),
+        exact: true,
+    };
+    let results = transcribe(asr, &[job], scratch)?;
+    Ok(results.get("turn").and_then(|result| result.exact) == Some(true))
 }
 
 fn previous_checks(options: &QcOptions) -> Result<BTreeMap<String, QcClip>> {

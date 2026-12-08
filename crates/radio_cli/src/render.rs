@@ -3,7 +3,7 @@ use std::time::Duration;
 
 use clap::Args;
 use radio_core::validate::Severity;
-use radio_render::{MossOptions, Options, Selection, SilenceOptions};
+use radio_render::{AsrOptions, MossOptions, Options, Selection, SilenceOptions};
 
 use crate::{app::Result, input};
 
@@ -60,6 +60,9 @@ pub struct RenderArgs {
     /// Attempt segments already recorded in the failure ledger.
     #[arg(long)]
     retry_failed: bool,
+    /// Python with faster-whisper for verifying short dialogue cuts.
+    #[arg(long)]
+    asr_python: Option<PathBuf>,
     #[arg(long, default_value_t = 1800, value_parser = clap::value_parser!(u64).range(0..=86_400))]
     gpu_wait_secs: u64,
     /// Run MOSS audio embeddings and codec on CPU to reduce VRAM use.
@@ -142,6 +145,13 @@ pub fn run(args: RenderArgs, json: bool) -> Result<u8> {
         priority: matches!(args.order, Order::Priority),
         retakes: args.retakes as usize,
         retry_failed: args.retry_failed,
+        repair_asr: args.asr_python.map(|python| AsrOptions {
+            python,
+            worker: "workers/qc_asr.py".into(),
+            model: "small".into(),
+            min_recall: 1.0,
+            max_seconds: 0,
+        }),
     };
     let report = radio_render::run(&options, &content)?;
     if json {

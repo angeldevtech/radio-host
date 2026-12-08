@@ -57,18 +57,36 @@ allocations. The lock expires after 60 minutes when abandoned.
 
 The CLI expands `{station}`, rejects unresolved placeholders, strips
 unsupported delivery tags, inserts 300 ms of
-silence for `[pause]`, and adds 320 ms between dialogue turns. MOSS has one
-request per spoken piece. Each request caps generated frames according to the
-script length and allows up to six seconds of additional dead air. Duration
-checks use the clip's silence settings. If a take is still too long, the
-renderer tries the same trimmer at 30 dB below speech to remove noisy dead air.
-The renderer rejects frame-limit takes and any take outside the duration
-bounds after this check.
+silence for `[pause]`, and adds 320 ms between dialogue turns. A standalone
+ellipsis makes a silent beat with 250 ms on each adjoining side. Each MOSS
+request caps generated frames according to script length and allows up to six
+seconds of additional dead air. A dialogue piece that hits its cap retries at
+1.5× and 2× the starting cap, up to 480 audio frames within the 512-step decoder
+budget. Longer pieces can split at the existing chunk boundaries.
+
+Duration checks use the clip's silence settings. A dialogue piece of up to
+three words and 30 characters has an absolute 0.24–3.0 s window after trimming.
+A failed short read retries with a different seed and reference conditioning
+when available, and gives MOSS at least four codec frames before it can stop.
+For an overrun, the renderer can keep an initial speech block that starts
+within 700 ms and ends at a quiet gap of at least 220 ms. With
+`radio render --asr-python <python>`, that cut must also transcribe to the
+exact normalized script words in order in CPU Whisper. If both direct reads
+fail, English and Spanish short reads can use a neutral sentence appended to
+the request with the same voice. The renderer applies the same gap and
+transcript checks before keeping the target words. The batch enables cut
+verification when its ASR environment is available.
+
+Longer reads may use the silence trimmer at 30 dB below speech to remove noisy
+dead air. The renderer checks the duration bounds before assembling the audio.
 
 A failed synthesis gets up to two retries with different seeds and cooler
 sampling. On the last attempt, MOSS uses the same reference WAV without its
 transcript, which can help when continuation repeats the reference text.
-The run logs the worker's stop details to `out/cache/moss.log`.
+The run logs the worker's stop details to `out/cache/moss.log`. A failed
+synthesis records the affected turn and retains the final rejected WAV when
+MOSS returned one. Cut recovery and cap retries apply on cache misses under
+the existing render key.
 
 Dead air is removed first (see below). Rust then reads the 24 kHz mono audio as
 f32 and resamples it with rubato. FFmpeg runs two-pass
