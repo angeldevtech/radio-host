@@ -12,8 +12,9 @@ I play the output in my own music player, Sentio (not part of this repo).
 
 The project was built with LLM coding agents: one orchestrator chat that
 planned, delegated, reviewed and merged, plus task agents and scheduled
-content routines working in separate branches. The git history (684 commits)
-is that work, kept as it happened.
+content routines working in separate branches. The git history (684 commits
+of agent-assisted development, plus a few that published this copy) is that
+work, kept as it happened.
 
 > **About this public copy.** The private repo indexed an 871-song library.
 > For this copy, history was rewritten so that every commit holds only a
