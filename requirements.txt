@@ -1,0 +1,37 @@
+# radio-host: Python dependencies
+#
+# OPTIONAL. GPU ONLY. Nothing here is needed for the text pipeline
+# (scan, ingest, validate, facts, dialogue-report, approve, baseline,
+# import-script). That pipeline is pure Rust: install the toolchain pinned in
+# rust-toolchain.toml (Rust 1.99.0 via rustup) and use `cargo`.
+#
+# These packages are only for the audio side under workers/:
+#   - workers/preview/run.py   local Qwen3-TTS voice preview (CUDA GPU)
+#   - workers/bench/*          local TTS voice-cloning benchmarks (CUDA GPU)
+#   - workers/qc_asr.py        ASR check of rendered clips (faster-whisper)
+# They also need FFmpeg on PATH and an NVIDIA GPU with CUDA 12.8 drivers.
+# Each benchmark engine was run in its own virtual environment with the
+# upstream engine package (see workers/bench/README.md); the engine
+# packages are listed at the bottom, commented out.
+#
+# Install PyTorch with the CUDA build first, for example:
+#   pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+# then:
+#   pip install -r requirements.txt
+
+# Shared by the preview runner and the benchmarks
+numpy>=1.26
+soundfile>=0.12
+transformers==4.57.6
+huggingface_hub>=0.25
+psutil>=5.9
+nvidia-ml-py>=12.0      # provides the pynvml module used for GPU memory sampling
+
+# ASR quality check of rendered clips (workers/qc_asr.py)
+faster-whisper>=1.0
+num2words>=0.5
+
+# Per-engine benchmark packages (install one per venv, as needed)
+# voxcpm==2.0.3          # VoxCPM2; install with --no-deps, see workers/bench/README.md
+# dots.tts==0.3.1        # dots.tts SOAR
+# librosa, pydantic, safetensors, einops, tqdm, sentencepiece
