@@ -1,9 +1,13 @@
-# Full-library song queue
+# Song queue
 
-The writer queue contains 812 of the 871 unique tracks in the December 2, 2026 Windows scan.
-All 50 Playlist 001 tracks and nine tracks from later playlists meet the approved
-segment minimum on both stations. The coverage report also includes the example manifest.
-See [song-queue.json](song-queue.json).
+In this public copy, [song-queue.json](song-queue.json) holds the queue rows
+for the 50 tracks of the sample library. Every one of them meets the approved
+segment minimum on both stations. The coverage report also includes the
+example manifest.
+
+The batch, genre, language and flag tables below describe the full private
+scan (871 tracks) that the writer routines worked through in December 2026.
+They are kept as a record of that process.
 
 Each row may include `"sensitive": true` and `"notes": "…"` for editorial
 guidance, such as a title ambiguity. They are not content limits: the owner's

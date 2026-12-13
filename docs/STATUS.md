@@ -1,12 +1,18 @@
 # Status
 
-Last updated: 2026-12-06 (Playlist 016 and generic render batches)
+Last updated: 2026-12-13 (public `radio-host` copy)
+
+This public copy ships a 50-song sample library (`library/dev_windows_main.json`)
+with its song segments, identities and tag corrections. History was rewritten
+so that every commit holds only those 50 songs. Counts below that mention the
+full library (871 or 926 tracks) describe the private run and are kept as a
+record.
 
 | Phase | State | Notes |
 | --- | --- | --- |
 | R0 scaffold | in review | Agent docs, plan, specs, routine prompts, folder skeleton. Research in `docs/research/`. No code yet. |
 | R1 core + validate | in review | Rust workspace, v1 models and track keys, validation and coverage, catalog build and diff, read-only metadata scan, and CLI fixtures. |
-| Library identity | in review | Multi-root scan, provisional keys, identity overrides, and a prioritized queue. The private Windows manifest and coverage snapshot are checked in. |
+| Library identity | in review | Multi-root scan, provisional keys, identity overrides, and a prioritized queue. A 50-song sample manifest and its coverage snapshot are checked in. |
 | Station cast and song coverage | in review | Three hosts per station read news. Coverage now tracks intros, outros, release trivia, and distinct trivia. |
 | R2 voices + render | in progress | Local Qwen voice preview runner compares VoiceDesign and both Base models for the six hosts. Voice cloning benchmark on the local GPU: VoxCPM2, Ming 0.5B, dots.tts SOAR, Fish Drama 3, MOSS-TTS 8B Q8 and LongCat 3.5B rendered the fixed set from the v1 references (`workers/bench/`). The blind listening page awaits owner scores. See the [local TTS shortlist and benchmark plan](research/sota-tts.md). |
 | R3 generic pack | approved | 48 h baseline per station (1,710 `es`, 1,728 `en`), owner review 2026-12-06. |
@@ -23,7 +29,9 @@ Last updated: 2026-12-06 (Playlist 016 and generic render batches)
   duplicates. Of those tracks, 16 have complete tags and 910 await identity.
   There are 176 tracks with video IDs. The identity routine can work through
   the queue as the owner adds tags.
-- Full library (871 tracks): every song has approved segments on both stations.
+- Full private library (871 tracks): every song had approved segments on both
+  stations. In this copy, all 50 sample songs meet the four-segment minimum on
+  both stations (`radio ingest`, then `content/coverage.json`).
   The [hourly batch](WORKFLOW.md#hourly-render-batches) renders the generic
   baseline and Playlist 016 with MOSS, checks audio and publishes the
   partial bundle while the cache grows. Five hosts still use synthetic
