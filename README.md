@@ -9,6 +9,9 @@ and packaged so a phone can play it offline between songs.
 
 The radio host segments in `content/` are AI-written, for a personal project.
 I play the output in my own music player, Sentio (not part of this repo).
+A recording of two station transitions in Sentio is in
+[`docs/demo/demo_video.mp4`](docs/demo/demo_video.mp4), and the presentation
+is [`docs/slides/radio-host_slides.pptx`](docs/slides/radio-host_slides.pptx).
 
 The project was built with LLM coding agents: one orchestrator chat that
 planned, delegated, reviewed and merged, plus task agents and scheduled
