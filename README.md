@@ -90,8 +90,12 @@ platform-specific code, but it was not run on Linux or macOS for this copy.
 ## Commands to run
 
 All commands run from the repo root on the sample data. `cargo run` builds
-the binary if needed. The output of a full run is in
-[`docs/demo/cli-run.txt`](docs/demo/cli-run.txt).
+the binary if needed. The output of a full run from a fresh clone is in
+[`docs/demo/cli-run.txt`](docs/demo/cli-run.txt), and
+[`docs/demo/cli-run.png`](docs/demo/cli-run.png) shows an excerpt of it
+rendered as a terminal.
+
+![radio CLI run on the sample data](docs/demo/cli-run.png)
 
 ```sh
 # Version
@@ -114,6 +118,7 @@ cargo run --release -q -p radio_cli -- identify-queue --limit 5
 cargo run --release -q -p radio_cli -- facts --track "Bangarang" --station en
 
 # Dialogue counts and writer quotas for two songs
+# (exit 1: two songs alone break the per-batch quotas, which the report lists)
 cargo run --release -q -p radio_cli -- dialogue-report --tracks "Bangarang" "The Hills"
 
 # Writing and approval gaps of the English baseline

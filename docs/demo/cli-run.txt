@@ -1,0 +1,220 @@
+# radio-host: text pipeline on the sample data
+# fresh clone, cargo only (cargo 1.99.0 (5f94df478 2026-08-27), rustc 1.99.0 (b940084d7 2026-09-28))
+# exit 1 is expected for fixtures/invalid, and for dialogue-report when two songs alone break the batch quotas.
+# commit 51c608b, 2026-12-13T05:25Z
+
+$ cargo run --release -q -p radio_cli -- --version
+radio_cli 0.1.0
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- ingest
+Wrote coverage for 51 tracks to content\coverage.json
+[exit 0]
+
+$ git status --short
+ M content/coverage.json
+[exit 0]
+# Line endings only (Windows autocrlf); git diff content/coverage.json is empty.
+
+$ cargo run --release -q -p radio_cli -- validate content
+Content validation passed
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- validate fixtures/valid
+Content validation passed
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- validate fixtures/invalid
+fixtures/invalid\generic\en\dialogue.json (seg_00000000000000000000000037): error[invalid_dialogue]: dialogue needs turns from two or three hosts, with null persona and text
+fixtures/invalid\generic\en\fits-genre.json (seg_00000000000000000000009001): error[invalid_schema]: unknown variant `jazz`, expected one of `latin_urban`, `asian_screen`, `rock_alt`, `hiphop_rnb`, `electronic_dance`, `pop`, `other` at line 8 column 39
+fixtures/invalid\generic\en\fits-tempo.json (seg_00000000000000000000009002): error[invalid_schema]: unknown variant `medium`, expected one of `slow`, `mid`, `fast` at line 8 column 32
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000021): error[duplicate_id]: segment id already used
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000021): error[invalid_energy]: fits.energy needs 1 <= min <= max <= 5
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000021): error[invalid_energy]: fits.energy needs 1 <= min <= max <= 5
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000023): error[duplicate_text]: spoken text repeats in this station and target
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000024): error[invalid_schema]: unknown variant `commercial`, expected one of `intro`, `outro`, `trivia`, `bridge`, `news`, `station_id`, `generic`, `bit`, `dialogue` at line 3 column 24
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000025): error[invalid_schema]: unknown field `commment`, expected one of `id`, `kind`, `station`, `persona`, `lang`, `text`, `turns`, `targets`, `placement`, `uses_facts`, `fits`, `facts`, `confidence`, `status`, `expires_at`, `max_plays`, `tags`, `created_at`, `created_by`, `supersedes` at line 16 column 14
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000026): error[unknown_persona]: unknown persona en_unknown
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000027): error[persona_station_mismatch]: persona es_h1 belongs to es
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000028): error[language_mismatch]: expected station language en-US
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000029): error[generic_path]: generic segment must be under generic/<station>/
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000029): error[persona_station_mismatch]: persona en_h1 belongs to en
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000029): error[unknown_station]: unknown station other
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000030): error[invalid_delivery_tag]: unknown delivery tag [shout]
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000031): error[too_many_delivery_tags]: at most two delivery tags are allowed per segment
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000032): error[text_too_long]: spoken text has 221 characters, limit is 220
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000033): error[markup_in_text]: spoken text must be plain text without SSML
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000033): warning[unspeakable_text]: text contains "<"; write it as the host should say it
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000035): error[invalid_supersedes]: supersedes must reference another existing segment
+fixtures/invalid\generic\en\next_up.json (seg_00000000000000000000000036): error[invalid_created_at]: created_at must be an RFC 3339 timestamp
+fixtures/invalid\generic\en\next_up.json (seg_bogus): error[invalid_id]: expected seg_ followed by a ULID
+fixtures/invalid\identity\wrong-file.json: error[identity_key]: identity filename must match its sanitized provisional key
+fixtures/invalid\identity\wrong-file.json: error[invalid_sources]: identity needs valid HTTP(S) source URLs
+fixtures/invalid\identity\yt-v1_abcDEF12345.json: error[invalid_schema]: unknown variant `certain`, expected one of `high`, `medium`, `low` at line 7 column 25
+fixtures/invalid\news\en\2026\11\20261129.json (seg_00000000000000000000000038): error[invalid_expiry]: news needs expires_at and expiry must be an RFC 3339 timestamp
+fixtures/invalid\news\en\2026\11\20261129.json (seg_00000000000000000000000039): error[invalid_max_plays]: max_plays must be 3 for news and null otherwise
+fixtures/invalid\personas\es_h3.json: error[invalid_schema]: unknown variant `news`, expected `host` at line 5 column 16
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json: warning[track_coverage]: meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8 on en needs 4 more playable segments to cover an intro, an outro, and two trivia segments with different facts including a release (intro: 0, outro: 0, trivia: 0, release trivia: 0, distinct trivia facts: 0)
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json: warning[track_coverage]: meta-v1:c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8 on es needs 4 more playable segments to cover an intro, an outro, and two trivia segments with different facts including a release (intro: 0, outro: 0, trivia: 0, release trivia: 0, distinct trivia facts: 0)
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000014): error[missing_facts]: trivia, bridge and news need at least one sourced fact
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000015): error[invalid_sources]: fact 1 needs valid HTTP(S) source URLs
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000016): error[invalid_sources]: fact 1 needs valid HTTP(S) source URLs
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000017): error[invalid_checked_at]: fact 1 needs a checked_at date (YYYY-MM-DD)
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000018): error[duplicate_claim]: fact claim repeats for this track and station
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000019): error[song_target]: segment must target the song file's track
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000000020): error[invalid_targets]: track keys or slot do not match this kind's targets
+fixtures/invalid\songs\c1\c17a08a63494576891606c2a7acb83da2dd2d9b9ee5c8a075444ad80d4bb05e8.json (seg_00000000000000000000009000): error[fact_not_volatile]: fact 1 must be marked volatile
+fixtures/invalid\station\es\baseline.json: error[baseline_config]: each editorial pool needs format quotas adding up to its pool target
+fixtures/invalid\station\es\baseline.json: error[baseline_config]: allowed topic quotas must add up to the editorial target and exclude denied topics
+fixtures/invalid\station\es\baseline.json: error[baseline_config]: fits quotas must be unique, add up to the pool total, stay mostly neutral and fit within the listed pools outside station_id
+fixtures/invalid\station\es\station.json: error[station_roster]: station es needs exactly these hosts: es_h1, es_h2, es_h3
+fixtures/invalid\tag-corrections\example.json (example0001): error[conflicting_corrections]: high-confidence corrections disagree on DATE
+fixtures/invalid\tag-corrections\example.json (example0001): error[invalid_checked_at]: correction needs a checked_at date (YYYY-MM-DD)
+fixtures/invalid\tag-corrections\example.json (example0001): error[invalid_correction_tag]: use either DATE or YEAR
+fixtures/invalid\tag-corrections\example.json (example0001): error[invalid_correction_tag]: invalid correction for ARTIST
+[exit 1]
+
+$ cargo run --release -q -p radio_cli -- identify-queue --limit 5
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- facts --track Bangarang --station en
+Skrillex, Sirah - Bangarang (meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5)
+
+en
+  1. «Bangarang» es el tema central del EP del mismo nombre que Skrillex lanzó el 23 de diciembre de 2011 en Beatport. (seg_01M8N5A15WVMKBGD66NZSWB21H fact 1, checked 2026-11-29)
+  2. El título «Bangarang» alude al grito de los Niños Perdidos en Hook (1991), la película de Peter Pan con Robin Williams. (seg_01M8MRMTPGA00H37S9G54D53HC fact 1, checked 2026-11-29)
+  3. «Bangarang» ganó el Grammy a mejor grabación dance en 2013. (seg_01M8MRMTPG5N2ZYZXBH23WV0RF fact 1, checked 2026-11-29)
+  4. El EP Bangarang ganó el Grammy a mejor álbum dance/electrónico en la misma ceremonia de 2013. (seg_01M8N5A16DZAEHJPJ4PKSBE3MB fact 1, checked 2026-11-29)
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- dialogue-report --tracks Bangarang The Hills
+
+en — 2 dialogues across 2 tracks
+   0  Skrillex, Sirah - Bangarang (meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5)
+   2  The Weeknd - The Hills (meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3) [queue 4]
+  Placement  any 0 (0.0%), intro 1 (50.0%), outro 1 (50.0%)
+  Three hosts  1 (50.0%)
+  Pairs  en_h1+en_h2 0 (0.0%), en_h1+en_h3 0 (0.0%), en_h2+en_h3 1 (50.0%)
+  Closers  en_h1 0 (0.0%), en_h2 0 (0.0%), en_h3 2 (100.0%)
+  Payoffs  broken_list 0 (0.0%), callback 0 (0.0%), caught 0 (0.0%), counter_roast 0 (0.0%), deadpan 0 (0.0%), escalation 0 (0.0%), expert 0 (0.0%), literal 0 (0.0%), misunderstanding 0 (0.0%), pride 0 (0.0%), reversal 0 (0.0%), self_own 1 (50.0%), sincere 0 (0.0%), statistic 0 (0.0%), topper 1 (50.0%)
+  Without payoff tag  0 (0.0%)
+  [pause] anywhere  1 (50.0%)
+  [pause] in closing turn  1 (50.0%)
+  Spoken characters  231–292
+  Quota violation  pause 1 (50.0%) (max 33%)
+  Quota violation  pair:en_h1+en_h2 0 (0.0%) (min 10%)
+  Quota violation  pair:en_h1+en_h3 0 (0.0%) (min 10%)
+  Quota violation  closer:en_h3 2 (100.0%) (max 45%)
+  Quota violation  payoff:self_own 1 (50.0%) (max 15%)
+  Quota violation  payoff:topper 1 (50.0%) (max 15%)
+
+es — 2 dialogues across 2 tracks
+   0  Skrillex, Sirah - Bangarang (meta-v1:f348187f19d422f6ebb37fe42d7d29ea8f568212737f1ab5eeb01d5be0729ca5)
+   2  The Weeknd - The Hills (meta-v1:7297729caeab85880c036f244e4b93f15ad6c08337bcc7b87deab4f6fe746aa3) [queue 4]
+  Placement  any 0 (0.0%), intro 1 (50.0%), outro 1 (50.0%)
+  Three hosts  1 (50.0%)
+  Pairs  es_h1+es_h2 1 (50.0%), es_h1+es_h3 0 (0.0%), es_h2+es_h3 0 (0.0%)
+  Closers  es_h1 1 (50.0%), es_h2 1 (50.0%), es_h3 0 (0.0%)
+  Payoffs  broken_list 0 (0.0%), callback 0 (0.0%), caught 0 (0.0%), counter_roast 0 (0.0%), deadpan 0 (0.0%), escalation 0 (0.0%), expert 0 (0.0%), literal 0 (0.0%), misunderstanding 0 (0.0%), pride 0 (0.0%), reversal 1 (50.0%), self_own 1 (50.0%), sincere 0 (0.0%), statistic 0 (0.0%), topper 0 (0.0%)
+  Without payoff tag  0 (0.0%)
+  [pause] anywhere  2 (100.0%)
+  [pause] in closing turn  2 (100.0%)
+  Spoken characters  201–409
+  Quota violation  pause 2 (100.0%) (max 33%)
+  Quota violation  pair:es_h1+es_h3 0 (0.0%) (min 10%)
+  Quota violation  pair:es_h2+es_h3 0 (0.0%) (min 10%)
+  Quota violation  closer:es_h1 1 (50.0%) (max 45%)
+  Quota violation  closer:es_h2 1 (50.0%) (max 45%)
+  Quota violation  payoff:reversal 1 (50.0%) (max 15%)
+  Quota violation  payoff:self_own 1 (50.0%) (max 15%)
+[exit 1]
+
+$ cargo run --release -q -p radio_cli -- baseline status --station en
+Baseline en
+Group	Target	Draft	Approved	To write	Approval gap
+station_id	120	0	120	0	0
+generic	340	0	340	0	0
+bit	450	0	463	0	0
+dialogue	800	0	805	0	0
+pool/back_to_music	90	0	90	0	0
+pool/bit	450	0	463	0	0
+pool/dialogue	800	0	805	0	0
+pool/just_played	80	0	80	0	0
+pool/late_night	20	0	20	0	0
+pool/morning	20	0	20	0	0
+pool/next_up	130	0	130	0	0
+pool/station_id	120	0	120	0	0
+format/bit/call_in	50	0	51	0	0
+format/bit/fake_ad	100	0	101	0	0
+format/bit/riff	200	0	202	0	0
+format/bit/skit	100	0	101	0	0
+format/dialogue/call_in	120	0	120	0	0
+format/dialogue/exchange	480	0	480	0	0
+format/dialogue/fake_ad	80	0	80	0	0
+format/dialogue/skit	120	0	120	0	0
+topic/adult_life	200	0	200	0	0
+topic/anime_games	115	0	115	0	0
+topic/booth_banter	100	0	100	0	0
+topic/cinema_tv	120	0	120	0	0
+topic/everyday	70	0	70	0	0
+topic/food_travel	95	0	95	0	0
+topic/hypothetical	95	0	96	0	0
+topic/music_talk	150	0	151	0	0
+topic/pop_culture	100	0	101	0	0
+topic/sports	100	0	101	0	0
+topic/tech_internet	105	0	106	0	0
+fits/neutral	1570	0	1580	0	0
+fits/electronic_dance/slow	6	0	6	0	0
+fits/electronic_dance/mid	13	0	13	0	0
+fits/electronic_dance/fast	53	0	53	0	0
+fits/latin_urban/slow	9	0	9	0	0
+fits/latin_urban/mid	8	0	8	0	0
+fits/latin_urban/fast	2	0	2	0	0
+fits/hiphop_rnb/slow	9	0	9	0	0
+fits/hiphop_rnb/mid	6	0	6	0	0
+fits/hiphop_rnb/fast	3	0	3	0	0
+fits/pop/slow	3	0	3	0	0
+fits/pop/mid	4	0	4	0	0
+fits/pop/fast	6	0	6	0	0
+fits/rock_alt/slow	2	0	2	0	0
+fits/rock_alt/mid	3	0	3	0	0
+fits/rock_alt/fast	6	0	6	0	0
+fits/asian_screen/slow	1	0	1	0	0
+fits/asian_screen/mid	3	0	3	0	0
+fits/asian_screen/fast	2	0	2	0	0
+fits/other/slow	1	0	1	0	0
+Unclassified editorial drafts or approvals: 13
+Scripts in unbudgeted fits buckets: 8
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- approve --dry-run --all
+Would approve 2 draft(s)
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- new-id
+seg_01M9PXT4FS47534J5QNAQMNRPQ
+[exit 0]
+
+$ cargo run --release -q -p radio_cli -- --json validate content
+{
+  "diagnostics": [],
+  "ok": true
+}
+[exit 0]
+
+$ cargo test --workspace   (summary lines)
+     Running unittests src\main.rs (target\debug\deps\radio-0410f5cb69e4a771.exe)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\cli.rs (target\debug\deps\cli-2f612bc75c15c49d.exe)
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.74s
+     Running unittests src\lib.rs (target\debug\deps\radio_core-2099f79fa557c96d.exe)
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+     Running unittests src\lib.rs (target\debug\deps\radio_render-b4be62039f6815f7.exe)
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.58s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+[exit 0]
+
+$ cargo clippy --workspace -- -D warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 5.12s
+[exit 0]
